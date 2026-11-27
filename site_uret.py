@@ -98,7 +98,7 @@ def kart(r: dict) -> str:
         f'<article class="card" data-ulke="{html.escape(r["ulke"])}">\n'
         f'  <div class="meta"><span class="tag">{html.escape(r["ulke"])}</span><span>{tarih_tr(r["tarih"])}</span></div>\n'
         f'  <h3><a href="rapor/{html.escape(r["dosya"].name)}">{html.escape(baslik)}</a></h3>\n'
-        f'  <p class="desc">{html.escape(ACIKLAMA[r["tur"]])}</p>\n'
+        f'  <p class="desc">{html.escape(ACIKLAMA.get(r["tur"], "Güncel yarış raporu."))}</p>\n'
         f'</article>\n'
     )
 
