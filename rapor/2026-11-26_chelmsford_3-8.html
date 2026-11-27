@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chelmsford City 3-8. Koşular — 26.11.2026</title>
+<style>
+  :root{
+    --kirmizi:#b00020; --kirmizi-acik:#fdecec;
+    --turuncu:#8a5a00; --turuncu-acik:#fff3cd;
+    --yesil:#1f6b3a; --yesil-acik:#eaf5ee;
+    --mavi:#1f5f99; --mavi-acik:#eef5fb;
+    --mor:#5b2d8e; --mor-acik:#f3ecfa;
+    --cizgi:#ddd; --metin:#222; --soluk:#666;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:28px 16px 60px;background:#f4f5f7;color:var(--metin);font-family:"Segoe UI",Arial,sans-serif;line-height:1.5}
+  .wrap{max-width:1120px;margin:0 auto}
+  h1{font-size:26px;margin:0 0 6px}
+  .sub{color:var(--soluk);margin:0 0 18px}
+  .legend{background:#fff;border:1px solid var(--cizgi);border-radius:10px;padding:12px 14px;margin-bottom:18px;font-size:14px}
+  .legend-row{display:flex;align-items:center;gap:8px;margin:4px 0}
+  .legend-red{display:inline-block;width:18px;height:18px;background:var(--kirmizi-acik);border-left:4px solid var(--kirmizi)}
+  .legend-hidden{display:inline-block;background:var(--turuncu-acik);color:var(--turuncu);padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .race{background:#fff;border:1px solid var(--cizgi);border-radius:12px;padding:20px;margin:0 0 22px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+  .race h2{font-size:21px;margin:0 0 4px}
+  .race .meta{color:var(--soluk);font-size:14px;margin:0 0 14px}
+  .summary{list-style:none;padding:12px 14px;margin:0 0 16px;background:#f8f9fb;border:1px solid #e4e7ec;border-radius:8px}
+  .summary li{margin:5px 0;font-size:14px}
+  .summary strong{color:#111}
+  .verdict{border-left:4px solid var(--yesil);background:var(--yesil-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 12px;font-size:14px}
+  .verdict strong{color:var(--yesil)}
+  .atrview{border-left:4px solid var(--mavi);background:var(--mavi-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 12px;font-size:14px}
+  .atrview strong{color:var(--mavi)}
+  .wire{border-left:4px solid var(--mor);background:var(--mor-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 16px;font-size:14px}
+  .wire strong{color:var(--mor)}
+  .verdict p,.atrview p,.wire p{margin:6px 0}
+  .verdict p:first-of-type,.atrview p:first-of-type,.wire p:first-of-type{margin-top:8px}
+  h3{font-size:16px;margin:18px 0 10px}
+  table{width:100%;border-collapse:collapse;margin-top:8px;font-size:14px}
+  th,td{padding:8px 10px;border-bottom:1px solid #e7e7e7;text-align:left;vertical-align:top}
+  th{background:#2f3337;color:#fff;font-weight:600}
+  td:nth-child(1),td:nth-child(3),td:nth-child(4){white-space:nowrap}
+  tr.popular td{color:var(--kirmizi);background:var(--kirmizi-acik);font-weight:600}
+  tr.popular td:first-child{border-left:4px solid var(--kirmizi)}
+  .hidden{display:inline-block;background:var(--turuncu-acik);color:var(--turuncu);padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .nr{color:#888;text-decoration:line-through}
+  .note{font-size:13px;color:var(--soluk);margin-top:10px}
+  .cupon{background:#fff;border:2px solid #2f3337;border-radius:12px;padding:20px;margin:0 0 22px}
+  .cupon h2{font-size:21px;margin:0 0 10px}
+  .cupon table{font-size:14px}
+  .src{font-size:12px;color:var(--soluk);margin-top:18px;text-align:center}
+  @media (max-width:720px){
+    body{padding:16px 8px 40px}
+    .race,.cupon{padding:14px}
+    table{font-size:12px}
+    th,td{padding:6px}
+  }
+  .olbg{margin-top:16px;border-top:1px solid #e4e7ec;padding-top:12px}
+  .olbg h4{font-size:15px;margin:0 0 8px}
+  .olbg-ozet{background:#f8f9fb;border:1px solid #e4e7ec;border-radius:8px;padding:10px 12px;font-size:13px;margin:0 0 10px}
+  .olbg-at{border-top:1px dashed #e4e7ec;padding:9px 0 7px}
+  .olbg-at:first-of-type{border-top:0;padding-top:0}
+  .olbg-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:14px}
+  .olbg-head strong{color:#000}
+  .olbg-oran{font-weight:700;white-space:nowrap}
+  .olbg-yorum{font-size:13px;margin:4px 0 0}
+  .olbg-yorum strong{color:#111}
+  .olbg-bos{min-height:18px;border-bottom:1px dashed #e4e7ec;margin-top:4px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Chelmsford City 3-8. Koşular — 26.11.2026</h1>
+  <p class="sub">TSİ 20:30–23:00 (UK 17:30–20:00) · Kilitli İngiltere formatı · Altılı koşuları · Zemin Standart · Oranlar Oddschecker · DURUM: 3. koşu henüz başlamadı (20:30), yarış öncesi analiz; sonuç/değerlendirme yok</p>
+
+  <div class="legend">
+    <div class="legend-row"><span class="legend-red"></span> Kırmızı satır = Oddschecker “Most Popular Bets” (gerçek bahis popülerliği)</div>
+    <div class="legend-row"><span class="legend-hidden">GİZLENEN</span> Popüler 5 dışında kalan, oranı sıkışan at</div>
+    <div class="legend-row"><b>ATR 1-2-3</b> = ATR rating sıralamasındaki ilk üç at</div>
+    <div class="legend-row"><b>Non-runner</b> en altta, oranı “—” ve üstü çizili</div>
+    <div class="legend-row"><b>Çekiliş hipotezi</b> her koşunun meta satırında; kesin veri değildir</div>
+  </div>
+
+  <!-- ================= KOŞU 3 ================= -->
+  <section class="race">
+    <h2>3. Koşu — 17:30</h2>
+    <p class="meta">Class 6 · 6f · 14 at · Zemin Standard · Çekiliş hipotezi: iç/orta çekilişler tempo avantajlı, geniş çekilişteki atlar için yol riski</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>3 Sprinting Speed</strong> SPRINTING SPEED geçen ay Newcastle'da dördüncü olduğunda doğru yönde bir adım attı. Üç yaşındaki at, o yarışın son aşamalarında tam olarak başarılı olamadı, bu nedenle 7f'den daha kısa bir mesafeye geçmesi, ilk galibiyetini almasını sağlayabilir.</p>
+      <p><strong>8 Coolagh Magic</strong> Starsong, Eylül ayında Bath'ta dördüncü olduğu yarışa bakılırsa oldukça saygıdeğer bir at. Henry Tudor ve Coolagh Magic de geride kalanlar arasında başı çekiyor.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>ATR Expert View (özet):</strong>
+      <p><strong>2 Love Alive</strong> Formunun çok altında, Wolverhampton'da en son katıldığı handikap yarışında yavaş bir başlangıçtan sonra hep gerilerde kaldı; antrenörü formda; 5/6f'de etkilidir, sert zeminde koşar; iyi bir derecede, daha olumlu bir şekilde biniş yapıldığında sondan bir önceki yarışındaki formuna dönerse şansı vardır.</p>
+      <p><strong>5 Starsong</strong> Sadece sonuçtan daha iyi, ancak pazar geçen sefer Bath'te 1 libre daha yüksek bir puandan bir boy farkla mağlup olmasını bekliyordu; kısa bir aradan sonra; 5/6 fırlongda etkili, sağlam zeminde koşar; rekabetçi bir puanda, şartları yakalama şansı var.</p>
+      <p><strong>11 Saeculamation</strong> Son olarak Wolverhampton'da 1 libre daha yüksek bir dereceden 3 boy geride kalarak formunun zirvesine ulaştı; kısa bir aradan sonra; 5/6 fırlongda etkili, iyi ve yapay pistlerde koşuyor; tek galibiyeti bu pist ve mesafede, o dereceden 5 libre daha düşük ve formda, şansı var.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>Sprinting Speed önde gidip bitirebilecek profil; SPRINTING SPEED geçen ay Newcastle'da dördüncü olduğunda doğru yönde bir adım attı. Üç yaşındaki at, o yarışın son aşamalarında tam olarak başarılı olamadı, bu nedenle 7f'den daha kısa bir mesafeye geçmesi, onun ilk yarışını kazanmasını sağlayabilir. Starsong, Eylül ayında Bath'ta elde ettiği dördüncülükle oldukça saygı uyandırıyor; Henry Tudor ve Coolagh Magic ise geride kalanlar arasında öne çıkıyor.</p>
+      <p>Tempo/Grup: Starsong'dan gelen aday; geniş gruptaki atlar riskli, iç grup önde kaçışı destekliyor.</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr><td>5</td><td>Starsong</td><td>7/2</td><td>2.</td><td>ATR 2.</td></tr>
+        <tr class="popular"><td>10</td><td>Henry Tudor</td><td>7/2</td><td>—</td><td>—</td></tr>
+        <tr class="popular"><td>6</td><td>Thanks Dad</td><td>9/2</td><td>—</td><td>—</td></tr>
+        <tr class="popular"><td>1</td><td>Forever Noah</td><td>11/2</td><td>—</td><td>—</td></tr>
+        <tr class="popular"><td>2</td><td>Love Alive</td><td>15/2</td><td>1.</td><td>ATR 1.</td></tr>
+        <tr class="popular"><td>11</td><td>Saeculamation</td><td>8/1</td><td>3.</td><td>ATR 3.</td></tr>
+        <tr><td>4</td><td>Crystal Dagger</td><td>22/1</td><td>—</td><td>—</td></tr>
+        <tr><td>8</td><td>Coolagh Magic</td><td>25/1</td><td>—</td><td>—</td></tr>
+        <tr><td>9</td><td>Addictive</td><td>25/1</td><td>—</td><td>—</td></tr>
+        <tr><td>14</td><td>Poetic Jack</td><td>25/1</td><td>—</td><td>—</td></tr>
+        <tr><td>12</td><td>Porfin</td><td>33/1</td><td>—</td><td>—</td></tr>
+        <tr><td>13</td><td>Tilsworth Turf</td><td>66/1</td><td>—</td><td>—</td></tr>
+        <tr><td>3</td><td class="nr">Sprinting Speed</td><td>—</td><td>—</td><td>N/R</td></tr>
+        <tr><td>7</td><td class="nr">In Denial</td><td>—</td><td>—</td><td>N/R</td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Geegeez Summary bu kart için alınamadı; yorum paragrafı ATR Verdict'ten üretilmiştir.</p>
+    <p class="note">Kırmızı satırlar Oddschecker 'Most Popular Bets' verisidir; tahminci oyu kırmızıya çevrilmez.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <p class="olbg-ozet"><strong>OLBG özeti:</strong> Starsong, Daily Racing için öne çıkan seçimdir ve Henry Tudor ve Forever Noah'dan önce bahis uzmanlarının çoğunun desteğini almaktadır. Son zamanlarda at yarışlarında yüksek bir başarı oranına sahip olan en iyi bahis uzmanı, Starsong'a hem galibiyet hem de yer için bahis yapılmasını öneriyor. Uzman, Starsong'un kazandığı veya az farkla kaybettiği 50'lik avantajlı handikap puanına geri döndüğünü ve kısa bir aradan önceki son yarışında yalnızca bir boy farkla yenildiğini belirtiyor. Bahis uzmanları, bu yarış için en avantajlı bahis olarak Starsong'a hem galibiyet hem de yer bahisleri oynamayı güvenle tavsiye ediyor.</p>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Forever Noah</strong><span class="olbg-oran">11/2</span></div>
+        <p class="olbg-yorum"><strong>the prophet</strong>: Bu önde koşan 5 yaşındaki at, geçen ay 7f mesafede uzun süre iyi koştu, ancak bu 6f mesafesi ona daha uygun ve daha önce bu pist/mesafede kazanmışlığı var. Son koşusunda beş aylık bir aradan sonra pistlere dönmüştü ve şimdi bir adım daha ileri gidebilir. Nisan ve Mayıs aylarında birkaç daha güçlü handikap yarışında sadece boyun farkıyla yenildi. Hâlâ iyi bir puana sahip ve jokeyin 5 libre indiriminin bu zayıf görünen handikapta yardımcı olması bekleniyor.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Love Alive</strong><span class="olbg-oran">15/2</span></div>
+        <p class="olbg-yorum"><strong>aswoody</strong>: 3 yaşındaki dişi tay son zamanlarda pek şanslı değildi, ancak bu gece bir geri dönüş yapabilir. 6 numaralı kapıda iyi görünen bir çekiliş, yer ve sıralama bahsi.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Sprinting Speed</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Crystal Dagger</strong><span class="olbg-oran">22/1</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Starsong</strong><span class="olbg-oran">7/2</span></div>
+        <p class="olbg-yorum"><strong>eachway_trader</strong>: Ya kazandığı ya da çok yaklaştığı 50 puan seviyesine geri döndü. En son görüldüğünde sadece bir boy farkla yenilmişti ve kısa bir mola verildi. Antrenör, onun için yeniden kazanması için iyi bir fırsat buldu.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Thanks Dad</strong><span class="olbg-oran">9/2</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - In Denial</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Coolagh Magic</strong><span class="olbg-oran">25/1</span></div>
+        <p class="olbg-yorum"><strong>Bazzax</strong>: Coolagh'ın formu, bunun bir yer edinmek için yeterli olduğunu düşündürüyor. 26'lık oranla ve bazı sitelerin 4 sıra için bahis açmasıyla burada EW bahsi oynamaya değer.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - Addictive</strong><span class="olbg-oran">25/1</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - Henry Tudor</strong><span class="olbg-oran">7/2</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>11 - Saeculamation</strong><span class="olbg-oran">8/1</span></div>
+        <p class="olbg-yorum"><strong>Knottlast</strong>: Atının tek başarısı geçen Aralık ayında bu pist ve mesafede elde ettiği birinciliktir. O zamandan beri birkaç kez dereceye girdi ancak aslında biraz inişli çıkışlı bir performans sergiledi. Yine de şu anda o galibiyete göre beş pound daha düşükte ve en iyi performansını gösterirse makul oranlarla yarışta yer alması gerekir.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>12 - Porfin</strong><span class="olbg-oran">33/1</span></div>
+        <p class="olbg-yorum"><strong>Karl_Pro68</strong>: Bu aile yapısı, bir araya geldiğinde başarılı olur. "Porfin", geçen sefer Lingfield'de 6f mesafede yavaş başlayarak tüm şansını kaybetti, ancak 3,75 boy farkla 5. oldu; 3 aylık bir aradan sonra şansı var.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>13 - Tilsworth Turf</strong><span class="olbg-oran">66/1</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>14 - Poetic Jack</strong><span class="olbg-oran">25/1</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 4 ================= -->
+  <section class="race">
+    <h2>4. Koşu — 18:00</h2>
+    <p class="meta">Class 5 · 6f · 7 at · Zemin Standard · Çekiliş hipotezi: iç/orta çekilişler tempo avantajlı, geniş çekilişteki atlar için yol riski</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>1 Dowman</strong> DOWMAN, kariyerindeki dokuz startta yalnızca bir kez para dışı kalmış ve Southwell ile Newcastle'da favori konumunu haklı çıkarmak için neredeyse hiç ter dökmemiştir. Polytrack'te neden başarılı olamayacağına dair hiçbir neden yok ve bu yarış, Gosforth Park zaferinden sadece üç gün sonra gerçekleşse de hat-trick yapma şansı var.</p>
+      <p><strong>3 Harry's Pop</strong> Harry's Pop geçen hafta Wolverhampton'da ikinci oldu; handikapta 2 libre avantajlı durumda olduğu için ciddiye alınmalı. Roosike da burada 7 f mesafede toparlanma izlenimi verdi.</p>
+      <p><strong>5 By Jove Grace</strong> By Jove Grace is a player if handling the all-weather.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>ATR Expert View (özet):</strong>
+      <p><strong>5 By Jove Grace</strong> Mesafe artırıldığında ilk handikap denemesinde formuna döndü; geçen sefer Catterick'te bu handikaptan 2 boy geride kalarak kazanana karşı koyamadı. 5/6 f'de etkili, yumuşak ve sağlam zeminde koşar; kısa kariyerinde bol umut verdi, sentetik pistteki ilk denemesinde yeniden yakın bitirmesi beklenir.</p>
+      <p><strong>3 Harry's Pop</strong> Geçen sefer Wolverhampton'da bu handikaptan yarım boy geride kalarak formuna döndü; 6 f'de etkili, iyi ve sentetik zeminin her iki türünde de koşar. Genelde istikrarlı, bu handikapta hâlâ büyük bir tehdit.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>Dowman önde gidip bitirebilecek profil; DOWMAN kariyerindeki dokuz startın yalnızca birinde parasız kaldı; Southwell ve Newcastle'da favoriliği fazla zorlanmadan hak etti. Polytrack'te de sorun yaşaması için bir neden yok; Gosforth Park galibiyetinin üzerinden yalnızca üç gün geçmesine rağmen seri üçleme peşinde. Geçen hafta Wolverhampton'da ikinci olan Harry's Pop handikapta 2 libre avantajlı olduğu için ciddiye alınmalı; Roosike burada 7 f'de toparlanma izlenimi verdi. By Jove Grace sentetik piste uyum sağlarsa oyunda.</p>
+      <p>Tempo/Draw: Harry's Pop geriden gelen aday; geniş çekilişteki atlar riskli, iç çekiliş önde kaçışı destekliyor.</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>1</td><td>Dowman</td><td>7/4</td><td>2.</td><td>ATR 2.</td></tr>
+        <tr class="popular"><td>2</td><td>Roosike</td><td>7/2</td><td>—</td><td>—</td></tr>
+        <tr class="popular"><td>3</td><td>Harry's Pop</td><td>7/2</td><td>3.</td><td>ATR 3.</td></tr>
+        <tr class="popular"><td>5</td><td>By Jove Grace</td><td>7/1</td><td>1.</td><td>ATR 1.</td></tr>
+        <tr><td>6</td><td>Sioux Moon</td><td>15/2</td><td>—</td><td>GİZLENEN</td></tr>
+        <tr class="popular"><td>7</td><td>Solar Mission</td><td>50/1</td><td>—</td><td>—</td></tr>
+        <tr><td>4</td><td>Marhaba Ya Tayib</td><td>66/1</td><td>—</td><td>—</td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Geegeez Summary bu kart için alınamadı; yorum paragrafı ATR Verdict'ten üretilmiştir.</p>
+    <p class="note">Kırmızı satırlar Oddschecker 'Most Popular Bets' verisidir; tahminci oyu kırmızıya çevrilmez.</p>
+    <p class="note">Kullanıcı düzeltmesi (26.11.2026): Dowman yarıştan çıkmadı. 20:21 TSİ Oddschecker kontrolünde en iyi ondalık 2,75 = 7/4 ile koşucu listesinde; N/R işareti kaldırıldı.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <p class="olbg-ozet"><strong>OLBG özeti:</strong> Dowman, Daily Racing için öne çıkan seçimdir. Son altı aydır iyi bir formda ve hatırı sayılır bir kâr elde etmektedir ve Chelmsford'da hat-trick yapması beklenmektedir. Dowman en büyük destek payına sahip ve bahis uzmanları, galibiyet serisini sürdürmek için Dowman'a galibiyet bahsi oynamayı kesinlikle tavsiye ediyor.</p>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Dowman</strong><span class="olbg-oran">7/4</span></div>
+        <p class="olbg-yorum"><strong>Benaldo1981</strong>: Chelmsford'daki bu yarışlardan bazılarında favorilerin gecesi olabilir ve DOWMAN, galibiyet serisini sürdürecek ve hat-trick yapacak gibi görünüyor.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Roosike</strong><span class="olbg-oran">7/2</span></div>
+        <p class="olbg-yorum"><strong>the prophet</strong>: Bu 2 yaşındaki dişi tayın kariyerinde yedi koşusu var. Üç hafta önce bu pistteki polytrack (sentetik pist) macerasına başlarken kariyerinin en yüksek RPR puanını elde etti. O gün 11 at arasında iyi bir 2.'lik elde ettiğinde rakiplerine göre üstünlüğü vardı - sonlarda biraz yer darlığı yaşadı - ve Salı günü 5 libre daha yüksek bir handikapla tekrar kazanan atın performansı sayesinde formu güçlendi. O gün 12 numaralı kapıya çekilmişti ve bu yarışta 5 numaralı kapıya çekilmesi şansını artıracaktır.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Harry's Pop</strong><span class="olbg-oran">7/2</span></div>
+        <p class="olbg-yorum"><strong>ClipperBK</strong>: Sadece on gün önce son yarışında ikinci oldu ve son performansları, derecesiyle karşılaştırıldığında bu gruptaki en iyi performanslar. 5,0 civarı makul bir oran gibi görünüyor, bu yüzden kazanması için ona bahis oynamaktan mutluluk duyarım.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Marhaba Ya Tayib</strong><span class="olbg-oran">66/1</span></div>
+        <p class="olbg-yorum"><strong>cpadden</strong>: Burada sürpriz yapabilir. İlk iki koşusu altı metre üzerindeydi ve Kempton'daki bir galibiyet de dâhil olmak üzere çok daha iyi performans gösterdi.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - By Jove Grace</strong><span class="olbg-oran">7/1</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Sioux Moon</strong><span class="olbg-oran">15/2</span></div>
+        <p class="olbg-yorum"><strong>ewanvrs</strong>: Paddy Bradley'in jokeyliğini yapacağı Sioux Moon, Charlie Fellowes için ilginç bir sıralama bahsi adayı gibi görünüyor. Southwell'de ikinci olarak umut vaat etti ve 6 fırlongluk son startında sadece 1¾ boy farkla yenildi. Hâlâ nispeten az yarışmış durumda ve 67 gibi makul bir handikap puanıyla yarışa katılıyor, bu nedenle en iyi performansına geri dönerse iyi bir oranla yarışa dahil olabilir.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Solar Mission</strong><span class="olbg-oran">50/1</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 5 ================= -->
+  <section class="race">
+    <h2>5. Koşu — 18:30</h2>
+    <p class="meta">Class 5 · 7f · 7 at · Zemin Standard · Çekiliş hipotezi: iç/orta çekilişler tempo avantajlı, geniş çekilişteki atlar için yol riski</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>1 Get An Attitude</strong> Şu ana kadar katıldığı üç yarışın her birinde ikinci olan Get An Attitude, 11.000 gns'ye satıldıktan ve Michael Keady'nin ekibine katıldıktan sonra geri dönüşünde ilk kez handikap yarışına çıkıyor.</p>
+      <p><strong>6 Overbudget</strong> Overbudget, Southwell'de hat-trick yapmaya çalışırken utanç verici bir durum yaşamadı ve ekstra metrede kalırsa bir adaydır.</p>
+      <p><strong>7 Coxy's Star</strong> Son zamanlarda koşmaması endişe verici olduğundan oyum COXY'S STAR'a gidiyor; o, aynı pistte bir sıra daha iyi performans göstererek Wolverhampton'daki daha iyi ikinciliğini doğruladı.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>ATR Expert View (özet):</strong>
+      <p><strong>7 Coxy's Star</strong> Geçen sefer Wolverhampton'da 3 libre daha düşük handikaptan boy farkla kazanıp hesabını açarak formuna döndü; 7 f'den uzatılmış mile kadar etkili, sentetik pistte koşar. Artık öne geçmeyi başardığı için yeniden iyi koşabilir.</p>
+      <p><strong>4 Forbidden Colours</strong> Southwell'deki en son koşusunda handikapta 4 1/2 boyla üçüncü olarak form dengesine geri döndü; 6-8 f etkilidir, iyi ila sert ve yapay zeminde koşar; handikapı düşüyor, ilk galibiyetini alma şansı var.</p>
+      <p><strong>1 Get An Attitude</strong> Önde giderek koşmaya yatkın; son olarak Wolverhampton'da bir acemi yarışında 1,25 boy geride ikinci olurken muhtemelen gelişti. Uzun bir aradan sonra dönüyor; hızlı bir soyadan, 7 f'de dayanıklı, sentetik pistte koşar. Karl Burke'le birlikteyken çok yetenekli ve formu doğru yönde; yeni ahırında ilk handikap denemesinde hazırsa yeniden yakın bitirebilir.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>Coxy's Star önde gidip bitirebilecek profil; Get An Attitude ilk üç çıkışının her birinde ikinci oldu; 11.000 gineye satılıp Michael Keady'ye katıldıktan sonra dönüşünde ilk handikap denemesini yapıyor. Yakın zamanda koşmamış olması endişe veriyor, bu yüzden tercih COXY'S STAR'dan yana; Wolverhampton'da yükselen formunun verdiği umudu aynı pistte bir adım daha ileri giderek doğruladı. Overbudget Southwell'de üçlemeyi denerken utanç verici bir performans sergilemedi; ekstra mesafeyi alırsa aday.</p>
+      <p>Tempo/Draw: Overbudget geriden gelen aday; geniş çekilişteki atlar riskli, iç çekiliş önde kaçışı destekliyor.</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>6</td><td>Overbudget</td><td>7/2</td><td>—</td><td>—</td></tr>
+        <tr class="popular"><td>4</td><td>Forbidden Colours</td><td>87/20</td><td>2.</td><td>ATR 2.</td></tr>
+        <tr class="popular"><td>5</td><td>Bear Right</td><td>9/2</td><td>—</td><td>—</td></tr>
+        <tr class="popular"><td>7</td><td>Coxy's Star</td><td>13/2</td><td>1.</td><td>ATR 1.</td></tr>
+        <tr><td>2</td><td>Vishaka</td><td>10</td><td>—</td><td>—</td></tr>
+        <tr class="popular"><td>3</td><td>Bella Bisbee</td><td>10</td><td>—</td><td>—</td></tr>
+        <tr><td>1</td><td>Get An Attitude</td><td>26</td><td>3.</td><td>ATR 3.</td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Geegeez Summary bu kart için alınamadı; yorum paragrafı ATR Verdict'ten üretilmiştir.</p>
+    <p class="note">Kırmızı satırlar Oddschecker 'Most Popular Bets' verisidir; tahminci oyu kırmızıya çevrilmez.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <p class="olbg-ozet"><strong>OLBG özeti:</strong> Coxys Star, Chelmsford City'de saat 18.30'daki yarış için en popüler seçim olup, bahis uzmanlarının büyük kısmının desteğini almaktadır. Bear Right bir sonraki en iyi seçimdir ve Forbidden Colours da yarışta yer almaktadır. Altı ay üst üste at yarışlarında kâr eden Daily Racing, Forbidden Colours'ı tercih ediyor ve onun, son yarışta elde ettiği derecenin güveni artırdığı, derinlikten yoksun bir yarışta ilk galibiyetini alabilecek istikrarlı bir safkan kısrak olduğunu belirtiyor. Tahminciler nihayetinde Forbidden Colours'ın bu galibiyeti almasına oynanmasını tavsiye ediyor.</p>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Get An Attitude</strong><span class="olbg-oran">26</span></div>
+        <p class="olbg-yorum"><strong>Karl_Pro68</strong>: Üst üste üç kez 2.'lik, en son Ocak ayında Wolves'ta 4. sınıfta. Bu, bir alt sınıfa düşüş anlamına geliyor ve iyi hazırlanırsa çok yakın bir sonuç alabilir.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Vishaka</strong><span class="olbg-oran">10</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Bella Bisbee</strong><span class="olbg-oran">10</span></div>
+        <p class="olbg-yorum"><strong>lesego2</strong>: Birkaç sönük performansın ardından toparlanması gerekiyor, ancak kötü bir performans sergilemedi. Sınıf olarak düşüyor ve son kazandığı derecenin dört pound altında.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Forbidden Colours</strong><span class="olbg-oran">87/20</span></div>
+        <p class="olbg-yorum"><strong>richard1963</strong>: Forbidden Colours, henüz galibiyeti olmasa da çok istikrarlı bir at ve bu akşam aşırı rekabetçi olmayan bir yarışta ilk başarısını elde edebilir. Son yarışında gösterdiği performans, bu atın kazanma şansını oldukça yüksek kılıyor.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Bear Right</strong><span class="olbg-oran">9/2</span></div>
+        <p class="olbg-yorum"><strong>the prophet</strong>: Eskiden İrlanda'da eğitilmiş 3 yaşındaki dişi tay. Altı haftalık bir aradan sonra şimdi iyi bir küçük İngiliz ahırı için ilk yarışına çıkıyor. Haziran ayından bu yana altı koşuya katıldı, bu koşuların çoğunda çok geride kalmadı ve bu yarışlardan birçok galip çıktı. Mevcut derecesiyle her türlü şansı var.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Overbudget</strong><span class="olbg-oran">7/2</span></div>
+        <p class="olbg-yorum"><strong>cpadden</strong>: Üst üste üç iyi koşu, ilk ikisini kazandı. Ayrıca Southwell'de. Bu seriyi sürdürmek zor olabilir, ancak yine de burada beğeniliyor.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Coxy's Star</strong><span class="olbg-oran">13/2</span></div>
+        <p class="olbg-yorum"><strong>Bazzax</strong>: Coxy's Star son zamanlarda gelişim gösterdi ve son yarışını kazandı. Formu 129404. Son 2 yarışı daha uzun bir mesafede, Wolverhampton'da 1 mil 142 yarda. Ancak bu at hızlı bir şekilde başlıyor ve burada daha kısa bir mesafe muhtemelen ona uyacaktır.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 6 ================= -->
+  <section class="race">
+    <h2>6. Koşu — 19:00</h2>
+    <p class="meta">Class 2 · 7f · 6 at · Zemin Standard · Çekiliş hipotezi: iç/orta çekilişler tempo avantajlı, geniş çekilişteki atlar için yol riski</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>2 Force Of Light</strong> Soylu bir aileden gelen Force Of Light, yazın Newbury'deki oldukça sağlam ilk denemesinden sonra solunum yolu ameliyatı geçirdi.</p>
+      <p><strong>5 Space Bob</strong> Ancak tecrübenin yerini hiçbir şey tutmaz; SPACE BOB Nottingham'da yarım boy farkla ikinci olurken umut verici bir tanıtım yaptı. Kazananın bir sonraki yarışını kazanıp 91 resmi puana ulaşması bu formu destekledi.</p>
+      <p><strong>6 Sexy</strong> Sexy üzerinde yoğun bir ilgi olacak; 2000 Guineas şampiyonu Chaldean'ın öz kardeşi olması, yavru olarak 2.500.000 gine ödenmesini kısmen açıklıyor.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>ATR Expert View (özet):</strong>
+      <p><strong>5 Space Bob</strong> En iyi işini geç bölümde yapıyor; tek startında Nottingham'da bir acemi yarışında yavaş bir başlangıcın ardından yarım boy geride ikinci olarak bol şey gösterdi. 8 f'de etkili, iyi ile yumuşak arası zeminde koşar; açık bir aday ve daha çok gelişecek çok şey var.</p>
+      <p><strong>2 Force Of Light</strong> İlk denemesinde Newbury'de bir acemi yarışında 2,5 boy geride kalırken umutsuz değildi; antrenörü formda, bir aradan sonra dönüyor. 7 f'de etkili, sağlam zeminde koşar; Shadow Of Light'ın kardeşi, üst düzey ekibi için daha çok şey bekleniyor.</p>
+      <p><strong>6 Sexy</strong> 8 Apr; 2,500,000gns Frankel filly; full-sister to Chaldean, high-class at 7f to 8f; half-sister to several winners, including Alkumait, smart at 6f; dam effective 5f to 6f; remarkably bred, capable of knowing job on debut.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>Space Bob önde gidip bitirebilecek profil; Sexy üzerinde yoğun ilgi olacak; 2000 Guineas şampiyonu Chaldean'ın öz kardeşi olması, yavru olarak 2.500.000 gine ödenmesini kısmen açıklıyor. Ancak tecrübenin yerini hiçbir şey tutmaz; SPACE BOB Nottingham'da yarım boy farkla ikinci olurken umut verici bir tanıtım yaptı, kazananın bir sonraki yarışı kazanıp 91 resmi puana ulaşması bu formu destekledi. Soylu bir aileden gelen Force Of Light, yazın Newbury'deki sağlam ilk denemesinden sonra solunum yolu ameliyatı geçirdi.</p>
+      <p>Tempo/Draw: Force Of Light geriden gelen aday; geniş çekilişteki atlar riskli, iç çekiliş önde kaçışı destekliyor.</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>2</td><td>Force Of Light</td><td>1/1</td><td>2.</td><td>ATR 2.</td></tr>
+        <tr class="popular"><td>5</td><td>Space Bob</td><td>7/4</td><td>1.</td><td>ATR 1.</td></tr>
+        <tr class="popular"><td>6</td><td>Sexy</td><td>8/1</td><td>3.</td><td>ATR 3.</td></tr>
+        <tr class="popular"><td>3</td><td>Nostalgic Warrior</td><td>16/1</td><td>—</td><td>—</td></tr>
+        <tr><td>1</td><td>Clear Code</td><td>66/1</td><td>—</td><td>—</td></tr>
+        <tr class="popular"><td>4</td><td>Re Shardana</td><td>250/1</td><td>—</td><td>—</td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Geegeez Summary bu kart için alınamadı; yorum paragrafı ATR Verdict'ten üretilmiştir.</p>
+    <p class="note">Kırmızı satırlar Oddschecker 'Most Popular Bets' verisidir; tahminci oyu kırmızıya çevrilmez.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <p class="olbg-ozet"><strong>OLBG özeti:</strong> Force Of Light, son zamanlarda mükemmel kâr elde eden Daily Racing için öne çıkan seçimdir. Bahis uzmanı, Force Of Light'ın bir Grup Bir galibinin tam kardeşi olduğunu ve Temmuz ayında Newbury'deki ilk yarışında, yarışa ihtiyacı varmış gibi göründüğü için, performansını epey artırması gerektiğini belirtiyor. Bahis uzmanları Force Of Light'a galibiyet bahsi oynamayı kesinlikle tavsiye ediyor.</p>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Clear Code</strong><span class="olbg-oran">66/1</span></div>
+        <p class="olbg-yorum"><strong>Karl_Pro68</strong>: A. Balding'in ilk kez koşan bir atı için fiyatı fazla gibi görünüyor. Bir yaşındayken 57.000 gineye satıldı ve Fransa'da 1 mil 1 fırlong mesafede koşan bir Grup 3 atıyla akraba.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Force Of Light</strong><span class="olbg-oran">1/1</span></div>
+        <p class="olbg-yorum"><strong>attitude adjuster</strong>: Force Of Light, Grup Bir galibinin tam kardeşi ve Temmuz ayında Newbury'deki ilk yarışında gördüklerimize kıyasla daha iyi performans gösterebilir. O koşuya ihtiyacı varmış gibi görünüyordu ve bunun sonucunda çok gelişecektir.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Nostalgic Warrior</strong><span class="olbg-oran">16/1</span></div>
+        <p class="olbg-yorum"><strong>hooky93</strong>: Andrew Balding'in tayı, Eylül ayında Yarmouth'ta beşinci olduktan sonra kariyerinin ikinci startını alıyor. Bugün yedi metreluk bir pistte altı atın katıldığı bir acemi yarışına çıkıyor.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Re Shardana</strong><span class="olbg-oran">250/1</span></div>
+        <p class="olbg-yorum"><strong>Shrews</strong>: Sadece iki koşu yapmışken 200/1'lik oran saçma bir fiyat. Her ikisi de kötü koşulardı, ancak şu anda en iyi formda olması gerekiyor ve bu yarış, şimdiye kadar katıldığı iki yarış kadar zorlu görünmüyor. Marco Ghiani'nin jokey olarak seçilmesi olumlu görünüyor ve sadece handikap puanı için değil, atın hâlâ bir şansı olduğunu düşündüklerine işaret ediyor.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Space Bob</strong><span class="olbg-oran">7/4</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Sexy</strong><span class="olbg-oran">8/1</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 7 ================= -->
+  <section class="race">
+    <h2>7. Koşu — 19:30</h2>
+    <p class="meta">Class 6 · 7f · 14 at · Zemin Standard · Çekiliş hipotezi: iç/orta çekilişler tempo avantajlı, geniş çekilişteki atlar için yol riski</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>1 Honey Dale</strong> HONEY DALE ahırındaki ilk yarışında rahat bir galibiyet aldı; 10 libre artış Charlie Clover'ın yeni transferinin Lingfield'de tekrar kazanmasını engellemedi. 6 libre ceza işi zorlaştırıyor ama 7 f'ye düşmek ona uygun görünüyor; bu kış sentetik pistte ne kadar ileri gidebileceği henüz belli değil.</p>
+      <p><strong>13 Oh So Perfect</strong> Oh So Perfect son dönemde görece istikrarlı bir form sergiliyor, hesaba katılmalı; az koşmuş dört yaşındaki Splinterwood'u da dışlamayın — bugüne kadar handikapta yalnızca iki yarış koştu.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>ATR Expert View (özet):</strong>
+      <p><strong>7 Based</strong> Geçen sefer Southwell'de 1 libre daha düşük handikaptan yarım boy geride kalarak formuna döndü; geniş çekiliş. 7 f'de etkili, sentetik pistte koşar; son yarışını geliştirirse burada yeniden iyi bir şansı var.</p>
+      <p><strong>12 Rovinia</strong> Geçen sefer Lingfield'de bu handikaptan 3 boy geride kalarak formuna döndü; antrenörü formda. 6/7 f'de etkili, iyi ve sentetik zeminin her iki türünde de koşar; son kazandığı handikaptan yalnızca 1 libre yüksek, kısa arayla tekrar çıkarılması durumunda yakın bitirebilir.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>Honey Dale önde gidip bitirebilecek profil; HONEY DALE ahırındaki ilk yarışında rahat kazandı; 10 libre artış Charlie Clover'ın yeni transferinin Lingfield'de tekrar kazanmasını engellemedi. 6 libre ceza işi zorlaştırıyor ama 7 f'ye düşmek ona uygun görünüyor; bu kış sentetik pistte ne kadar ileri gidebileceği henüz belli değil. Oh So Perfect son dönemde görece istikrarlı form sergiliyor, hesaba katılmalı; az koşmuş dört yaşındaki Splinterwood'u dışlamayın — bugüne kadar handikapta yalnızca iki yarış koştu.</p>
+      <p>Tempo/Draw: Oh So Perfect geriden gelen aday; geniş çekilişteki atlar riskli, iç çekiliş önde kaçışı destekliyor.</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr><td>9</td><td>Tam Lin</td><td>11/4</td><td>—</td><td>—</td></tr>
+        <tr class="popular"><td>13</td><td>Oh So Perfect</td><td>9/2</td><td>—</td><td>—</td></tr>
+        <tr class="popular"><td>14</td><td>Splinterwood</td><td>9/1</td><td>—</td><td>—</td></tr>
+        <tr><td>12</td><td>Rovinia</td><td>10/1</td><td>3.</td><td>ATR 3.</td></tr>
+        <tr><td>5</td><td>Bad Habits</td><td>14/1</td><td>—</td><td>—</td></tr>
+        <tr class="popular"><td>4</td><td>Amaysmont</td><td>22/1</td><td>—</td><td>—</td></tr>
+        <tr><td>2</td><td>Fistral Beach</td><td>25/1</td><td>—</td><td>—</td></tr>
+        <tr class="popular"><td>3</td><td>Rogue Federation</td><td>25/1</td><td>—</td><td>—</td></tr>
+        <tr><td>8</td><td>The Organiser</td><td>40/1</td><td>—</td><td>—</td></tr>
+        <tr><td>10</td><td>Grand Citadel</td><td>40/1</td><td>—</td><td>—</td></tr>
+        <tr><td>11</td><td>Nubough</td><td>66/1</td><td>—</td><td>—</td></tr>
+        <tr><td>1</td><td class="nr">Honey Dale</td><td>—</td><td>—</td><td>N/R</td></tr>
+        <tr><td>6</td><td class="nr">Teggy Lasso</td><td>—</td><td>—</td><td>N/R</td></tr>
+        <tr><td>7</td><td class="nr">Based</td><td>—</td><td>—</td><td>N/R</td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Geegeez Summary bu kart için alınamadı; yorum paragrafı ATR Verdict'ten üretilmiştir.</p>
+    <p class="note">Kırmızı satırlar Oddschecker 'Most Popular Bets' verisidir; tahminci oyu kırmızıya çevrilmez.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <p class="olbg-ozet"><strong>OLBG özeti:</strong> Honey Dale, Daily Racing için öne çıkan seçimdir ve bahis tahmincilerinin çoğunluğunun desteğini çekerek en iyi bahis tahmincisinin oyunu kazanmıştır. Son zamanlarda at yarışlarında güçlü bir performans sergileyen bu uzman, pist değişikliğinin ona Lingfield'deki kıl payı başarısından çok daha fazla uyacağını düşünüyor. Tam Lin ve Oh So Perfect'in de bazı destekçileri var, ancak arkalarında çok daha az güven var. Bahis uzmanları Honey Dale'e galibiyet bahsi oynamanızı kesinlikle tavsiye ediyor.</p>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Honey Dale</strong><span class="olbg-oran">—</span></div>
+        <p class="olbg-yorum"><strong>david37</strong>: Sonbaharda formda olan bir başka at. Geçen gün Lingfield'da zar zor kazandı ama bu pist ona çok daha iyi gelecek.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Fistral Beach</strong><span class="olbg-oran">25/1</span></div>
+        <p class="olbg-yorum"><strong>Parrstreet</strong>: Fistral Beach 2(1), son iki koşuda grubun en gerisinde yer aldı. En son Southwell'de katıldığı koşu bir C5 0-70 koşusuydu. Ancak şimdi son C6 galibiyetindeki 55 puanlık handikapına geriledi ve bir C6 0-55 koşusuna geri dönüyor. Bu nedenle, 4. sıraya kadar yer alması durumunda, hem galibiyet hem de yer alma bakımından bahis oynamaya değer.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Rogue Federation</strong><span class="olbg-oran">25/1</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Amaysmont</strong><span class="olbg-oran">22/1</span></div>
+        <p class="olbg-yorum"><strong>Knottlast</strong>: Bu at en son iki yıl önce bu pistte ve bu mesafede kazandı. O zamandan beri birkaç kez yakın sonuçlar aldı. Beni ilgilendiren şey, yedi poundluk avantajıyla bir yer kapma şansı yakalayabilecek iyi bir çırak jokeyin görevlendirilmesi. Hâlâ biraz riskli ama küçük bir sıralama bahsi oynamaya değer.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Bad Habits</strong><span class="olbg-oran">14/1</span></div>
+        <p class="olbg-yorum"><strong>Madtoffyrabbit</strong>: 4 yaşındaki atın AW'de 7f mesafede iki kez kazandığı, ikinci kapıda iyi bir yer çektiği ve son yarışında engellendikten sonra bir şansı daha hak ettiği göz önüne alındığında, her iki tarafa da bahis oynamak çok umut verici ve 33/1 oranla muhtemelen kârlı görünüyor.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Teggy Lasso</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Based</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - The Organiser</strong><span class="olbg-oran">40/1</span></div>
+        <p class="olbg-yorum"><strong>Karl_Pro68</strong>: Son yarışında 4. olarak iyi koştu ve burada oranları fazla görünüyor. Brighton'da 13 at arasında 4. oldu ve güçlü bir şekilde devam ederek (bitişe en yakın) 2 boy farkla yarışı tamamladı. Yapay zemine dönüşten keyif alacaktır.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - Tam Lin</strong><span class="olbg-oran">11/4</span></div>
+        <p class="olbg-yorum"><strong>The Johno</strong>: Salı günü Lingfield'de bu mesafede 13 at arasında 5. olurken son metreda iyi bir koşu sergiledikten sonra hızla döndü. Bu 53'lük handikap puanıyla daha önce bu pistte ve bu mesafede kazanmış bir at ve 7 aylık bir aradan sonra bu ay yaptığı 2 koşunun ardından tam formunda olması gerekiyor.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - Grand Citadel</strong><span class="olbg-oran">40/1</span></div>
+        <p class="olbg-yorum"><strong>roma26</strong>: Grand Citadel, Leics'te 7f mesafede iki kez kazandı. Her iki galibiyet de 52 handikap puanıyla geldi. Bu kısrak en istikrarlı at değil ama kazandığı 52 handikap puanına geri döndü. Sadece 5 kez yapay pistte koştu ve bu koşularda bir miktar yetenek gösterdi. En iyi koşusu Kempton'da bir boyun altında yenildiği 4. olduğu koşuydu. En iyi performansını göstermesi gerekecek, ancak yüksek oranı göz önüne alındığında, üzerine bahis oynamaya değer görünüyor.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>11 - Nubough</strong><span class="olbg-oran">66/1</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>12 - Rovinia</strong><span class="olbg-oran">10/1</span></div>
+        <p class="olbg-yorum"><strong>chloe123</strong>: Rovinia, 24 yarışının 2'sini kazandı ve bu yılki performansı oldukça istikrarlıydı; son 9 yarışında 1 birincilik ve 7 kez dereceye girdi. 2024'teki ilk iki startında dereceye girememesinden bu yana Chelmsford'da koşmadı, ancak Lingfield, Wolverhampton ve Kempton'da iyi koştuğu düşünüldüğünde, burada da iyi bir performans sergilememesi için bir neden yok. Üstelik son galibiyetine göre sadece 1 libre daha ağır ve Owen Lewis 5 libre gibi değerli bir ağırlık indirimi sağlıyor. Sunulan 4 yerle iyi bir EW bahsi gibi görünüyor.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>13 - Oh So Perfect</strong><span class="olbg-oran">9/2</span></div>
+        <p class="olbg-yorum"><strong>nathanjacobson266610</strong>: Oh So Perfect, Chelmsford'un Polytrack pistinde iki kez pist ve mesafe galibiyeti olan üç yaşındaki bir kısraktır. Son galibiyetindeki derecesinin iki pound altında, 52'lik resmî bir dereceden yarışa katılıyor ve dokuz gün önce Southwell'de yedi metre mesafede üçüncü olduktan sonra formda geliyor. On iki atın start alacağı yarışta altıncı kapıya yerleştirilen kısrağın, fazladan mesafe kat etmeden temponu takip edebileceği iyi bir pozisyonu var. Antrenör Michael Appleby için Kieran Shoemark'ın görevlendirilmesiyle, bu klasmanda açık bir şekilde yeterliliğe sahip.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>14 - Splinterwood</strong><span class="olbg-oran">9/1</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 8 ================= -->
+  <section class="race">
+    <h2>8. Koşu — 20:00</h2>
+    <p class="meta">Class 5 · 6f · 9 at · Zemin Good · Çekiliş hipotezi: iç/orta çekilişler tempo avantajlı, geniş çekilişteki atlar için yol riski</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>2 Freddie's Star</strong> FREDDIE'S STAR yaz aylarında çim pistte zorlanıyordu; Kempton'da sentetik piste döndüğünde hikâye tamamen değişti. O rahat galibiyetin ardından yalnızca 6 libre yüksek handikapta, rekabetçi bir puanı var ve bir kez daha mükemmel bir şansı görünüyor.</p>
+      <p><strong>7 Fantasy Obsessor</strong> Insuspense Sunbury pistinde çok yaklaştı ve büyük bir tehdit; Fantasy Obsessor da öyle; istikrarlı çabaları er ya da geç bir ödül getirmeli.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>ATR Expert View (özet):</strong>
+      <p><strong>2 Freddie's Star</strong> Formuna döndü; geçen sefer Kempton'da mesafe kısalıp handikapı düşerken 6 libre daha düşük puandan 2 boy farkla kazanıp tekrar kazanma yoluna girdi. Antrenörü formda; 6/7 f'de etkili, yumuşak, iyi ve sentetik zeminde koşar. Puanı yeniden düzenlense de artık öne geçmeyi başardığı için yine iyi koşmalı.</p>
+      <p><strong>3 Insuspense</strong> Üç yarış önce Southwell'de 6 libre daha düşük handikaptan 1,25 boy farkla kazandı; son seferinde 65 puandan burun farkıyla ikinci kalarak formuna döndü, burada 2 libre yüksek. Genelde geride bekletiliyor; geniş çekiliş. 6 f'de etkili, iyi ve sentetik zeminin her iki türünde de koşar; çok iyi formda, yine iyi koşmalı.</p>
+      <p><strong>8 Macanudo</strong> Eylül ayında Bath'ta 5 libre daha düşük handikaptan boy farkla kazandı; son seferinde 60 puandan 3 boy geride üçüncü olup formuna döndü, burada 2 libre yüksek. Üst düzey jokey tekrar biniyor; 5/6 f'de etkili, sağlam zeminde koşar. Çok iyi formda, yine yakın bitirmeli.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>Freddie's Star önde gidip bitirebilecek profil; FREDDIE'S STAR yaz aylarında çim pistte zorlanıyordu; Kempton'da sentetik piste dönünce hikâye tamamen değişti. O rahat galibiyetin ardından yalnızca 6 libre yüksek handikapta, rekabetçi bir puanı var ve bir kez daha mükemmel bir şansı görünüyor. Insuspense Sunbury pistinde çok yaklaştı ve büyük bir tehdit; Fantasy Obsessor da öyle, istikrarlı çabaları er ya da geç ödül getirmeli.</p>
+      <p>Tempo/Draw: Insuspense geriden gelen aday; geniş çekilişteki atlar riskli, iç çekiliş önde kaçışı destekliyor.</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>2</td><td>Freddie's Star</td><td>3/2</td><td>1.</td><td>ATR 1.</td></tr>
+        <tr class="popular"><td>7</td><td>Fantasy Obsessor</td><td>10/3</td><td>—</td><td>—</td></tr>
+        <tr class="popular"><td>4</td><td>Distillation</td><td>6/1</td><td>—</td><td>—</td></tr>
+        <tr class="popular"><td>5</td><td>Flash Rascal</td><td>8/1</td><td>—</td><td>—</td></tr>
+        <tr class="popular"><td>3</td><td>Insuspense</td><td>10/1</td><td>2.</td><td>ATR 2.</td></tr>
+        <tr><td>6</td><td>Rebel Path</td><td>14/1</td><td>—</td><td>—</td></tr>
+        <tr><td>8</td><td>Macanudo</td><td>14/1</td><td>3.</td><td>ATR 3.</td></tr>
+        <tr><td>9</td><td>Double Eagle</td><td>66/1</td><td>—</td><td>—</td></tr>
+        <tr><td>1</td><td class="nr">Sir Alfie</td><td>—</td><td>—</td><td>N/R</td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Geegeez Summary bu kart için alınamadı; yorum paragrafı ATR Verdict'ten üretilmiştir.</p>
+    <p class="note">Kırmızı satırlar Oddschecker 'Most Popular Bets' verisidir; tahminci oyu kırmızıya çevrilmez.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <p class="olbg-ozet"><strong>OLBG özeti:</strong> Freddies Star, Chelmsford City'de saat 20.00'de koşulacak yarış için öne çıkan seçimdir ve son dönemde güçlü bir kâr elde eden bir tahminci olan Daily Racing onu aday göstermektedir. Bu durum, burada elde ettiği bir pist galibiyeti de dâhil olmak üzere sentetik pistlerdeki yenilgisiz geçmişine ve Kempton Polytrack'teki başarısının ardından kazanan bir seviyeye geri dönmesine dayanmaktadır; ceza ise adil ve yönetilebilir olarak görülmektedir. Bahis uzmanları Freddies Star'ın kazanacağına oynanmasını öneriyor.</p>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Sir Alfie</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Freddie's Star</strong><span class="olbg-oran">3/2</span></div>
+        <p class="olbg-yorum"><strong>JiggsCasey</strong>: Freddie's Star, 12 yarışının 2'sini kazandı ve bunlar sentetik pistte koştuğu tek iki yarıştı (birincisi buradaydı). Bu nedenle, kötü çim pist koşuları nedeniyle düşen bir dereceden sonra, Kempton'un polytrack pistinde son sefer iyi bir galibiyet elde etmesine yardımcı olan bir galibiyet derecesine geri döndü. Sonuç olarak, 6 poundluk ceza adil ama üstesinden gelinebilir.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Insuspense</strong><span class="olbg-oran">10/1</span></div>
+        <p class="olbg-yorum"><strong>deano69</strong>: INSUSPENSE, 61 puanla C6 handikapında elde ettiği tek başarısıyla geride kalmış gibi görünüyor. Bu akşamki yarış, 67 puanla bir C5 yarışı, ancak ahırı iyi durumda. Antrenör Burdon son iki haftada sadece üç at yarıştırdı ve bunlardan biri kazandı.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Distillation</strong><span class="olbg-oran">6/1</span></div>
+        <p class="olbg-yorum"><strong>Stod180</strong>: Distillations, formda olan handikap Usher ahırından geliyor (dün gece ikili). Görünüşe göre handikap, daha yüksek handikap puanıyla kendisine uygun yarışı bulmuş. Sadece sekiz at start alacak, 4 numaralı kulvarda iyi bir yer çekmiş, 6 metre 7 metredan daha iyi olabilir ve Rose'un handikap puanına yardımcı olma iddiası var.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Flash Rascal</strong><span class="olbg-oran">8/1</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Rebel Path</strong><span class="olbg-oran">14/1</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Fantasy Obsessor</strong><span class="olbg-oran">10/3</span></div>
+        <p class="olbg-yorum"><strong>The Johno</strong>: Temmuz 2025'te burada 6 metre mesafede kazandı. Son zamanlarda Southwell'de bu mesafede koştuğu son 2 yarışta ilk üçte yer alarak galibiyete yaklaşmıştı. Kategori 4'ten Kategori 5'e düşüyor ve bir koşuda bir galibiyeti olan bu pistte iyi bir performans gösterebilir.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Macanudo</strong><span class="olbg-oran">14/1</span></div>
+        <p class="olbg-yorum"><strong>RossBoss5</strong>: Macanudo, 7/1 ile iyi bir oran gibi görünüyor. Freddie Star'ın altı pound artması ve bu yarışta daha kaliteli rakiplerle karşılaşması konusunda soru işaretleri var. Williams, daha önce Chelmsford'da iyi performans göstermiş, iyi bir start yeri çekmiş ve son beş yarışında ilk üçte yer almış olan bu atı iyi hazırlamış olmalı. Billy de onu 3 kez sürdü ve 2 birincilik ve 1 ikincilik elde etti.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - Double Eagle</strong><span class="olbg-oran">66/1</span></div>
+        <p class="olbg-yorum"><strong>Karl_Pro68</strong>: Çeşitli mesafelerde denendi ve son koşusunda Southwell'de 6f'de sekizinci olarak çok geride kalmadı. 1 mil koşacak ve "kumarbaz" Wigham ahırından son metrelerde en iyi performansını gösterecek.</p>
+      </div>
+    </div>
+  </section>
+
+  <p class="src">Kaynak: ATR (Verdict/Expert View/1-2-3), Oddschecker (oran + Most Popular Bets), OLBG (at bazlı tipster yorumları). Geegeez Summary bu kart için alınamadı. Bu rapor yalnızca analiz amaçlıdır; kesin bahis tavsiyesi değildir.</p>
+</div>
+</body>
+</html>
