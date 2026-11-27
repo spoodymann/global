@@ -297,21 +297,18 @@ def main() -> None:
     kaynak_css = Path(r"C:\Users\Monster\OneDrive\Belgeler\GitHub\spoodyman\css\style.css")
     if kaynak_css.exists():
         shutil.copyfile(kaynak_css, KOK / "css" / "style.css")
-    with open(KOK / "css" / "style.css", "a", encoding="utf-8") as f:
-        f.write("""
-
+    css_yolu = KOK / "css" / "style.css"
+    ek = """
 /* ===== Spoodyman Global ek stilleri ===== */
 .logo-alt{font-size:.62rem;letter-spacing:1.5px;color:var(--text-dim);vertical-align:middle;margin-left:4px}
 .filter-bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
 .filter-bar button{background:var(--card);border:1px solid var(--border);color:var(--text-dim);padding:7px 15px;border-radius:999px;cursor:pointer;font-size:.85rem;font-weight:600}
 .filter-bar button:hover,.filter-bar button.active{background:var(--accent);border-color:var(--accent);color:#0f1419}
-""")
-
-    gecici_css = KOK / "css" / "style.css"
-    icerik = gecici_css.read_text(encoding="utf-8")
-    if icerik.count("/* ===== Spoodyman Global ek stilleri ===== */") > 1:
-        parca = icerik.split("/* ===== Spoodyman Global ek stilleri ===== */")[0].rstrip()
-        gecici_css.write_text(parca + icerik[icerik.index("/* ===== Spoodyman Global ek stilleri ===== */"):], encoding="utf-8")
+"""
+    icerik = css_yolu.read_text(encoding="utf-8")
+    if "/* ===== Spoodyman Global ek stilleri ===== */" not in icerik:
+        with open(css_yolu, "a", encoding="utf-8") as f:
+            f.write("\n" + ek)
 
     tutulan = {r["dosya"].name for r in raporlar}
     for eski in RAPOR.glob("*.html"):
