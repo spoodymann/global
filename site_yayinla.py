@@ -96,6 +96,9 @@ def _tek_tur(dene: bool) -> bool:
     if kod != 0:
         kaydet(f"URETIM HATA (kod {kod}): {cikti.strip()[-400:]}")
         return False
+    for satir in cikti.splitlines():
+        if satir.startswith("SITE TEMIZLIK:"):
+            kaydet(satir.strip())
 
     _komut(["git", "add", "-A"])
     kod, cikti = _komut(["git", "status", "--porcelain"])

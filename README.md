@@ -35,7 +35,7 @@ python .\site_yayinla.py --dene     # push yapmadan dene
 powershell -ExecutionPolicy Bypass -File .\guncelle.ps1   # eski yöntem
 ```
 
-Betik yalnızca **en yeni iki takvim gününün** raporlarını yayında tutar; eskilerini `rapor/` klasöründen siler (kalıcı hafıza maddesi 22). Commit kimliği `spoodymann <spoodymann@gmail.com>` kullanılır.
+Betik yalnızca **en yeni iki takvim gününün** raporlarını yayında tutar; bir sonraki günün raporları yayınlandığında geride kalanları `rapor/` klasöründen **otomatik ve kalıcı olarak siler**, kart listesi ve `sitemap.xml` de aynı kümeden yeniden üretilir (kalıcı hafıza maddeleri 22 ve 33). Silinen adlar `_yayin_log.txt` içinde `SITE TEMIZLIK:` satırıyla görünür. Commit kimliği `spoodymann <spoodymann@gmail.com>` kullanılır.
 
 ## GitHub Pages
 

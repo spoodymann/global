@@ -310,10 +310,17 @@ def main() -> None:
         with open(css_yolu, "a", encoding="utf-8") as f:
             f.write("\n" + ek)
 
+    # Kalıcı kural (AGENTS.md madde 33): yeni gün yayınlandığında eskileri sil.
+    # Tutulan küme yalnızca en yeni iki takvim günüdür; sitemap ve kartlar da
+    # aynı kümeden üretildiği için silinen rapor siteye geri dönmez.
     tutulan = {r["dosya"].name for r in raporlar}
-    for eski in RAPOR.glob("*.html"):
+    silinen = []
+    for eski in sorted(RAPOR.glob("*.html")):
         if eski.name not in tutulan:
             eski.unlink()
+            silinen.append(eski.name)
+    if silinen:
+        print("SITE TEMIZLIK: " + ", ".join(silinen))
     for r in raporlar:
         shutil.copyfile(r["dosya"], RAPOR / r["dosya"].name)
 
