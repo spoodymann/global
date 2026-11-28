@@ -106,7 +106,19 @@ def _tek_tur(dene: bool) -> bool:
         kaydet(f"GIT STATUS HATA: {cikti.strip()[-300:]}")
         return False
     if not cikti.strip():
-        kaydet("Degisiklik yok, push yapilmadi.")
+        # 28.11.2026: kilit/@trigger nedeniyle commit atilip push yapilmamis
+        # olabilir. Calisma agacinda degisiklik yoksa bekleyen commitleri de
+        # gönder; aksi hâlde yerel rapor güncelken site eski kalır (kural 43).
+        kod, cikti = _komut(["git", "rev-list", "--count", "origin/main..HEAD"])
+        if kod == 0 and cikti.strip().isdigit() and int(cikti.strip()) > 0:
+            kod, cikti = _komut(["git", "push", "origin", "main"])
+            if kod == 0:
+                kaydet("Bekleyen commit push edildi.")
+            else:
+                kaydet(f"PUSH HATA (bekleyen commit): {cikti.strip()[-400:]}")
+                return False
+        else:
+            kaydet("Degisiklik yok, push yapilmadi.")
         return True
 
     mesaj = "Otomatik rapor yayini: " + datetime.now().strftime("%Y-%m-%d %H:%M")
