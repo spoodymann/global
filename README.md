@@ -13,6 +13,10 @@ Yabancı at yarışı raporlarının yayınlandığı statik site: <https://spoo
 - `site_yayinla.py` — otomatik yayın motoru: üret + commit + push (kilitli, aynı anda gelen raporları tek turda toplar)
 - `guncelle.ps1` — elle çalıştırma seçeneği (otomatik mekanizma bozulursa kullanılır)
 
+## Erişim kilidi
+
+Tüm sayfalarda basit bir şifre ekranı vardır. Şifre düz metin olarak saklanmaz; `site_uret.py` içindeki tuzlu SHA-256 özetiyle doğrulanır. Doğru girişte yalnızca `/global/` yolunda süresiz bir çerez (`spoody_global`) yazılır; aynı tarayıcıda bir daha sorulmaz. Google Analytics kodu yalnızca giriş yapıldıktan sonra yüklenir, böylece giriş yapmayan ziyaretçiler/botlar ölçüme girmez. Bu koruma sunucu tarafı kimlik doğrulama değildir; meraklı ziyaretçiyi ve botları caydırmaya yöneliktir.
+
 ## Güncelleme — tamamen otomatik
 
 Kaynak klasördeki **her rapor üreticisi** (`rapor_uret.py`, `oran_raporu_uret.py`,

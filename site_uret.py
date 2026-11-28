@@ -19,6 +19,88 @@ RAPOR = KOK / "rapor"
 BASE = "https://spoodymann.github.io/global/"
 ANA_SITE = "https://spoodymann.github.io/spoodymann/"
 
+# Basit erişim kilidi: şifre düz metin tutulmaz, tuzlu SHA-256 özeti JS'te durur.
+# Çerez yalnızca /global/ yolunda geçerlidir; Türkiye sitesini etkilemez.
+SIFRE_TUZU = "spoodyman-global-2026"
+SIFRE_OZETI = "6fe2b7e9b97b78674567d9f3f2bd0b3c0a7035515feffd36903261b03e6b5fcf"
+GATE_COOKIE = "spoody_global"
+
+_GATE = """
+<style data-sp-gate>
+html.sp-locked body > *:not(#sp-gate){display:none!important}
+#sp-gate{position:fixed;inset:0;z-index:2147483647;background:#08131f;display:flex;align-items:center;justify-content:center;padding:20px;color:#e9f1f7;font-family:"Segoe UI",Roboto,Arial,sans-serif}
+.sp-kart{background:#0e1f31;border:1px solid #1d3348;border-radius:14px;max-width:380px;width:100%;padding:28px;box-shadow:0 20px 60px rgba(0,0,0,.55)}
+.sp-kart h1{margin:0 0 6px;font-size:18px;letter-spacing:1.2px}
+.sp-kart h1 span{color:#19d3c5}
+.sp-kart p{color:#8fa8bd;font-size:13px;margin:0 0 16px}
+.sp-kart input{width:100%;box-sizing:border-box;padding:11px 12px;border-radius:8px;border:1px solid #1d3348;background:#122a41;color:#fff;font-size:14px}
+.sp-kart button{margin-top:10px;width:100%;padding:11px;border:0;border-radius:8px;background:#19d3c5;color:#08131f;font-weight:700;cursor:pointer;font-size:14px}
+#sp-hata{color:#ff5f6d;height:16px;margin:10px 0 0!important;font-size:12px!important}
+</style>
+<script>
+(function(){
+  var TUZ='__TUZ__', OZET='__OZET__', COOKIE='__COOKIE__';
+  var PATH = location.pathname.indexOf('/global/') === 0 ? '/global/' : '/';
+  function ozet(s){
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(TUZ + s))
+      .then(function(b){
+        return Array.prototype.map.call(new Uint8Array(b), function(x){
+          return ('0' + x.toString(16)).slice(-2);
+        }).join('');
+      });
+  }
+  function girisli(){
+    return document.cookie.split('; ').some(function(c){ return c === COOKIE + '=' + OZET; });
+  }
+  function ga(){
+    if(window.__sp_ga) return;
+    window.__sp_ga = 1;
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', 'G-N0CWBQ8K4X');
+    var s = document.createElement('script');
+    s.async = 1;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-N0CWBQ8K4X';
+    document.head.appendChild(s);
+  }
+  function ac(){
+    document.documentElement.classList.remove('sp-locked');
+    var g = document.getElementById('sp-gate');
+    if(g) g.remove();
+    ga();
+  }
+  if(girisli()){ ac(); return; }
+  document.documentElement.classList.add('sp-locked');
+  document.addEventListener('DOMContentLoaded', function(){
+    if(document.getElementById('sp-gate')) return;
+    var d = document.createElement('div');
+    d.id = 'sp-gate';
+    d.innerHTML = '<div class="sp-kart"><h1>SPOODYMAN <span>GLOBAL</span></h1>' +
+      '<p>Raporları görüntülemek için şifre girin.</p>' +
+      '<form id="sp-form"><input id="sp-sifre" type="password" autocomplete="current-password" placeholder="Şifre" required>' +
+      '<button type="submit">Giriş</button></form><p id="sp-hata"></p></div>';
+    document.body.appendChild(d);
+    document.getElementById('sp-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      ozet(document.getElementById('sp-sifre').value).then(function(h){
+        if(h === OZET){
+          document.cookie = COOKIE + '=' + OZET + '; path=' + PATH + '; max-age=315360000; SameSite=Lax; Secure';
+          ac();
+        } else {
+          document.getElementById('sp-hata').textContent = 'Şifre hatalı.';
+        }
+      });
+    });
+  });
+})();
+</script>
+"""
+GATE_HEAD = (_GATE.replace("__TUZ__", SIFRE_TUZU)
+                   .replace("__OZET__", SIFRE_OZETI)
+                   .replace("__COOKIE__", GATE_COOKIE))
+
 AYLAR = {
     1: "Ocak", 2: "Şubat", 3: "Mart", 4: "Nisan", 5: "Mayıs", 6: "Haziran",
     7: "Temmuz", 8: "Ağustos", 9: "Eylül", 10: "Ekim", 11: "Kasım", 12: "Aralık",
@@ -116,14 +198,7 @@ def sayfa(baslik: str, aciklama: str, govde: str, aktif: str, script: str = "") 
   <title>{html.escape(baslik)}</title>
   <meta name="description" content="{html.escape(aciklama)}">
   <link rel="stylesheet" href="css/style.css">
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N0CWBQ8K4X"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){{dataLayer.push(arguments);}}
-    gtag('js', new Date());
-    gtag('config', 'G-N0CWBQ8K4X');
-  </script>
-</head>
+{GATE_HEAD}</head>
 <body>
   <header class="site-header">
     <div class="container nav">
@@ -289,6 +364,19 @@ def sitemap(raporlar: list[dict]) -> str:
 '''
 
 
+def kilitle(icerik: str) -> str:
+    """Rapor HTML'sine aynı giriş kilidini ekler (kaynak dosyayı değiştirmez)."""
+    if "data-sp-gate" in icerik:
+        return icerik
+    return re.sub(
+        r"(<head[^>]*>)",
+        lambda m: m.group(1) + "\n" + GATE_HEAD,
+        icerik,
+        count=1,
+        flags=re.IGNORECASE,
+    )
+
+
 def main() -> None:
     raporlar = raporlari_topla()
     RAPOR.mkdir(parents=True, exist_ok=True)
@@ -322,7 +410,8 @@ def main() -> None:
     if silinen:
         print("SITE TEMIZLIK: " + ", ".join(silinen))
     for r in raporlar:
-        shutil.copyfile(r["dosya"], RAPOR / r["dosya"].name)
+        kaynak_html = r["dosya"].read_text(encoding="utf-8", errors="replace")
+        (RAPOR / r["dosya"].name).write_text(kilitle(kaynak_html), encoding="utf-8")
 
     (KOK / "index.html").write_text(ana_sayfa(raporlar), encoding="utf-8")
     (KOK / "raporlar.html").write_text(rapor_sayfasi(raporlar), encoding="utf-8")
