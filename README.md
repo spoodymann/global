@@ -15,7 +15,7 @@ Yabancı at yarışı raporlarının yayınlandığı statik site: <https://spoo
 
 ## Erişim kilidi
 
-Tüm sayfalarda basit bir şifre ekranı vardır. Şifre düz metin olarak saklanmaz; `site_uret.py` içindeki tuzlu SHA-256 özetiyle doğrulanır. Doğru girişte yalnızca `/global/` yolunda süresiz bir çerez (`spoody_global`) yazılır; aynı tarayıcıda bir daha sorulmaz. Google Analytics kodu yalnızca giriş yapıldıktan sonra yüklenir, böylece giriş yapmayan ziyaretçiler/botlar ölçüme girmez. Bu koruma sunucu tarafı kimlik doğrulama değildir; meraklı ziyaretçiyi ve botları caydırmaya yöneliktir.
+Tüm sayfalarda basit bir şifre ekranı vardır. Şifre düz metin olarak saklanmaz; `site_uret.py` içindeki tuzlu SHA-256 özetiyle doğrulanır. Doğru girişte yalnızca `/global/` yolunda süresiz bir çerez (`spoody_global`) yazılır; aynı tarayıcıda bir daha sorulmaz. Google Analytics kodu yalnızca giriş yapıldıktan sonra yüklenir, böylece giriş yapmayan ziyaretçiler/botlar ölçüme girmez. Bu koruma sunucu tarafı kimlik doğrulama değildir; meraklı ziyaretçiyi ve botları caydırmaya yöneliktir. Rapor sayfalarına ayrıca `noindex, nofollow, noarchive` eklenir, `robots.txt` ile `/rapor/` yolu kapatılır ve rapor URL'leri `sitemap.xml`'e konmaz; ana sayfa, rapor listesi ve hakkında sayfası aranabilir kalır. Bu ayarlar yalnızca global sitesini etkiler.
 
 ## Güncelleme — tamamen otomatik
 

@@ -353,7 +353,8 @@ def hakkinda_sayfasi() -> str:
 
 
 def sitemap(raporlar: list[dict]) -> str:
-    yollar = ["", "raporlar.html", "hakkinda.html"] + [f"rapor/{r['dosya'].name}" for r in raporlar]
+    # Rapor içerikleri arama motorlarınca indexlenmesin: sitemap'te yalnızca site sayfaları.
+    yollar = ["", "raporlar.html", "hakkinda.html"]
     satirlar = "\n".join(
         f"  <url><loc>{BASE}{html.escape(p)}</loc></url>" for p in yollar
     )
@@ -365,16 +366,22 @@ def sitemap(raporlar: list[dict]) -> str:
 
 
 def kilitle(icerik: str) -> str:
-    """Rapor HTML'sine aynı giriş kilidini ekler (kaynak dosyayı değiştirmez)."""
-    if "data-sp-gate" in icerik:
+    """Rapor HTML'sine giriş kilidi ve noindex ekler (kaynak dosyayı değiştirmez)."""
+    parcalar = []
+    if '<meta name="robots"' not in icerik:
+        parcalar.append('<meta name="robots" content="noindex, nofollow, noarchive">')
+    if "data-sp-gate" not in icerik:
+        parcalar.append(GATE_HEAD)
+    if not parcalar:
         return icerik
-    return re.sub(
-        r"(<head[^>]*>)",
-        lambda m: m.group(1) + "\n" + GATE_HEAD,
-        icerik,
-        count=1,
-        flags=re.IGNORECASE,
-    )
+    ek = "\n" + "\n".join(parcalar)
+    #charset her zaman en önce kalsın; ekler ondan sonra gelir.
+    m = re.search(r"""<meta\s+charset=["']?utf-8["']?\s*/?>""", icerik, re.IGNORECASE)
+    if not m:
+        m = re.search(r"(<head[^>]*>)", icerik, re.IGNORECASE)
+    if not m:
+        return ek + icerik
+    return icerik[:m.end()] + ek + icerik[m.end():]
 
 
 def main() -> None:
@@ -418,7 +425,7 @@ def main() -> None:
     (KOK / "hakkinda.html").write_text(hakkinda_sayfasi(), encoding="utf-8")
     (KOK / "sitemap.xml").write_text(sitemap(raporlar), encoding="utf-8")
     (KOK / "robots.txt").write_text(
-        "User-agent: *\nAllow: /\nSitemap: https://spoodymann.github.io/global/sitemap.xml\n",
+        "User-agent: *\nDisallow: /rapor/\nSitemap: https://spoodymann.github.io/global/sitemap.xml\n",
         encoding="utf-8",
     )
     print(f"OK: {len(raporlar)} rapor, {len({r['ulke'] for r in raporlar})} ülke")
