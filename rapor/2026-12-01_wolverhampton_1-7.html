@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+
+<style data-sp-gate>
+html.sp-locked body > *:not(#sp-gate){display:none!important}
+#sp-gate{position:fixed;inset:0;z-index:2147483647;background:#08131f;display:flex;align-items:center;justify-content:center;padding:20px;color:#e9f1f7;font-family:"Segoe UI",Roboto,Arial,sans-serif}
+.sp-kart{background:#0e1f31;border:1px solid #1d3348;border-radius:14px;max-width:380px;width:100%;padding:28px;box-shadow:0 20px 60px rgba(0,0,0,.55)}
+.sp-kart h1{margin:0 0 6px;font-size:18px;letter-spacing:1.2px}
+.sp-kart h1 span{color:#19d3c5}
+.sp-kart p{color:#8fa8bd;font-size:13px;margin:0 0 16px}
+.sp-kart input{width:100%;box-sizing:border-box;padding:11px 12px;border-radius:8px;border:1px solid #1d3348;background:#122a41;color:#fff;font-size:14px}
+.sp-kart button{margin-top:10px;width:100%;padding:11px;border:0;border-radius:8px;background:#19d3c5;color:#08131f;font-weight:700;cursor:pointer;font-size:14px}
+#sp-hata{color:#ff5f6d;height:16px;margin:10px 0 0!important;font-size:12px!important}
+</style>
+<script>
+(function(){
+  var TUZ='spoodyman-global-2026', OZET='6fe2b7e9b97b78674567d9f3f2bd0b3c0a7035515feffd36903261b03e6b5fcf', COOKIE='spoody_global';
+  var PATH = location.pathname.indexOf('/global/') === 0 ? '/global/' : '/';
+  function ozet(s){
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(TUZ + s))
+      .then(function(b){
+        return Array.prototype.map.call(new Uint8Array(b), function(x){
+          return ('0' + x.toString(16)).slice(-2);
+        }).join('');
+      });
+  }
+  function girisli(){
+    return document.cookie.split('; ').some(function(c){ return c === COOKIE + '=' + OZET; });
+  }
+  function ga(){
+    if(window.__sp_ga) return;
+    window.__sp_ga = 1;
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', 'G-N0CWBQ8K4X');
+    var s = document.createElement('script');
+    s.async = 1;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-N0CWBQ8K4X';
+    document.head.appendChild(s);
+  }
+  function ac(){
+    document.documentElement.classList.remove('sp-locked');
+    var g = document.getElementById('sp-gate');
+    if(g) g.remove();
+    ga();
+  }
+  if(girisli()){ ac(); return; }
+  document.documentElement.classList.add('sp-locked');
+  document.addEventListener('DOMContentLoaded', function(){
+    if(document.getElementById('sp-gate')) return;
+    var d = document.createElement('div');
+    d.id = 'sp-gate';
+    d.innerHTML = '<div class="sp-kart"><h1>SPOODYMAN <span>GLOBAL</span></h1>' +
+      '<p>Raporları görüntülemek için şifre girin.</p>' +
+      '<form id="sp-form"><input id="sp-sifre" type="password" autocomplete="current-password" placeholder="Şifre" required>' +
+      '<button type="submit">Giriş</button></form><p id="sp-hata"></p></div>';
+    document.body.appendChild(d);
+    document.getElementById('sp-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      ozet(document.getElementById('sp-sifre').value).then(function(h){
+        if(h === OZET){
+          document.cookie = COOKIE + '=' + OZET + '; path=' + PATH + '; max-age=315360000; SameSite=Lax; Secure';
+          ac();
+        } else {
+          document.getElementById('sp-hata').textContent = 'Şifre hatalı.';
+        }
+      });
+    });
+  });
+})();
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wolverhampton 1-7. Koşular — 01.12.2026</title>
+<style>
+  :root{
+    --kirmizi:#b00020; --kirmizi-acik:#fdecec;
+    --turuncu:#8a5a00; --turuncu-acik:#fff3cd;
+    --yesil:#1f6b3a; --yesil-acik:#eaf5ee;
+    --mavi:#1f5f99; --mavi-acik:#eef5fb;
+    --mor:#5b2d8e; --mor-acik:#f3ecfa;
+    --cizgi:#ddd; --metin:#222; --soluk:#666;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:28px 16px 60px;background:#f4f5f7;color:var(--metin);font-family:"Segoe UI",Arial,sans-serif;line-height:1.5}
+  .wrap{max-width:1120px;margin:0 auto}
+  h1{font-size:26px;margin:0 0 6px}
+  .sub{color:var(--soluk);margin:0 0 18px}
+  .legend{background:#fff;border:1px solid var(--cizgi);border-radius:10px;padding:12px 14px;margin-bottom:18px;font-size:14px}
+  .legend-row{display:flex;align-items:center;gap:8px;margin:4px 0}
+  .legend-red{display:inline-block;width:18px;height:18px;background:var(--kirmizi-acik);border-left:4px solid var(--kirmizi)}
+  .legend-hidden{display:inline-block;background:var(--turuncu-acik);color:var(--turuncu);padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .race{background:#fff;border:1px solid var(--cizgi);border-radius:12px;padding:20px;margin:0 0 22px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+  .race h2{font-size:21px;margin:0 0 4px}
+  .race .meta{color:var(--soluk);font-size:14px;margin:0 0 14px}
+  .summary{list-style:none;padding:12px 14px;margin:0 0 16px;background:#f8f9fb;border:1px solid #e4e7ec;border-radius:8px}
+  .summary li{margin:5px 0;font-size:14px}
+  .summary strong{color:#111}
+  .verdict{border-left:4px solid var(--yesil);background:var(--yesil-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 12px;font-size:14px}
+  .verdict strong{color:var(--yesil)}
+  .atrview{border-left:4px solid var(--mavi);background:var(--mavi-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 12px;font-size:14px}
+  .atrview strong{color:var(--mavi)}
+  .atrview p.atr-uzman-secim{color:var(--soluk);font-size:13px;margin-top:8px}
+  .wire{border-left:4px solid var(--mor);background:var(--mor-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 16px;font-size:14px}
+  .wire strong{color:var(--mor)}
+  .verdict p,.atrview p,.wire p{margin:6px 0}
+  .verdict p:first-of-type,.atrview p:first-of-type,.wire p:first-of-type{margin-top:8px}
+  h3{font-size:16px;margin:18px 0 10px}
+  table{width:100%;border-collapse:collapse;margin-top:8px;font-size:14px}
+  th,td{padding:8px 10px;border-bottom:1px solid #e7e7e7;text-align:left;vertical-align:top}
+  th{background:#2f3337;color:#fff;font-weight:600}
+  td:nth-child(1),td:nth-child(3),td:nth-child(4){white-space:nowrap}
+  tr.popular td{color:var(--kirmizi);background:var(--kirmizi-acik);font-weight:600}
+  tr.popular td:first-child{border-left:4px solid var(--kirmizi)}
+  .hidden{display:inline-block;background:var(--turuncu-acik);color:var(--turuncu);padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .nr{color:#888;text-decoration:line-through}
+  .note{font-size:13px;color:var(--soluk);margin-top:10px}
+  .cupon{background:#fff;border:2px solid #2f3337;border-radius:12px;padding:20px;margin:0 0 22px}
+  .cupon h2{font-size:21px;margin:0 0 10px}
+  .cupon table{font-size:14px}
+  .src{font-size:12px;color:var(--soluk);margin-top:18px;text-align:center}
+  @media (max-width:720px){
+    body{padding:16px 8px 40px}
+    .race,.cupon{padding:14px}
+    table{font-size:12px}
+    th,td{padding:6px}
+  }
+</style>
+<style>.dikkat{color:#ff5f6d;font-weight:700}</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Wolverhampton 1-7. Koşular — 01.12.2026</h1>
+  <p class="sub">Wolverhampton — Zemin: Standart — Saatler TSİ. Baştaki sayılar at numarası. Oranlar Oddschecker'dan alınmıştır; koşu öncesi değişebilir. ATR yarış kartından Expert View ve pacechart alındı. TJK kartı yalnızca koşu kapsamını belirledi. Mesafeler metre, sıklet kg olarak yazılır.</p>
+
+  <div class="legend">
+    <div class="legend-row"><span class="legend-red"></span><strong>Kırmızı satır:</strong> Oddschecker "Most Popular Bets" listesine göre en çok oynanan ilk 5 at.</div>
+    <div class="legend-row"><span class="legend-hidden">GİZLENEN</span><strong>Gizlenen at:</strong> ilk 5 dışında kaldığı halde oran ilk 5 bandında sıkışmış at.</div>
+    <div class="legend-row"><strong>ATR Expert View:</strong> At The Races analisti yorumu ve <span class="dikkat">Dikkat</span> işareti (ATR 1-2-3 bu üretimde alınamadı).</div>
+    <div class="legend-row"><strong>Non-runner:</strong> Adelaides Turn (13), Rickys Rocket (12), Cavan Lady (1), My Boy Harry (3), Conquest Of Power (10), Documenting (9)</div>
+    <div class="legend-row"><strong>Çekiliş:</strong> ATR çekiliş notu alınamadı; pacechart bant verisi wire bloğunda kullanıldı.</div>
+  </div>
+
+  <!-- ================= KOŞU 1 ================= -->
+  <section class="race">
+    <h2>1. Koşu — 19:15</h2>
+    <p class="meta">Wolverhampton — 12 at</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>7 - TYPEFACE</strong> 7 - TYPEFACE, son koşusunda bu pist ve mesafede net bir galibiyet aldıktan sonra 6 libre artışa rağmen bu yarışı kazanabilir.</p>
+      <p><strong>2 - BAJAN BANDIT</strong> 2 - BAJAN BANDIT, sağlam bir aday olarak ikinci tercih; son çıkışlarında istikrarlı bir form çizgisi sunuyor.</p>
+      <p><strong>3 - ERNIE'S VALENTINE</strong> 3 - ERNIE'S VALENTINE, tutarlı bir form döneminde olduğu için <span class="dikkat">dikkate</span> alınmalı.</p>
+      <p><strong>4 - SANT ALESSIO (IRE)</strong> 4 - SANT ALESSIO (IRE), son koşularındaki tutarlı performanslarıyla listenin bir diğer <span class="dikkat">dikkat</span> çekici ismidir.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum">2 - BAJAN BANDIT, Chelmsford'da burnun ucuyla geçilmesine rağmen mükemmel form koşusunu sürdürdü; 4 libre artış ondan daha fazlasını istese de hafife alınmamalı. 7 - TYPEFACE, Wolverhampton galibiyetinin ardından 6 libre yükseldi ancak bu yükseliş form ivmesini sürdürdü ve öylesine baskın bir galibiyet aldı ki artışı taşıyabilir. 3 - ERNIE'S VALENTINE, o koşuda favori çıktığında dördüncü bitirip üç buçuk boydan fazla geride kaldı, ancak 7 libre daha iyi durumda olduğu için daha yakın bitirmesi beklenir.</p>
+      <p class="atr-uzman-secim"><strong>Seçimler:</strong> 7 - TYPEFACE | <span class="dikkat">Dikkat</span>: 3 - ERNIE'S VALENTINE</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>5 - SAN JUANITO · konum 7 · bant 4</p>
+      <p>6 - PORT ERIN (IRE) · konum 7 · bant 9</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>7</td><td>TYPEFACE</td><td>2.88</td><td>1.</td><td>Popüler — Geegeez 1. — ATR 1.</td></tr>
+        <tr class="popular"><td>2</td><td>BAJAN BANDIT</td><td>5.0</td><td>—</td><td>Popüler — Geegeez 2.</td></tr>
+        <tr><td>4</td><td>SANT ALESSIO</td><td>5.0</td><td>—</td><td>GİZLENEN</td></tr>
+        <tr><td>1</td><td>CAPTAIN PARMA</td><td>5.5</td><td>—</td><td>GİZLENEN</td></tr>
+        <tr class="popular"><td>3</td><td>ERNIE'S VALENTINE</td><td>6.5</td><td><span class="dikkat">Dikkat</span></td><td>Popüler — Geegeez 3. — ATR <span class="dikkat">Dikkat</span></td></tr>
+        <tr class="popular"><td>5</td><td>SAN JUANITO</td><td>9.0</td><td>—</td><td>Popüler</td></tr>
+        <tr class="popular"><td>6</td><td>PORT ERIN</td><td>10.0</td><td>—</td><td>Popüler</td></tr>
+        <tr><td>10</td><td>MY BOY JACK</td><td>23.0</td><td>—</td><td>—</td></tr>
+        <tr><td>9</td><td>THE ORMER GATHERER</td><td>29.0</td><td>—</td><td>—</td></tr>
+        <tr><td>8</td><td>UPEPO</td><td>34.0</td><td>—</td><td>—</td></tr>
+        <tr><td>12</td><td>BLAZING GADEN</td><td>51.0</td><td>—</td><td>—</td></tr>
+        <tr><td>11</td><td>BELLTONY</td><td>67.0</td><td>—</td><td>—</td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Geegeez ve ATR Expert View yorumları kendi kaynaklarından birebir çevrilmiştir; aynı at birden fazla kaynakta öne çıkıyorsa durum sütununda birlikte gösterilir.</p>
+    <p class="note">Wire adayları yalnızca ATR pacechart konum/bant verisinden türetilmiştir; analist cümlesi kopyalanmamıştır.</p>
+    <p class="note">Kırmızı satırlar Oddschecker "Most Popular Bets" pasta dilimlerinden gelir; oy tahmini değildir.</p>
+    <p class="note">ATR 1-2-3 bu üretimde alınamadı; yalnızca Expert View analisti ve <span class="dikkat">Dikkat</span> işaretleri yazıldı.</p>
+  </section>
+
+  <!-- ================= KOŞU 2 ================= -->
+  <section class="race">
+    <h2>2. Koşu — 19:45</h2>
+    <p class="meta">Wolverhampton — 13 at</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>8 - PRIDE'S QUEEN</strong> 8 - PRIDE'S QUEEN'e bir şans daha veriliyor; son koşusundaki performansı görmezden gelinebilir.</p>
+      <p><strong>6 - BEECHWOOD GLORY (IRE)</strong> 6 - BEECHWOOD GLORY (IRE), gözlükler işe yararsa iyi handikaplanmış görünebilir ve ikinci tercihtir.</p>
+      <p><strong>10 - PROFITABILITY (IRE)</strong> 10 - PROFITABILITY (IRE), handikapta hâlâ daha büyük bir koşu çıkarabilir.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum">8 - PRIDE'S QUEEN, nursery kademesine girdikten sonra iyi gelişim gösteriyordu, ta ki geçen hafta Lingfield'da favori olarak yalnızca beşinci olana kadar. Yine de çok fazla dıştan yol katettiği için o koşu affedilebilir ve gelişimini sürdürmesi bekleniyor. 9 - TEN OF CLUBS, Chelmsford'da 66/1 oranına rağmen ilk üçe girdi, ancak bu performansı tekrarlaması garanti değil; daha büyük tehdit, Wolverhampton'daki daha iyi bir yarışta sağlam bir dördüncülük alan 2 - SUE'S LAST CHANCE (IRE) tarafından geliyor.</p>
+      <p class="atr-uzman-secim"><strong>Seçimler:</strong> 8 - PRIDE'S QUEEN | <span class="dikkat">Dikkat</span>: 2 - SUE'S LAST CHANCE (IRE)</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>9 - TEN OF CLUBS · konum 9 · bant 13</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>8</td><td>PRIDE'S QUEEN</td><td>4.0</td><td>1.</td><td>Popüler — Geegeez 1. — ATR 1.</td></tr>
+        <tr class="popular"><td>6</td><td>BEECHWOOD GLORY</td><td>5.5</td><td>—</td><td>Popüler</td></tr>
+        <tr class="popular"><td>2</td><td>SUE'S LAST CHANCE</td><td>6.0</td><td><span class="dikkat">Dikkat</span></td><td>Popüler — ATR <span class="dikkat">Dikkat</span></td></tr>
+        <tr><td>9</td><td>TEN OF CLUBS</td><td>8.5</td><td>—</td><td>—</td></tr>
+        <tr class="popular"><td>4</td><td>UNCLE ZELLO</td><td>9.5</td><td>—</td><td>Popüler</td></tr>
+        <tr><td>7</td><td>VENTURA POWER</td><td>9.5</td><td>—</td><td>—</td></tr>
+        <tr class="popular"><td>10</td><td>PROFITABILITY</td><td>17.0</td><td>—</td><td>Popüler</td></tr>
+        <tr><td>3</td><td>BEARLY BLUE</td><td>19.0</td><td>—</td><td>—</td></tr>
+        <tr><td>11</td><td>CARROW ROAD</td><td>21.0</td><td>—</td><td>—</td></tr>
+        <tr><td>5</td><td>HAVANA GREY STAR</td><td>29.0</td><td>—</td><td>—</td></tr>
+        <tr><td>1</td><td class="nr">CAVAN LADY</td><td>—</td><td>—</td><td>N/R</td></tr>
+        <tr><td>12</td><td class="nr">RICKY'S ROCKET</td><td>—</td><td>—</td><td>N/R</td></tr>
+        <tr><td>13</td><td class="nr">ADELAIDES TURN</td><td>—</td><td>—</td><td>N/R</td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Geegeez ve ATR Expert View yorumları kendi kaynaklarından birebir çevrilmiştir; aynı at birden fazla kaynakta öne çıkıyorsa durum sütununda birlikte gösterilir.</p>
+    <p class="note">Wire adayları yalnızca ATR pacechart konum/bant verisinden türetilmiştir; analist cümlesi kopyalanmamıştır.</p>
+    <p class="note">Kırmızı satırlar Oddschecker "Most Popular Bets" pasta dilimlerinden gelir; oy tahmini değildir.</p>
+    <p class="note">ATR 1-2-3 bu üretimde alınamadı; yalnızca Expert View analisti ve <span class="dikkat">Dikkat</span> işaretleri yazıldı.</p>
+  </section>
+
+  <!-- ================= KOŞU 3 ================= -->
+  <section class="race">
+    <h2>3. Koşu — 20:15</h2>
+    <p class="meta">Wolverhampton — 7 at</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>6 - VELVET VEGA (IRE)</strong> 6 - VELVET VEGA (IRE), Gosden ekibindeyken gelişim göstermedi ve yeni ahırı için mesafe düşüşüyle start alırken risk taşıyor.</p>
+      <p><strong>7 - ZUPA TRUPA</strong> 7 - ZUPA TRUPA, daha fazla gelişime açık görünüyor.</p>
+      <p><strong>5 - STAY IN YOUR LANE</strong> 5 - STAY IN YOUR LANE, ikinci tercih olarak daha fazla gelişime açık isimler arasında.</p>
+      <p><strong>2 - ALWAYS SUNNY (IRE)</strong> 2 - ALWAYS SUNNY (IRE), Newcastle'daki cesaret verici çıkışının ardından tercih ediliyor.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum">6 - VELVET VEGA (IRE), cesaret verici çıkış ikinciliğinden bu yana pahalıya mal oldu. 30.000 gineye satıldı ve Gosden ekibinden ayrılıp David Loughnane'e katıldı, ancak 2 - ALWAYS SUNNY (IRE) daha fazla gelişim potansiyeline sahip. Simon Crisford'un St Mark's Basilica kızı, Newcastle'daki ilk çıkışında önceki deneyimi olan oran favorisinin arkasında ikinciliği alarak umut verici bir başlangıç yaptı ve faydalı bir aday gibi görünüyor. 7 - ZUPA TRUPA ve 5 - STAY IN YOUR LANE üçüncülük için mücadele edebilir.</p>
+      <p class="atr-uzman-secim"><strong>Seçimler:</strong> 2 - ALWAYS SUNNY (IRE) | <span class="dikkat">Dikkat</span>: 6 - VELVET VEGA (IRE)</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>7 - ZUPA TRUPA · konum 6 · bant 7</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>2</td><td>ALWAYS SUNNY</td><td>1.4</td><td>1.</td><td>Popüler — ATR 1.</td></tr>
+        <tr class="popular"><td>6</td><td>VELVET VEGA</td><td>5.5</td><td><span class="dikkat">Dikkat</span></td><td>Popüler — ATR <span class="dikkat">Dikkat</span></td></tr>
+        <tr class="popular"><td>7</td><td>ZUPA TRUPA</td><td>6.0</td><td>—</td><td>Popüler — Geegeez 2.</td></tr>
+        <tr class="popular"><td>5</td><td>STAY IN YOUR LANE</td><td>10.0</td><td>—</td><td>Popüler — Geegeez 3.</td></tr>
+        <tr><td>4</td><td>MADAM ZAZA</td><td>51.0</td><td>—</td><td>—</td></tr>
+        <tr><td>3</td><td>GALILEO'S GIFT</td><td>101.0</td><td>—</td><td>—</td></tr>
+        <tr class="popular"><td>1</td><td>MAGIC METALLURGY</td><td>201.0</td><td>—</td><td>Popüler</td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Geegeez ve ATR Expert View yorumları kendi kaynaklarından birebir çevrilmiştir; aynı at birden fazla kaynakta öne çıkıyorsa durum sütununda birlikte gösterilir.</p>
+    <p class="note">Wire adayları yalnızca ATR pacechart konum/bant verisinden türetilmiştir; analist cümlesi kopyalanmamıştır.</p>
+    <p class="note">Kırmızı satırlar Oddschecker "Most Popular Bets" pasta dilimlerinden gelir; oy tahmini değildir.</p>
+    <p class="note">ATR 1-2-3 bu üretimde alınamadı; yalnızca Expert View analisti ve <span class="dikkat">Dikkat</span> işaretleri yazıldı.</p>
+  </section>
+
+  <!-- ================= KOŞU 4 ================= -->
+  <section class="race">
+    <h2>4. Koşu — 20:45</h2>
+    <p class="meta">Wolverhampton — 8 at</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>2 - BRONZE CASCADE (IRE)</strong> 2 - BRONZE CASCADE (IRE), deneyimli isimler arasında bir kez koşmuş tay olarak 5 - WELLINGTON SQUARE ile birlikte yedi kez koşmuş maiden 8 - ON THE QUEUE TEE'den daha ilgi çekici görünüyor.</p>
+      <p><strong>5 - WELLINGTON SQUARE</strong> 5 - WELLINGTON SQUARE, deneyimli isimler arasında bir kez koşmuş tay olarak daha ilgi çekici adaylardan biri.</p>
+      <p><strong>8 - ON THE QUEUE TEE</strong> 8 - ON THE QUEUE TEE, deneyimli isimler içinde daha az ilgi çekici; yeni çıkanların bazıları çekici soy hatlarına sahip ve piyasa desteği izlenmeli.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum">2 - BRONZE CASCADE (IRE), Newcastle'daki çıkışında piyasa beklentilerini aşarak 12/1 oranla çok takdire değer bir ikincilik aldı ve gelişim göstermesi beklendiği için Karl Burke, bu novice yarışta tayına gerçekten kazanılabilir bir fırsat bulmuş görünüyor. 8 - ON THE QUEUE TEE kapıyı zorluyor ve deneyim avantajına sahip, ancak şimdiye kadar çok şansı oldu ve 5 - WELLINGTON SQUARE ile birlikte destek rolüne razı olabilir.</p>
+      <p class="atr-uzman-secim"><strong>Seçimler:</strong> 2 - BRONZE CASCADE (IRE) | <span class="dikkat">Dikkat</span>: 8 - ON THE QUEUE TEE</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>3 - MAX IN ACTION (USA) · konum 7 · bant 6</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>2</td><td>BRONZE CASCADE</td><td>2.1</td><td>1.</td><td>Popüler — ATR 1.</td></tr>
+        <tr class="popular"><td>5</td><td>WELLINGTON SQUARE</td><td>2.88</td><td>—</td><td>Popüler — Geegeez 2.</td></tr>
+        <tr class="popular"><td>8</td><td>ON THE QUEUE TEE</td><td>6.0</td><td><span class="dikkat">Dikkat</span></td><td>Popüler — Geegeez 3. — ATR <span class="dikkat">Dikkat</span></td></tr>
+        <tr class="popular"><td>4</td><td>MOZDHIR</td><td>8.0</td><td>—</td><td>Popüler</td></tr>
+        <tr class="popular"><td>1</td><td>BEXLEY</td><td>11.0</td><td>—</td><td>Popüler</td></tr>
+        <tr><td>3</td><td>MAX IN ACTION</td><td>19.0</td><td>—</td><td>—</td></tr>
+        <tr><td>6</td><td>YOUNG ERIC</td><td>51.0</td><td>—</td><td>—</td></tr>
+        <tr><td>7</td><td>MEGA PUZZLE</td><td>101.0</td><td>—</td><td>—</td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Geegeez ve ATR Expert View yorumları kendi kaynaklarından birebir çevrilmiştir; aynı at birden fazla kaynakta öne çıkıyorsa durum sütununda birlikte gösterilir.</p>
+    <p class="note">Wire adayları yalnızca ATR pacechart konum/bant verisinden türetilmiştir; analist cümlesi kopyalanmamıştır.</p>
+    <p class="note">Kırmızı satırlar Oddschecker "Most Popular Bets" pasta dilimlerinden gelir; oy tahmini değildir.</p>
+    <p class="note">ATR 1-2-3 bu üretimde alınamadı; yalnızca Expert View analisti ve <span class="dikkat">Dikkat</span> işaretleri yazıldı.</p>
+  </section>
+
+  <!-- ================= KOŞU 5 ================= -->
+  <section class="race">
+    <h2>5. Koşu — 21:15</h2>
+    <p class="meta">Wolverhampton — 10 at</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>10 - DILIGENT HENRY</strong> 10 - DILIGENT HENRY, Newcastle'da aldığı cezasız bu kez bir hafta içinde Wolverhampton'da ikinci galibiyetini kaydedebilir.</p>
+      <p><strong>2 - LESSAY (IRE)</strong> 2 - LESSAY (IRE), geçen Salı iyi bir izlenim bıraktı ve ikinci tercihtir.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum">2 - LESSAY (IRE), yazın bu pist ve mesafede kazandı ve son kez Lingfield'da bir boydan az farkla üçüncü olarak kazanan sırasının hızla yaklaştığını gösterdi. Pat Morris'in atı 7 furlong uzmanı ve 3 numaralı kulvardan bu tür bir çıkışla her şansı var görünüyor. 10 - DILIGENT HENRY, burada ve Newcastle'daki son formuna bakılırsa kolay pes etmeyecek; 8 - MAURY (IRE) de <span class="dikkat">dikkat</span> edilmesi gereken bir diğer isim.</p>
+      <p class="atr-uzman-secim"><strong>Seçimler:</strong> 2 - LESSAY (IRE) | <span class="dikkat">Dikkat</span>: 10 - DILIGENT HENRY</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>9 - LHEBAYEB (GER) · konum 10 · bant 1</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>10</td><td>DILIGENT HENRY</td><td>2.38</td><td><span class="dikkat">Dikkat</span></td><td>Popüler — Geegeez 1. — ATR <span class="dikkat">Dikkat</span></td></tr>
+        <tr class="popular"><td>2</td><td>LESSAY</td><td>3.5</td><td>1.</td><td>Popüler — ATR 1.</td></tr>
+        <tr class="popular"><td>1</td><td>WAY TO DUBAI</td><td>5.0</td><td>—</td><td>Popüler</td></tr>
+        <tr class="popular"><td>8</td><td>MAURY</td><td>10.0</td><td>—</td><td>Popüler</td></tr>
+        <tr><td>5</td><td>REDHOT WHISPER</td><td>11.0</td><td>—</td><td>—</td></tr>
+        <tr><td>4</td><td>CLASINA</td><td>17.0</td><td>—</td><td>—</td></tr>
+        <tr><td>9</td><td>LHEBAYEB</td><td>21.0</td><td>—</td><td>—</td></tr>
+        <tr class="popular"><td>7</td><td>GROUNDSMAN</td><td>26.0</td><td>—</td><td>Popüler</td></tr>
+        <tr><td>6</td><td>COURT OF SESSION</td><td>29.0</td><td>—</td><td>—</td></tr>
+        <tr><td>3</td><td class="nr">MY BOY HARRY</td><td>—</td><td>—</td><td>N/R</td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Geegeez ve ATR Expert View yorumları kendi kaynaklarından birebir çevrilmiştir; aynı at birden fazla kaynakta öne çıkıyorsa durum sütununda birlikte gösterilir.</p>
+    <p class="note">Wire adayları yalnızca ATR pacechart konum/bant verisinden türetilmiştir; analist cümlesi kopyalanmamıştır.</p>
+    <p class="note">Kırmızı satırlar Oddschecker "Most Popular Bets" pasta dilimlerinden gelir; oy tahmini değildir.</p>
+    <p class="note">ATR 1-2-3 bu üretimde alınamadı; yalnızca Expert View analisti ve <span class="dikkat">Dikkat</span> işaretleri yazıldı.</p>
+  </section>
+
+  <!-- ================= KOŞU 6 ================= -->
+  <section class="race">
+    <h2>6. Koşu — 21:45</h2>
+    <p class="meta">Wolverhampton — 10 at</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>8 - FULFORD CROSS</strong> 8 - FULFORD CROSS, er ya da geç yarış kazanması beklenen isimler arasında.</p>
+      <p><strong>7 - SANDITON (IRE)</strong> 7 - SANDITON (IRE), er ya da geç yarış kazanması beklenen isimler arasında.</p>
+      <p><strong>3 - BOMB SQUAD (IRE)</strong> 3 - BOMB SQUAD (IRE), er ya da geç yarış kazanması beklenen isimler arasında.</p>
+      <p><strong>2 - THE CARIBBEAN (IRE)</strong> 2 - THE CARIBBEAN (IRE), er ya da geç yarış kazanması beklenen isimler arasında ikinci tercihtir.</p>
+      <p><strong>1 - MIDNIGHT'S DREAM (IRE)</strong> 1 - MIDNIGHT'S DREAM (IRE) (nap), son koşusunda bu pist ve mesafede 5 - TWITCH (NZ)'e yenilmesine rağmen geniş kulvardan çok iyi bir koşu çıkardı ve rekabetçi handikap değerini koruyor; bu nedenle kazanan olabilir.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum">1 - MIDNIGHT'S DREAM (IRE), Ekim ayında burada art arda üç galibiyet yapmayı az farkla kaçırdı; bu pist ve mesafe galibiyetinin ardından Southwell'deki mesafe galibiyeti gelmişti. Yine de bir boydan az farkla ikinci bitirmesi takdire değerdi ve o üç hızlı koşunun etkisinden çıkması için zaman bulduğuna göre cesur bir performans daha bekleniyor. 2 - THE CARIBBEAN (IRE), Lingfield'da ikinciliği aldı ve saygı görmeli; 7 - SANDITON (IRE) da uzak kalmamalı.</p>
+      <p class="atr-uzman-secim"><strong>Seçimler:</strong> 1 - MIDNIGHT'S DREAM (IRE) | <span class="dikkat">Dikkat</span>: 2 - THE CARIBBEAN (IRE)</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>7 - SANDITON (IRE) · konum 9 · bant 8</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>2</td><td>THE CARIBBEAN</td><td>4.0</td><td><span class="dikkat">Dikkat</span></td><td>Popüler — ATR <span class="dikkat">Dikkat</span></td></tr>
+        <tr class="popular"><td>1</td><td>MIDNIGHT'S DREAM</td><td>4.5</td><td>1.</td><td>Popüler — ATR 1.</td></tr>
+        <tr class="popular"><td>7</td><td>SANDITON</td><td>6.0</td><td>—</td><td>Popüler</td></tr>
+        <tr class="popular"><td>9</td><td>MISTER SKY BLUE</td><td>7.5</td><td>—</td><td>Popüler</td></tr>
+        <tr><td>8</td><td>FULFORD CROSS</td><td>8.5</td><td>—</td><td>Geegeez 1.</td></tr>
+        <tr><td>5</td><td>TWITCH</td><td>9.5</td><td>—</td><td>—</td></tr>
+        <tr class="popular"><td>3</td><td>BOMB SQUAD</td><td>17.0</td><td>—</td><td>Popüler</td></tr>
+        <tr><td>4</td><td>COORAMOOK</td><td>19.0</td><td>—</td><td>—</td></tr>
+        <tr><td>6</td><td>HAVANA HALO</td><td>34.0</td><td>—</td><td>—</td></tr>
+        <tr><td>10</td><td class="nr">CONQUEST OF POWER</td><td>—</td><td>—</td><td>N/R</td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Geegeez ve ATR Expert View yorumları kendi kaynaklarından birebir çevrilmiştir; aynı at birden fazla kaynakta öne çıkıyorsa durum sütununda birlikte gösterilir.</p>
+    <p class="note">Wire adayları yalnızca ATR pacechart konum/bant verisinden türetilmiştir; analist cümlesi kopyalanmamıştır.</p>
+    <p class="note">Kırmızı satırlar Oddschecker "Most Popular Bets" pasta dilimlerinden gelir; oy tahmini değildir.</p>
+    <p class="note">ATR 1-2-3 bu üretimde alınamadı; yalnızca Expert View analisti ve <span class="dikkat">Dikkat</span> işaretleri yazıldı.</p>
+  </section>
+
+  <!-- ================= KOŞU 7 ================= -->
+  <section class="race">
+    <h2>7. Koşu — 22:15</h2>
+    <p class="meta">Wolverhampton — 12 at</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>5 - CHALK MOUNTAIN</strong> 5 - CHALK MOUNTAIN, bu atların çoğunun şu ya da bu şekilde soru işaretleri taşıması nedeniyle temkinli bir seçim; koşullar ona uyuyor, son kez iyi koştu ve öndeki form adaylarının bazılarından daha iyi bir kulvarda görünüyor.</p>
+      <p><strong>6 - SERGEANT PEP (IRE)</strong> 6 - SERGEANT PEP (IRE), Clive Cox'un güçlü ekibinin bir parçası.</p>
+      <p><strong>2 - DRAGON LEADER (IRE)</strong> 2 - DRAGON LEADER (IRE), Clive Cox'un güçlü ekibinin bir parçası; ancak ana tehdit 4 - TONAL (FR) ve 7 - RECIPROCATED tarafından oluşturulabilir.</p>
+      <p><strong>4 - TONAL (FR)</strong> 4 - TONAL (FR), ana tehdit oluşturabilecek isimler arasında.</p>
+      <p><strong>7 - RECIPROCATED</strong> 7 - RECIPROCATED, ana tehdit oluşturabilecek isimler arasında.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum">Çoğu şu ya da bu şekilde soru işaretleriyle geliyor, ancak temkinli oy 2 - DRAGON LEADER (IRE) yönünde. Clive Cox'un atı Mayıs'tan beri koşmadı, ancak o gün Lingfield'da daha rekabetçi bir handikapta saygın bir ikincilik aldı ve değişmeyen handikap değeriyle ciddiye alınması gereken bir isim. Ahır arkadaşı 6 - SERGEANT PEP (IRE) muhtemelen yine ilk üçe girecek, ancak son Kempton ikincisi 5 - CHALK MOUNTAIN daha çekici görünüyor.</p>
+      <p class="atr-uzman-secim"><strong>Seçimler:</strong> 2 - DRAGON LEADER (IRE) | <span class="dikkat">Dikkat</span>: 5 - CHALK MOUNTAIN</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>7 - RECIPROCATED · konum 9 · bant 1</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>2</td><td>DRAGON LEADER</td><td>4.33</td><td>1.</td><td>Popüler — ATR 1.</td></tr>
+        <tr class="popular"><td>4</td><td>TONAL</td><td>4.5</td><td>—</td><td>Popüler</td></tr>
+        <tr class="popular"><td>5</td><td>CHALK MOUNTAIN</td><td>5.0</td><td><span class="dikkat">Dikkat</span></td><td>Popüler — Geegeez 1. — ATR <span class="dikkat">Dikkat</span></td></tr>
+        <tr class="popular"><td>6</td><td>SERGEANT PEP</td><td>5.0</td><td>—</td><td>Popüler</td></tr>
+        <tr><td>7</td><td>RECIPROCATED</td><td>6.0</td><td>—</td><td>GİZLENEN — Geegeez 5.</td></tr>
+        <tr class="popular"><td>8</td><td>ENRICHER</td><td>8.0</td><td>—</td><td>Popüler</td></tr>
+        <tr><td>11</td><td>PACKETOFBISCUITS</td><td>9.5</td><td>—</td><td>—</td></tr>
+        <tr><td>12</td><td>VIKING GLORY</td><td>17.0</td><td>—</td><td>—</td></tr>
+        <tr><td>1</td><td>WARM SPELL</td><td>19.0</td><td>—</td><td>—</td></tr>
+        <tr><td>10</td><td>MIGHTY VEGA</td><td>29.0</td><td>—</td><td>—</td></tr>
+        <tr><td>3</td><td>ONE SMACK MAC</td><td>41.0</td><td>—</td><td>—</td></tr>
+        <tr><td>9</td><td class="nr">DOCUMENTING</td><td>—</td><td>—</td><td>N/R</td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Geegeez ve ATR Expert View yorumları kendi kaynaklarından birebir çevrilmiştir; aynı at birden fazla kaynakta öne çıkıyorsa durum sütununda birlikte gösterilir.</p>
+    <p class="note">Wire adayları yalnızca ATR pacechart konum/bant verisinden türetilmiştir; analist cümlesi kopyalanmamıştır.</p>
+    <p class="note">Kırmızı satırlar Oddschecker "Most Popular Bets" pasta dilimlerinden gelir; oy tahmini değildir.</p>
+    <p class="note">ATR 1-2-3 bu üretimde alınamadı; yalnızca Expert View analisti ve <span class="dikkat">Dikkat</span> işaretleri yazıldı.</p>
+  </section>
+
+  <p class="src">Kaynak: TJK yabancı yarış programı (kart kapsamı), At The Races yarış kartı, ATR Expert View analisti, Geegeez Summary, Oddschecker oran/popüler bahis. OLBG tipster yorumları bu üretimde alınmadı. Adlı ATR tipster sayfalarına erişim sağlanamadı. Bu sayfa yalnızca analiz amaçlıdır.</p>
+</div>
+</body>
+</html>
