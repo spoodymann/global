@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+
+<style data-sp-gate>
+html.sp-locked body > *:not(#sp-gate){display:none!important}
+#sp-gate{position:fixed;inset:0;z-index:2147483647;background:#08131f;display:flex;align-items:center;justify-content:center;padding:20px;color:#e9f1f7;font-family:"Segoe UI",Roboto,Arial,sans-serif}
+.sp-kart{background:#0e1f31;border:1px solid #1d3348;border-radius:14px;max-width:380px;width:100%;padding:28px;box-shadow:0 20px 60px rgba(0,0,0,.55)}
+.sp-kart h1{margin:0 0 6px;font-size:18px;letter-spacing:1.2px}
+.sp-kart h1 span{color:#19d3c5}
+.sp-kart p{color:#8fa8bd;font-size:13px;margin:0 0 16px}
+.sp-kart input{width:100%;box-sizing:border-box;padding:11px 12px;border-radius:8px;border:1px solid #1d3348;background:#122a41;color:#fff;font-size:14px}
+.sp-kart button{margin-top:10px;width:100%;padding:11px;border:0;border-radius:8px;background:#19d3c5;color:#08131f;font-weight:700;cursor:pointer;font-size:14px}
+#sp-hata{color:#ff5f6d;height:16px;margin:10px 0 0!important;font-size:12px!important}
+</style>
+<script>
+(function(){
+  var TUZ='spoodyman-global-2026', OZET='6fe2b7e9b97b78674567d9f3f2bd0b3c0a7035515feffd36903261b03e6b5fcf', COOKIE='spoody_global';
+  var PATH = location.pathname.indexOf('/global/') === 0 ? '/global/' : '/';
+  function ozet(s){
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(TUZ + s))
+      .then(function(b){
+        return Array.prototype.map.call(new Uint8Array(b), function(x){
+          return ('0' + x.toString(16)).slice(-2);
+        }).join('');
+      });
+  }
+  function girisli(){
+    return document.cookie.split('; ').some(function(c){ return c === COOKIE + '=' + OZET; });
+  }
+  function ga(){
+    if(window.__sp_ga) return;
+    window.__sp_ga = 1;
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', 'G-N0CWBQ8K4X');
+    var s = document.createElement('script');
+    s.async = 1;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-N0CWBQ8K4X';
+    document.head.appendChild(s);
+  }
+  function ac(){
+    document.documentElement.classList.remove('sp-locked');
+    var g = document.getElementById('sp-gate');
+    if(g) g.remove();
+    ga();
+  }
+  if(girisli()){ ac(); return; }
+  document.documentElement.classList.add('sp-locked');
+  document.addEventListener('DOMContentLoaded', function(){
+    if(document.getElementById('sp-gate')) return;
+    var d = document.createElement('div');
+    d.id = 'sp-gate';
+    d.innerHTML = '<div class="sp-kart"><h1>SPOODYMAN <span>GLOBAL</span></h1>' +
+      '<p>Raporları görüntülemek için şifre girin.</p>' +
+      '<form id="sp-form"><input id="sp-sifre" type="password" autocomplete="current-password" placeholder="Şifre" required>' +
+      '<button type="submit">Giriş</button></form><p id="sp-hata"></p></div>';
+    document.body.appendChild(d);
+    document.getElementById('sp-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      ozet(document.getElementById('sp-sifre').value).then(function(h){
+        if(h === OZET){
+          document.cookie = COOKIE + '=' + OZET + '; path=' + PATH + '; max-age=315360000; SameSite=Lax; Secure';
+          ac();
+        } else {
+          document.getElementById('sp-hata').textContent = 'Şifre hatalı.';
+        }
+      });
+    });
+  });
+})();
+</script>
+
+<title>Fair Grounds — 4 Aralık 2026</title>
+<style>
+:root{--ink:#e9f1f7;--muted:#8fa8bd;--paper:#08131f;--card:#0e1f31;--line:#1d3348;
+--head:#122a41;--wine:#19d3c5;--gold:#f6c453;--green:#7fd1a8;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:13px;line-height:1.45}
+.wrap{max-width:1250px;margin:0 auto;padding:18px 16px 40px}
+.hdr{padding:2px 2px 10px;border-bottom:2px solid var(--wine);margin-bottom:14px}
+.hdr h1{margin:0;font-size:20px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;color:#fff}
+.hdr .d{color:var(--muted);font-size:12px;margin-top:3px;letter-spacing:.4px}
+.hdr .tt{display:flex;align-items:center;gap:11px}
+.hdr .lg{width:36px;height:36px;border-radius:7px;background:#fff;padding:3px;object-fit:contain;display:block}
+.race{background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 1px 3px rgba(0,0,0,.45);margin-bottom:18px;overflow:hidden}
+.tw{overflow-x:auto;padding:6px 6px 8px}
+table{width:100%;border-collapse:separate;border-spacing:0;font-size:12px}
+th{background:var(--head);color:var(--muted);font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.3px;
+text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);white-space:nowrap;vertical-align:bottom}
+td{padding:6px 6px;border-bottom:1px solid #16283b;white-space:nowrap}
+tbody tr:nth-child(even) td{background:#102639}
+tbody tr:hover td{background:#17344c}
+th em{display:block;font-style:normal;font-weight:700;font-size:10.5px;letter-spacing:0;text-transform:uppercase;
+color:var(--muted);margin:2px auto 0;line-height:1.15;white-space:normal;max-width:64px;text-align:center}
+th.oc{text-align:center}
+td.oc{text-align:center;font-variant-numeric:tabular-nums}
+td.c,.c{text-align:center;font-variant-numeric:tabular-nums}
+td.cl{text-align:center;font-variant-numeric:tabular-nums;font-weight:700;color:var(--gold);min-width:64px;font-size:11.5px}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+td.h{font-weight:600}
+.num{display:inline-flex;align-items:center;justify-content:center;width:23px;height:23px;border-radius:50%;
+background:#1b3a55;color:#cfe6f5;font-weight:700;font-size:11.5px;border:1px solid #274a68}
+.odds{white-space:nowrap}
+.odds .ar{color:#547088;margin:0 4px;font-size:11px}
+.odds .mk{font-weight:700;font-variant-numeric:tabular-nums;color:var(--wine)}
+.odds .mk.sup{color:#ff5f6d}
+.pop{color:#ff6b6b;font-weight:800;margin-left:6px;font-size:11.5px}
+.btr{position:absolute;left:4px;top:50%;transform:translateY(-50%);color:var(--green);
+ font-weight:800;font-size:12px;line-height:1}
+.btr.bos{visibility:hidden}
+.byv{display:inline-block;min-width:68px;text-align:right}
+th.fxg{background:#8c6420;color:#fff;text-align:center;border-radius:8px 8px 0 0}
+th.fxg span{display:block;font-weight:400;font-size:9.5px;opacity:.85;letter-spacing:.3px}
+th.fxs{background:#6d4f1a;color:#f3e6cb;text-align:center;font-size:9.5px;padding:4px 2px;min-width:36px}
+td.fx{text-align:center;font-variant-numeric:tabular-nums;background:#12283c !important;min-width:44px;padding:6px 3px}
+td.fx.sep{border-left:2px solid var(--gold)}
+tbody tr:hover td.fx{background:#1a3550 !important}
+.fig{display:inline-flex;align-items:baseline;justify-content:center;font-weight:600;font-variant-numeric:tabular-nums;color:#f3e6cb}
+.fig b{font-weight:600;min-width:2ch;text-align:right;font-variant-numeric:tabular-nums}
+.fig b.same{color:#ff5f6d}
+.fig i{font-style:normal;font-family:Consolas,"Courier New",monospace;font-size:9px;color:var(--green);
+margin-left:3px;font-weight:700;min-width:3ch;display:inline-block;text-align:left;letter-spacing:0}
+.none{color:#4a637a;font-weight:600}
+td.cl.son{color:#9fb4c8;font-weight:600}
+td.cl.dus{color:#ff5f6d;font-weight:800}
+td.cl.cik{color:var(--green);font-weight:800}
+td.sd{text-align:center;font-weight:800;color:#ff5f6d;min-width:64px;font-size:11.5px;white-space:nowrap}
+td.sd.cik{color:var(--green)}
+td.sd.ayni{color:var(--gold)}
+td.sd.none{color:#4a637a;font-weight:600}
+.merdiven td{white-space:normal}
+.merdiven td.lv{text-align:center;font-weight:800;color:var(--gold);font-variant-numeric:tabular-nums}
+.alt{max-width:1250px;margin:0 auto;padding:0 20px 30px;color:var(--muted);font-size:11.5px;line-height:1.7}
+.alt b{color:#cfe6f5}
+.trk{margin-top:4px;padding:11px 13px;background:var(--card);border:1px solid var(--line);border-radius:10px;
+color:var(--muted);font-size:11.5px;line-height:1.9}
+.trk b{display:block;color:var(--wine);text-transform:uppercase;letter-spacing:.6px;font-size:10.5px;margin-bottom:4px}
+.trk span{display:inline-block;margin-right:14px;white-space:nowrap}
+.trk i{font-style:normal;font-family:Consolas,"Courier New",monospace;font-weight:700;color:var(--green);margin-right:4px}
+th.cap{background:#0e2338;color:var(--wine);font-size:12px;letter-spacing:.8px;padding:8px 10px}
+th.cap em{font-style:normal;color:var(--muted);font-weight:400;text-transform:none;letter-spacing:0;margin-left:8px}
+th.cap em.sinif{color:var(--gold);font-weight:700;margin-left:14px;font-size:11px;letter-spacing:.2px}
+th.cap em.saat,th.cap em.sinif{display:inline-block;max-width:none;text-align:left;white-space:nowrap;line-height:1.2}
+th.cap{white-space:nowrap}
+th.byg{background:#5d4a12;color:#fff;text-align:center;border-radius:8px 8px 0 0;width:94px}
+th.byg span{display:block;font-weight:400;font-size:9.5px;opacity:.85}
+td.by{position:relative;text-align:right;font-variant-numeric:tabular-nums;font-family:Consolas,"Courier New",monospace;
+ font-weight:700;color:var(--gold);background:#1a2a16 !important;width:94px;min-width:94px;padding:6px 6px 6px 16px}
+tbody tr:hover td.by{background:#243818 !important}
+.drf{padding:12px 16px 16px;border-top:1px solid var(--line);background:#0b1b2a}
+.drf h4{margin:0 0 4px;color:var(--wine);font-size:12px;text-transform:uppercase;letter-spacing:.8px}
+.drf h4 em{font-style:normal;color:var(--muted);font-weight:400;text-transform:none;letter-spacing:0;margin-left:8px;font-size:11px}
+.drf p{margin:0 0 10px;color:#d5e5f2;line-height:1.75;font-size:14px}
+.drf p:last-child{margin-bottom:0}
+.drf b{color:#f3e6cb;font-weight:700}
+.drf .secim{color:var(--muted);font-size:11.5px;margin-bottom:10px}
+.drf .secim span{margin-right:16px;white-space:nowrap}
+.drf .secim b{color:var(--wine)}
+/* DRF Analysis & Picks görünümü (kaynak template: betAnalysis / bestConsensus) */
+.drf .betAnalysis,.drf .bestConsensus{list-style:none;margin:2px 0 10px;padding:0;background:#f5f7f9;
+ color:#22303c;border:1px solid #cbd5de;border-radius:6px;overflow:hidden;font-size:12px}
+.drf .betAnalysis{display:flex;flex-wrap:wrap}
+.drf .bestConsensus{background:#fff8e9}
+.drf .betAnalysis li,.drf .bestConsensus li{padding:7px 10px;border-bottom:1px solid #dde4ea}
+.drf .betAnalysis li{flex:1 1 180px;min-width:160px;border-bottom:0;border-right:1px solid #dde4ea}
+.drf .betAnalysis li:last-child{border-right:0}
+.drf .bestConsensus li:last-child{border-bottom:0}
+.drf .betAuthor{font-weight:700;color:#37424d;margin-bottom:4px}
+.drf .betAuthor .author{color:#9b1c1c;text-transform:uppercase;letter-spacing:.3px}
+.drf .bestBetInfo{display:flex;align-items:center;gap:7px;line-height:1.5;margin-top:2px}
+.drf .oddsNo{display:inline-block;min-width:21px;height:21px;line-height:21px;text-align:center;
+ border-radius:3px;background:#244a73;color:#fff;font-family:Consolas,"Courier New",monospace;
+ font-weight:700;font-size:11px;flex:none}
+.drf .saddle1{background:#b31f2c}.drf .saddle2{background:#1f5c9e}
+.drf .saddle3{background:#e3c52c;color:#332a00}.drf .saddle4{background:#237a45}
+.drf .saddle5{background:#d4741f}.drf .saddle6{background:#2c3338}
+.drf .saddle7{background:#7b2440}.drf .saddle8{background:#eceff2;color:#26313a}
+.drf .saddle9{background:#5e3a8f}.drf .saddle10{background:#707980}
+.drf .betHorse{font-weight:600;color:#1f2c38}
+.drf .betRank{margin-left:auto;color:#7a6040;font-family:Consolas,"Courier New",monospace;
+ font-weight:700;font-size:11px}
+.drf .noteConsensus{font-size:10px;color:#6b7782;line-height:1.5}
+.drf .not{margin:-5px 0 10px;color:var(--muted);font-size:10px;line-height:1.5}
+.key{padding:12px 16px 16px;border-top:1px solid var(--line);background:#0b1b2a}
+.key h4{margin:0 0 9px;color:var(--wine);font-size:12px;letter-spacing:.8px;text-transform:uppercase}
+.key p.at{margin:0 0 4px;color:#f3e6cb;font-size:14px;font-weight:700}
+.key p.at em{font-style:normal;color:var(--green);font-weight:400;font-size:12px;margin-left:6px}
+.key .meta{margin:0 0 7px;color:var(--muted);font-size:11px}
+.key .meta b{color:var(--gold);font-weight:700}
+.key table.kt{width:auto;border-collapse:collapse;margin:0 0 6px;
+ font-size:11.5px;line-height:1.6;font-variant-numeric:tabular-nums}
+.key table.kt th{padding:0 5px 3px;text-align:right;color:var(--muted);
+ font-size:10px;font-weight:400;letter-spacing:.3px}
+.key table.kt td{padding:0 5px;color:#d5e5f2}
+.key table.kt th:first-child,.key table.kt td.an{text-align:left}
+.key table.kt td.an{font-weight:600;color:#c6d9e8;white-space:nowrap}
+.key table.kt td.dr,.key table.kt td.bv,.key table.kt td.rb{
+ text-align:right;font-family:Consolas,"Courier New",monospace}
+.key table.kt td.dr{width:30px}
+.key table.kt td.bv{width:50px;color:var(--gold);font-weight:700}
+.key table.kt td.rb{width:80px;color:var(--muted)}
+.key .toplu{margin:7px 0 0;color:var(--wine);font-size:12px;font-weight:700}
+.roi{padding:12px 16px 16px;border-top:1px solid var(--line);background:#0b1b2a}
+.roi h4{margin:0 0 9px;color:var(--wine);font-size:12px;letter-spacing:.8px;text-transform:uppercase}
+.roi p{margin:0 0 4px;color:#d5e5f2;font-size:11.5px;line-height:1.6}
+.roi p.at{margin-top:7px;color:#f3e6cb;font-size:12.5px;font-weight:700}
+.roi p.at span{color:var(--muted);font-weight:400}
+.roi p.istat{margin:0 0 5px 12px;color:#c6d9e8}
+.roi p.istat i{font-style:normal;color:var(--gold);font-weight:700}
+.roi p.istat em{font-style:normal;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="hdr"><div class="tt"><h1>Fair Grounds</h1></div><div class="d">4 Aralık 2026</div></div>
+<section class="race merdiven"><div class="tw"><table>
+      <tr><th class="cap" colspan="3">SINIF MERDİVENİ<em>büyükten küçüğe — soldaki daha üst sınıf</em></th></tr>
+      <tr><th>Sınıf</th><th class="c">Kısa</th><th class="c">Seviye</th></tr>
+      <tr><td>Stakes</td><td class="c">STK</td><td class="lv">6</td></tr>
+      <tr><td>Allowance Optional Claiming / Allowance</td><td class="c">AOC / ALW</td><td class="lv">5</td></tr>
+      <tr><td>Maiden Special Weight</td><td class="c">MSW</td><td class="lv">4</td></tr>
+      <tr><td>Handicap</td><td class="c">HCP</td><td class="lv">3</td></tr>
+      <tr><td>Claiming / Starter</td><td class="c">CLM / STR</td><td class="lv">2</td></tr>
+      <tr><td>Maiden Claiming</td><td class="c">MC</td><td class="lv">1</td></tr>
+    </table></div></section>
+<section class="race">
+  <div class="tw"><table>
+    <thead>
+      <tr><th class="cap" colspan="16">1. KOŞU<em class="saat">21:45</em><em class="sinif">· MAIDEN CLAIMING $10,000</em></th></tr>
+      <tr><th rowspan="2">No</th><th rowspan="2">At</th><th rowspan="2" class="c">CLAIM<em>Düşüş</em></th><th rowspan="2" class="c">SINIF<em>DEĞİŞİM</em></th><th rowspan="2" class="oc">Oran</th><th rowspan="2" class="c">Ort. Erken<em>TEMPO FİGÜRÜ</em></th><th rowspan="2" class="c">En İyi<em>MESAFE FİGÜRÜ</em></th><th rowspan="2" class="c">En İyi<em>PİST FİGÜRÜ</em></th><th rowspan="2" class="c">J/A %</th><th rowspan="2" class="c">En İyi<em>FİGÜRÜ</em></th><th rowspan="2" class="byg" title="✓ = son 3 Beyer üst üste yükseldi (en yeni en yüksek)">BEYER<span>son 3</span></th><th class="fxg" colspan="5">Son 5 Figür<span>en yeniden eskiye</span></th></tr>
+      <tr><th class="fxs">1</th><th class="fxs">2</th><th class="fxs">3</th><th class="fxs">4</th><th class="fxs">5</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><span class="num">5</span></td><td class="h">Shout At the Devil</td><td class="cl none">–</td><td class="sd none">–</td><td class="oc">3/5</td><td class="c">0</td><td class="c">–</td><td class="c">–</td><td class="c">28%</td><td class="c">–</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">x-x-x</span></td><td class="fx sep none">–</td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td></tr>
+      <tr><td><span class="num">2</span></td><td class="h">Countless</td><td class="cl none">–</td><td class="sd">MSW(4)→MC(1)</td><td class="oc">9/2</td><td class="c">54</td><td class="c">57</td><td class="c">37</td><td class="c">0%</td><td class="c">57</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">26-42-54</span></td><td class="fx sep"><span class="fig"><b class="same">37</b><i>FG</i></span></td><td class="fx"><span class="fig"><b>57</b><i>DED</i></span></td><td class="fx"><span class="fig"><b>33</b><i>LAD</i></span></td><td class="fx"><span class="fig"><b>45</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>34</b><i>EVD</i></span></td></tr>
+      <tr><td><span class="num">3</span></td><td class="h">My Mardi Gras Girl</td><td class="cl none">–</td><td class="sd none">–</td><td class="oc">6/1</td><td class="c">0</td><td class="c">–</td><td class="c">–</td><td class="c">0%</td><td class="c">–</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">x-x-x</span></td><td class="fx sep none">–</td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td></tr>
+      <tr><td><span class="num">4</span></td><td class="h">First U Make Atune</td><td class="cl none">–</td><td class="sd none">–</td><td class="oc">6/1</td><td class="c">0</td><td class="c">–</td><td class="c">–</td><td class="c">0%</td><td class="c">–</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">x-x-x</span></td><td class="fx sep none">–</td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td></tr>
+      <tr><td><span class="num">6</span></td><td class="h">On His Terms</td><td class="cl none">–</td><td class="sd">MSW(4)→MC(1)</td><td class="oc">10/1</td><td class="c">14</td><td class="c">–</td><td class="c">8</td><td class="c">14%</td><td class="c">8</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">0-x-x</span></td><td class="fx sep"><span class="fig"><b class="same">8</b><i>FG</i></span></td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td></tr>
+      <tr><td><span class="num">7</span></td><td class="h">Tevs Fast Dash</td><td class="cl none">–</td><td class="sd">MSW(4)→MC(1)</td><td class="oc">15/1</td><td class="c">59</td><td class="c">48</td><td class="c">–</td><td class="c">0%</td><td class="c">48</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">12-33-8</span></td><td class="fx sep"><span class="fig"><b>48</b><i>DED</i></span></td><td class="fx"><span class="fig"><b>46</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>16</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>23</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>38</b><i>EVD</i></span></td></tr>
+      <tr><td><span class="num">1</span></td><td class="h">Special Rey</td><td class="cl none">–</td><td class="sd">MSW(4)→MC(1)</td><td class="oc">20/1</td><td class="c">15</td><td class="c">18</td><td class="c">–</td><td class="c">27%</td><td class="c">18</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">2-7-x</span></td><td class="fx sep"><span class="fig"><b>16</b><i>DED</i></span></td><td class="fx"><span class="fig"><b>18</b><i>EVD</i></span></td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td></tr>
+    </tbody>
+  </table></div>
+  <div class="drf">
+    <h4>DRF seçimleri ve yorumları<em>Marcus Hersh</em></h4>
+  <ul class="betAnalysis">
+    <li><div class="betAuthor">By <span class="author">HANDICAP</span> Kenny Peck</div>
+      <div class="bestBetInfo"><span class="oddsNo saddle7">7</span><span class="betHorse highestBet">Tevs Fast Dash</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle2">2</span><span class="betHorse highestBet">Countless</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle5">5</span><span class="betHorse highestBet">Shout At the Devil</span></div>
+    </li>
+    <li><div class="betAuthor">By <span class="author">HERMIS</span> Michael Hammersly</div>
+      <div class="bestBetInfo"><span class="oddsNo saddle5">5</span><span class="betHorse highestBet">Shout At the Devil</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle3">3</span><span class="betHorse highestBet">My Mardi Gras Girl</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle2">2</span><span class="betHorse highestBet">Countless</span></div>
+    </li>
+    <li><div class="betAuthor">By <span class="author">Marcus Hersh</span> 0-0(0)</div>
+      <div class="bestBetInfo"><span class="oddsNo saddle5">5</span><span class="betHorse highestBet">Shout At the Devil</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle4">4</span><span class="betHorse highestBet">First U Make Atune</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle2">2</span><span class="betHorse highestBet">Countless</span></div>
+    </li>
+  </ul>
+  <ul class="bestConsensus">
+    <li><div class="betAuthor"><span class="author">CONSENSUS</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle5">5</span><span class="betHorse highestBet">Shout At the Devil</span><span class="betRank">11</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle7">7</span><span class="betHorse highestBet">Tevs Fast Dash</span><span class="betRank">5</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle2">2</span><span class="betHorse highestBet">Countless</span><span class="betRank">4</span></div>
+    </li>
+    <li class="noteConsensus">Consensus TotalBased on 5 points for 1 (7 for Best Bet), 2 for 2nd, 1 for 3rd. Best Bet in Bold</li>
+  </ul>
+    <p><b>5 - SHOUT AT THE DEVIL</b> — Birinciler için çalışma videosu yok, bunlardan biri sabah 3-5'te listeleniyor. Etkileyici görünen esinti deseni - bu da neden sadece 10.000 $'lık bir etiketle ilk kez sahneye çıktığı sorusunu akla getiriyor. Bu fiyata bahis yapılmasa bile başka hangi yola başvuracağımı bilmiyorum.</p>
+    <p><b>4 - FIRST U MAKE ATUNE</b> — aynı zamanda cesaret verici bir modele ve ilk çıkış fiyatına ilişkin şüphecilik için daha az bariz bir nedene sahip, ancak SATD antrenörü birincilerle verimli bir şekilde kazanırken, Atune'un geldiği yetkin ahır için bunun tersi geçerli.</p>
+    <p><b>2 - COUNTLESS</b> — Anlamlı bir sınıf düşüşünden faydalanmalı ve en üst sıralarda yer alması gerektiğini gösteren rakamlar var, ancak son FG yarışı o kadar kötüydü ki oraya gidemem.</p>
+  </div>
+</section>
+<section class="race">
+  <div class="tw"><table>
+    <thead>
+      <tr><th class="cap" colspan="16">2. KOŞU<em class="saat">22:15</em><em class="sinif">· MAIDEN OPTIONAL CLAIMING $50,000</em></th></tr>
+      <tr><th rowspan="2">No</th><th rowspan="2">At</th><th rowspan="2" class="c">CLAIM<em>Düşüş</em></th><th rowspan="2" class="c">SINIF<em>DEĞİŞİM</em></th><th rowspan="2" class="oc">Oran</th><th rowspan="2" class="c">Ort. Erken<em>TEMPO FİGÜRÜ</em></th><th rowspan="2" class="c">En İyi<em>MESAFE FİGÜRÜ</em></th><th rowspan="2" class="c">En İyi<em>PİST FİGÜRÜ</em></th><th rowspan="2" class="c">J/A %</th><th rowspan="2" class="c">En İyi<em>FİGÜRÜ</em></th><th rowspan="2" class="byg" title="✓ = son 3 Beyer üst üste yükseldi (en yeni en yüksek)">BEYER<span>son 3</span></th><th class="fxg" colspan="5">Son 5 Figür<span>en yeniden eskiye</span></th></tr>
+      <tr><th class="fxs">1</th><th class="fxs">2</th><th class="fxs">3</th><th class="fxs">4</th><th class="fxs">5</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><span class="num">6</span></td><td class="h">Hammers Nickel</td><td class="cl none">–</td><td class="sd ayni">CLM(2)</td><td class="oc">9/5</td><td class="c">62</td><td class="c">61</td><td class="c">–</td><td class="c">0%</td><td class="c">66</td><td class="by"><span class="btr" title="Son 3 Beyer üst üste yükseldi">✓</span><span class="byv">62-61-41</span></td><td class="fx sep"><span class="fig"><b>57</b><i>BEL</i></span></td><td class="fx"><span class="fig"><b>61</b><i>SAR</i></span></td><td class="fx"><span class="fig"><b>66</b><i>SAR</i></span></td><td class="fx none">–</td><td class="fx none">–</td></tr>
+      <tr><td><span class="num">5</span></td><td class="h">Imsospicy</td><td class="cl none">–</td><td class="sd">MSW(4)→CLM(2)</td><td class="oc">2/1</td><td class="c">41</td><td class="c">–</td><td class="c">–</td><td class="c">0%</td><td class="c">60</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">40-53-x</span></td><td class="fx sep"><span class="fig"><b>50</b><i>WO</i></span></td><td class="fx"><span class="fig"><b>60</b><i>WO</i></span></td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td></tr>
+      <tr><td><span class="num">3</span></td><td class="h">Miss Jesse</td><td class="cl none">–</td><td class="sd">MSW(4)→CLM(2)</td><td class="oc">9/2</td><td class="c">62</td><td class="c">–</td><td class="c">–</td><td class="c">0%</td><td class="c">58</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">0-53-11</span></td><td class="fx sep"><span class="fig"><b>0</b><i>CD</i></span></td><td class="fx"><span class="fig"><b>58</b><i>KEE</i></span></td><td class="fx"><span class="fig"><b>31</b><i>CD</i></span></td><td class="fx none">–</td><td class="fx none">–</td></tr>
+      <tr><td><span class="num">2</span></td><td class="h">Bourbon and Beth</td><td class="cl none">–</td><td class="sd">MSW(4)→CLM(2)</td><td class="oc">6/1</td><td class="c">2</td><td class="c">–</td><td class="c">–</td><td class="c">0%</td><td class="c">38</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">20-x-x</span></td><td class="fx sep"><span class="fig"><b>38</b><i>IND</i></span></td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td></tr>
+      <tr><td><span class="num">4</span></td><td class="h">Mussume</td><td class="cl cik">30K→50K</td><td class="sd cik">MC(1)→CLM(2)</td><td class="oc">8/1</td><td class="c">0</td><td class="c">–</td><td class="c">–</td><td class="c">0%</td><td class="c">44</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">33-x-x</span></td><td class="fx sep"><span class="fig"><b>44</b><i>KEE</i></span></td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td></tr>
+      <tr><td><span class="num">1</span></td><td class="h">Autism Unique</td><td class="cl none">–</td><td class="sd">MSW(4)→CLM(2)</td><td class="oc">8/1</td><td class="c">37</td><td class="c">–</td><td class="c">–</td><td class="c">30%</td><td class="c">27</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">16-26-x</span></td><td class="fx sep"><span class="fig"><b>22</b><i>DED</i></span></td><td class="fx"><span class="fig"><b>27</b><i>DED</i></span></td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td></tr>
+    </tbody>
+  </table></div>
+  <div class="drf">
+    <h4>DRF seçimleri ve yorumları<em>Marcus Hersh</em></h4>
+  <ul class="betAnalysis">
+    <li><div class="betAuthor">By <span class="author">HANDICAP</span> Kenny Peck</div>
+      <div class="bestBetInfo"><span class="oddsNo saddle6">6</span><span class="betHorse highestBet">Hammers Nickel</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle3">3</span><span class="betHorse highestBet">Miss Jesse</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle5">5</span><span class="betHorse highestBet">Imsospicy</span></div>
+    </li>
+    <li><div class="betAuthor">By <span class="author">HERMIS</span> Michael Hammersly</div>
+      <div class="bestBetInfo"><span class="oddsNo saddle6">6</span><span class="betHorse highestBet">Hammers Nickel</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle5">5</span><span class="betHorse highestBet">Imsospicy</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle3">3</span><span class="betHorse highestBet">Miss Jesse</span></div>
+    </li>
+    <li><div class="betAuthor">By <span class="author">Marcus Hersh</span> 0-0(0)</div>
+      <div class="bestBetInfo"><span class="oddsNo saddle2">2</span><span class="betHorse highestBet">Bourbon and Beth</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle5">5</span><span class="betHorse highestBet">Imsospicy</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle6">6</span><span class="betHorse highestBet">Hammers Nickel</span></div>
+    </li>
+  </ul>
+  <ul class="bestConsensus">
+    <li><div class="betAuthor"><span class="author">CONSENSUS</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle6">6</span><span class="betHorse highestBet">Hammers Nickel</span><span class="betRank">13</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle2">2</span><span class="betHorse highestBet">Bourbon and Beth</span><span class="betRank">5</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle5">5</span><span class="betHorse highestBet">Imsospicy</span><span class="betRank">5</span></div>
+    </li>
+    <li class="noteConsensus">Consensus TotalBased on 5 points for 1 (7 for Best Bet), 2 for 2nd, 1 for 3rd. Best Bet in Bold</li>
+  </ul>
+    <p><b>2 - BOURBON AND BETH</b> — yavaş yavaş kırıldı ve kariyerine ilk kez / yalnız başlangıca bir adım bile atamadı. Bu bir çimdi ve belki de onun bir toprak atı olması gerekiyordu - iş videosu yok ama esinti deseni yeterince sağlam ve iyi bir fiyat olabilir.</p>
+    <p><b>5 - IMSOSPICY</b> — Geçit hızının eksikliği, devam ederse bir sorun teşkil eder; FG ana hattında arkadan sürekli koşular yapmak zordur. FG'ye ilk kez gönderildiğinden beri cesaret verici görünen işler (sayfada, video yok).</p>
+    <p><b>6 - HAMMERS NICKEL</b> — çevrimiçi olarak 9-5 listelendi ancak bu fiyata hayır teşekkürler. İlk olarak Lasix ve flaşörler açıldı, ancak tek başına toprak sprint fazla değildi.</p>
+  </div>
+  <div class="key">
+    <h4>FG 2. Koşu</h4>
+    <p class="at">2 - Bourbon and Beth 8.oldu (11 1/2 boy) <em>– Bugün Koşuyor</em></p>
+    <p class="meta">Referans koşu: <b>31 Ağustos 2026 IND 6. koşu</b> · Maiden Special Weight (özel ağırlıklı maiden) 32K · çim · 5F</p>
+    <p class="meta">Bugünkü koşu sınıfı: <b>MAIDEN OPTIONAL CLAIMING $50,000</b></p>
+    <p class="meta">Referans Koşudaki Diğer Atlar (Derece - Beyer - Koşu/Birincilik):</p>
+    <table class="kt"><thead><tr><th>At</th><th>Derece</th><th>Beyer</th><th>Koşu/Birincilik</th></tr></thead><tbody>
+      <tr><td class="an">Frizzle</td><td class="dr">1.</td><td class="bv">57</td><td class="rb">1/1</td></tr>
+      <tr><td class="an">Rebelka</td><td class="dr">1.</td><td class="bv">58</td><td class="rb">1/1</td></tr>
+      <tr><td class="an">Yalina</td><td class="dr">2.</td><td class="bv">28</td><td class="rb">1/0</td></tr>
+      <tr><td class="an">Amoaray</td><td class="dr">3.</td><td class="bv">50</td><td class="rb">1/0</td></tr>
+      <tr><td class="an">Dama Diamante</td><td class="dr">3.</td><td class="bv">43</td><td class="rb">1/0</td></tr>
+      <tr><td class="an">Opalite Dust</td><td class="dr">4.</td><td class="bv">49</td><td class="rb">1/0</td></tr>
+      <tr><td class="an">Sayet</td><td class="dr">5.</td><td class="bv">14</td><td class="rb">1/0</td></tr>
+      <tr><td class="an">Rose Quest</td><td class="dr">7.</td><td class="bv">41</td><td class="rb">1/0</td></tr>
+    </tbody></table>
+    <p class="toplu">Toplu Derece: 8/2</p>
+    <h4>FG 2. Koşu</h4>
+    <p class="at">5 - Imsospicy 6.oldu (9 3/4 boy) <em>– Bugün Koşuyor</em></p>
+    <p class="meta">Referans koşu: <b>17 Ekim 2026 Woodbine 5. koşu</b> · Maiden Special Weight (özel ağırlıklı maiden) 125K · kum · 6F</p>
+    <p class="meta">Bugünkü koşu sınıfı: <b>MAIDEN OPTIONAL CLAIMING $50,000</b></p>
+    <p class="meta">Referans Koşudaki Diğer Atlar (Derece - Beyer - Koşu/Birincilik):</p>
+    <table class="kt"><thead><tr><th>At</th><th>Derece</th><th>Beyer</th><th>Koşu/Birincilik</th></tr></thead><tbody>
+      <tr><td class="an">Yerwan</td><td class="dr">1.</td><td class="bv">67</td><td class="rb">1/1</td></tr>
+      <tr><td class="an">Golda</td><td class="dr">1.</td><td class="bv">71</td><td class="rb">1/1</td></tr>
+      <tr><td class="an">Groovinharmony</td><td class="dr">3.</td><td class="bv">64</td><td class="rb">1/0</td></tr>
+    </tbody></table>
+    <p class="toplu">Toplu Derece: 3/2</p>
+  </div>
+  <div class="roi">
+    <h4>FG 2. Koşu — Antrenör istatistiği (DRF Positive ROI)</h4>
+    <p class="at">2 - Bourbon and Beth <span>· Antrenör: Rietta Boyce M</span></p>
+    <p class="istat">Çim koşuları · <i>60 start · Kazanma: %28 · ROI: 2.86</i> <em>(2$ bahiste 2.86$ dönüş)</em></p>
+  </div>
+</section>
+<section class="race">
+  <div class="tw"><table>
+    <thead>
+      <tr><th class="cap" colspan="16">3. KOŞU<em class="saat">22:45</em><em class="sinif">· ALLOWANCE</em></th></tr>
+      <tr><th rowspan="2">No</th><th rowspan="2">At</th><th rowspan="2" class="c">CLAIM<em>Düşüş</em></th><th rowspan="2" class="c">SINIF<em>DEĞİŞİM</em></th><th rowspan="2" class="oc">Oran</th><th rowspan="2" class="c">Ort. Erken<em>TEMPO FİGÜRÜ</em></th><th rowspan="2" class="c">En İyi<em>MESAFE FİGÜRÜ</em></th><th rowspan="2" class="c">En İyi<em>PİST FİGÜRÜ</em></th><th rowspan="2" class="c">J/A %</th><th rowspan="2" class="c">En İyi<em>FİGÜRÜ</em></th><th rowspan="2" class="byg" title="✓ = son 3 Beyer üst üste yükseldi (en yeni en yüksek)">BEYER<span>son 3</span></th><th class="fxg" colspan="5">Son 5 Figür<span>en yeniden eskiye</span></th></tr>
+      <tr><th class="fxs">1</th><th class="fxs">2</th><th class="fxs">3</th><th class="fxs">4</th><th class="fxs">5</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><span class="num">5</span></td><td class="h">From Scratch</td><td class="cl none">–</td><td class="sd ayni">ALW(5)</td><td class="oc">7/2</td><td class="c">81</td><td class="c">89</td><td class="c">89</td><td class="c">10%</td><td class="c">95</td><td class="by"><span class="btr" title="Son 3 Beyer üst üste yükseldi">✓</span><span class="byv">73-70-69</span></td><td class="fx sep"><span class="fig"><b>92</b><i>RP</i></span></td><td class="fx"><span class="fig"><b>80</b><i>LAD</i></span></td><td class="fx"><span class="fig"><b>79</b><i>SAR</i></span></td><td class="fx"><span class="fig"><b>86</b><i>SAR</i></span></td><td class="fx"><span class="fig"><b>76</b><i>SAR</i></span></td></tr>
+      <tr><td><span class="num">4</span></td><td class="h">Office</td><td class="cl none">–</td><td class="sd ayni">ALW(5)</td><td class="oc">4/1</td><td class="c">112</td><td class="c">50</td><td class="c">–</td><td class="c">17%</td><td class="c">92</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">75-27-78</span></td><td class="fx sep"><span class="fig"><b>87</b><i>IND</i></span></td><td class="fx"><span class="fig"><b>50</b><i>KEE</i></span></td><td class="fx"><span class="fig"><b>90</b><i>KD</i></span></td><td class="fx"><span class="fig"><b>92</b><i>IND</i></span></td><td class="fx"><span class="fig"><b>75</b><i>CD</i></span></td></tr>
+      <tr><td><span class="num">1</span></td><td class="h">Petronella</td><td class="cl none">–</td><td class="sd ayni">ALW(5)</td><td class="oc">9/2</td><td class="c">69</td><td class="c">74</td><td class="c">–</td><td class="c">17%</td><td class="c">92</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">54-69-52</span></td><td class="fx sep"><span class="fig"><b>74</b><i>KEE</i></span></td><td class="fx"><span class="fig"><b>82</b><i>KD</i></span></td><td class="fx"><span class="fig"><b>74</b><i>KEE</i></span></td><td class="fx"><span class="fig"><b>84</b><i>TP</i></span></td><td class="fx"><span class="fig"><b>92</b><i>TP</i></span></td></tr>
+      <tr><td><span class="num">6</span></td><td class="h">Spectacular Joke</td><td class="cl none">–</td><td class="sd ayni">ALW(5)</td><td class="oc">9/2</td><td class="c">48</td><td class="c">78</td><td class="c">–</td><td class="c">40%</td><td class="c">83</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">69-67-x</span></td><td class="fx sep"><span class="fig"><b>83</b><i>CNL</i></span></td><td class="fx"><span class="fig"><b>78</b><i>MTH</i></span></td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td></tr>
+      <tr><td><span class="num">7</span></td><td class="h">May Gray</td><td class="cl none">–</td><td class="sd ayni">ALW(5)</td><td class="oc">5/1</td><td class="c">98</td><td class="c">–</td><td class="c">–</td><td class="c">0%</td><td class="c">89</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">57-81-66</span></td><td class="fx sep"><span class="fig"><b>78</b><i>KEE</i></span></td><td class="fx"><span class="fig"><b>89</b><i>TAM</i></span></td><td class="fx"><span class="fig"><b>78</b><i>TAM</i></span></td><td class="fx none">–</td><td class="fx none">–</td></tr>
+      <tr><td><span class="num">8</span></td><td class="h">Heads in Beds (FR)</td><td class="cl none">–</td><td class="sd cik">CLM(2)→ALW(5)</td><td class="oc">6/1</td><td class="c">83</td><td class="c">77</td><td class="c">–</td><td class="c">0%</td><td class="c">90</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">72-60-66</span></td><td class="fx sep"><span class="fig"><b>77</b><i>SAR</i></span></td><td class="fx"><span class="fig"><b>67</b><i>BAQ</i></span></td><td class="fx"><span class="fig"><b>89</b><i>DMR</i></span></td><td class="fx"><span class="fig"><b>90</b><i>SA</i></span></td><td class="fx"><span class="fig"><b>81</b><i>DMR</i></span></td></tr>
+      <tr><td><span class="num">3</span></td><td class="h">Zoe's Prime</td><td class="cl none">–</td><td class="sd ayni">ALW(5)</td><td class="oc">8/1</td><td class="c">81</td><td class="c">96</td><td class="c">96</td><td class="c">0%</td><td class="c">96</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">0-77-53</span></td><td class="fx sep"><span class="fig"><b>12</b><i>KEE</i></span></td><td class="fx"><span class="fig"><b>90</b><i>IND</i></span></td><td class="fx"><span class="fig"><b>71</b><i>BTP</i></span></td><td class="fx"><span class="fig"><b>53</b><i>LAD</i></span></td><td class="fx"><span class="fig"><b>76</b><i>KEE</i></span></td></tr>
+      <tr><td><span class="num">2</span></td><td class="h">Rietta</td><td class="cl none">–</td><td class="sd cik">CLM(2)→ALW(5)</td><td class="oc">10/1</td><td class="c">66</td><td class="c">88</td><td class="c">–</td><td class="c">0%</td><td class="c">88</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">16-30-65</span></td><td class="fx sep"><span class="fig"><b>29</b><i>FP</i></span></td><td class="fx"><span class="fig"><b>44</b><i>FP</i></span></td><td class="fx"><span class="fig"><b>76</b><i>HAW</i></span></td><td class="fx"><span class="fig"><b>65</b><i>HAW</i></span></td><td class="fx"><span class="fig"><b>69</b><i>HAW</i></span></td></tr>
+    </tbody>
+  </table></div>
+  <div class="drf">
+    <h4>DRF seçimleri ve yorumları<em>Marcus Hersh</em></h4>
+  <ul class="betAnalysis">
+    <li><div class="betAuthor">By <span class="author">HANDICAP</span> Kenny Peck</div>
+      <div class="bestBetInfo"><span class="oddsNo saddle2">2</span><span class="betHorse highestBet">Rietta</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle7">7</span><span class="betHorse highestBet">May Gray</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle4">4</span><span class="betHorse highestBet">Office</span></div>
+    </li>
+    <li><div class="betAuthor">By <span class="author">HERMIS</span> Michael Hammersly</div>
+      <div class="bestBetInfo"><span class="oddsNo saddle5">5</span><span class="betHorse highestBet">From Scratch</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle4">4</span><span class="betHorse highestBet">Office</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle8">8</span><span class="betHorse highestBet">Heads in Beds</span></div>
+    </li>
+    <li><div class="betAuthor">By <span class="author">Marcus Hersh</span> 0-0(0)</div>
+      <div class="bestBetInfo"><span class="oddsNo saddle1">1</span><span class="betHorse highestBet">Petronella</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle7">7</span><span class="betHorse highestBet">May Gray</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle4">4</span><span class="betHorse highestBet">Office</span></div>
+    </li>
+  </ul>
+  <ul class="bestConsensus">
+    <li><div class="betAuthor"><span class="author">CONSENSUS</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle5">5</span><span class="betHorse highestBet">From Scratch</span><span class="betRank">5</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle1">1</span><span class="betHorse highestBet">Petronella</span><span class="betRank">5</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle2">2</span><span class="betHorse highestBet">Rietta</span><span class="betRank">5</span></div>
+    </li>
+    <li class="noteConsensus">Consensus TotalBased on 5 points for 1 (7 for Best Bet), 2 for 2nd, 1 for 3rd. Best Bet in Bold</li>
+  </ul>
+    <p><b>1 - PETRONELLA</b> — KD'de iki geride kalan uzun bir aradan sonra çok fazla tempo yakalayan için flaşörler kapalı. Bakın, ilk çıkışında KD'de göz kırpmadan nasıl koştu - bu, tempo dolu bu alanda işe yarayabilecek türden bir yolculuk - ve onun da katılacağını düşünüyorum.</p>
+    <p><b>7 - MAY GRAY</b> — tek başına çimde hiçbir şey olmadı, ama bu iki turdu ve sonunda rotasını çizse de, toprakta koşabildiğini biliyoruz. Peki özellikle yedek kulübesinden yeni çıkmışken, hızlı ve çekişmeli bir temponun arkasında oturabilecek mi?</p>
+    <p><b>4 - OFFICE</b> — bir dizi geç sönmeden sonra yanıp sönen ışıklar, daha az tempo girilmiş olsaydı burada daha iyi görünürdü - aksini gösterene kadar o tek yönlü bir hız atıdır.</p>
+  </div>
+  <div class="roi">
+    <h4>FG 3. Koşu — Antrenör istatistiği (DRF Positive ROI)</h4>
+    <p class="at">2 - Rietta <span>· Antrenör: Boyce M</span></p>
+    <p class="istat">Kumdan çime geçiş · <i>16 start · Kazanma: %38 · ROI: 4.97</i> <em>(2$ bahiste 4.97$ dönüş)</em></p>
+  </div>
+</section>
+<section class="race">
+  <div class="tw"><table>
+    <thead>
+      <tr><th class="cap" colspan="16">4. KOŞU<em class="saat">23:15</em><em class="sinif">· MAIDEN CLAIMING $10,000</em></th></tr>
+      <tr><th rowspan="2">No</th><th rowspan="2">At</th><th rowspan="2" class="c">CLAIM<em>Düşüş</em></th><th rowspan="2" class="c">SINIF<em>DEĞİŞİM</em></th><th rowspan="2" class="oc">Oran</th><th rowspan="2" class="c">Ort. Erken<em>TEMPO FİGÜRÜ</em></th><th rowspan="2" class="c">En İyi<em>MESAFE FİGÜRÜ</em></th><th rowspan="2" class="c">En İyi<em>PİST FİGÜRÜ</em></th><th rowspan="2" class="c">J/A %</th><th rowspan="2" class="c">En İyi<em>FİGÜRÜ</em></th><th rowspan="2" class="byg" title="✓ = son 3 Beyer üst üste yükseldi (en yeni en yüksek)">BEYER<span>son 3</span></th><th class="fxg" colspan="5">Son 5 Figür<span>en yeniden eskiye</span></th></tr>
+      <tr><th class="fxs">1</th><th class="fxs">2</th><th class="fxs">3</th><th class="fxs">4</th><th class="fxs">5</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><span class="num">3</span></td><td class="h">Bide Your Time</td><td class="cl none">–</td><td class="sd none">–</td><td class="oc">5/2</td><td class="c">–</td><td class="c">–</td><td class="c">–</td><td class="c">29%</td><td class="c">–</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">x-x-x</span></td><td class="fx sep none">–</td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td></tr>
+      <tr><td><span class="num">6</span></td><td class="h">Walking Prissy</td><td class="cl none">–</td><td class="sd none">–</td><td class="oc">3/1</td><td class="c">–</td><td class="c">–</td><td class="c">–</td><td class="c">12%</td><td class="c">–</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">x-x-x</span></td><td class="fx sep none">–</td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td></tr>
+      <tr><td><span class="num">2</span></td><td class="h">Hint of Bourbon</td><td class="cl son">10K</td><td class="sd ayni">MC(1)</td><td class="oc">7/2</td><td class="c">–</td><td class="c">–</td><td class="c">–</td><td class="c">0%</td><td class="c">–</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">7-3-0</span></td><td class="fx sep"><span class="fig"><b>17</b><i>DED</i></span></td><td class="fx"><span class="fig"><b>17</b><i>LAD</i></span></td><td class="fx"><span class="fig"><b>12</b><i>LAD</i></span></td><td class="fx"><span class="fig"><b>30</b><i>EVD</i></span></td><td class="fx none">–</td></tr>
+      <tr><td><span class="num">1</span></td><td class="h">Seize the Queen</td><td class="cl none">–</td><td class="sd">MSW(4)→MC(1)</td><td class="oc">8/1</td><td class="c">–</td><td class="c">–</td><td class="c">–</td><td class="c">0%</td><td class="c">–</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">0-19-x</span></td><td class="fx sep"><span class="fig"><b>15</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>33</b><i>EVD</i></span></td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td></tr>
+      <tr><td><span class="num">4</span></td><td class="h">I'm a Pound</td><td class="cl dus">50K→10K</td><td class="sd ayni">MC(1)</td><td class="oc">8/1</td><td class="c">–</td><td class="c">–</td><td class="c">–</td><td class="c">0%</td><td class="c">–</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">18-28-9</span></td><td class="fx sep"><span class="fig"><b>23</b><i>DED</i></span></td><td class="fx"><span class="fig"><b>38</b><i>LAD</i></span></td><td class="fx"><span class="fig"><b>7</b><i>EVD</i></span></td><td class="fx none">–</td><td class="fx none">–</td></tr>
+      <tr><td><span class="num">5</span></td><td class="h">Bayou Baby</td><td class="cl son">10K</td><td class="sd ayni">MC(1)</td><td class="oc">8/1</td><td class="c">–</td><td class="c">–</td><td class="c">–</td><td class="c">0%</td><td class="c">–</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">0-20-17</span></td><td class="fx sep"><span class="fig"><b>1</b><i>DED</i></span></td><td class="fx"><span class="fig"><b>18</b><i>DED</i></span></td><td class="fx"><span class="fig"><b>18</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>0</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>20</b><i>CD</i></span></td></tr>
+      <tr><td><span class="num">7</span></td><td class="h">Spitfire Sis</td><td class="cl none">–</td><td class="sd none">–</td><td class="oc">10/1</td><td class="c">–</td><td class="c">–</td><td class="c">–</td><td class="c">0%</td><td class="c">–</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">x-x-x</span></td><td class="fx sep none">–</td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td></tr>
+      <tr><td><span class="num">8</span></td><td class="h">Ugotimenigotmony</td><td class="cl none">–</td><td class="sd none">–</td><td class="oc">12/1</td><td class="c">–</td><td class="c">–</td><td class="c">–</td><td class="c">10%</td><td class="c">–</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">x-x-x</span></td><td class="fx sep none">–</td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td></tr>
+    </tbody>
+  </table></div>
+  <div class="drf">
+    <h4>DRF seçimleri ve yorumları<em>Marcus Hersh</em></h4>
+  <ul class="betAnalysis">
+    <li><div class="betAuthor">By <span class="author">HANDICAP</span> Kenny Peck</div>
+      <div class="bestBetInfo"><span class="oddsNo saddle4">4</span><span class="betHorse highestBet">I'm a Pound</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle1">1</span><span class="betHorse highestBet">Seize the Queen</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle5">5</span><span class="betHorse highestBet">Bayou Baby</span></div>
+    </li>
+    <li><div class="betAuthor">By <span class="author">HERMIS</span> Michael Hammersly</div>
+      <div class="bestBetInfo"><span class="oddsNo saddle3">3</span><span class="betHorse highestBet">Bide Your Time</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle2">2</span><span class="betHorse highestBet">Hint of Bourbon</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle6">6</span><span class="betHorse highestBet">Walking Prissy</span></div>
+    </li>
+    <li><div class="betAuthor">By <span class="author">Marcus Hersh</span> 0-0(0)</div>
+      <div class="bestBetInfo"><span class="oddsNo saddle4">4</span><span class="betHorse highestBet">I'm a Pound</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle6">6</span><span class="betHorse highestBet">Walking Prissy</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle3">3</span><span class="betHorse highestBet">Bide Your Time</span></div>
+    </li>
+  </ul>
+  <ul class="bestConsensus">
+    <li><div class="betAuthor"><span class="author">CONSENSUS</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle4">4</span><span class="betHorse highestBet">I'm a Pound</span><span class="betRank">12</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle3">3</span><span class="betHorse highestBet">Bide Your Time</span><span class="betRank">6</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle6">6</span><span class="betHorse highestBet">Walking Prissy</span><span class="betRank">3</span></div>
+    </li>
+    <li class="noteConsensus">Consensus TotalBased on 5 points for 1 (7 for Best Bet), 2 for 2nd, 1 for 3rd. Best Bet in Bold</li>
+  </ul>
+    <p><b>4 - I'M A POUND</b> — tek dönüşlü toprak yarışta yapacak hiçbir şey yok, ilk çıkışı ve bir çift iki dönüşlü başlangıçta gerçekten sadece marjinal olarak daha iyi, ancak kombodaki sınıf düşüşü / göz kırpmaların ayrıştırılması zor bir yarışta daha iyi bir şey ortaya çıkarabileceğini düşünüyorum. İlk çıkış</p>
+    <p><b>6 - WALKING PRISSY</b> — sıralamada şaşırtıcı derecede düşük bir 3-1 olarak listelendi; okuyuculara bu sezon bir şeyler değişmediği sürece sabah dizisi yapımcısının da saatçilerden biri olduğunu hatırlatmak için iyi bir zaman. Barn ilk açılış haftasında kazandı ancak tarihsel olarak onların MO'su bu değildi.</p>
+    <p><b>3 - BIDE YOUR TIME</b> — Bu hafta L Rivelli ahırına ilk kez gelen diğer oyunculardan farklı olarak, ilk çıkışında hızlı bir çalışma göstermiyor - bu onu daha oynanabilir kılacaktır, ancak 10 bin dolardan başlıyorlar ki bu da pek iyiye işaret değil.</p>
+  </div>
+  <div class="key">
+    <h4>FG 4. Koşu</h4>
+    <p class="at">1 - Seize the Queen 7.oldu (19 boy) <em>– Bugün Koşuyor</em></p>
+    <p class="meta">Referans koşu: <b>30 Temmuz 2026 EVD 1. koşu</b> · Maiden Special Weight (özel ağırlıklı maiden) 32K · çim · About 5F</p>
+    <p class="meta">Bugünkü koşu sınıfı: <b>MAIDEN CLAIMING $10,000</b></p>
+    <p class="meta">Referans Koşudaki Diğer Atlar (Derece - Beyer - Koşu/Birincilik):</p>
+    <table class="kt"><thead><tr><th>At</th><th>Derece</th><th>Beyer</th><th>Koşu/Birincilik</th></tr></thead><tbody>
+      <tr><td class="an">Romantic Rumor</td><td class="dr">1.</td><td class="bv">60</td><td class="rb">1/1</td></tr>
+      <tr><td class="an">Mo Cantharus</td><td class="dr">1.</td><td class="bv">39</td><td class="rb">1/1</td></tr>
+      <tr><td class="an">Stephs Factor</td><td class="dr">3.</td><td class="bv">51</td><td class="rb">1/0</td></tr>
+      <tr><td class="an">Alakazam</td><td class="dr">5.</td><td class="bv">39</td><td class="rb">1/0</td></tr>
+      <tr><td class="an">Riding Coattails</td><td class="dr">7.</td><td class="bv">32</td><td class="rb">1/0</td></tr>
+      <tr><td class="an">Bayou Baddie</td><td class="dr">8.</td><td class="bv">39</td><td class="rb">1/0</td></tr>
+    </tbody></table>
+    <p class="toplu">Toplu Derece: 6/2</p>
+  </div>
+  <div class="roi">
+    <h4>FG 4. Koşu — Antrenör istatistiği (DRF Positive ROI)</h4>
+    <p class="at">8 - Ugotimenigotmony <span>· Antrenör: Magnon R Debut in</span></p>
+    <p class="istat">Maiden claiming koşuları · <i>4 start · Kazanma: %50 · ROI: 8.00</i> <em>(2$ bahiste 8.00$ dönüş)</em></p>
+  </div>
+</section>
+<section class="race">
+  <div class="tw"><table>
+    <thead>
+      <tr><th class="cap" colspan="16">5. KOŞU<em class="saat">23:45</em><em class="sinif">· ALLOWANCE</em></th></tr>
+      <tr><th rowspan="2">No</th><th rowspan="2">At</th><th rowspan="2" class="c">CLAIM<em>Düşüş</em></th><th rowspan="2" class="c">SINIF<em>DEĞİŞİM</em></th><th rowspan="2" class="oc">Oran</th><th rowspan="2" class="c">Ort. Erken<em>TEMPO FİGÜRÜ</em></th><th rowspan="2" class="c">En İyi<em>MESAFE FİGÜRÜ</em></th><th rowspan="2" class="c">En İyi<em>PİST FİGÜRÜ</em></th><th rowspan="2" class="c">J/A %</th><th rowspan="2" class="c">En İyi<em>FİGÜRÜ</em></th><th rowspan="2" class="byg" title="✓ = son 3 Beyer üst üste yükseldi (en yeni en yüksek)">BEYER<span>son 3</span></th><th class="fxg" colspan="5">Son 5 Figür<span>en yeniden eskiye</span></th></tr>
+      <tr><th class="fxs">1</th><th class="fxs">2</th><th class="fxs">3</th><th class="fxs">4</th><th class="fxs">5</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><span class="num">1</span></td><td class="h">Geaux Crazy</td><td class="cl none">–</td><td class="sd ayni">ALW(5)</td><td class="oc">3/1</td><td class="c">53</td><td class="c">77</td><td class="c">77</td><td class="c">0%</td><td class="c">81</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">74-67-72</span></td><td class="fx sep"><span class="fig"><b>81</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>77</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b class="same">77</b><i>FG</i></span></td><td class="fx none">–</td><td class="fx none">–</td></tr>
+      <tr><td><span class="num">9</span></td><td class="h">Rani</td><td class="cl none">–</td><td class="sd ayni">ALW(5)</td><td class="oc">7/2</td><td class="c">73</td><td class="c">93</td><td class="c">93</td><td class="c">20%</td><td class="c">93</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">53-79-54</span></td><td class="fx sep"><span class="fig"><b class="same">74</b><i>FG</i></span></td><td class="fx"><span class="fig"><b class="same">93</b><i>FG</i></span></td><td class="fx"><span class="fig"><b class="same">70</b><i>FG</i></span></td><td class="fx none">–</td><td class="fx none">–</td></tr>
+      <tr><td><span class="num">6</span></td><td class="h">Celebrity Warrior (IRE)</td><td class="cl none">–</td><td class="sd ayni">ALW(5)</td><td class="oc">9/2</td><td class="c">84</td><td class="c">–</td><td class="c">–</td><td class="c">16%</td><td class="c">94</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">76-74-74</span></td><td class="fx sep"><span class="fig"><b>78</b><i>WO</i></span></td><td class="fx"><span class="fig"><b>86</b><i>WO</i></span></td><td class="fx"><span class="fig"><b>77</b><i>WO</i></span></td><td class="fx"><span class="fig"><b>67</b><i>WO</i></span></td><td class="fx"><span class="fig"><b>71</b><i>GP</i></span></td></tr>
+      <tr><td><span class="num">8</span></td><td class="h">Flame Dancer</td><td class="cl none">–</td><td class="sd ayni">ALW(5)</td><td class="oc">6/1</td><td class="c">69</td><td class="c">85</td><td class="c">–</td><td class="c">0%</td><td class="c">89</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">64-73-63</span></td><td class="fx sep"><span class="fig"><b>78</b><i>CBY</i></span></td><td class="fx"><span class="fig"><b>85</b><i>CNL</i></span></td><td class="fx"><span class="fig"><b>78</b><i>HAW</i></span></td><td class="fx"><span class="fig"><b>70</b><i>KEE</i></span></td><td class="fx"><span class="fig"><b>79</b><i>TP</i></span></td></tr>
+      <tr><td><span class="num">3</span></td><td class="h">Snazzy Gal</td><td class="cl none">–</td><td class="sd ayni">ALW(5)</td><td class="oc">6/1</td><td class="c">83</td><td class="c">38</td><td class="c">85</td><td class="c">33%</td><td class="c">85</td><td class="by"><span class="btr" title="Son 3 Beyer üst üste yükseldi">✓</span><span class="byv">73-67-46</span></td><td class="fx sep"><span class="fig"><b>82</b><i>DED</i></span></td><td class="fx"><span class="fig"><b>76</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>76</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>85</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>68</b><i>EVD</i></span></td></tr>
+      <tr><td><span class="num">4</span></td><td class="h">Nelson's Penny</td><td class="cl none">–</td><td class="sd ayni">ALW(5)</td><td class="oc">8/1</td><td class="c">62</td><td class="c">85</td><td class="c">85</td><td class="c">0%</td><td class="c">85</td><td class="by"><span class="btr" title="Son 3 Beyer üst üste yükseldi">✓</span><span class="byv">69-51-48</span></td><td class="fx sep"><span class="fig"><b>82</b><i>IND</i></span></td><td class="fx"><span class="fig"><b>70</b><i>IND</i></span></td><td class="fx"><span class="fig"><b>68</b><i>CD</i></span></td><td class="fx"><span class="fig"><b class="same">85</b><i>FG</i></span></td><td class="fx"><span class="fig"><b class="same">75</b><i>FG</i></span></td></tr>
+      <tr><td><span class="num">7</span></td><td class="h">The Long Embrace</td><td class="cl none">–</td><td class="sd ayni">ALW(5)</td><td class="oc">10/1</td><td class="c">98</td><td class="c">–</td><td class="c">–</td><td class="c">6%</td><td class="c">80</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">59-67-54</span></td><td class="fx sep"><span class="fig"><b>71</b><i>DED</i></span></td><td class="fx"><span class="fig"><b>80</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>66</b><i>CD</i></span></td><td class="fx"><span class="fig"><b>45</b><i>OP</i></span></td><td class="fx none">–</td></tr>
+      <tr><td><span class="num">5</span></td><td class="h">Napping</td><td class="cl none">–</td><td class="sd ayni">ALW(5)</td><td class="oc">12/1</td><td class="c">85</td><td class="c">77</td><td class="c">77</td><td class="c">13%</td><td class="c">91</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">34-78-56</span></td><td class="fx sep"><span class="fig"><b>41</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>91</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>64</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>59</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b class="same">66</b><i>FG</i></span></td></tr>
+      <tr><td><span class="num">2</span></td><td class="h">Mo Echos</td><td class="cl none">–</td><td class="sd">STK(6)→ALW(5)</td><td class="oc">12/1</td><td class="c">58</td><td class="c">75</td><td class="c">71</td><td class="c">50%</td><td class="c">80</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">55-58-67</span></td><td class="fx sep"><span class="fig"><b class="same">68</b><i>FG</i></span></td><td class="fx"><span class="fig"><b>69</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>73</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>80</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>75</b><i>EVD</i></span></td></tr>
+    </tbody>
+  </table></div>
+  <div class="drf">
+    <h4>DRF seçimleri ve yorumları<em>Marcus Hersh</em></h4>
+  <ul class="betAnalysis">
+    <li><div class="betAuthor">By <span class="author">HANDICAP</span> Kenny Peck</div>
+      <div class="bestBetInfo"><span class="oddsNo saddle1">1</span><span class="betHorse highestBet">Geaux Crazy</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle6">6</span><span class="betHorse highestBet">Celebrity Warrior</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle8">8</span><span class="betHorse highestBet">Flame Dancer</span></div>
+    </li>
+    <li><div class="betAuthor">By <span class="author">HERMIS</span> Michael Hammersly</div>
+      <div class="bestBetInfo"><span class="oddsNo saddle1">1</span><span class="betHorse highestBet">Geaux Crazy</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle6">6</span><span class="betHorse highestBet">Celebrity Warrior</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle3">3</span><span class="betHorse highestBet">Snazzy Gal</span></div>
+    </li>
+    <li><div class="betAuthor">By <span class="author">Marcus Hersh</span> 0-0(0)</div>
+      <div class="bestBetInfo"><span class="oddsNo saddle6">6</span><span class="betHorse highestBet">Celebrity Warrior</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle9">9</span><span class="betHorse highestBet">Rani</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle1">1</span><span class="betHorse highestBet">Geaux Crazy</span></div>
+    </li>
+  </ul>
+  <ul class="bestConsensus">
+    <li><div class="betAuthor"><span class="author">CONSENSUS</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle1">1</span><span class="betHorse highestBet">Geaux Crazy</span><span class="betRank">11</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle6">6</span><span class="betHorse highestBet">Celebrity Warrior</span><span class="betRank">11</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle9">9</span><span class="betHorse highestBet">Rani</span><span class="betRank">2</span></div>
+    </li>
+    <li class="noteConsensus">Consensus TotalBased on 5 points for 1 (7 for Best Bet), 2 for 2nd, 1 for 3rd. Best Bet in Bold</li>
+  </ul>
+    <p><b>6 - CELEBRITY WARRIOR</b> — Sorun mesafeyle ilgili: Açıkça "yeterince hızlı" ama hiçbir zaman 7f'den daha kısa yarışmadı. Bu 7f aslında en son başlangıcında geldi ve yeterince isteyerek bitirdi. İki dönüşlü denemelerde ivmeyi koruyamadı ve sürekli sıcak olan J Sharp ahırına doğru ilerlerken sağlam bir kovalamaca hızıyla 5 1/2'ye gerilemenin çok işe yarayacağını tahmin ediyorum.</p>
+    <p><b>9 - RANI</b> — Geçen karşılaşmadaki ilk galibiyetinde iyi bir rakam yakaladı; o at o olabilir. Muhtemelen ilk seferinde daha iyi bir yolculukla kazanır ve muhtemelen üçüncü başlangıç ​​son form döngüsünde zirveye ulaşır. Sanırım taze ateş ediyor. Şu kadar etkileyici</p>
+    <p><b>1 - GEAUX CRAZY</b> — La-bred yarışlarına, özellikle de çimlere ve özellikle de FG'ye baktığında, bu yarış N1X ödeneği için gayet uygun çıktı ve nasıl "sınıflandırdığından" emin değil.</p>
+  </div>
+  <div class="key">
+    <h4>FG 5. Koşu</h4>
+    <p class="at">1 - Geaux Crazy 1.oldu (1 1/4 boy) <em>– Bugün Koşuyor</em></p>
+    <p class="meta">Referans koşu: <b>28 Ağustos 2026 EVD 8. koşu</b> · Allowance Optional Claiming (opsiyonlu claiming allowance) 20K/N2X · çim · 5F</p>
+    <p class="meta">Bugünkü koşu sınıfı: <b>ALLOWANCE</b></p>
+    <p class="meta">Referans Koşudaki Diğer Atlar (Derece - Beyer - Koşu/Birincilik):</p>
+    <table class="kt"><thead><tr><th>At</th><th>Derece</th><th>Beyer</th><th>Koşu/Birincilik</th></tr></thead><tbody>
+      <tr><td class="an">Bet Towinit</td><td class="dr">1.</td><td class="bv">66</td><td class="rb">1/1</td></tr>
+      <tr><td class="an">Snazzy Gal</td><td class="dr">1.</td><td class="bv">73</td><td class="rb">1/1</td></tr>
+      <tr><td class="an">Cajun Cattitude</td><td class="dr">3.</td><td class="bv">56</td><td class="rb">1/0</td></tr>
+      <tr><td class="an">Two Jet</td><td class="dr">5.</td><td class="bv">51</td><td class="rb">1/0</td></tr>
+      <tr><td class="an">Dolly's Guitar</td><td class="dr">7.</td><td class="bv">51</td><td class="rb">1/0</td></tr>
+    </tbody></table>
+    <p class="toplu">Toplu Derece: 5/2</p>
+  </div>
+  <div class="roi">
+    <h4>FG 5. Koşu — Antrenör istatistiği (DRF Positive ROI)</h4>
+    <p class="at">3 - Snazzy Gal <span>· Antrenör: Delhomme J</span></p>
+    <p class="istat">Kısa mesafe koşuları · <i>32 start · Kazanma: %41 · ROI: 2.92</i> <em>(2$ bahiste 2.92$ dönüş)</em></p>
+  </div>
+</section>
+<section class="race">
+  <div class="tw"><table>
+    <thead>
+      <tr><th class="cap" colspan="16">6. KOŞU<em class="saat">00:15</em><em class="sinif">· ALLOWANCE OPTIONAL CLAIMING $50,000</em></th></tr>
+      <tr><th rowspan="2">No</th><th rowspan="2">At</th><th rowspan="2" class="c">CLAIM<em>Düşüş</em></th><th rowspan="2" class="c">SINIF<em>DEĞİŞİM</em></th><th rowspan="2" class="oc">Oran</th><th rowspan="2" class="c">Ort. Erken<em>TEMPO FİGÜRÜ</em></th><th rowspan="2" class="c">En İyi<em>MESAFE FİGÜRÜ</em></th><th rowspan="2" class="c">En İyi<em>PİST FİGÜRÜ</em></th><th rowspan="2" class="c">J/A %</th><th rowspan="2" class="c">En İyi<em>FİGÜRÜ</em></th><th rowspan="2" class="byg" title="✓ = son 3 Beyer üst üste yükseldi (en yeni en yüksek)">BEYER<span>son 3</span></th><th class="fxg" colspan="5">Son 5 Figür<span>en yeniden eskiye</span></th></tr>
+      <tr><th class="fxs">1</th><th class="fxs">2</th><th class="fxs">3</th><th class="fxs">4</th><th class="fxs">5</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><span class="num">3</span></td><td class="h">Reagan's Honor</td><td class="cl none">–</td><td class="sd">STK(6)→AOC(5)</td><td class="oc">8/5</td><td class="c">73</td><td class="c">105</td><td class="c">105</td><td class="c">22%</td><td class="c">105</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">65-96-81</span></td><td class="fx sep"><span class="fig"><b>67</b><i>KEE</i></span></td><td class="fx"><span class="fig"><b class="same">105</b><i>FG</i></span></td><td class="fx"><span class="fig"><b class="same">88</b><i>FG</i></span></td><td class="fx"><span class="fig"><b class="same">76</b><i>FG</i></span></td><td class="fx none">–</td></tr>
+      <tr><td><span class="num">2</span></td><td class="h">Westwood</td><td class="cl none">–</td><td class="sd none">–</td><td class="oc">5/2</td><td class="c">91</td><td class="c">90</td><td class="c">56</td><td class="c">0%</td><td class="c">107</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">48-93-91</span></td><td class="fx sep"><span class="fig"><b class="same">56</b><i>FG</i></span></td><td class="fx"><span class="fig"><b>107</b><i>SA</i></span></td><td class="fx"><span class="fig"><b>103</b><i>DMR</i></span></td><td class="fx"><span class="fig"><b>101</b><i>DMR</i></span></td><td class="fx"><span class="fig"><b>103</b><i>SA</i></span></td></tr>
+      <tr><td><span class="num">5</span></td><td class="h">Orizzonte</td><td class="cl none">–</td><td class="sd ayni">AOC(5)</td><td class="oc">4/1</td><td class="c">71</td><td class="c">93</td><td class="c">98</td><td class="c">20%</td><td class="c">98</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">81-89-89</span></td><td class="fx sep"><span class="fig"><b class="same">83</b><i>FG</i></span></td><td class="fx"><span class="fig"><b class="same">98</b><i>FG</i></span></td><td class="fx"><span class="fig"><b>96</b><i>CD</i></span></td><td class="fx"><span class="fig"><b class="same">93</b><i>FG</i></span></td><td class="fx"><span class="fig"><b class="same">91</b><i>FG</i></span></td></tr>
+      <tr><td><span class="num">4</span></td><td class="h">Zat's the One</td><td class="cl dus">80K→50K</td><td class="sd ayni">AOC(5)</td><td class="oc">6/1</td><td class="c">75</td><td class="c">101</td><td class="c">–</td><td class="c">0%</td><td class="c">101</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">68-56-92</span></td><td class="fx sep"><span class="fig"><b>74</b><i>KEE</i></span></td><td class="fx"><span class="fig"><b>66</b><i>ELP</i></span></td><td class="fx"><span class="fig"><b>101</b><i>ELP</i></span></td><td class="fx"><span class="fig"><b>81</b><i>CD</i></span></td><td class="fx"><span class="fig"><b>80</b><i>OP</i></span></td></tr>
+      <tr><td><span class="num">6</span></td><td class="h">Honor Point</td><td class="cl none">–</td><td class="sd cik">STR(2)→AOC(5)</td><td class="oc">8/1</td><td class="c">77</td><td class="c">–</td><td class="c">–</td><td class="c">0%</td><td class="c">92</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">73-79-63</span></td><td class="fx sep"><span class="fig"><b>89</b><i>FP</i></span></td><td class="fx"><span class="fig"><b>92</b><i>FP</i></span></td><td class="fx"><span class="fig"><b>71</b><i>FP</i></span></td><td class="fx"><span class="fig"><b>92</b><i>FP</i></span></td><td class="fx"><span class="fig"><b>76</b><i>FP</i></span></td></tr>
+      <tr><td><span class="num">1</span></td><td class="h">Nobel Gary</td><td class="cl none">–</td><td class="sd ayni">AOC(5)</td><td class="oc">8/1</td><td class="c">73</td><td class="c">–</td><td class="c">–</td><td class="c">30%</td><td class="c">89</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">76-80-74</span></td><td class="fx sep"><span class="fig"><b>88</b><i>LAD</i></span></td><td class="fx"><span class="fig"><b>82</b><i>LAD</i></span></td><td class="fx"><span class="fig"><b>80</b><i>LAD</i></span></td><td class="fx"><span class="fig"><b>67</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>77</b><i>DED</i></span></td></tr>
+    </tbody>
+  </table></div>
+  <div class="drf">
+    <h4>DRF seçimleri ve yorumları<em>Marcus Hersh</em></h4>
+  <ul class="betAnalysis">
+    <li><div class="betAuthor">By <span class="author">HANDICAP</span> Kenny Peck</div>
+      <div class="bestBetInfo"><span class="oddsNo saddle1">1</span><span class="betHorse highestBet">Nobel Gary</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle5">5</span><span class="betHorse highestBet">Orizzonte</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle2">2</span><span class="betHorse highestBet">Westwood</span></div>
+    </li>
+    <li><div class="betAuthor">By <span class="author">HERMIS</span> Michael Hammersly</div>
+      <div class="bestBetInfo"><span class="oddsNo saddle3">3</span><span class="betHorse highestBet">Reagan's Honor</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle2">2</span><span class="betHorse highestBet">Westwood</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle1">1</span><span class="betHorse highestBet">Nobel Gary</span></div>
+    </li>
+    <li><div class="betAuthor">By <span class="author">Marcus Hersh</span> 0-0(0)</div>
+      <div class="bestBetInfo"><span class="oddsNo saddle3">3</span><span class="betHorse highestBet">Reagan's Honor</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle5">5</span><span class="betHorse highestBet">Orizzonte</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle2">2</span><span class="betHorse highestBet">Westwood</span></div>
+    </li>
+  </ul>
+  <ul class="bestConsensus">
+    <li><div class="betAuthor"><span class="author">CONSENSUS</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle3">3</span><span class="betHorse highestBet">Reagan's Honor</span><span class="betRank">10</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle1">1</span><span class="betHorse highestBet">Nobel Gary</span><span class="betRank">6</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle2">2</span><span class="betHorse highestBet">Westwood</span><span class="betRank">4</span></div>
+    </li>
+    <li class="noteConsensus">Consensus TotalBased on 5 points for 1 (7 for Best Bet), 2 for 2nd, 1 for 3rd. Best Bet in Bold</li>
+  </ul>
+    <p><b>3 - REAGAN'S HONOR</b> — Yüksek temponun bir parçası olacağı Churchill yarışından sıyırıldı ve altı atın çektiği bir FG yarışına girdi; bunlardan dördünün (kendisi de dahil) kağıt üzerinde önde tasarımları olması gerekiyordu. Acaba daha kısa bir alanda, çok fazla kir yemekten kaçınma şansı varsa, bir iz sürme gezisine çıkmayı deneyebilirler mi diye merak ediyorum. Derby Trail'e kısa bir süreliğine adım atan 3 yaşındaki oyuncu tüm avantajlara sahip ve baharda bolca yetenek gösterdi. Benim sorunum şu ki</p>
+    <p><b>5 - ORIZZONTE</b> — Kurulumu tamamlaması gerekiyorsa, ilk yarışına geri dönmesi gerekip gerekmediğini merak ediyorum - en azından toprakta - çimde geri dönüş son form döngüsü çok iyiydi. Yeni bir CD çalışma videosu - 31 Ekim'de yeterince formda görünüyordu. Kaydedilen süre kadar hızlı gitmiyor gibi görünüyordu - video yaklaşık 7f işaretinde sona erdi. Neredeyse onu zirveye çıkaracaktı. Görüyordum</p>
+    <p><b>2 - WESTWOOD</b> — KY çalışma sayfasında düzenli olarak geziniyordu ve tekrar yarışmaya hazır olduğunu düşünüyordu. Büyük bir yetenek gösterdikten sonra önceki sezonun sonunda formunu tamamen kaybetti, ancak geçmişte liderliği isteyip farklı bir hız yakaladı. Onu göz ardı edemem.</p>
+  </div>
+  <div class="roi">
+    <h4>FG 6. Koşu — Antrenör istatistiği (DRF Positive ROI)</h4>
+    <p class="at">3 - Reagan's Honor <span>· Antrenör: DeVaux C</span></p>
+    <p class="istat">Kum koşuları · <i>255 start · Kazanma: %25 · ROI: 2.42</i> <em>(2$ bahiste 2.42$ dönüş)</em></p>
+    <p class="at">6 - Honor Point <span>· Antrenör: Rodriguez E</span></p>
+    <p class="istat">Kısa mesafeden uzun mesafeye geçiş · <i>48 start · Kazanma: %27 · ROI: 3.51</i> <em>(2$ bahiste 3.51$ dönüş)</em></p>
+  </div>
+</section>
+<section class="race">
+  <div class="tw"><table>
+    <thead>
+      <tr><th class="cap" colspan="16">7. KOŞU<em class="saat">00:45</em><em class="sinif">· MAIDEN SPECIAL WEIGHT</em></th></tr>
+      <tr><th rowspan="2">No</th><th rowspan="2">At</th><th rowspan="2" class="c">PURSE<em>Düşüş</em></th><th rowspan="2" class="c">SINIF<em>DEĞİŞİM</em></th><th rowspan="2" class="oc">Oran</th><th rowspan="2" class="c">Ort. Erken<em>TEMPO FİGÜRÜ</em></th><th rowspan="2" class="c">En İyi<em>MESAFE FİGÜRÜ</em></th><th rowspan="2" class="c">En İyi<em>PİST FİGÜRÜ</em></th><th rowspan="2" class="c">J/A %</th><th rowspan="2" class="c">En İyi<em>FİGÜRÜ</em></th><th rowspan="2" class="byg" title="✓ = son 3 Beyer üst üste yükseldi (en yeni en yüksek)">BEYER<span>son 3</span></th><th class="fxg" colspan="5">Son 5 Figür<span>en yeniden eskiye</span></th></tr>
+      <tr><th class="fxs">1</th><th class="fxs">2</th><th class="fxs">3</th><th class="fxs">4</th><th class="fxs">5</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><span class="num">9</span></td><td class="h">Delta Code</td><td class="cl dus">115K→52K</td><td class="sd ayni">MSW(4)</td><td class="oc">7/2</td><td class="c">52</td><td class="c">–</td><td class="c">–</td><td class="c">18%</td><td class="c">72</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">69-x-x</span></td><td class="fx sep"><span class="fig"><b>72</b><i>SAR</i></span></td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td></tr>
+      <tr><td><span class="num">8</span></td><td class="h">Dancin in Old Town</td><td class="cl dus">120K→52K</td><td class="sd ayni">MSW(4)</td><td class="oc">9/2</td><td class="c">38</td><td class="c">85</td><td class="c">67</td><td class="c">9%</td><td class="c">85</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">76-68-77</span></td><td class="fx sep"><span class="fig"><b>85</b><i>CD</i></span></td><td class="fx"><span class="fig"><b>71</b><i>CD</i></span></td><td class="fx"><span class="fig"><b class="same">67</b><i>FG</i></span></td><td class="fx"><span class="fig"><b>79</b><i>CD</i></span></td><td class="fx"><span class="fig"><b>66</b><i>CD</i></span></td></tr>
+      <tr><td><span class="num">6</span></td><td class="h">Chair's Coin (IRE)</td><td class="cl dus">65K→52K</td><td class="sd ayni">MSW(4)</td><td class="oc">5/1</td><td class="c">83</td><td class="c">85</td><td class="c">–</td><td class="c">0%</td><td class="c">88</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">70-70-56</span></td><td class="fx sep"><span class="fig"><b>88</b><i>SA</i></span></td><td class="fx"><span class="fig"><b>85</b><i>DMR</i></span></td><td class="fx"><span class="fig"><b>82</b><i>SA</i></span></td><td class="fx"><span class="fig"><b>87</b><i>SA</i></span></td><td class="fx"><span class="fig"><b>77</b><i>DMR</i></span></td></tr>
+      <tr><td><span class="num">4</span></td><td class="h">Germantown</td><td class="cl dus">85K→52K</td><td class="sd ayni">MSW(4)</td><td class="oc">5/1</td><td class="c">54</td><td class="c">70</td><td class="c">–</td><td class="c">33%</td><td class="c">70</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">61-57-x</span></td><td class="fx sep"><span class="fig"><b>70</b><i>BAQ</i></span></td><td class="fx"><span class="fig"><b>61</b><i>SAR</i></span></td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td></tr>
+      <tr><td><span class="num">10</span></td><td class="h">Mohawk Moon</td><td class="cl cik">32K→52K</td><td class="sd ayni">MSW(4)</td><td class="oc">6/1</td><td class="c">70</td><td class="c">73</td><td class="c">–</td><td class="c">8%</td><td class="c">80</td><td class="by"><span class="btr" title="Son 3 Beyer üst üste yükseldi">✓</span><span class="byv">63-59-57</span></td><td class="fx sep"><span class="fig"><b>73</b><i>IND</i></span></td><td class="fx"><span class="fig"><b>72</b><i>IND</i></span></td><td class="fx"><span class="fig"><b>78</b><i>IND</i></span></td><td class="fx"><span class="fig"><b>59</b><i>GP</i></span></td><td class="fx"><span class="fig"><b>77</b><i>GP</i></span></td></tr>
+      <tr><td><span class="num">7</span></td><td class="h">Super Dreamy (IRE)</td><td class="cl cik">32K→52K</td><td class="sd ayni">MSW(4)</td><td class="oc">8/1</td><td class="c">49</td><td class="c">60</td><td class="c">–</td><td class="c">0%</td><td class="c">77</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">50-68-53</span></td><td class="fx sep"><span class="fig"><b>60</b><i>IND</i></span></td><td class="fx"><span class="fig"><b>77</b><i>KD</i></span></td><td class="fx"><span class="fig"><b>68</b><i>CNL</i></span></td><td class="fx none">–</td><td class="fx none">–</td></tr>
+      <tr><td><span class="num">1</span></td><td class="h">Musical Delight</td><td class="cl dus">54K→52K</td><td class="sd ayni">MSW(4)</td><td class="oc">10/1</td><td class="c">62</td><td class="c">–</td><td class="c">84</td><td class="c">20%</td><td class="c">84</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">56-x-x</span></td><td class="fx sep"><span class="fig"><b class="same">84</b><i>FG</i></span></td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td></tr>
+      <tr><td><span class="num">5</span></td><td class="h">River Rise</td><td class="cl none">–</td><td class="sd cik">MC(1)→MSW(4)</td><td class="oc">15/1</td><td class="c">49</td><td class="c">63</td><td class="c">–</td><td class="c">0%</td><td class="c">72</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">57-58-45</span></td><td class="fx sep"><span class="fig"><b>70</b><i>CD</i></span></td><td class="fx"><span class="fig"><b>63</b><i>CD</i></span></td><td class="fx"><span class="fig"><b>59</b><i>KEE</i></span></td><td class="fx"><span class="fig"><b>61</b><i>TP</i></span></td><td class="fx"><span class="fig"><b>37</b><i>CD</i></span></td></tr>
+      <tr><td><span class="num">2</span></td><td class="h">Rossaria</td><td class="cl cik">31K→52K</td><td class="sd ayni">MSW(4)</td><td class="oc">15/1</td><td class="c">53</td><td class="c">–</td><td class="c">–</td><td class="c">0%</td><td class="c">46</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">37-x-x</span></td><td class="fx sep"><span class="fig"><b>46</b><i>PID</i></span></td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td></tr>
+      <tr><td><span class="num">3</span></td><td class="h">Kastria</td><td class="cl dus">120K→52K</td><td class="sd ayni">MSW(4)</td><td class="oc">20/1</td><td class="c">71</td><td class="c">74</td><td class="c">–</td><td class="c">0%</td><td class="c">74</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">58-42-x</span></td><td class="fx sep"><span class="fig"><b>74</b><i>CD</i></span></td><td class="fx"><span class="fig"><b>64</b><i>ELP</i></span></td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td></tr>
+      <tr><td><span class="num">11</span></td><td class="h">Dare a d'Oro</td><td class="cl cik">20.5K→52K</td><td class="sd ayni">MSW(4)</td><td class="oc">20/1</td><td class="c">76</td><td class="c">–</td><td class="c">–</td><td class="c">13%</td><td class="c">60</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">41-x-x</span></td><td class="fx sep"><span class="fig"><b>60</b><i>LAD</i></span></td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td><td class="fx none">–</td></tr>
+    </tbody>
+  </table></div>
+  <div class="drf">
+    <h4>DRF seçimleri ve yorumları<em>Marcus Hersh</em></h4>
+  <ul class="betAnalysis">
+    <li><div class="betAuthor">By <span class="author">HANDICAP</span> Kenny Peck</div>
+      <div class="bestBetInfo"><span class="oddsNo saddle2">2</span><span class="betHorse highestBet">Rossaria</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle1">1</span><span class="betHorse highestBet">Musical Delight</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle8">8</span><span class="betHorse highestBet">Dancin in Old Town</span></div>
+    </li>
+    <li><div class="betAuthor">By <span class="author">HERMIS</span> Michael Hammersly</div>
+      <div class="bestBetInfo"><span class="oddsNo saddle9">9</span><span class="betHorse highestBet">Delta Code</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle1">1</span><span class="betHorse highestBet">Musical Delight</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle4">4</span><span class="betHorse highestBet">Germantown</span></div>
+    </li>
+    <li><div class="betAuthor">By <span class="author">Marcus Hersh</span> 0-0(0)</div>
+      <div class="bestBetInfo"><span class="oddsNo saddle1">1</span><span class="betHorse highestBet">Musical Delight</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle8">8</span><span class="betHorse highestBet">Dancin in Old Town</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle9">9</span><span class="betHorse highestBet">Delta Code</span></div>
+    </li>
+  </ul>
+  <ul class="bestConsensus">
+    <li><div class="betAuthor"><span class="author">CONSENSUS</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle1">1</span><span class="betHorse highestBet">Musical Delight</span><span class="betRank">9</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle9">9</span><span class="betHorse highestBet">Delta Code</span><span class="betRank">6</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle2">2</span><span class="betHorse highestBet">Rossaria</span><span class="betRank">5</span></div>
+    </li>
+    <li class="noteConsensus">Consensus TotalBased on 5 points for 1 (7 for Best Bet), 2 for 2nd, 1 for 3rd. Best Bet in Bold</li>
+  </ul>
+    <p><b>1 - MUSICAL DELIGHT</b> — ya kesildi ve yolu bozuldu ya da daha büyük ihtimalle bir şey gördüğünü sandı ve bir yıl önce gelen tek başına başlangıcının en uzak dönemecine girdikten kısa bir süre sonra atladı. Tüm pozisyonunu kaybetti, sonra iyi bir üst ve orta esneme koşusu ile geldi ve geç saatlerde biraz düzleşti. Yetenekli görünüyordu ve sanırım cesaret verici modele hazır. Hatta 10-1 adil olurdu.</p>
+    <p><b>8 - DANCIN IN OLD TOWN</b> — Eğer bu yarış çamura yağarsa, ki öyle de olabilir, açıkça en muhtemel kazanan o olacaktır. Çim kabiliyetini de göz ardı etmiyoruz.</p>
+    <p><b>9 - DELTA CODE</b> — İlk çıkışında parkurda yolunu buluyor gibi görünüyordu - ya da herhangi bir konumsal tempodan yoksundu ve ağır ağır yürüyordu. Her halükarda, yarışı yeterince güçlü bir şekilde bitirdi; tempo çok yavaş olduğundan ve önündeki herkes de eve büyük bir enerjiyle döndüğünden bunu koşu çizgisinde pek göremiyorsunuz.</p>
+  </div>
+  <div class="key">
+    <h4>FG 7. Koşu</h4>
+    <p class="at">1 - Musical Delight 8.oldu (4 1/4 boy) <em>– Bugün Koşuyor</em></p>
+    <p class="meta">Referans koşu: <b>29 Kasım 2025 Fair Grounds 6. koşu</b> · Maiden Special Weight (özel ağırlıklı maiden) 54K · çim · 1M</p>
+    <p class="meta">Bugünkü koşu sınıfı: <b>MAIDEN SPECIAL WEIGHT</b></p>
+    <p class="meta">Referans Koşudaki Diğer Atlar (Derece - Beyer - Koşu/Birincilik):</p>
+    <table class="kt"><thead><tr><th>At</th><th>Derece</th><th>Beyer</th><th>Koşu/Birincilik</th></tr></thead><tbody>
+      <tr><td class="an">Struck At Midnight</td><td class="dr">1.</td><td class="bv">50</td><td class="rb">1/1</td></tr>
+      <tr><td class="an">Her Majesty</td><td class="dr">1.</td><td class="bv">62</td><td class="rb">1/1</td></tr>
+      <tr><td class="an">Ontology</td><td class="dr">3.</td><td class="bv">61</td><td class="rb">1/0</td></tr>
+      <tr><td class="an">Leah's First</td><td class="dr">4.</td><td class="bv">49</td><td class="rb">1/0</td></tr>
+      <tr><td class="an">Pretty Ribbon (IRE)</td><td class="dr">5.</td><td class="bv">66</td><td class="rb">1/0</td></tr>
+      <tr><td class="an">Alas</td><td class="dr">6.</td><td class="bv">56</td><td class="rb">1/0</td></tr>
+      <tr><td class="an">Don's Joy</td><td class="dr">8.</td><td class="bv">34</td><td class="rb">1/0</td></tr>
+      <tr><td class="an">Grazie Prego</td><td class="dr">9.</td><td class="bv">30</td><td class="rb">1/0</td></tr>
+      <tr><td class="an">Strada Del Sogno</td><td class="dr">12.</td><td class="bv">9</td><td class="rb">1/0</td></tr>
+      <tr><td class="an">Ur Fabulous</td><td class="dr">DQ.</td><td class="bv">50</td><td class="rb">1/0</td></tr>
+    </tbody></table>
+    <p class="toplu">Toplu Derece: 9/2</p>
+    <h4>FG 7. Koşu</h4>
+    <p class="at">4 - Germantown 7.oldu (5 1/2 boy) <em>– Bugün Koşuyor</em></p>
+    <p class="meta">Referans koşu: <b>11 Eylül 2025 Belmont At The Big A 1. koşu</b> · Maiden Special Weight (özel ağırlıklı maiden) 85K · çim · 1 1/16M</p>
+    <p class="meta">Bugünkü koşu sınıfı: <b>MAIDEN SPECIAL WEIGHT</b></p>
+    <p class="meta">Referans Koşudaki Diğer Atlar (Derece - Beyer - Koşu/Birincilik):</p>
+    <table class="kt"><thead><tr><th>At</th><th>Derece</th><th>Beyer</th><th>Koşu/Birincilik</th></tr></thead><tbody>
+      <tr><td class="an">Bramble Blast</td><td class="dr">1.</td><td class="bv">70</td><td class="rb">1/1</td></tr>
+      <tr><td class="an">Oscar Bound</td><td class="dr">1.</td><td class="bv">56</td><td class="rb">1/1</td></tr>
+      <tr><td class="an">Sweet Little Lila (IRE)</td><td class="dr">3.</td><td class="bv">69</td><td class="rb">1/0</td></tr>
+      <tr><td class="an">Alibi</td><td class="dr">4.</td><td class="bv">60</td><td class="rb">1/0</td></tr>
+      <tr><td class="an">Always Ready</td><td class="dr">4.</td><td class="bv">53</td><td class="rb">1/0</td></tr>
+      <tr><td class="an">Memorized</td><td class="dr">5.</td><td class="bv">65</td><td class="rb">1/0</td></tr>
+    </tbody></table>
+    <p class="toplu">Toplu Derece: 6/2</p>
+  </div>
+  <div class="roi">
+    <h4>FG 7. Koşu — Antrenör istatistiği (DRF Positive ROI)</h4>
+    <p class="at">2 - Rossaria <span>· Antrenör: Stidham M</span></p>
+    <p class="istat">Kısa mesafeden uzun mesafeye geçiş · <i>69 start · Kazanma: %26 · ROI: 2.81</i> <em>(2$ bahiste 2.81$ dönüş)</em></p>
+    <p class="at">4 - Germantown <span>· Antrenör: Forster G</span></p>
+    <p class="istat">İlk kez lasix · <i>7 start · Kazanma: %43 · ROI: 6.23</i> <em>(2$ bahiste 6.23$ dönüş)</em></p>
+  </div>
+</section>
+<section class="race">
+  <div class="tw"><table>
+    <thead>
+      <tr><th class="cap" colspan="16">8. KOŞU<em class="saat">01:15</em><em class="sinif">· CLAIMING $5,000</em></th></tr>
+      <tr><th rowspan="2">No</th><th rowspan="2">At</th><th rowspan="2" class="c">CLAIM<em>Düşüş</em></th><th rowspan="2" class="c">SINIF<em>DEĞİŞİM</em></th><th rowspan="2" class="oc">Oran</th><th rowspan="2" class="c">Ort. Erken<em>TEMPO FİGÜRÜ</em></th><th rowspan="2" class="c">En İyi<em>MESAFE FİGÜRÜ</em></th><th rowspan="2" class="c">En İyi<em>PİST FİGÜRÜ</em></th><th rowspan="2" class="c">J/A %</th><th rowspan="2" class="c">En İyi<em>FİGÜRÜ</em></th><th rowspan="2" class="byg" title="✓ = son 3 Beyer üst üste yükseldi (en yeni en yüksek)">BEYER<span>son 3</span></th><th class="fxg" colspan="5">Son 5 Figür<span>en yeniden eskiye</span></th></tr>
+      <tr><th class="fxs">1</th><th class="fxs">2</th><th class="fxs">3</th><th class="fxs">4</th><th class="fxs">5</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><span class="num">3</span></td><td class="h">Mo Diva</td><td class="cl dus">7.5K→5K</td><td class="sd ayni">CLM(2)</td><td class="oc">5/2</td><td class="c">44</td><td class="c">69</td><td class="c">69</td><td class="c">8%</td><td class="c">69</td><td class="by"><span class="btr" title="Son 3 Beyer üst üste yükseldi">✓</span><span class="byv">53-46-22</span></td><td class="fx sep"><span class="fig"><b>58</b><i>DED</i></span></td><td class="fx"><span class="fig"><b>53</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>38</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>55</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>47</b><i>EVD</i></span></td></tr>
+      <tr><td><span class="num">5</span></td><td class="h">Wosiemaks</td><td class="cl none">–</td><td class="sd ayni">CLM(2)</td><td class="oc">3/1</td><td class="c">61</td><td class="c">50</td><td class="c">50</td><td class="c">23%</td><td class="c">58</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">25-48-48</span></td><td class="fx sep"><span class="fig"><b>45</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>55</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>58</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>45</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b class="same">44</b><i>FG</i></span></td></tr>
+      <tr><td><span class="num">8</span></td><td class="h">Chapellete</td><td class="cl dus">7.5K→5K</td><td class="sd ayni">CLM(2)</td><td class="oc">4/1</td><td class="c">38</td><td class="c">76</td><td class="c">55</td><td class="c">18%</td><td class="c">76</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">59-49-52</span></td><td class="fx sep"><span class="fig"><b>74</b><i>LAD</i></span></td><td class="fx"><span class="fig"><b>61</b><i>LAD</i></span></td><td class="fx"><span class="fig"><b>61</b><i>LAD</i></span></td><td class="fx"><span class="fig"><b>63</b><i>LAD</i></span></td><td class="fx"><span class="fig"><b>45</b><i>LAD</i></span></td></tr>
+      <tr><td><span class="num">9</span></td><td class="h">Mom's Hands</td><td class="cl dus">20K→5K</td><td class="sd ayni">CLM(2)</td><td class="oc">9/2</td><td class="c">45</td><td class="c">63</td><td class="c">57</td><td class="c">0%</td><td class="c">67</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">30-57-52</span></td><td class="fx sep"><span class="fig"><b>52</b><i>LAD</i></span></td><td class="fx"><span class="fig"><b>63</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>67</b><i>LAD</i></span></td><td class="fx"><span class="fig"><b>48</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>44</b><i>EVD</i></span></td></tr>
+      <tr><td><span class="num">2</span></td><td class="h">Nicely Unified</td><td class="cl dus">7.5K→5K</td><td class="sd ayni">CLM(2)</td><td class="oc">8/1</td><td class="c">50</td><td class="c">57</td><td class="c">63</td><td class="c">0%</td><td class="c">63</td><td class="by"><span class="btr" title="Son 3 Beyer üst üste yükseldi">✓</span><span class="byv">50-39-12</span></td><td class="fx sep"><span class="fig"><b>53</b><i>DED</i></span></td><td class="fx"><span class="fig"><b>60</b><i>LAD</i></span></td><td class="fx"><span class="fig"><b>19</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>55</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>59</b><i>EVD</i></span></td></tr>
+      <tr><td><span class="num">1</span></td><td class="h">Broadway Star</td><td class="cl son">5K</td><td class="sd ayni">CLM(2)</td><td class="oc">15/1</td><td class="c">52</td><td class="c">74</td><td class="c">67</td><td class="c">0%</td><td class="c">74</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">25-0-38</span></td><td class="fx sep"><span class="fig"><b class="same">34</b><i>FG</i></span></td><td class="fx"><span class="fig"><b>6</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>48</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>56</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b class="same">39</b><i>FG</i></span></td></tr>
+      <tr><td><span class="num">7</span></td><td class="h">Stella Guitar</td><td class="cl son">5K</td><td class="sd ayni">CLM(2)</td><td class="oc">15/1</td><td class="c">40</td><td class="c">43</td><td class="c">43</td><td class="c">8%</td><td class="c">68</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">22-45-57</span></td><td class="fx sep"><span class="fig"><b class="same">31</b><i>FG</i></span></td><td class="fx"><span class="fig"><b>56</b><i>DED</i></span></td><td class="fx"><span class="fig"><b>68</b><i>LAD</i></span></td><td class="fx"><span class="fig"><b>55</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>57</b><i>EVD</i></span></td></tr>
+      <tr><td><span class="num">4</span></td><td class="h">Classy Mimi</td><td class="cl son">5K</td><td class="sd ayni">CLM(2)</td><td class="oc">20/1</td><td class="c">39</td><td class="c">45</td><td class="c">48</td><td class="c">11%</td><td class="c">64</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">0-24-28</span></td><td class="fx sep"><span class="fig"><b class="same">6</b><i>FG</i></span></td><td class="fx"><span class="fig"><b>37</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>38</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>20</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>36</b><i>EVD</i></span></td></tr>
+      <tr><td><span class="num">6</span></td><td class="h">Double Gem</td><td class="cl son">5K</td><td class="sd ayni">CLM(2)</td><td class="oc">20/1</td><td class="c">52</td><td class="c">–</td><td class="c">49</td><td class="c">0%</td><td class="c">63</td><td class="by"><span class="btr bos" aria-hidden="true">✓</span><span class="byv">31-29-30</span></td><td class="fx sep"><span class="fig"><b class="same">40</b><i>FG</i></span></td><td class="fx"><span class="fig"><b>35</b><i>DED</i></span></td><td class="fx"><span class="fig"><b>41</b><i>LAD</i></span></td><td class="fx"><span class="fig"><b>44</b><i>EVD</i></span></td><td class="fx"><span class="fig"><b>35</b><i>EVD</i></span></td></tr>
+    </tbody>
+  </table></div>
+  <div class="drf">
+    <h4>DRF seçimleri ve yorumları<em>Marcus Hersh</em></h4>
+  <ul class="betAnalysis">
+    <li><div class="betAuthor">By <span class="author">HANDICAP</span> Kenny Peck</div>
+      <div class="bestBetInfo"><span class="oddsNo saddle8">8</span><span class="betHorse highestBet">Chapellete</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle9">9</span><span class="betHorse highestBet">Mom's Hands</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle3">3</span><span class="betHorse highestBet">Mo Diva</span></div>
+    </li>
+    <li><div class="betAuthor">By <span class="author">HERMIS</span> Michael Hammersly</div>
+      <div class="bestBetInfo"><span class="oddsNo saddle3">3</span><span class="betHorse highestBet">Mo Diva</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle9">9</span><span class="betHorse highestBet">Mom's Hands</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle2">2</span><span class="betHorse highestBet">Nicely Unified</span></div>
+    </li>
+    <li><div class="betAuthor">By <span class="author">Marcus Hersh</span> 0-0(0)</div>
+      <div class="bestBetInfo"><span class="oddsNo saddle9">9</span><span class="betHorse highestBet">Mom's Hands</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle8">8</span><span class="betHorse highestBet">Chapellete</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle3">3</span><span class="betHorse highestBet">Mo Diva</span></div>
+    </li>
+  </ul>
+  <ul class="bestConsensus">
+    <li><div class="betAuthor"><span class="author">CONSENSUS</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle9">9</span><span class="betHorse highestBet">Mom's Hands</span><span class="betRank">9</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle3">3</span><span class="betHorse highestBet">Mo Diva</span><span class="betRank">7</span></div>
+      <div class="bestBetInfo"><span class="oddsNo saddle8">8</span><span class="betHorse highestBet">Chapellete</span><span class="betRank">7</span></div>
+    </li>
+    <li class="noteConsensus">Consensus TotalBased on 5 points for 1 (7 for Best Bet), 2 for 2nd, 1 for 3rd. Best Bet in Bold</li>
+  </ul>
+    <p><b>9 - MOM'S HANDS</b> — En son 21 Eylül'de görüldüğünde çim deneyinde başarısız oldu ancak bundan hemen önce hayatının en iyi iki yarışını koşmuştu. Ayrıca bir FG galibiyeti var ve eğer lider olmazsa burada temiz bir baskı / takip yolculuğu yaşayabilir.</p>
+    <p><b>8 - CHAPELLETE</b> — tam tersine en iyi yarışlarını çimde koştu ve şimdi daha önceki sekiz Fuar Alanı startında işe yaramayan geç bir koşuyla kısa mesafeli kilometreye ulaşmaya çalışıyor.</p>
+    <p><b>3 - MO DIVA</b> — FG'de 18 Kasım'daki yarışmasız yarışta büyük bir performans sergiliyordu; bu da önceki döngülerde olduğu gibi muhtemelen tekrar geriye doğru kaymaya başlamaya hazır olduğu anlamına geliyor.</p>
+  </div>
+</section>
+<div class="trk"><b>Hipodrom kısaltmaları</b><span><i>BAQ</i>Belmont At The Big A</span><span><i>BEL</i>Belmont Park</span><span><i>BTP</i>Belterra Park</span><span><i>CBY</i>Canterbury Park</span><span><i>CD</i>Churchill Downs</span><span><i>CNL</i>Colonial Downs</span><span><i>DED</i>DED</span><span><i>DMR</i>Del Mar</span><span><i>ELP</i>Ellis Park</span><span><i>EVD</i>Evangeline Downs</span><span><i>FG</i>Fair Grounds</span><span><i>FP</i>Fairmount Park</span><span><i>GP</i>Gulfstream Park</span><span><i>HAW</i>Hawthorne</span><span><i>IND</i>Horseshoe Indianapolis</span><span><i>KD</i>Kentucky Downs</span><span><i>KEE</i>Keeneland</span><span><i>LAD</i>Louisiana Downs</span><span><i>MTH</i>Monmouth Park</span><span><i>OP</i>Oaklawn Park</span><span><i>PID</i>Presque Isle Downs</span><span><i>RP</i>Remington Park</span><span><i>SA</i>Santa Anita</span><span><i>SAR</i>Saratoga</span><span><i>TAM</i>Tampa Bay Downs</span><span><i>TP</i>Turfway Park</span><span><i>WO</i>Woodbine</span></div>
+</div>
+</body>
+</html>
