@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+
+<style data-sp-gate>
+html.sp-locked body > *:not(#sp-gate){display:none!important}
+#sp-gate{position:fixed;inset:0;z-index:2147483647;background:#08131f;display:flex;align-items:center;justify-content:center;padding:20px;color:#e9f1f7;font-family:"Segoe UI",Roboto,Arial,sans-serif}
+.sp-kart{background:#0e1f31;border:1px solid #1d3348;border-radius:14px;max-width:380px;width:100%;padding:28px;box-shadow:0 20px 60px rgba(0,0,0,.55)}
+.sp-kart h1{margin:0 0 6px;font-size:18px;letter-spacing:1.2px}
+.sp-kart h1 span{color:#19d3c5}
+.sp-kart p{color:#8fa8bd;font-size:13px;margin:0 0 16px}
+.sp-kart input{width:100%;box-sizing:border-box;padding:11px 12px;border-radius:8px;border:1px solid #1d3348;background:#122a41;color:#fff;font-size:14px}
+.sp-kart button{margin-top:10px;width:100%;padding:11px;border:0;border-radius:8px;background:#19d3c5;color:#08131f;font-weight:700;cursor:pointer;font-size:14px}
+#sp-hata{color:#ff5f6d;height:16px;margin:10px 0 0!important;font-size:12px!important}
+</style>
+<script>
+(function(){
+  var TUZ='spoodyman-global-2026', OZET='6fe2b7e9b97b78674567d9f3f2bd0b3c0a7035515feffd36903261b03e6b5fcf', COOKIE='spoody_global';
+  var PATH = location.pathname.indexOf('/global/') === 0 ? '/global/' : '/';
+  function ozet(s){
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(TUZ + s))
+      .then(function(b){
+        return Array.prototype.map.call(new Uint8Array(b), function(x){
+          return ('0' + x.toString(16)).slice(-2);
+        }).join('');
+      });
+  }
+  function girisli(){
+    return document.cookie.split('; ').some(function(c){ return c === COOKIE + '=' + OZET; });
+  }
+  function ga(){
+    if(window.__sp_ga) return;
+    window.__sp_ga = 1;
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', 'G-N0CWBQ8K4X');
+    var s = document.createElement('script');
+    s.async = 1;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-N0CWBQ8K4X';
+    document.head.appendChild(s);
+  }
+  function ac(){
+    document.documentElement.classList.remove('sp-locked');
+    var g = document.getElementById('sp-gate');
+    if(g) g.remove();
+    ga();
+  }
+  if(girisli()){ ac(); return; }
+  document.documentElement.classList.add('sp-locked');
+  document.addEventListener('DOMContentLoaded', function(){
+    if(document.getElementById('sp-gate')) return;
+    var d = document.createElement('div');
+    d.id = 'sp-gate';
+    d.innerHTML = '<div class="sp-kart"><h1>SPOODYMAN <span>GLOBAL</span></h1>' +
+      '<p>Raporları görüntülemek için şifre girin.</p>' +
+      '<form id="sp-form"><input id="sp-sifre" type="password" autocomplete="current-password" placeholder="Şifre" required>' +
+      '<button type="submit">Giriş</button></form><p id="sp-hata"></p></div>';
+    document.body.appendChild(d);
+    document.getElementById('sp-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      ozet(document.getElementById('sp-sifre').value).then(function(h){
+        if(h === OZET){
+          document.cookie = COOKIE + '=' + OZET + '; path=' + PATH + '; max-age=315360000; SameSite=Lax; Secure';
+          ac();
+        } else {
+          document.getElementById('sp-hata').textContent = 'Şifre hatalı.';
+        }
+      });
+    });
+  });
+})();
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Newcastle 1-8. Koşular — 04.12.2026</title>
+<style>
+  :root{
+    --kirmizi:#b00020; --kirmizi-acik:#fdecec;
+    --turuncu:#8a5a00; --turuncu-acik:#fff3cd;
+    --yesil:#1f6b3a; --yesil-acik:#eaf5ee;
+    --mavi:#1f5f99; --mavi-acik:#eef5fb;
+    --mor:#5b2d8e; --mor-acik:#f3ecfa;
+    --cizgi:#ddd; --metin:#222; --soluk:#666;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:28px 16px 60px;background:#f4f5f7;color:var(--metin);font-family:"Segoe UI",Arial,sans-serif;line-height:1.5}
+  .wrap{max-width:1120px;margin:0 auto}
+  h1{font-size:26px;margin:0 0 6px}
+  .sub{color:var(--soluk);margin:0 0 18px}
+  .legend{background:#fff;border:1px solid var(--cizgi);border-radius:10px;padding:12px 14px;margin-bottom:18px;font-size:14px}
+  .legend-row{display:flex;align-items:center;gap:8px;margin:4px 0}
+  .legend-red{display:inline-block;width:18px;height:18px;background:var(--kirmizi-acik);border-left:4px solid var(--kirmizi)}
+  .legend-hidden{display:inline-block;background:var(--turuncu-acik);color:var(--turuncu);padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .race{background:#fff;border:1px solid var(--cizgi);border-radius:12px;padding:20px;margin:0 0 22px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+  .race h2{font-size:21px;margin:0 0 4px}
+  .race .meta{color:var(--soluk);font-size:14px;margin:0 0 14px}
+  .summary{list-style:none;padding:12px 14px;margin:0 0 16px;background:#f8f9fb;border:1px solid #e4e7ec;border-radius:8px}
+  .summary li{margin:5px 0;font-size:14px}
+  .summary strong{color:#111}
+  .verdict{border-left:4px solid var(--yesil);background:var(--yesil-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 12px;font-size:14px}
+  .verdict strong{color:var(--yesil)}
+  .atrview{border-left:4px solid var(--mavi);background:var(--mavi-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 12px;font-size:14px}
+  .atrview strong{color:var(--mavi)}
+  .atrview p.atr-uzman-secim{color:var(--soluk);font-size:13px;margin-top:8px}
+  .wire{border-left:4px solid var(--mor);background:var(--mor-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 16px;font-size:14px}
+  .wire strong{color:var(--mor)}
+  .verdict p,.atrview p,.wire p{margin:6px 0}
+  .verdict p:first-of-type,.atrview p:first-of-type,.wire p:first-of-type{margin-top:8px}
+  h3{font-size:16px;margin:18px 0 10px}
+  table{width:100%;border-collapse:collapse;margin-top:8px;font-size:14px}
+  th,td{padding:8px 10px;border-bottom:1px solid #e7e7e7;text-align:left;vertical-align:top}
+  th{background:#2f3337;color:#fff;font-weight:600}
+  td:nth-child(1),td:nth-child(3),td:nth-child(4){white-space:nowrap}
+  tr.popular td{color:var(--kirmizi);background:var(--kirmizi-acik);font-weight:600}
+  tr.popular td:first-child{border-left:4px solid var(--kirmizi)}
+  .hidden{display:inline-block;background:var(--turuncu-acik);color:var(--turuncu);padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .nr{color:#888;text-decoration:line-through}
+  .note{font-size:13px;color:var(--soluk);margin-top:10px}
+  .cupon{background:#fff;border:2px solid #2f3337;border-radius:12px;padding:20px;margin:0 0 22px}
+  .cupon h2{font-size:21px;margin:0 0 10px}
+  .cupon table{font-size:14px}
+  .src{font-size:12px;color:var(--soluk);margin-top:18px;text-align:center}
+  @media (max-width:720px){
+    body{padding:16px 8px 40px}
+    .race,.cupon{padding:14px}
+    table{font-size:12px}
+    th,td{padding:6px}
+  }
+  .olbg{margin-top:16px;border-top:1px solid #e4e7ec;padding-top:12px}
+  .olbg h4{font-size:15px;margin:0 0 8px}
+  .olbg-ozet{background:#f8f9fb;border:1px solid #e4e7ec;border-radius:8px;padding:10px 12px;font-size:13px;margin:0 0 10px}
+  .olbg-at{border-top:1px dashed #e4e7ec;padding:9px 0 7px}
+  .olbg-at:first-of-type{border-top:0;padding-top:0}
+  .olbg-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:14px}
+  .olbg-head strong{color:#000}
+  .olbg-oran{font-weight:700;white-space:nowrap}
+  .olbg-yorum{font-size:13px;margin:4px 0 0}
+  .olbg-yorum strong{color:#111}
+  .olbg-bos{min-height:18px;border-bottom:1px dashed #e4e7ec;margin-top:4px}
+</style>
+<style>.dikkat{color:#ff5f6d;font-weight:700}</style>
+<style>.kosmaz{color:#ff5f6d;font-weight:700}</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Newcastle 1-8. Koşular — 04.12.2026</h1>
+  <p class="sub">Newcastle · Pist: sentetik (Standard) · Saatler TSİ'dir (GMT; İngiltere saati +3). Baştaki sayılar yabancı kaynak at numaralarıdır; TJK yalnızca kart kapsamı için kullanıldı. Oranlar Oddschecker en iyi ondalık fiyatlarından alınmıştır. ATR 1-2-3, Expert View ve pacechart At The Races kartından kontrol edildi.</p>
+
+  <div class="legend">
+    <div class="legend-row"><span class="legend-red"></span><strong>Kırmızı satır:</strong> Oddschecker Most Popular Bets pastasında ayrı dilim olarak doğrulanan atlar; veri yoksa kırmızı satır yok.</div>
+    <div class="legend-row"><span class="legend-hidden">GİZLENEN</span><strong>Gizlenen at:</strong> Popülerlik verisi dışında kalan, ancak oranı sıkışık ve olumlu açı taşıyan at.</div>
+    <div class="legend-row"><strong>ATR 1-2-3:</strong> At The Races sıralaması; hücrelerde yalnızca 1., 2. veya 3. gösterilir.</div>
+    <div class="legend-row"><strong>Non-runner:</strong> ATR işareti veya Oddschecker data-best-dig 0/9999 ile doğrulanan atlar tabloda en altta ve oranı — olarak gösterilir.</div>
+    <div class="legend-row"><strong>Çekiliş:</strong> Çekiliş avantajı ve tempo bilgisi yabancı yarış kartından; TJK numaraları rapor koşu numarası olarak kullanılmadı.</div>
+  </div>
+
+  <!-- ================= KOŞU 1 ================= -->
+  <section class="race">
+    <h2>1. Koşu — 17:45</h2>
+    <p class="meta">Midnite It's Actually Pretty Good Handicap · 56y · 10 at (10 kayıtlı; N/R yok) · sentetik pist (Standard) · Çekiliş hipotezi: Newcastle sentetik pistinde tempo ve iç çekiliş birlikte izlenmeli.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>1 - Haveyoumissedme</strong> York'ta son yarışında yalnızca kasım ayındaki Handicap galibi Alfred Wincham'a geçildi; haziranda bu pist ve mesafede Northumberland Vase'te sadece bir boy farkla ikinci olmuştu. Sekiz yaşındaki at bu daha düşük sınıfta aynı seviyeye yakın koşarsa finişte mutlaka söz sahibi olur.</p>
+      <p><strong>9 - Spooky Wooky</strong> Geçen ay burada 1 mil 4 furlong mesafede ikinci olan Spooky Wooky, mesafe uzatmasından olumlu etkilenebilir ve ilgi çekici bir rakip.</p>
+      <p><strong>6 - Fleurman</strong> Fleurman, Free World ve Matched de <span class="dikkat">dikkate</span> alınması gereken diğer atlar.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum">ATR 1-2-3 içindeki üç atın Expert View notları yukarıdaki seçimlerle uyumludur.</p>
+      <p class="atr-uzman-secim"><strong>Seçimler:</strong> 1. 1 - Haveyoumissedme, 2. 8 - Sycamore Gap, 3. 4 - Matched</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>Wire adayı: 7 - Free World (9/10)</p>
+      <p>1 - Haveyoumissedme (4/10) - orta grup</p>
+      <p>2 - Sure And Stedfast (5/10) - orta grup</p>
+      <p>3 - Clansman (8/10) - öne yakın</p>
+      <p>4 - Matched (8/10) - öne yakın</p>
+      <p>5 - Naval Command (3/10) - geriden gelen</p>
+      <p>6 - Fleurman (7/10) - öne yakın</p>
+      <p>7 - Free World (9/10) - önde giden</p>
+      <p>8 - Sycamore Gap (4/10) - orta grup</p>
+      <p>9 - Spooky Wooky (9/10) - önde giden</p>
+      <p>10 - Uncle Liam (7/10) - öne yakın</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr><td>6</td><td>Fleurman</td><td>3.75</td><td>—</td><td></td></tr>
+        <tr><td>8</td><td>Sycamore Gap</td><td>3.75</td><td>2.</td><td></td></tr>
+        <tr><td>1</td><td>Haveyoumissedme</td><td>8</td><td>1.</td><td></td></tr>
+        <tr><td>9</td><td>Spooky Wooky</td><td>11</td><td>—</td><td></td></tr>
+        <tr><td>2</td><td>Sure And Stedfast</td><td>13</td><td>—</td><td></td></tr>
+        <tr><td>5</td><td>Naval Command</td><td>13</td><td>—</td><td></td></tr>
+        <tr><td>7</td><td>Free World</td><td>13</td><td>—</td><td></td></tr>
+        <tr><td>4</td><td>Matched</td><td>21</td><td>3.</td><td></td></tr>
+        <tr><td>3</td><td>Clansman</td><td>41</td><td>—</td><td></td></tr>
+        <tr><td>10</td><td>Uncle Liam</td><td>41</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Koşu, sınıf ve at sayısı bakımından piyasa tek bir isme tamamen güvenmek için yeterince açık görünüyor; ATR sıralaması ve pace verisi birlikte okunmalı.</p>
+    <p class="note">Sentetik pistte tempo baskısı özellikle kalabalık koşularda sonucu değiştirebilir; çekiliş tek başına yeterli değildir.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Haveyoumissedme</strong><span class="olbg-oran">8</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Sure And Stedfast</strong><span class="olbg-oran">13</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Clansman</strong><span class="olbg-oran">41</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Matched</strong><span class="olbg-oran">21</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Naval Command</strong><span class="olbg-oran">13</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Fleurman</strong><span class="olbg-oran">3.75</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Free World</strong><span class="olbg-oran">13</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Sycamore Gap</strong><span class="olbg-oran">3.75</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - Spooky Wooky</strong><span class="olbg-oran">11</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - Uncle Liam</strong><span class="olbg-oran">41</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 2 ================= -->
+  <section class="race">
+    <h2>2. Koşu — 18:15</h2>
+    <p class="meta">Midnite: Built For 2026 Not 2006 Handicap · 2 furlong 42y · 14 at (14 kayıtlı; N/R yok) · sentetik pist (Standard) · Çekiliş hipotezi: Newcastle sentetik pistinde tempo ve iç çekiliş birlikte izlenmeli.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>9 - Saahir</strong> Saahir'in son yarışta Chelmsford'da aldığı ikinciliğin formu bu sınıf için sağlam; ilk kez takılan gözlüklere iyi cevap verirse birinciliğe çok yaklaşabilir.</p>
+      <p><strong>3 - Titian</strong> Titian bu pist ve mesafede üst üste iki iyi dereceyle geliyor ve tehlikelerin başında.</p>
+      <p><strong>11 - Spirit Of Nature</strong> Spirit Of Nature ve Far Ahead de kısa listenin diğer isimleri.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum">ATR 1-2-3 içindeki üç atın Expert View notları yukarıdaki seçimlerle uyumludur.</p>
+      <p class="atr-uzman-secim"><strong>Seçimler:</strong> 1. 3 - Titian, 2. 9 - Saahir, 3. 4 - Kartini</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>Wire adayı: 9 - Saahir (9/10)</p>
+      <p>1 - Lone Piper (4/10) - orta grup</p>
+      <p>2 - Chicago Storm (7/10) - öne yakın</p>
+      <p>3 - Titian (6/10) - orta grup</p>
+      <p>4 - Kartini (4/10) - orta grup</p>
+      <p>5 - Senor Campanaro (2/10) - geriden gelen</p>
+      <p>6 - Sutton Hoo (4/10) - orta grup</p>
+      <p>7 - Palavar (4/10) - orta grup</p>
+      <p>8 - Naturalia (6/10) - orta grup</p>
+      <p>9 - Saahir (9/10) - önde giden</p>
+      <p>10 - Nita (3/10) - geriden gelen</p>
+      <p>11 - Spirit Of Nature (5/10) - orta grup</p>
+      <p>12 - Tiberio Force (6/10) - orta grup</p>
+      <p>13 - Far Ahead (4/10) - orta grup</p>
+      <p>14 - Magic Runner (3/10) - geriden gelen</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr><td>3</td><td>Titian</td><td>6</td><td>1.</td><td></td></tr>
+        <tr><td>5</td><td>Senor Campanaro</td><td>7.5</td><td>—</td><td></td></tr>
+        <tr><td>9</td><td>Saahir</td><td>9</td><td>2.</td><td></td></tr>
+        <tr><td>11</td><td>Spirit Of Nature</td><td>9.5</td><td>—</td><td></td></tr>
+        <tr><td>6</td><td>Sutton Hoo</td><td>11</td><td>—</td><td></td></tr>
+        <tr><td>4</td><td>Kartini</td><td>12</td><td>3.</td><td></td></tr>
+        <tr><td>10</td><td>Nita</td><td>13</td><td>—</td><td></td></tr>
+        <tr><td>2</td><td>Chicago Storm</td><td>15</td><td>—</td><td></td></tr>
+        <tr><td>13</td><td>Far Ahead</td><td>15</td><td>—</td><td></td></tr>
+        <tr><td>1</td><td>Lone Piper</td><td>17</td><td>—</td><td></td></tr>
+        <tr><td>8</td><td>Naturalia</td><td>17</td><td>—</td><td></td></tr>
+        <tr><td>14</td><td>Magic Runner</td><td>19</td><td>—</td><td></td></tr>
+        <tr><td>7</td><td>Palavar</td><td>67</td><td>—</td><td></td></tr>
+        <tr><td>12</td><td>Tiberio Force</td><td>81</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Koşu, sınıf ve at sayısı bakımından piyasa tek bir isme tamamen güvenmek için yeterince açık görünüyor; ATR sıralaması ve pace verisi birlikte okunmalı.</p>
+    <p class="note">Sentetik pistte tempo baskısı özellikle kalabalık koşularda sonucu değiştirebilir; çekiliş tek başına yeterli değildir.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Lone Piper</strong><span class="olbg-oran">17</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Chicago Storm</strong><span class="olbg-oran">15</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Titian</strong><span class="olbg-oran">6</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Kartini</strong><span class="olbg-oran">12</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Senor Campanaro</strong><span class="olbg-oran">7.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Sutton Hoo</strong><span class="olbg-oran">11</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Palavar</strong><span class="olbg-oran">67</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Naturalia</strong><span class="olbg-oran">17</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - Saahir</strong><span class="olbg-oran">9</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - Nita</strong><span class="olbg-oran">13</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>11 - Spirit Of Nature</strong><span class="olbg-oran">9.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>12 - Tiberio Force</strong><span class="olbg-oran">81</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>13 - Far Ahead</strong><span class="olbg-oran">15</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>14 - Magic Runner</strong><span class="olbg-oran">19</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 3 ================= -->
+  <section class="race">
+    <h2>3. Koşu — 18:45</h2>
+    <p class="meta">All-Weather Championship Is Back EBF Restricted Novice Stakes · 5 furlong · 5 at (5 kayıtlı; N/R yok) · sentetik pist (Standard) · Çekiliş hipotezi: Newcastle sentetik pistinde tempo ve iç çekiliş birlikte izlenmeli.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>3 - Ranting Duke</strong> Ranting Duke'un bir önceki formunda bu koşul için çok güçlü bir çizgi var; Ed Bethell adına ilk startında kazanabilir.</p>
+      <p><strong>1 - Cyberspace</strong> Cyberspace işini yapabilecek istikrarlı bir at, ancak Ranting Duke kadar güçlü bir tercih değil.</p>
+      <p><strong>4 - Madeleine</strong> Madeleine gelişim gösterebilecek isim ve kalan üçlü içinde en çok <span class="dikkat">dikkat</span> çeken at.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum">ATR 1-2-3 içindeki üç atın Expert View notları yukarıdaki seçimlerle uyumludur.</p>
+      <p class="atr-uzman-secim"><strong>Seçimler:</strong> 1. 3 - Ranting Duke, 2. 1 - Cyberspace, 3. 4 - Madeleine</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>Wire adayı: 4 - Madeleine (10/10)</p>
+      <p>1 - Cyberspace (9/10) - önde giden</p>
+      <p>2 - Melody Man (1/10) - geriden gelen</p>
+      <p>3 - Ranting Duke (9/10) - önde giden</p>
+      <p>4 - Madeleine (10/10) - önde giden</p>
+      <p>5 - Eleven Eighty Two (7/10) - öne yakın</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr><td>2</td><td>Melody Man</td><td>2.75</td><td>—</td><td></td></tr>
+        <tr><td>3</td><td>Ranting Duke</td><td>2.75</td><td>1.</td><td></td></tr>
+        <tr><td>1</td><td>Cyberspace</td><td>11</td><td>2.</td><td></td></tr>
+        <tr><td>4</td><td>Madeleine</td><td>17</td><td>3.</td><td></td></tr>
+        <tr><td>5</td><td>Eleven Eighty Two</td><td>17</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Koşu, sınıf ve at sayısı bakımından piyasa tek bir isme tamamen güvenmek için yeterince açık görünüyor; ATR sıralaması ve pace verisi birlikte okunmalı.</p>
+    <p class="note">Sentetik pistte tempo baskısı özellikle kalabalık koşularda sonucu değiştirebilir; çekiliş tek başına yeterli değildir.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Cyberspace</strong><span class="olbg-oran">11</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Melody Man</strong><span class="olbg-oran">2.75</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Ranting Duke</strong><span class="olbg-oran">2.75</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Madeleine</strong><span class="olbg-oran">17</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Eleven Eighty Two</strong><span class="olbg-oran">17</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 4 ================= -->
+  <section class="race">
+    <h2>4. Koşu — 19:15</h2>
+    <p class="meta">AWC Finals Day At Newcastle 26th March Handicap · 5y · 7 at (7 kayıtlı; N/R: 1 - Fozzie, 6 - Kody B) · sentetik pist (Standard) · Çekiliş hipotezi: Newcastle sentetik pistinde tempo ve iç çekiliş birlikte izlenmeli.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>2 - Yimmna</strong> Yimmna hedefe adım adım yaklaşıyor; geçen çarşamba bu pist ve mesafede burunla ikinci olduğu kariyerinin en iyi performansıydı. Bağlantıları onu hızlıca tekrar koşturuyor ve 2 lb avantajlı; kazanması bekleniyor.</p>
+      <p><strong>4 - Warning Symbol</strong> Warning Symbol, Kempton'da üçüncü olarak mile dönüşten faydalandı ve saygıyı hak ediyor.</p>
+      <p><strong>3 - Keogie</strong> Keogie ilk kez başlıkla koşacak ve diğer güçlü adaylardan biri.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum">ATR 1-2-3 içindeki üç atın Expert View notları yukarıdaki seçimlerle uyumludur.</p>
+      <p class="atr-uzman-secim"><strong>Seçimler:</strong> 1. 2 - Yimmna, 2. 7 - Darkwing, 3. 5 - Ephron</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>Wire adayı: 1 - Fozzie (9/10)</p>
+      <p>1 - Fozzie <span class="kosmaz" title="Çıkan at - koşmaz">koşmaz</span> (9/10) - önde giden</p>
+      <p>2 - Yimmna (6/10) - orta grup</p>
+      <p>3 - Keogie (9/10) - önde giden</p>
+      <p>4 - Warning Symbol (8/10) - öne yakın</p>
+      <p>5 - Ephron (3/10) - geriden gelen</p>
+      <p>6 - Kody B <span class="kosmaz" title="Çıkan at - koşmaz">koşmaz</span> (8/10) - öne yakın</p>
+      <p>7 - Darkwing (4/10) - orta grup</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr><td>2</td><td>Yimmna</td><td>4</td><td>1.</td><td></td></tr>
+        <tr><td>4</td><td>Warning Symbol</td><td>7.5</td><td>—</td><td></td></tr>
+        <tr><td>5</td><td>Ephron</td><td>12</td><td>3.</td><td></td></tr>
+        <tr><td>7</td><td>Darkwing</td><td>19</td><td>2.</td><td></td></tr>
+        <tr><td>3</td><td>Keogie</td><td>41</td><td>—</td><td></td></tr>
+        <tr><td>1</td><td class="nr">Fozzie</td><td>—</td><td>—</td><td>N/R</td></tr>
+        <tr><td>6</td><td class="nr">Kody B</td><td>—</td><td>—</td><td>N/R</td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Koşu, sınıf ve at sayısı bakımından piyasa tek bir isme tamamen güvenmek için yeterince açık görünüyor; ATR sıralaması ve pace verisi birlikte okunmalı.</p>
+    <p class="note">Sentetik pistte tempo baskısı özellikle kalabalık koşularda sonucu değiştirebilir; çekiliş tek başına yeterli değildir.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Fozzie <span class="kosmaz" title="Çıkan at - koşmaz">koşmaz</span></strong><span class="olbg-oran">1.84</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Yimmna</strong><span class="olbg-oran">4</span></div>
+        <p class="olbg-yorum"><strong>OLBG tipsteri</strong>: Yimmna is the clear standout for the 4:15 at Newcastle, with the vast majority of tipsters backing the horse to win. Daily Racing notes Yimmna improved for the switch to 1m and just failed at the course and distance last time out after having to make up lost ground, with Fallon on board today a plus. The tipsters are firmly recommending Yimmna as the win selection.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Keogie</strong><span class="olbg-oran">41</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Warning Symbol</strong><span class="olbg-oran">7.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Ephron</strong><span class="olbg-oran">12</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Kody B <span class="kosmaz" title="Çıkan at - koşmaz">koşmaz</span></strong><span class="olbg-oran">—</span></div>
+        <p class="olbg-yorum"><strong>OLBG tipsteri</strong>: +243 profit on Horse Racing in the last 2 weeks</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Darkwing</strong><span class="olbg-oran">19</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 5 ================= -->
+  <section class="race">
+    <h2>5. Koşu — 19:45</h2>
+    <p class="meta">Make The Move To Midnite Handicap · 5 furlong · 10 at (10 kayıtlı; N/R yok) · sentetik pist (Standard) · Çekiliş hipotezi: Newcastle sentetik pistinde tempo ve iç çekiliş birlikte izlenmeli.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>2 - Sea Cookie</strong> Sea Cookie, haziranda Newmarket'te handikap başlangıcında kazandığı dereceye geri döndü; Ruth Carr'ın benzer atlarla başarısı da yeni ahır değişimini ilginç kılıyor.</p>
+      <p><strong>3 - Oriental Prince</strong> Oriental Prince geçen sefer bu pist ve mesafede ikinci olurken çok iyi koştu; 2 lb yüksek handikapla da iyi gitmesi bekleniyor.</p>
+      <p><strong>1 - Paddy's Day</strong> Paddy's Day ve Beaumadier de <span class="dikkat">dikkate</span> alınması gereken diğer atlar.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum">ATR 1-2-3 içindeki üç atın Expert View notları yukarıdaki seçimlerle uyumludur.</p>
+      <p class="atr-uzman-secim"><strong>Seçimler:</strong> 1. 3 - Oriental Prince, 2. 1 - Paddy's Day, 3. 7 - Big Fun</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>Wire adayı: 8 - Curious Rover (9/10)</p>
+      <p>1 - Paddy's Day (8/10) - öne yakın</p>
+      <p>2 - Sea Cookie (8/10) - öne yakın</p>
+      <p>3 - Oriental Prince (4/10) - orta grup</p>
+      <p>4 - Changeofmind (5/10) - orta grup</p>
+      <p>5 - Master Of My Fate (5/10) - orta grup</p>
+      <p>6 - Beaumadier (8/10) - öne yakın</p>
+      <p>7 - Big Fun (8/10) - öne yakın</p>
+      <p>8 - Curious Rover (9/10) - önde giden</p>
+      <p>9 - Our Absent Friends (7/10) - öne yakın</p>
+      <p>10 - Dark Kestrel (4/10) - orta grup</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr><td>7</td><td>Big Fun</td><td>4.33</td><td>3.</td><td></td></tr>
+        <tr><td>3</td><td>Oriental Prince</td><td>4.5</td><td>1.</td><td></td></tr>
+        <tr><td>5</td><td>Master Of My Fate</td><td>4.5</td><td>—</td><td></td></tr>
+        <tr><td>1</td><td>Paddy's Day</td><td>6.5</td><td>2.</td><td></td></tr>
+        <tr><td>4</td><td>Changeofmind</td><td>13</td><td>—</td><td></td></tr>
+        <tr><td>6</td><td>Beaumadier</td><td>19</td><td>—</td><td></td></tr>
+        <tr><td>2</td><td>Sea Cookie</td><td>21</td><td>—</td><td></td></tr>
+        <tr><td>9</td><td>Our Absent Friends</td><td>29</td><td>—</td><td></td></tr>
+        <tr><td>10</td><td>Dark Kestrel</td><td>29</td><td>—</td><td></td></tr>
+        <tr><td>8</td><td>Curious Rover</td><td>41</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Koşu, sınıf ve at sayısı bakımından piyasa tek bir isme tamamen güvenmek için yeterince açık görünüyor; ATR sıralaması ve pace verisi birlikte okunmalı.</p>
+    <p class="note">Sentetik pistte tempo baskısı özellikle kalabalık koşularda sonucu değiştirebilir; çekiliş tek başına yeterli değildir.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Paddy's Day</strong><span class="olbg-oran">6.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Sea Cookie</strong><span class="olbg-oran">21</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Oriental Prince</strong><span class="olbg-oran">4.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Changeofmind</strong><span class="olbg-oran">13</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Master Of My Fate</strong><span class="olbg-oran">4.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Beaumadier</strong><span class="olbg-oran">19</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Big Fun</strong><span class="olbg-oran">4.33</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Curious Rover</strong><span class="olbg-oran">41</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - Our Absent Friends</strong><span class="olbg-oran">29</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - Dark Kestrel</strong><span class="olbg-oran">29</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 6 ================= -->
+  <section class="race">
+    <h2>6. Koşu — 20:15</h2>
+    <p class="meta">AWC Season 14 Has Begun Handicap · 5y · 14 at (14 kayıtlı; N/R: 9 - Sorted, 14 - Wheres The Crumpet) · sentetik pist (Standard) · Çekiliş hipotezi: Newcastle sentetik pistinde tempo ve iç çekiliş birlikte izlenmeli.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>1 - Concert Boy</strong> Concert Boy'un geçen haftaki bu pist ve mesafe ikinciliği yeniden kazanabileceğini gösteriyor.</p>
+      <p><strong>12 - Bantz</strong> Bantz, eylülde burada 7 furlong mesafedeki son startında <span class="dikkat">dikkat</span> çekici bir performans sergiledi ve ikinci tercih.</p>
+      <p><strong>2 - Perfect Judgement</strong> Perfect Judgement'ın Dundalk'taki iyi karnesi, Hugo Palmer adına ilk startında onu ilginç bir rakip yapıyor.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum">ATR 1-2-3 içindeki üç atın Expert View notları yukarıdaki seçimlerle uyumludur.</p>
+      <p class="atr-uzman-secim"><strong>Seçimler:</strong> 1. 1 - Concert Boy, 2. 2 - Perfect Judgement, 3. 5 - Victory Sound</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>Wire adayı: 9 - Sorted (8/10)</p>
+      <p>1 - Concert Boy (2/10) - geriden gelen</p>
+      <p>2 - Perfect Judgement (6/10) - orta grup</p>
+      <p>3 - Kinross Claret (3/10) - geriden gelen</p>
+      <p>4 - Saxon Prince (5/10) - orta grup</p>
+      <p>5 - Victory Sound (5/10) - orta grup</p>
+      <p>6 - Mercurius Power (6/10) - orta grup</p>
+      <p>7 - Elias Escape (3/10) - geriden gelen</p>
+      <p>8 - Sovereign Class (3/10) - geriden gelen</p>
+      <p>9 - Sorted <span class="kosmaz" title="Çıkan at - koşmaz">koşmaz</span> (8/10) - öne yakın</p>
+      <p>10 - Lady Delila (4/10) - orta grup</p>
+      <p>11 - Labiche (6/10) - orta grup</p>
+      <p>12 - Bantz (5/10) - orta grup</p>
+      <p>13 - Top Gun Tina (5/10) - orta grup</p>
+      <p>14 - Wheres The Crumpet <span class="kosmaz" title="Çıkan at - koşmaz">koşmaz</span> (2/10) - geriden gelen</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr><td>2</td><td>Perfect Judgement</td><td>3.75</td><td>2.</td><td></td></tr>
+        <tr><td>5</td><td>Victory Sound</td><td>6</td><td>3.</td><td></td></tr>
+        <tr><td>1</td><td>Concert Boy</td><td>11</td><td>1.</td><td></td></tr>
+        <tr><td>11</td><td>Labiche</td><td>13</td><td>—</td><td></td></tr>
+        <tr><td>4</td><td>Saxon Prince</td><td>17</td><td>—</td><td></td></tr>
+        <tr><td>6</td><td>Mercurius Power</td><td>17</td><td>—</td><td></td></tr>
+        <tr><td>3</td><td>Kinross Claret</td><td>19</td><td>—</td><td></td></tr>
+        <tr><td>8</td><td>Sovereign Class</td><td>23</td><td>—</td><td></td></tr>
+        <tr><td>12</td><td>Bantz</td><td>26</td><td>—</td><td></td></tr>
+        <tr><td>7</td><td>Elias Escape</td><td>41</td><td>—</td><td></td></tr>
+        <tr><td>10</td><td>Lady Delila</td><td>51</td><td>—</td><td></td></tr>
+        <tr><td>13</td><td>Top Gun Tina</td><td>67</td><td>—</td><td></td></tr>
+        <tr><td>9</td><td class="nr">Sorted</td><td>—</td><td>—</td><td>N/R</td></tr>
+        <tr><td>14</td><td class="nr">Wheres The Crumpet</td><td>—</td><td>—</td><td>N/R</td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Koşu, sınıf ve at sayısı bakımından piyasa tek bir isme tamamen güvenmek için yeterince açık görünüyor; ATR sıralaması ve pace verisi birlikte okunmalı.</p>
+    <p class="note">Sentetik pistte tempo baskısı özellikle kalabalık koşularda sonucu değiştirebilir; çekiliş tek başına yeterli değildir.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Concert Boy</strong><span class="olbg-oran">11</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Perfect Judgement</strong><span class="olbg-oran">3.75</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Kinross Claret</strong><span class="olbg-oran">19</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Saxon Prince</strong><span class="olbg-oran">17</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Victory Sound</strong><span class="olbg-oran">6</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Mercurius Power</strong><span class="olbg-oran">17</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Elias Escape</strong><span class="olbg-oran">41</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Sovereign Class</strong><span class="olbg-oran">23</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - Sorted <span class="kosmaz" title="Çıkan at - koşmaz">koşmaz</span></strong><span class="olbg-oran">6</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - Lady Delila</strong><span class="olbg-oran">51</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>11 - Labiche</strong><span class="olbg-oran">13</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>12 - Bantz</strong><span class="olbg-oran">26</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>13 - Top Gun Tina</strong><span class="olbg-oran">67</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>14 - Wheres The Crumpet <span class="kosmaz" title="Çıkan at - koşmaz">koşmaz</span></strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 7 ================= -->
+  <section class="race">
+    <h2>7. Koşu — 20:45</h2>
+    <p class="meta">Midnite A Next Generation Betting App Handicap · 5y · 13 at (13 kayıtlı; N/R yok) · sentetik pist (Standard) · Çekiliş hipotezi: Newcastle sentetik pistinde tempo ve iç çekiliş birlikte izlenmeli.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>4 - Book Of Life</strong> Bu koşuda çoğu atın cevaplaması gereken sorular var; Concert Boy en güvenli seçenek olabilir. Ekimde burada 7 furlong kazandı, ardından bu pist ve mesafede ikinci oldu ve aynı handikapla yine güçlü görünüyor.</p>
+      <p><strong>6 - Take The A Train</strong> Mercurius Power'ın istikrarı onu kısa listeye sokuyor.</p>
+      <p><strong>9 - No Release</strong> Sorted, ara sonrası dönüşünde toparlanabilir.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum">ATR 1-2-3 içindeki üç atın Expert View notları yukarıdaki seçimlerle uyumludur.</p>
+      <p class="atr-uzman-secim"><strong>Seçimler:</strong> 1. 7 - Pallas Lord, 2. 5 - Kameel, 3. 4 - Book Of Life</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>Wire adayı: 7 - Pallas Lord (9/10)</p>
+      <p>1 - Spent All Me Money (5/10) - orta grup</p>
+      <p>2 - Dragonflame (5/10) - orta grup</p>
+      <p>3 - Positive Thoughts (3/10) - geriden gelen</p>
+      <p>4 - Book Of Life (7/10) - öne yakın</p>
+      <p>5 - Kameel (3/10) - geriden gelen</p>
+      <p>6 - Take The A Train (7/10) - öne yakın</p>
+      <p>7 - Pallas Lord (9/10) - önde giden</p>
+      <p>8 - My Dad Frank (4/10) - orta grup</p>
+      <p>9 - No Release (5/10) - orta grup</p>
+      <p>10 - Ten Sixty Six (4/10) - orta grup</p>
+      <p>11 - Hale Bopp (4/10) - orta grup</p>
+      <p>12 - One More Bottle (8/10) - öne yakın</p>
+      <p>13 - Mystic Wave (4/10) - orta grup</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr><td>13</td><td>Mystic Wave</td><td>2.75</td><td>—</td><td></td></tr>
+        <tr><td>1</td><td>Spent All Me Money</td><td>4.5</td><td>—</td><td></td></tr>
+        <tr><td>4</td><td>Book Of Life</td><td>7</td><td>3.</td><td></td></tr>
+        <tr><td>7</td><td>Pallas Lord</td><td>12</td><td>1.</td><td></td></tr>
+        <tr><td>2</td><td>Dragonflame</td><td>13</td><td>—</td><td></td></tr>
+        <tr><td>5</td><td>Kameel</td><td>13</td><td>2.</td><td></td></tr>
+        <tr><td>11</td><td>Hale Bopp</td><td>13</td><td>—</td><td></td></tr>
+        <tr><td>6</td><td>Take The A Train</td><td>15</td><td>—</td><td></td></tr>
+        <tr><td>3</td><td>Positive Thoughts</td><td>23</td><td>—</td><td></td></tr>
+        <tr><td>9</td><td>No Release</td><td>29</td><td>—</td><td></td></tr>
+        <tr><td>12</td><td>One More Bottle</td><td>29</td><td>—</td><td></td></tr>
+        <tr><td>10</td><td>Ten Sixty Six</td><td>51</td><td>—</td><td></td></tr>
+        <tr><td>8</td><td>My Dad Frank</td><td>81</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Koşu, sınıf ve at sayısı bakımından piyasa tek bir isme tamamen güvenmek için yeterince açık görünüyor; ATR sıralaması ve pace verisi birlikte okunmalı.</p>
+    <p class="note">Sentetik pistte tempo baskısı özellikle kalabalık koşularda sonucu değiştirebilir; çekiliş tek başına yeterli değildir.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Spent All Me Money</strong><span class="olbg-oran">4.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Dragonflame</strong><span class="olbg-oran">13</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Positive Thoughts</strong><span class="olbg-oran">23</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Book Of Life</strong><span class="olbg-oran">7</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Kameel</strong><span class="olbg-oran">13</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Take The A Train</strong><span class="olbg-oran">15</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Pallas Lord</strong><span class="olbg-oran">12</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - My Dad Frank</strong><span class="olbg-oran">81</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - No Release</strong><span class="olbg-oran">29</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - Ten Sixty Six</strong><span class="olbg-oran">51</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>11 - Hale Bopp</strong><span class="olbg-oran">13</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>12 - One More Bottle</strong><span class="olbg-oran">29</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>13 - Mystic Wave</strong><span class="olbg-oran">2.75</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 8 ================= -->
+  <section class="race">
+    <h2>8. Koşu — 21:15</h2>
+    <p class="meta">Midnite Built Different Handicap · 5 furlong · 14 at (14 kayıtlı; N/R yok) · sentetik pist (Standard) · Çekiliş hipotezi: Newcastle sentetik pistinde tempo ve iç çekiliş birlikte izlenmeli.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>2 - Too Much</strong> Bu koşunun hızlı ve sert geçmesi bekleniyor; tempo, grubun gerisinden gelecek bir ata yarayabilir. Water Of Leith ve ikinci tercih Showtime Mahomes listenin üstünde, ancak Too Much on bir gün önce burada burunla kaybetti ve telafi edebilir.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum">ATR 1-2-3 içindeki üç atın Expert View notları yukarıdaki seçimlerle uyumludur.</p>
+      <p class="atr-uzman-secim"><strong>Seçimler:</strong> 1. 2 - Too Much, 2. 1 - Showtime Mahomes, 3. 10 - South Shore Island</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>Wire adayı: 5 - Until Dawn (9/10)</p>
+      <p>1 - Showtime Mahomes (5/10) - orta grup</p>
+      <p>2 - Too Much (4/10) - orta grup</p>
+      <p>3 - Golden Havana (4/10) - orta grup</p>
+      <p>4 - Water Of Leith (6/10) - orta grup</p>
+      <p>5 - Until Dawn (9/10) - önde giden</p>
+      <p>6 - Contorno (5/10) - orta grup</p>
+      <p>7 - Auntie Jo (2/10) - geriden gelen</p>
+      <p>8 - Bibendum (5/10) - orta grup</p>
+      <p>9 - Wait For It (4/10) - orta grup</p>
+      <p>10 - South Shore Island (8/10) - öne yakın</p>
+      <p>11 - Monticristo Boy (4/10) - orta grup</p>
+      <p>12 - Beneficiary (6/10) - orta grup</p>
+      <p>14 - Rohini (2/10) - geriden gelen</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr><td>2</td><td>Too Much</td><td>5.5</td><td>1.</td><td></td></tr>
+        <tr><td>8</td><td>Bibendum</td><td>5.5</td><td>—</td><td></td></tr>
+        <tr><td>14</td><td>Rohini</td><td>5.5</td><td>—</td><td></td></tr>
+        <tr><td>1</td><td>Showtime Mahomes</td><td>7.5</td><td>2.</td><td></td></tr>
+        <tr><td>5</td><td>Until Dawn</td><td>8.5</td><td>—</td><td></td></tr>
+        <tr><td>10</td><td>South Shore Island</td><td>8.5</td><td>3.</td><td></td></tr>
+        <tr><td>4</td><td>Water Of Leith</td><td>15</td><td>—</td><td></td></tr>
+        <tr><td>3</td><td>Golden Havana</td><td>17</td><td>—</td><td></td></tr>
+        <tr><td>6</td><td>Contorno</td><td>23</td><td>—</td><td></td></tr>
+        <tr><td>7</td><td>Auntie Jo</td><td>23</td><td>—</td><td></td></tr>
+        <tr><td>9</td><td>Wait For It</td><td>41</td><td>—</td><td></td></tr>
+        <tr><td>11</td><td>Monticristo Boy</td><td>41</td><td>—</td><td></td></tr>
+        <tr><td>12</td><td>Beneficiary</td><td>51</td><td>—</td><td></td></tr>
+        <tr><td>13</td><td>Sally Anne's Dream</td><td>126</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Koşu, sınıf ve at sayısı bakımından piyasa tek bir isme tamamen güvenmek için yeterince açık görünüyor; ATR sıralaması ve pace verisi birlikte okunmalı.</p>
+    <p class="note">Sentetik pistte tempo baskısı özellikle kalabalık koşularda sonucu değiştirebilir; çekiliş tek başına yeterli değildir.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Showtime Mahomes</strong><span class="olbg-oran">7.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Too Much</strong><span class="olbg-oran">5.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Golden Havana</strong><span class="olbg-oran">17</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Water Of Leith</strong><span class="olbg-oran">15</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Until Dawn</strong><span class="olbg-oran">8.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Contorno</strong><span class="olbg-oran">23</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Auntie Jo</strong><span class="olbg-oran">23</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Bibendum</strong><span class="olbg-oran">5.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - Wait For It</strong><span class="olbg-oran">41</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - South Shore Island</strong><span class="olbg-oran">8.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>11 - Monticristo Boy</strong><span class="olbg-oran">41</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>12 - Beneficiary</strong><span class="olbg-oran">51</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>13 - Sally Anne's Dream</strong><span class="olbg-oran">126</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>14 - Rohini</strong><span class="olbg-oran">5.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <p class="src">Kaynaklar: At The Races (kart, Expert View, 1-2-3 ve pacechart), Geegeez Summary, Oddschecker (en iyi ondalık oran ve Most Popular Bets), OLBG event_id koşu sayfaları. TJK yalnızca 04.12.2026 Newcastle kartının 8 koşuluk kapsamı ve TSİ saatleri için kullanıldı.</p>
+</div>
+</body>
+</html>
