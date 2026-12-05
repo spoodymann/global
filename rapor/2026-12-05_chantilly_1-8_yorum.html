@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+
+<style data-sp-gate>
+html.sp-locked body > *:not(#sp-gate){display:none!important}
+#sp-gate{position:fixed;inset:0;z-index:2147483647;background:#08131f;display:flex;align-items:center;justify-content:center;padding:20px;color:#e9f1f7;font-family:"Segoe UI",Roboto,Arial,sans-serif}
+.sp-kart{background:#0e1f31;border:1px solid #1d3348;border-radius:14px;max-width:380px;width:100%;padding:28px;box-shadow:0 20px 60px rgba(0,0,0,.55)}
+.sp-kart h1{margin:0 0 6px;font-size:18px;letter-spacing:1.2px}
+.sp-kart h1 span{color:#19d3c5}
+.sp-kart p{color:#8fa8bd;font-size:13px;margin:0 0 16px}
+.sp-kart input{width:100%;box-sizing:border-box;padding:11px 12px;border-radius:8px;border:1px solid #1d3348;background:#122a41;color:#fff;font-size:14px}
+.sp-kart button{margin-top:10px;width:100%;padding:11px;border:0;border-radius:8px;background:#19d3c5;color:#08131f;font-weight:700;cursor:pointer;font-size:14px}
+#sp-hata{color:#ff5f6d;height:16px;margin:10px 0 0!important;font-size:12px!important}
+</style>
+<script>
+(function(){
+  var TUZ='spoodyman-global-2026', OZET='6fe2b7e9b97b78674567d9f3f2bd0b3c0a7035515feffd36903261b03e6b5fcf', COOKIE='spoody_global';
+  var PATH = location.pathname.indexOf('/global/') === 0 ? '/global/' : '/';
+  function ozet(s){
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(TUZ + s))
+      .then(function(b){
+        return Array.prototype.map.call(new Uint8Array(b), function(x){
+          return ('0' + x.toString(16)).slice(-2);
+        }).join('');
+      });
+  }
+  function girisli(){
+    return document.cookie.split('; ').some(function(c){ return c === COOKIE + '=' + OZET; });
+  }
+  function ga(){
+    if(window.__sp_ga) return;
+    window.__sp_ga = 1;
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', 'G-N0CWBQ8K4X');
+    var s = document.createElement('script');
+    s.async = 1;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-N0CWBQ8K4X';
+    document.head.appendChild(s);
+  }
+  function ac(){
+    document.documentElement.classList.remove('sp-locked');
+    var g = document.getElementById('sp-gate');
+    if(g) g.remove();
+    ga();
+  }
+  if(girisli()){ ac(); return; }
+  document.documentElement.classList.add('sp-locked');
+  document.addEventListener('DOMContentLoaded', function(){
+    if(document.getElementById('sp-gate')) return;
+    var d = document.createElement('div');
+    d.id = 'sp-gate';
+    d.innerHTML = '<div class="sp-kart"><h1>SPOODYMAN <span>GLOBAL</span></h1>' +
+      '<p>Raporları görüntülemek için şifre girin.</p>' +
+      '<form id="sp-form"><input id="sp-sifre" type="password" autocomplete="current-password" placeholder="Şifre" required>' +
+      '<button type="submit">Giriş</button></form><p id="sp-hata"></p></div>';
+    document.body.appendChild(d);
+    document.getElementById('sp-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      ozet(document.getElementById('sp-sifre').value).then(function(h){
+        if(h === OZET){
+          document.cookie = COOKIE + '=' + OZET + '; path=' + PATH + '; max-age=315360000; SameSite=Lax; Secure';
+          ac();
+        } else {
+          document.getElementById('sp-hata').textContent = 'Şifre hatalı.';
+        }
+      });
+    });
+  });
+})();
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chantilly — 5 Aralık 2026</title>
+<style>
+  :root{
+    --kirmizi:#b00020; --kirmizi-acik:#fdecec;
+    --turuncu:#8a5a00; --turuncu-acik:#fff3cd;
+    --yesil:#1f6b3a; --yesil-acik:#eaf5ee;
+    --mavi:#1f5f99; --mavi-acik:#eef5fb;
+    --mor:#5b2d8e; --mor-acik:#f3ecfa;
+    --cizgi:#ddd; --metin:#222; --soluk:#666;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:28px 16px 60px;background:#f4f5f7;color:var(--metin);font-family:"Segoe UI",Arial,sans-serif;line-height:1.5}
+  .wrap{max-width:1120px;margin:0 auto}
+  h1{font-size:26px;margin:0 0 6px}
+  .sub{color:var(--soluk);margin:0 0 18px}
+  .legend{background:#fff;border:1px solid var(--cizgi);border-radius:10px;padding:12px 14px;margin-bottom:18px;font-size:14px}
+  .legend-row{display:flex;align-items:center;gap:8px;margin:4px 0}
+  .legend-red{display:inline-block;width:18px;height:18px;background:var(--kirmizi-acik);border-left:4px solid var(--kirmizi)}
+  .legend-hidden{display:inline-block;background:var(--turuncu-acik);color:var(--turuncu);padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .race{background:#fff;border:1px solid var(--cizgi);border-radius:12px;padding:20px;margin:0 0 22px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+  .race h2{font-size:21px;margin:0 0 4px}
+  .race .meta{color:var(--soluk);font-size:14px;margin:0 0 14px}
+  .summary{list-style:none;padding:12px 14px;margin:0 0 16px;background:#f8f9fb;border:1px solid #e4e7ec;border-radius:8px}
+  .summary li{margin:5px 0;font-size:14px}
+  .summary strong{color:#111}
+  .verdict{border-left:4px solid var(--yesil);background:var(--yesil-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 12px;font-size:14px}
+  .verdict strong{color:var(--yesil)}
+  .atrview{border-left:4px solid var(--mavi);background:var(--mavi-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 12px;font-size:14px}
+  .atrview strong{color:var(--mavi)}
+  .atrview p.atr-uzman-secim{color:var(--soluk);font-size:13px;margin-top:8px}
+  .wire{border-left:4px solid var(--mor);background:var(--mor-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 16px;font-size:14px}
+  .wire strong{color:var(--mor)}
+  .verdict p,.atrview p,.wire p{margin:6px 0}
+  .verdict p:first-of-type,.atrview p:first-of-type,.wire p:first-of-type{margin-top:8px}
+  h3{font-size:16px;margin:18px 0 10px}
+  table{width:100%;border-collapse:collapse;margin-top:8px;font-size:14px}
+  th,td{padding:8px 10px;border-bottom:1px solid #e7e7e7;text-align:left;vertical-align:top}
+  th{background:#2f3337;color:#fff;font-weight:600}
+  td:nth-child(1),td:nth-child(3),td:nth-child(4){white-space:nowrap}
+  tr.popular td{color:var(--kirmizi);background:var(--kirmizi-acik);font-weight:600}
+  tr.popular td:first-child{border-left:4px solid var(--kirmizi)}
+  .hidden{display:inline-block;background:var(--turuncu-acik);color:var(--turuncu);padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .nr{color:#888;text-decoration:line-through}
+  .note{font-size:13px;color:var(--soluk);margin-top:10px}
+  .cupon{background:#fff;border:2px solid #2f3337;border-radius:12px;padding:20px;margin:0 0 22px}
+  .cupon h2{font-size:21px;margin:0 0 10px}
+  .cupon table{font-size:14px}
+  .src{font-size:12px;color:var(--soluk);margin-top:18px;text-align:center}
+  @media (max-width:720px){
+    body{padding:16px 8px 40px}
+    .race,.cupon{padding:14px}
+    table{font-size:12px}
+    th,td{padding:6px}
+  }
+  .race h2{font-size:19px;color:#222;font-weight:700;margin:0 0 6px}
+  .analiz{padding:10px 12px;background:#f7f9fb;border-left:3px solid #2f6f4f;margin:8px 0 10px}
+  .analiz p{margin:6px 0}
+  .analiz .etiket{font-weight:700;color:#2f6f4f;font-size:12.5px}
+  .analiz strong{color:#000}
+  .banko{background:#eaf5ee;border-left:4px solid #1f6b3a;padding:9px 12px;margin:0 0 12px;font-size:14px}
+  .banko strong{color:#14512b}
+  .fr{color:#1f5f99;font-weight:600;white-space:nowrap}
+  .ozet{margin:0 0 22px}
+  .ozet h2{font-size:18px;margin:0 0 8px}
+  table td:nth-child(1),table td:nth-child(4){white-space:nowrap}
+  .olbg{margin-top:16px;border-top:1px solid #e4e7ec;padding-top:12px}
+  .olbg h4{font-size:15px;margin:0 0 8px}
+  .olbg-ozet{background:#f8f9fb;border:1px solid #e4e7ec;border-radius:8px;padding:10px 12px;font-size:13px;margin:0 0 10px}
+  .olbg-at{border-top:1px dashed #e4e7ec;padding:9px 0 7px}
+  .olbg-at:first-of-type{border-top:0;padding-top:0}
+  .olbg-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:14px}
+  .olbg-head strong{color:#000}
+  .olbg-oran{font-weight:700;white-space:nowrap}
+  .olbg-yorum{font-size:13px;margin:4px 0 0}
+  .olbg-yorum strong{color:#111}
+  .olbg-bos{min-height:18px;border-bottom:1px dashed #e4e7ec;margin-top:4px}
+  .tipster-secimler{margin-top:22px;border-top:2px solid #1f6b3a;padding-top:12px;font-size:14px}
+   .tipster-secimler>h4{font-size:16px;color:#14512b;margin:0 0 8px}
+   .tipster-secimler p{margin:5px 0;line-height:1.6}
+   .tipster-secimler strong{color:#14512b}
+</style>
+<style>.dikkat{color:#ff5f6d;font-weight:700}</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Chantilly — 5 Aralık 2026</h1>
+  <p class="sub">Fransa · 8 koşu · saatler TSİ · at no/jokey Canalturf, oran Oddschecker, FR oy Equidia</p>
+  <div class="legend">
+    <div class="legend-row">Kırmızı satır = Oddschecker “Most Popular Bets” (gerçek bahis popülerliği); pasta kaç at gösterirse o kadar, veri yoksa kırmızı yok.</div>
+    <div class="legend-row">FR oy = Equidia topluluğunun 1. sıra oyu; yalnızca ilk üç aday, mavi yüzde olarak.</div>
+    <div class="legend-row">Banko = Canalturf BASE / ZEturf 1. sıra / Equidia Bases; kaynak adı yazılır.</div>
+    <div class="legend-row">Oran = Oddschecker en iyi ondalık fiyat; düşükten yükseğe sıralı.</div>
+    <div class="legend-row">N/R = koşmaz; tabloda en altta, oran — olarak gösterilir.</div>
+  </div>
+  <section class="ozet">
+    <h2>Banko özeti — kim kimi öneriyor?</h2>
+    <table>
+      <thead><tr><th>Koşu</th><th>Canalturf</th><th>ZEturf</th><th>Equidia</th><th>Ortak</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>1 - SAIDI EL FAL</td><td>1 - SAIDI EL FAL</td><td>1 - SAIDI EL FAL</td><td>1 - SAIDI EL FAL</td></tr>
+        <tr><td>2</td><td>2 - LORD CHANCELLOR</td><td>4 - COLOMBY</td><td>6 - FEELGOOD</td><td>yok</td></tr>
+        <tr><td>3</td><td>2 - SCINTILLO</td><td>2 - SCINTILLO</td><td>2 - SCINTILLO</td><td>2 - SCINTILLO</td></tr>
+        <tr><td>4</td><td>1 - HELLO JO</td><td>5 - DEAL</td><td>3 - MAGUELONE</td><td>yok</td></tr>
+        <tr><td>5</td><td>11 - EGERIA</td><td>8 - GADZART</td><td>8 - GADZART, 6 - DAME PHEDRE</td><td>yok</td></tr>
+        <tr><td>6</td><td>4 - TOUESSROK</td><td>7 - GOLDEN PACO</td><td>3 - BARSAC</td><td>yok</td></tr>
+        <tr><td>7</td><td>7 - BOBBY JEAN</td><td>7 - BOBBY JEAN</td><td>2 - THE WHEEL, 9 - ADWAN</td><td>yok</td></tr>
+        <tr><td>8</td><td>1 - MAGIC TREVILLE</td><td>3 - POLO BABY</td><td>3 - POLO BABY, 4 - MISSOURI</td><td>yok</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>1. Koşu — 13:53</h2>
+    <p class="meta">PRIX DE L'IMPASSE DES CARRIERES · satın alınabilir at koşusu, 1600 m, PSF (kum), sağ el, 4 yaş ve üstü, 10 at, birinciye 25.000 €.</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>Canalturf: <strong>1 - SAIDI EL FAL</strong> (fotoğraf), 45 değerindeki bu at ilk kez satın alınabilir at koşusuna çıkarılıyor ve açık bir birinci şans. <strong>5 - APAX</strong> ile <strong>2 - CHARENGO</strong>, ikisi de 41 değerinde, ardından güçlü biçimde önerilir.</p>
+      <p>ZEturf: Deneyimli <strong>1 - SAIDI EL FAL</strong> hedefini düşürüyor ve bu satın alınabilir at koşusunda kuşkusuz çok sayıda destekçi toplayacak. Kumun istikrarlı ismi ve uzmanı <strong>3 - CENTRAL PARK WEST</strong> ile işini bilen <strong>5 - APAX</strong>, Mario Baratti'nin atının en küçük zaafını kollayacak. Ortaya koyacak dereceleri olan <strong>10 - ZAKOSHA</strong>, doğru yoldaki <strong>8 - OUT OF AFRICA</strong> ve formunu yeniden bulan <strong>6 - CIEL DE PARIS</strong> ise daha çok üçüncülüğü hedefleyecek.</p>
+      <p>Equidia: <strong>1 - SAIDI EL FAL</strong> daha yüksek hedefler peşindeydi ve satın alınabilir at koşusundaki ilk çıkışı öncesinde açık ara öne çıkıyor. <strong>2 - CHARENGO</strong> ile <strong>3 - CENTRAL PARK WEST</strong>, 21 Ekim'de Deauville'de ikili bahsin kazananını oluşturmuştu ve ona yaklaşmayı deneyecekler. Deneyimli <strong>4 - LONGLAI</strong> ile <strong>5 - APAX</strong> ise arkalarından gelecek.</p>
+      <p><strong>3 - CENTRAL PARK WEST</strong>: Bu tip koşularda ilk üçte bitirme oranı %68; 19 keşide 13 kez girmiş.</p>
+      <p><strong>4 - LONGLAI</strong>: Yüzeyde kanıtlayacak hiçbir şeyi kalmayan bu İngiliz atı ilk kez buraya geliyor.</p>
+      <p><strong>5 - APAX</strong>: Julien Phelippon tarafından yeni satın alındı; onun bu tip koşulardaki isabetli gözü bilinir.</p>
+      <p><strong>1 - SAIDI EL FAL</strong>: İlkbaharda iyi bir seviyede denemişti ve ilk kez satın alınabilir at koşusuna çıkıyor.</p>
+      <p><strong>2 - CHARENGO</strong>: Bu seviyedeki tek çıkışında kazandıktan sonra el değiştirmişti.</p>
+      <p><strong>6 - CIEL DE PARIS</strong>: Yazın Normandiya'nın sentetik pistinde kazandığı kategoriye geri dönüyor.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf BASE, ZEturf 1. sıra ve Equidia Bases — <strong>1 - SAIDI EL FAL</strong>.</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>1</td><td>SAIDI EL FAL</td><td>PLOMMEE LéO.</td><td>3.5</td><td class="fr">%41</td></tr>
+        <tr><td>3</td><td>CENTRAL PARK WEST</td><td>TRULLIER T.</td><td>4.5</td><td class="fr">%37</td></tr>
+        <tr><td>5</td><td>APAX</td><td>VELON MLLE M.</td><td>6</td><td class="fr">%13</td></tr>
+        <tr><td>2</td><td>CHARENGO</td><td>BACHELOT T.</td><td>7</td><td class="fr"></td></tr>
+        <tr><td>6</td><td>CIEL DE PARIS</td><td>MADAMET A.</td><td>8.5</td><td class="fr"></td></tr>
+        <tr><td>8</td><td>OUT OF AFRICA</td><td>JOURNIAC H.</td><td>12</td><td class="fr"></td></tr>
+        <tr><td>10</td><td>ZAKOSHA</td><td>MARQUETTE MAX.</td><td>12</td><td class="fr"></td></tr>
+        <tr><td>4</td><td>LONGLAI</td><td>HAMELIN A.</td><td>13</td><td class="fr"></td></tr>
+        <tr><td>7</td><td>MODERN SPIRIT</td><td>CRASTUS A.</td><td>17</td><td class="fr"></td></tr>
+        <tr><td>9</td><td>BLUE HUNT</td><td>BOISSEAU L.</td><td>34</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>2. Koşu — 14:28</h2>
+    <p class="meta">PRIX DU PONCEL · satın alınabilir at koşusu, 1600 m, PSF (kum), sağ el, 3 yaş, 10 at, birinciye 22.100 €.</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>Canalturf: <strong>2 - LORD CHANCELLOR</strong> (fotoğraf), Chantilly'nin PSF pistinde 1600 metrede bir satın alınabilir at koşusunu kazanarak geliyor ve çok öne çıkacak; <strong>6 - FEELGOOD</strong> ile <strong>4 - COLOMBY</strong> de 38,5 ve 37,5 değerle teoride iki güzel şans.</p>
+      <p>ZEturf: Gelişim gösteren <strong>4 - COLOMBY</strong> bu satın alınabilir at koşusunda güveni hak ediyor. Nicolas Clément & Frauke Hermans'ın atına karşı muhalefeti prensipte <strong>6 - FEELGOOD</strong> yönetmeli; o da hedeflerini aşağı çekiyor. <strong>2 - LORD CHANCELLOR</strong> ise en iyi haliyle, nitekim kasım ayında bu pistte benzer bir grupta kazandı. Jokeyinin kilo indiriminden yararlanan <strong>5 - CODED ELEGANCE</strong>, yurt dışında büyük bir istikrar gösteren <strong>1 - FASTER THAN ROCKET</strong> ve bu tür bir grupta vazgeçilmez olan <strong>7 - DELIRE D'AMOUR</strong> seçkimizi tamamlayacak.</p>
+      <p>Equidia: Grubun en yüksek değerine sahip <strong>6 - FEELGOOD</strong>, bu kategorideki ilk çıkışında zorlu bir rakip olacağını duyuruyor. <strong>4 - COLOMBY</strong> benzer bir profile sahip ve ona en iyi karşılık verebilecek isim gibi görünüyor. Bu seviyede son kazanan <strong>2 - LORD CHANCELLOR</strong> ile Polonya'dan gelen <strong>1 - FASTER THAN ROCKET</strong> pusuda olacak. <strong>5 - CODED ELEGANCE</strong> ile <strong>3 - SOUTTER</strong> olası sürpriz isimler.</p>
+      <p><strong>6 - FEELGOOD</strong>: Halihazırda üç galibiyeti var, ikisi bu yüzeyde; ilk kez satın alınabilir at koşusuna çıkıyor.</p>
+      <p><strong>5 - CODED ELEGANCE</strong>: ABD'den gelen bu kısrak, şimdiye kadar gösterdiğinden daha iyisini yapabilecek kapasitede.</p>
+      <p><strong>4 - COLOMBY</strong>: Bu seviyedeki ilk denemesinde böyle bir koşuyu kaldırabileceğini göstermişti.</p>
+      <p><strong>2 - LORD CHANCELLOR</strong>: Bu tarz bir koşudaki ilk çıkışında karnesini güçlü biçimde açtı.</p>
+      <p><strong>3 - SOUTTER</strong>: Yeni renkleri altındaki ilk çıkışı (ağır zemin) yüzünden mahkûm edilmemeli.</p>
+      <p><strong>1 - FASTER THAN ROCKET</strong>: Hiç kazanmadı ama Polonya'dan deneyim ve belli bir potansiyelle geliyor.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf BASE — <strong>2 - LORD CHANCELLOR</strong> (ZEturf 1. sıra <strong>4 - COLOMBY</strong>; Equidia Bases <strong>6 - FEELGOOD</strong>).</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>4</td><td>COLOMBY</td><td>PASQUIER S.</td><td>2.75</td><td class="fr">%36</td></tr>
+        <tr><td>2</td><td>LORD CHANCELLOR</td><td>LECOEUVRE C.</td><td>5.5</td><td class="fr"></td></tr>
+        <tr><td>6</td><td>FEELGOOD</td><td>VILCHIEN A.</td><td>6</td><td class="fr">%41</td></tr>
+        <tr><td>1</td><td>FASTER THAN ROCKET</td><td>GRANDIN MAR.</td><td>6.5</td><td class="fr">%11</td></tr>
+        <tr><td>5</td><td>CODED ELEGANCE</td><td>VALLE SKAR MLLE F.</td><td>11</td><td class="fr"></td></tr>
+        <tr><td>9</td><td>BARISTO</td><td>CRASTUS A.</td><td>12</td><td class="fr"></td></tr>
+        <tr><td>7</td><td>DELIRE D'AMOUR</td><td>CARBONI CON.</td><td>17</td><td class="fr"></td></tr>
+        <tr><td>10</td><td>SILA MIA</td><td>FAVRIAUX MAL.</td><td>17</td><td class="fr"></td></tr>
+        <tr><td>8</td><td>UNION HELPER CEN</td><td>PICCONE T.</td><td>19</td><td class="fr"></td></tr>
+        <tr><td>3</td><td>SOUTTER</td><td>MABROUK LOU.</td><td>21</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>3. Koşu — 15:03</h2>
+    <p class="meta">PRIX DE FORMENTIN · ilk galibiyet koşusu (şartlı), 1400 m, PSF (kum), sağ el, 2 yaş, 11 at, birinciye 18.300 €.</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>Canalturf: <strong>2 - SCINTILLO</strong>, Francis-Henri Graffard tarafından çıkarılıyor (fotoğraf); 17 Kasım'da Chantilly'nin PSF pistinde 1400 metredeki ilk çıkışında starttan kötü kalkmasına rağmen iyi bir dördüncülük aldı. Zafer için ciddi bir aday. İstikrarlı ve deneyimli <strong>1 - LOUKPAN</strong> ile gelişim gösteren <strong>5 - XITIDE</strong> ise ardından değerlendirilebilir.</p>
+      <p>ZEturf: Kasım ortasında bu parkurda hoş bir ilk çıkış yapan <strong>2 - SCINTILLO</strong>, bu ilk galibiyet koşusunda bizim favorimiz olacak. Ancak Francis-Henri Graffard'ın atı için iş hiç de kolay değil; karşısında istikrarlı <strong>1 - LOUKPAN</strong> ve gelişime açık <strong>5 - XITIDE</strong> var. Büyük ilerleme kaydeden <strong>8 - SNEJINSKHA</strong>, yükselişteki <strong>6 - NOBLE ENVOY</strong> ve marjı ilginç görünen <strong>3 - GREAT THUNDER</strong> biraz geriden gelecek.</p>
+      <p>Equidia: Kaçınılmaz isim Francis-Henri Graffard tarafından çıkarılan <strong>2 - SCINTILLO</strong>, burada, sağlam bir grupta düzgün bir başlangıç yaptı ve bu kez zaferi oynamalı. Yine de iş hiç kolay değil: deneyimli <strong>1 - LOUKPAN</strong>, kumu keşfedecek <strong>3 - GREAT THUNDER</strong> ve doğru yoldaki dişi tay <strong>8 - SNEJINSKHA</strong> karşısında. <strong>10 - PUNTA ROJA</strong> ile <strong>5 - XITIDE</strong> ise potansiyel sürpriz isimler.</p>
+      <p><strong>1 - LOUKPAN</strong>: Sadece ikinciliklerle yetiniyor ama yetenekten yoksun değil ve deneyimini konuşturabilir.</p>
+      <p><strong>8 - SNEJINSKHA</strong>: Doğru yolda ilerliyor ve bu profilde en iyi sonucunu (3.) yeni aldı.</p>
+      <p><strong>5 - XITIDE</strong>: İlk iki koşusunda fena sayılmazdı ve ilerleyecek.</p>
+      <p><strong>3 - GREAT THUNDER</strong>: İşini yavaş yavaş öğreniyor ve kumdaki ilk çıkışında patlama yapabilir.</p>
+      <p><strong>2 - SCINTILLO</strong>: Burada, sağlam görünen bir grupta tatmin edici bir başlangıç yaptı.</p>
+      <p><strong>10 - PUNTA ROJA</strong>: İlk çıkışında <strong>2 - SCINTILLO</strong> ile başa baş kalmıştı ama hemen ardından hayal kırıklığı yarattı.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf BASE, ZEturf 1. sıra ve Equidia Bases — <strong>2 - SCINTILLO</strong>.</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>2</td><td>SCINTILLO</td><td>BARZALONA M.</td><td>3.13</td><td class="fr">%68</td></tr>
+        <tr><td>1</td><td>LOUKPAN</td><td>PASQUIER S.</td><td>3.75</td><td class="fr">%11</td></tr>
+        <tr><td>8</td><td>SNEJINSKHA</td><td>TRULLIER T.</td><td>7.5</td><td class="fr">%14</td></tr>
+        <tr><td>5</td><td>XITIDE</td><td>LABATE BRY.</td><td>9.5</td><td class="fr"></td></tr>
+        <tr><td>6</td><td>NOBLE ENVOY</td><td>MADAMET A.</td><td>11</td><td class="fr"></td></tr>
+        <tr><td>3</td><td>GREAT THUNDER</td><td>THOMAS RON.</td><td>12</td><td class="fr"></td></tr>
+        <tr><td>10</td><td>PUNTA ROJA</td><td>CARBONI CON.</td><td>15</td><td class="fr"></td></tr>
+        <tr><td>11</td><td>AINGERU BATEK</td><td>PICCONE T.</td><td>21</td><td class="fr"></td></tr>
+        <tr><td>4</td><td>BLUE STONE</td><td>SAHAJASEIN RYA.</td><td>26</td><td class="fr"></td></tr>
+        <tr><td>7</td><td>TWIST OF FAME</td><td>VILCHIEN A.</td><td>26</td><td class="fr"></td></tr>
+        <tr><td>9</td><td>BEAUTIFUL APPLAUSE</td><td>MANGIONE R.</td><td>34</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>4. Koşu — 15:40</h2>
+    <p class="meta">PRIX DU MONT GRIFFON · şartlı koşu, 1900 m, PSF (kum), sağ el, 3 yaş, 8 at, birinciye 32.000 €.</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>Canalturf: <strong>1 - HELLO JO</strong> (fotoğraf), Deauville'in PSF pistinde bir satın alınabilir at koşusunda üçüncü olarak gelen 44 değerinde bir tay; bu 1. sınıf koşusunun iyi şansları arasında, bu yıl en iyi yaptıklarıyla değerlendirilen <strong>5 - DEAL</strong> ve <strong>4 - NITY GALESTE</strong> ile birlikte. <strong>6 - LOUIZA</strong>, 31 Ekim'de Deauville'in PSF pistinde 1900 metrede bir handikapta üçüncü olmuştu; göz ardı edilmemeli.</p>
+      <p>ZEturf: Bu 1. sınıf koşusunda zafer prensipte bir yanda dönüşünde ilerleme gösterebilecek deneyimli <strong>5 - DEAL</strong>, diğer yanda formuna yaklaşan istikrarlı <strong>1 - HELLO JO</strong> arasında geçmeli. Formunu belirgin biçimde yeniden bulan <strong>6 - LOUIZA</strong>, şu sıralar tam olgunluğa ulaşan <strong>3 - MAGUELONE</strong> ve işini bilen <strong>2 - CENTAURI</strong> bu düelloya ortak olmaya çalışacak.</p>
+      <p>Equidia: Göründüğünden çok daha açık bir koşu. <strong>3 - MAGUELONE</strong>'u deneyelim; karnesini iyi bir üslupla açtı ve yükselişte görünüyor. Buna karşılık en çok göze çarpanlardan <strong>1 - HELLO JO</strong> yakınlarda bir satın alınabilir at koşusunda yenildi, <strong>2 - CENTAURI</strong> ise bu sonbaharda İspanya'da hayal kırıklığı yarattı. İnatçı dişi tay <strong>6 - LOUIZA</strong> ise son sözünü söylemiş değil.</p>
+      <p><strong>2 - CENTAURI</strong>: Bu iyi tay, İspanya'daki vasat performansların ardından memleketine dönüyor.</p>
+      <p><strong>1 - HELLO JO</strong>: Yakınlarda kazanamayarak hayal kırıklığı yarattı ama yine de birinci şans olarak duruyor.</p>
+      <p><strong>6 - LOUIZA</strong>: Çabaya dayanıklı bu dişi tay, kumdaki ilk çıkışında güzel bir final yapmıştı.</p>
+      <p><strong>3 - MAGUELONE</strong>: Sağlam bir grupta karnesini hoş bir biçimde açtı ve sınıf atlayabilir.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf BASE — <strong>1 - HELLO JO</strong> (ZEturf 1. sıra <strong>5 - DEAL</strong>; Equidia Bases <strong>3 - MAGUELONE</strong>).</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>6</td><td>LOUIZA</td><td>HAMELIN A.</td><td>4.5</td><td class="fr">%16</td></tr>
+        <tr><td>5</td><td>DEAL</td><td>BARZALONA M.</td><td>5</td><td class="fr"></td></tr>
+        <tr><td>1</td><td>HELLO JO</td><td>PLOMMEE LéO.</td><td>5.5</td><td class="fr">%10</td></tr>
+        <tr><td>2</td><td>CENTAURI</td><td>SOUMILLON C.</td><td>6</td><td class="fr"></td></tr>
+        <tr><td>3</td><td>MAGUELONE</td><td>GRANDIN MAR.</td><td>7</td><td class="fr">%56</td></tr>
+        <tr><td>4</td><td>NITY GALESTE</td><td>LECOEUVRE C.</td><td>8</td><td class="fr"></td></tr>
+        <tr><td>8</td><td>MAINE</td><td>CORALLO E.</td><td>9.5</td><td class="fr"></td></tr>
+        <tr><td>7</td><td>CALVADOS DUBOIS</td><td>PACAUT MME COR.</td><td>41</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>5. Koşu — 16:15</h2>
+    <p class="meta">PRIX DU CARREFOUR DES FONDS HOUCHARD · bölünmüş handikap, 1800 m, PSF (kum), sağ el, 2 yaş, 14 at, birinciye 22.100 €.</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>Canalturf: <strong>11 - EGERIA</strong> (fotoğraf), 21 Kasım'da Deauville'in PSF pistinde 1900 metrede bir satın alınabilir at koşusunda ikinci olmuştu; 29,5 değerle bu handikapta öne çıkabilecek gibi görünüyor. Son denemelerinde memnun eden <strong>7 - LE TROCA</strong>, <strong>8 - GADZART</strong> ve <strong>6 - DAME PHEDRE</strong> ise ardından değerlendirilmeyi hak ediyor.</p>
+      <p>ZEturf: Ekim ayında Deauville kumundaki ilk handikap katılımında üçüncü olan <strong>8 - GADZART</strong> bu koşuda zorlu bir rakip olacağını duyuruyor. Ancak Henri-Alex Pantall'ın atı öncelikle formunu belirgin biçimde yeniden bulan <strong>7 - LE TROCA</strong> ile şu sıralar tam olgunluğa ulaşan <strong>11 - EGERIA</strong>'nın adaylıklarından çekinmeli. Hâlâ gelişime açık ama bu tür bir grupta tam anlamıyla patlama yapabilecek <strong>6 - DAME PHEDRE</strong>; genel olarak takdire değer bir istikrar gösteren ve jokeyinin kilo indiriminden yararlanacak <strong>14 - ULTIMO MINUTO</strong> ile <span class="dikkat">dikkat</span> edilmesi gereken <strong>12 - DIAMANTE</strong> de alıcı bulacak. Mütevazı bir ağırlıkla koşan <strong>2 - DICTYNNA</strong> ise heyecan arayanların ilgisini çekecek.</p>
+      <p>Equidia: Bu seviyede kesinlikle bir zafere aday <strong>8 - GADZART</strong> ile süper formdaki bir ahırdan gelen <strong>6 - DAME PHEDRE</strong> bahisçilerin ilgisini paylaşacak. Tablonun altında <strong>11 - EGERIA</strong> ve <strong>12 - DIAMANTE</strong> potansiyel sürpriz isimler. Öncelikle jokeyi tarafından seçilen <strong>3 - LUCKY VOWS</strong>, ciddi <strong>14 - ULTIMO MINUTO</strong> ve doğru yoldaki <strong>7 - LE TROCA</strong> birer olasılık.</p>
+      <p><strong>14 - ULTIMO MINUTO</strong>: Deneyimini ve tablonun altında jokeyinin kilo indirimini öne sürebilir.</p>
+      <p><strong>12 - DIAMANTE</strong>: İlk handikabında fena sayılmazdı ve patlama yapabilir.</p>
+      <p><strong>8 - GADZART</strong>: İlk handikabında çok ileri gitmişti ve daha ekonomik koşarsa zaferi oynayabilir.</p>
+      <p><strong>3 - LUCKY VOWS</strong>: Son sonuçlarının gösterdiğinden daha iyi ve jokeyinin güvenini koruyor.</p>
+      <p><strong>7 - LE TROCA</strong>: Çimdeki ilginç performansıyla geliyor ama jokey değiştirmek zorunda.</p>
+      <p><strong>6 - DAME PHEDRE</strong>: Süper formdaki bir antrenmana bağlı ve ilk handikabında hemen öne çıkabilir.</p>
+      <p><strong>11 - EGERIA</strong>: Deauville'in sentetik pistinde (2.) yeni çevresinin iştahını kabarttı.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> ZEturf 1. sıra ve Equidia Bases — <strong>8 - GADZART</strong> (Canalturf BASE <strong>11 - EGERIA</strong>; Equidia Bases <strong>6 - DAME PHEDRE</strong>).</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>8</td><td>GADZART</td><td>PASQUIER S.</td><td>4</td><td class="fr">%51</td></tr>
+        <tr><td>6</td><td>DAME PHEDRE</td><td>BACHELOT T.</td><td>4.5</td><td class="fr">%27</td></tr>
+        <tr><td>11</td><td>EGERIA</td><td>HAMELIN A.</td><td>6.5</td><td class="fr">%19</td></tr>
+        <tr><td>4</td><td>FELICIE D'OR</td><td>PICCONE T.</td><td>9.5</td><td class="fr"></td></tr>
+        <tr><td>12</td><td>DIAMANTE</td><td>MANGIONE R.</td><td>11</td><td class="fr"></td></tr>
+        <tr><td>14</td><td>ULTIMO MINUTO</td><td>BAILS MLLE L.</td><td>12</td><td class="fr"></td></tr>
+        <tr><td>1</td><td>LORENZO</td><td>TRULLIER T.</td><td>13</td><td class="fr"></td></tr>
+        <tr><td>3</td><td>LUCKY VOWS</td><td>COLLET-VIDAL MLLE C.</td><td>13</td><td class="fr"></td></tr>
+        <tr><td>7</td><td>LE TROCA</td><td>ZEESHAAN SAHEBJAN MOH.</td><td>15</td><td class="fr"></td></tr>
+        <tr><td>10</td><td>TOOCOOLTOBECOOL</td><td>GRANDIN MAR.</td><td>15</td><td class="fr"></td></tr>
+        <tr><td>5</td><td>ARIZONA'S VICTORIA</td><td>BAZIRE P.</td><td>17</td><td class="fr"></td></tr>
+        <tr><td>2</td><td>DICTYNNA</td><td>LERNER M.</td><td>19</td><td class="fr"></td></tr>
+        <tr><td>13</td><td>FONTANA DI TREVI</td><td>VALLE SKAR MLLE F.</td><td>26</td><td class="fr"></td></tr>
+        <tr><td>9</td><td>GRACELLO</td><td>BOISSEAU L.</td><td>34</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>6. Koşu — 16:50</h2>
+    <p class="meta">PRIX DU CARREFOUR DES BOULEAUX · bölünmüş handikap, 1800 m, PSF (kum), sağ el, 2 yaş, 14 at, birinciye 25.900 €.</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>Canalturf: <strong>4 - TOUESSROK</strong>, Patrice Cottier tarafından çıkarılıyor (fotoğraf); 17 Kasım'da Lyon-La Soie'deki galibiyeti göz önüne alındığında büyük bir güveni hak ediyor. Son çıkışlarında memnun eden <strong>1 - SUNNY QUEEN</strong>, <strong>2 - KERHOULEN</strong> ve <strong>3 - BARSAC</strong> ise üç başka güzel şans.</p>
+      <p>ZEturf: Şu sıralar tam olgunluğa ulaşan <strong>7 - GOLDEN PACO</strong>, değeri yukarı çekilmesine rağmen bu handikapta üst üste üçüncü galibiyetini hedefliyor. Ancak en iyi halindeki <strong>10 - ROUGE PERRIERS</strong>, Jérémy Da Silva'nın atına güzel bir karşılık vermeli; her çıkışında ilerleyen <strong>4 - TOUESSROK</strong> ile birlikte. Doğru yoldaki <strong>3 - BARSAC</strong>, bu tür turnuvalara ilk katılımında ihtiyatlı bir ağırlıkla koşuyor; formda ve tablonun altında iyi konumlanan <strong>13 - SELINUNTE</strong> ile bu rekabet seviyesinde olası bir sürpriz olan <strong>2 - KERHOULEN</strong>, kombinasyon kuponlarınız için olasılıklar oluşturuyor. Deneyimli <strong>1 - SUNNY QUEEN</strong> ise işleri karıştırabilecek durumda!</p>
+      <p>Equidia: O günden bu yana üç galibiyet üst üste alan Corbusier'i yendiği için <strong>3 - BARSAC</strong> bu kaliteli handikapta bizim favorimiz olacak. Bu seviyede ve bu parkurda kazanan <strong>1 - SUNNY QUEEN</strong>, bizim favorimiz gibi karnesini La Soie'de açan <strong>4 - TOUESSROK</strong> ve satın alınabilir at koşusundan akıllıca bir alım olan <strong>10 - ROUGE PERRIERS</strong> de güzel olasılıklar. <strong>6 - KLEINE STER</strong> ile <strong>2 - KERHOULEN</strong> bu kategorideki ilk denemelerinde patlama yapabilir.</p>
+      <p><strong>1 - SUNNY QUEEN</strong>: Bu parkurda şık biçimde kazandı ve beş poundluk cezasını aşabilir.</p>
+      <p><strong>10 - ROUGE PERRIERS</strong>: Mickaël Seror'un antrenmanındaki ilk denemesinde bu seviyede az farkla kaçırdı.</p>
+      <p><strong>2 - KERHOULEN</strong>: Belirgin bir potansiyeli var; tek dezavantajı yarışta kumu ilk kez keşfetmesi.</p>
+      <p><strong>3 - BARSAC</strong>: Karnesini, hemen ardından üç kez kazanan bir tayı yenerek açtı.</p>
+      <p><strong>7 - GOLDEN PACO</strong>: Tam olgunluğa ulaştı ama beş poundluk cezayla daha güçlü bir rakipler topluluğuna giriyor.</p>
+      <p><strong>6 - KLEINE STER</strong>: Artık handikaplara katılma hakkı var ve ilk denemede patlama yapabilir.</p>
+      <p><strong>4 - TOUESSROK</strong>: Kumdaki ilk denemesinde kolayca kazandı ve handikapları keşfediyor.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf BASE — <strong>4 - TOUESSROK</strong> (ZEturf 1. sıra <strong>7 - GOLDEN PACO</strong>; Equidia Bases <strong>3 - BARSAC</strong>).</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>SUNNY QUEEN</td><td>PASQUIER S.</td><td>5</td><td class="fr"></td></tr>
+        <tr><td>4</td><td>TOUESSROK</td><td>BARZALONA M.</td><td>5</td><td class="fr">%19</td></tr>
+        <tr><td>10</td><td>ROUGE PERRIERS</td><td>PROVOST D.</td><td>5</td><td class="fr">%24</td></tr>
+        <tr><td>3</td><td>BARSAC</td><td>THOMAS RON.</td><td>7</td><td class="fr">%32</td></tr>
+        <tr><td>2</td><td>KERHOULEN</td><td>BAZIRE P.</td><td>9.5</td><td class="fr"></td></tr>
+        <tr><td>13</td><td>SELINUNTE</td><td>VALLE SKAR MLLE F.</td><td>10</td><td class="fr"></td></tr>
+        <tr><td>7</td><td>GOLDEN PACO</td><td>CRASTUS A.</td><td>11</td><td class="fr"></td></tr>
+        <tr><td>6</td><td>KLEINE STER</td><td>LEMAITRE A.</td><td>15</td><td class="fr"></td></tr>
+        <tr><td>8</td><td>SKY NOVA</td><td>FAVRIAUX MAL.</td><td>17</td><td class="fr"></td></tr>
+        <tr><td>12</td><td>CHERIMINE</td><td>PACAUT MME COR.</td><td>21</td><td class="fr"></td></tr>
+        <tr><td>14</td><td>FOOT LOOSE</td><td>PLOMMEE LéO.</td><td>21</td><td class="fr"></td></tr>
+        <tr><td>9</td><td>CARMENNA</td><td>PROTTI MAR.</td><td>26</td><td class="fr"></td></tr>
+        <tr><td>5</td><td>SWEET ROSE</td><td>VILCHIEN A.</td><td>34</td><td class="fr"></td></tr>
+        <tr><td>11</td><td>LES COSMIQUES</td><td>MANGIONE R.</td><td>34</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>7. Koşu — 17:32</h2>
+    <p class="meta">PRIX DE LA ROUTE DU MANEGE · kategori handikap (bölünmüş), 1600 m, PSF (kum), sağ el, 4 yaş ve üstü, 14 at, birinciye 14.400 €.</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>Canalturf: <strong>7 - BOBBY JEAN</strong> (fotoğraf), 23 Ocak'ta Chantilly'nin PSF pistinde 1600 metrede 4. sınıf bir handikapta ikinci olmuştu; potansiyel bir kazanan. Formlarını yeni teyit eden <strong>8 - GALILEE DREAM</strong>, <strong>9 - ADWAN</strong> ve <strong>2 - THE WHEEL</strong> ise üç başka iyi olasılık.</p>
+      <p>ZEturf: Formunu belirgin biçimde yeniden bulan ve artık 20 değerle çok rekabetçi olan <strong>7 - BOBBY JEAN</strong>, bu handikabın ardından seçkin bir performans imza atmaya hazır. En iyi halinde ve formuna yakın <strong>2 - THE WHEEL</strong> ile yükselişteki <strong>8 - GALILEE DREAM</strong>, Jérémy Da Silva'nın atına karşı muhalefeti yönetecek. Kumda etkili <strong>11 - GOLDEN TRIP</strong>, bu tür bir grupta vazgeçilmez <strong>9 - ADWAN</strong> ve yine jokeyinin kilo indiriminden yararlanan <strong>4 - PACO</strong> da ilk sıralar için meşru hedefler taşıyacak. İşini bilen <strong>12 - ZAAHIR</strong> ile <strong>10 - ZOUBAREVA</strong> sürpriz sevenlerin ilgisini çekecek.</p>
+      <p>Equidia: <strong>2 - THE WHEEL</strong> yarışına yaklaşıyor ama yüzey değiştiriyor. Muhtemelen ya çok iyi ya çok kötü olacak. <strong>9 - ADWAN</strong> yakınlarda burada çok ileri gitmişti ve kuşkusuz daha fazla destek görecek. İlk kez Avustralya tipi gözlük takacak olan <strong>4 - PACO</strong>, sonunda hakkında çıkan olumlu söylentileri haklı çıkarabilir. <strong>11 - GOLDEN TRIP</strong> yükselişte. Kağıt üstünde ayrılmaz ikili olan <strong>7 - BOBBY JEAN</strong> ile <strong>8 - GALILEE DREAM</strong> de söz sahibi olacak.</p>
+      <p><strong>4 - PACO</strong>: Son zamanlarda destekli çıkıyor ve ilk kez Avustralya tipi gözlük takacak.</p>
+      <p><strong>11 - GOLDEN TRIP</strong>: Yükselişte ve kariyerindeki tek galibiyetinin parkurunda koşuyor.</p>
+      <p><strong>9 - ADWAN</strong>: Aynı handikabın diğer ayağında iyi şansa sahip 11 - CEMBALLO'yu yeni geçti.</p>
+      <p><strong>8 - GALILEE DREAM</strong>: Burada <strong>7 - BOBBY JEAN</strong>'in hemen ardından bitirdi ve üçüncülüğü hedefleyebilir.</p>
+      <p><strong>10 - ZOUBAREVA</strong>: 7 Kasım Deauville galibiyetini teyit edemedi ama mahkûm edilmemeli.</p>
+      <p><strong>7 - BOBBY JEAN</strong>: Bu parkurda benzer bir koşuda ikinci olarak yeniden ortaya çıktı.</p>
+      <p><strong>2 - THE WHEEL</strong>: Yarışını arıyor ve perşembe günü burada yeniden kazanmaya başlayan bir ahırdan geliyor.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf BASE ve ZEturf 1. sıra — <strong>7 - BOBBY JEAN</strong> (Equidia Bases <strong>2 - THE WHEEL</strong>, <strong>9 - ADWAN</strong>).</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>9</td><td>ADWAN</td><td>GROSSO MLLE L.</td><td>5</td><td class="fr"></td></tr>
+        <tr><td>2</td><td>THE WHEEL</td><td>VALLE SKAR MLLE F.</td><td>6</td><td class="fr">%74</td></tr>
+        <tr><td>7</td><td>BOBBY JEAN</td><td>LECOEUVRE C.</td><td>6</td><td class="fr">%6</td></tr>
+        <tr><td>4</td><td>PACO</td><td>VELON MLLE M.</td><td>7</td><td class="fr">%9</td></tr>
+        <tr><td>11</td><td>GOLDEN TRIP</td><td>BAZIRE P.</td><td>8</td><td class="fr"></td></tr>
+        <tr><td>8</td><td>GALILEE DREAM</td><td>TRULLIER T.</td><td>8.5</td><td class="fr"></td></tr>
+        <tr><td>6</td><td>REGALIENNE</td><td>BOISSEAU L.</td><td>13</td><td class="fr"></td></tr>
+        <tr><td>1</td><td>CHARM WRENS</td><td>LABATE BRY.</td><td>15</td><td class="fr"></td></tr>
+        <tr><td>10</td><td>ZOUBAREVA</td><td>RATSIMIHAH ANDRIANTSOA ALO.</td><td>17</td><td class="fr"></td></tr>
+        <tr><td>13</td><td>TIGRE DORE</td><td>CRASTUS A.</td><td>17</td><td class="fr"></td></tr>
+        <tr><td>12</td><td>ZAAHIR</td><td>MADAMET A.</td><td>21</td><td class="fr"></td></tr>
+        <tr><td>3</td><td>VALIABAD</td><td>BAILS MLLE L.</td><td>26</td><td class="fr"></td></tr>
+        <tr><td>5</td><td>WITH ZEST</td><td>MARQUETTE MAX.</td><td>34</td><td class="fr"></td></tr>
+        <tr><td>14</td><td>MADDOX</td><td>MABROUK LOU.</td><td>34</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>8. Koşu — 18:07</h2>
+    <p class="meta">PRIX DE LA ROUTE DES COQUINS · kategori handikap (bölünmüş), 1600 m, PSF (kum), sağ el, 4 yaş ve üstü, 15 at, birinciye 17.300 €.</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>Canalturf: <strong>1 - MAGIC TREVILLE</strong> (fotoğraf), 23 Kasım'da Chantilly'nin PSF pistinde 1600 metrede 3. sınıf bir handikapta üçüncü olmuştu; büyük bir güveni hak ediyor. İyi performanslardan oluşan güzel bir seriyle gelen <strong>4 - MISSOURI</strong>, <strong>3 - POLO BABY</strong> ve <strong>5 - LE CHAT BOTTE</strong> ise üç başka güzel olasılık.</p>
+      <p>ZEturf: <strong>3 - POLO BABY</strong>'de bütün ışıklar yeşil! Şu sıralar tam formunda olan Polo Baby, cezaya rağmen, çok spekülatif Z5'in desteklediği bu handikapta zorlu bir rakip olacağını duyuruyor. Ona öncelikle genel olarak güzel bir istikrar gösteren <strong>13 - POKROV</strong> ve son çıkışlarının kanıtladığı gibi en iyi halindeki <strong>1 - MAGIC TREVILLE</strong> karşı çıkacak. Formda ve sentetik pistte etkili <strong>4 - MISSOURI</strong>, yükselişte olan ve artık değer ölçeğinde iyi konumlanan <strong>12 - ASTON JUAN</strong> ile bu tür bir grupta vazgeçilmez olan <strong>9 - GRAY D'ALBION</strong> ikinci sırada gelecek. İşini bilen <strong>5 - LE CHAT BOTTE</strong> ve gelişim gösteren <strong>11 - CEMBALLO</strong> ise bitişte işleri karıştırabilecek durumda.</p>
+      <p>Equidia: Formdaki bir antrenmana bağlı ve kendisi de zirvede olan <strong>3 - POLO BABY</strong>, kuma dönüşünde büyük bir vurgun yapabilir. Kağıt üstünde ayrılmaz ikili <strong>4 - MISSOURI</strong> ile <strong>1 - MAGIC TREVILLE</strong> hâlâ güzel bir şansı savunuyor; tıpkı, ilginç biçimde hâlâ ilk galibiyetini alamamış <strong>11 - CEMBALLO</strong> ve burada yakınlarda kazanan <strong>9 - GRAY D'ALBION</strong> gibi. <strong>10 - ELENKA</strong> ile <strong>5 - LE CHAT BOTTE</strong> daha çok çim uzmanı ama yine de yarış dışı değiller.</p>
+      <p><strong>5 - LE CHAT BOTTE</strong>: Formda ama kumda belirgin biçimde daha az etkili.</p>
+      <p><strong>4 - MISSOURI</strong>: Yakınlarda burada sert bir rakibe takıldı ve bu kez zaferi oynamalı.</p>
+      <p><strong>9 - GRAY D'ALBION</strong>: Bu parkurda yeniden kazandı ve bu kez bir kilo indiriminden yararlanıyor.</p>
+      <p><strong>10 - ELENKA</strong>: Her zaman elinden geleni yapıyor ama cumartesi kullanılacak yüzeyde referansı az.</p>
+      <p><strong>3 - POLO BABY</strong>: Büyük formda ve sentetik kum pistine dönüşünde seriyi sürdürebilir.</p>
+      <p><strong>1 - MAGIC TREVILLE</strong>: Burada <strong>4 - MISSOURI</strong> ile neredeyse başa baş kaldı ve podyumda yeri var.</p>
+      <p><strong>11 - CEMBALLO</strong>: Her zaman çok destekli çıkıyor ve 5 yaşında hâlâ ilk galibiyetini alamamış biri olarak kazanmayı hak ediyor.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> ZEturf 1. sıra ve Equidia Bases — <strong>3 - POLO BABY</strong> (Canalturf BASE <strong>1 - MAGIC TREVILLE</strong>; Equidia Bases <strong>4 - MISSOURI</strong>).</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>4</td><td>MISSOURI</td><td>MADAMET A.</td><td>5</td><td class="fr">%9</td></tr>
+        <tr><td>11</td><td>CEMBALLO</td><td>BACHELOT T.</td><td>6</td><td class="fr">%23</td></tr>
+        <tr><td>3</td><td>POLO BABY</td><td>PACAUT MME COR.</td><td>6.5</td><td class="fr">%46</td></tr>
+        <tr><td>1</td><td>MAGIC TREVILLE</td><td>GRANDIN MAR.</td><td>8</td><td class="fr"></td></tr>
+        <tr><td>13</td><td>POKROV</td><td>JOURNIAC H.</td><td>8.5</td><td class="fr"></td></tr>
+        <tr><td>9</td><td>GRAY D'ALBION</td><td>LABATE BRY.</td><td>12</td><td class="fr"></td></tr>
+        <tr><td>5</td><td>LE CHAT BOTTE</td><td>COLLET-VIDAL MLLE C.</td><td>13</td><td class="fr"></td></tr>
+        <tr><td>10</td><td>ELENKA</td><td>PICCONE T.</td><td>13</td><td class="fr"></td></tr>
+        <tr><td>8</td><td>SECRET FEELING</td><td>LECOEUVRE C.</td><td>15</td><td class="fr"></td></tr>
+        <tr><td>14</td><td>LES TROIS VALLEES</td><td>BAZIRE P.</td><td>17</td><td class="fr"></td></tr>
+        <tr><td>2</td><td>FELICIA STORM</td><td>VELON MLLE M.</td><td>21</td><td class="fr"></td></tr>
+        <tr><td>6</td><td>LORD ASRIEL D ALME</td><td>CRASTUS A.</td><td>21</td><td class="fr"></td></tr>
+        <tr><td>12</td><td>ASTON JUAN</td><td>HAMELIN A.</td><td>21</td><td class="fr"></td></tr>
+        <tr><td>15</td><td>FERNANDO</td><td>BOISSEAU L.</td><td>21</td><td class="fr"></td></tr>
+        <tr><td>7</td><td>LADY LUCK</td><td>RATSIMIHAH ANDRIANTSOA ALO.</td><td>41</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <p class="src">Kaynak: Canalturf (partants, yorum, seçim), ZEturf (yorum, sıralama), Equidia (yorum, Bases, topluluk 1. sıra oyu), Oddschecker (en iyi ondalık oran, Most Popular Bets). 5 Aralık 2026, Chantilly.</p>
+</div>
+</body>
+</html>
