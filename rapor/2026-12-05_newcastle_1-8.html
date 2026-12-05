@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+
+<style data-sp-gate>
+html.sp-locked body > *:not(#sp-gate){display:none!important}
+#sp-gate{position:fixed;inset:0;z-index:2147483647;background:var(--color-ink);display:flex;align-items:center;justify-content:center;padding:20px;color:var(--color-paper);font-family:var(--font-body)}
+.sp-kart{background:var(--color-sheet);border-top:var(--rule-bar) solid var(--color-accent);max-width:420px;width:100%;padding:var(--space-xl);color:var(--color-ink)}
+.sp-kart h1{margin:0 0 var(--space-xs);font-family:var(--font-display);font-size:var(--text-2xl);font-weight:600;letter-spacing:-0.02em;line-height:1}
+.sp-kart h1 span{color:var(--color-muted)}
+.sp-kart p{color:var(--color-muted);font-size:var(--text-sm);margin:0 0 var(--space-md)}
+.sp-kart input{width:100%;box-sizing:border-box;min-height:48px;padding:0 var(--space-md);border:var(--rule-hair) solid var(--color-muted);border-radius:0;background:var(--color-paper);color:var(--color-ink);font:400 var(--text-md)/1.4 var(--font-body)}
+.sp-kart button{margin-top:var(--space-sm);width:100%;min-height:48px;border:var(--rule-hair) solid var(--color-accent);border-radius:2px;background:var(--color-accent);color:var(--color-accent-ink);font:500 var(--text-md)/1 var(--font-display);cursor:pointer}
+.sp-kart button:hover{background:var(--color-accent-2)}
+#sp-hata{color:var(--color-error);height:16px;margin:var(--space-xs) 0 0!important;font-size:var(--text-sm)!important}
+</style>
+<script>
+(function(){
+  var TUZ='spoodyman-global-2026', OZET='6fe2b7e9b97b78674567d9f3f2bd0b3c0a7035515feffd36903261b03e6b5fcf', COOKIE='spoody_global';
+  var PATH = location.pathname.indexOf('/global/') === 0 ? '/global/' : '/';
+  function ozet(s){
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(TUZ + s))
+      .then(function(b){
+        return Array.prototype.map.call(new Uint8Array(b), function(x){
+          return ('0' + x.toString(16)).slice(-2);
+        }).join('');
+      });
+  }
+  function girisli(){
+    return document.cookie.split('; ').some(function(c){ return c === COOKIE + '=' + OZET; });
+  }
+  function ga(){
+    if(window.__sp_ga) return;
+    window.__sp_ga = 1;
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', 'G-N0CWBQ8K4X');
+    var s = document.createElement('script');
+    s.async = 1;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-N0CWBQ8K4X';
+    document.head.appendChild(s);
+  }
+  function ac(){
+    document.documentElement.classList.remove('sp-locked');
+    var g = document.getElementById('sp-gate');
+    if(g) g.remove();
+    ga();
+  }
+  if(girisli()){ ac(); return; }
+  document.documentElement.classList.add('sp-locked');
+  document.addEventListener('DOMContentLoaded', function(){
+    if(document.getElementById('sp-gate')) return;
+    var d = document.createElement('div');
+    d.id = 'sp-gate';
+    d.innerHTML = '<div class="sp-kart"><h1>SPOODYMAN <span>GLOBAL</span></h1>' +
+      '<p>Raporları görüntülemek için şifre girin.</p>' +
+      '<form id="sp-form"><input id="sp-sifre" type="password" autocomplete="current-password" placeholder="Şifre" required>' +
+      '<button type="submit">Giriş</button></form><p id="sp-hata"></p></div>';
+    document.body.appendChild(d);
+    document.getElementById('sp-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      ozet(document.getElementById('sp-sifre').value).then(function(h){
+        if(h === OZET){
+          document.cookie = COOKIE + '=' + OZET + '; path=' + PATH + '; max-age=315360000; SameSite=Lax; Secure';
+          ac();
+        } else {
+          document.getElementById('sp-hata').textContent = 'Şifre hatalı.';
+        }
+      });
+    });
+  });
+})();
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Newcastle 1-8. Koşular — 05.12.2026</title>
+<style>
+  :root{
+    --kirmizi:#b00020; --kirmizi-acik:#fdecec;
+    --turuncu:#8a5a00; --turuncu-acik:#fff3cd;
+    --yesil:#1f6b3a; --yesil-acik:#eaf5ee;
+    --mavi:#1f5f99; --mavi-acik:#eef5fb;
+    --mor:#5b2d8e; --mor-acik:#f3ecfa;
+    --cizgi:#ddd; --metin:#222; --soluk:#666;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:28px 16px 60px;background:#f4f5f7;color:var(--metin);font-family:"Segoe UI",Arial,sans-serif;line-height:1.5}
+  .wrap{max-width:1120px;margin:0 auto}
+  h1{font-size:26px;margin:0 0 6px}
+  .sub{color:var(--soluk);margin:0 0 18px}
+  .legend{background:#fff;border:1px solid var(--cizgi);border-radius:10px;padding:12px 14px;margin-bottom:18px;font-size:14px}
+  .legend-row{display:flex;align-items:center;gap:8px;margin:4px 0}
+  .legend-red{display:inline-block;width:18px;height:18px;background:var(--kirmizi-acik);border-left:4px solid var(--kirmizi)}
+  .legend-hidden{display:inline-block;background:var(--turuncu-acik);color:var(--turuncu);padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .race{background:#fff;border:1px solid var(--cizgi);border-radius:12px;padding:20px;margin:0 0 22px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+  .race h2{font-size:21px;margin:0 0 4px}
+  .race .meta{color:var(--soluk);font-size:14px;margin:0 0 14px}
+  .summary{list-style:none;padding:12px 14px;margin:0 0 16px;background:#f8f9fb;border:1px solid #e4e7ec;border-radius:8px}
+  .summary li{margin:5px 0;font-size:14px}
+  .summary strong{color:#111}
+  .verdict{border-left:4px solid var(--yesil);background:var(--yesil-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 12px;font-size:14px}
+  .verdict strong{color:var(--yesil)}
+  .atrview{border-left:4px solid var(--mavi);background:var(--mavi-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 12px;font-size:14px}
+  .atrview strong{color:var(--mavi)}
+  .atrview p.atr-uzman-secim{color:var(--soluk);font-size:13px;margin-top:8px}
+  .wire{border-left:4px solid var(--mor);background:var(--mor-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 16px;font-size:14px}
+  .wire strong{color:var(--mor)}
+  .verdict p,.atrview p,.wire p{margin:6px 0}
+  .verdict p:first-of-type,.atrview p:first-of-type,.wire p:first-of-type{margin-top:8px}
+  h3{font-size:16px;margin:18px 0 10px}
+  table{width:100%;border-collapse:collapse;margin-top:8px;font-size:14px}
+  th,td{padding:8px 10px;border-bottom:1px solid #e7e7e7;text-align:left;vertical-align:top}
+  th{background:#2f3337;color:#fff;font-weight:600}
+  td:nth-child(1),td:nth-child(3),td:nth-child(4){white-space:nowrap}
+  tr.popular td{color:var(--kirmizi);background:var(--kirmizi-acik);font-weight:600}
+  tr.popular td:first-child{border-left:4px solid var(--kirmizi)}
+  .hidden{display:inline-block;background:var(--turuncu-acik);color:var(--turuncu);padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .nr{color:#888;text-decoration:line-through}
+  .note{font-size:13px;color:var(--soluk);margin-top:10px}
+  .cupon{background:#fff;border:2px solid #2f3337;border-radius:12px;padding:20px;margin:0 0 22px}
+  .cupon h2{font-size:21px;margin:0 0 10px}
+  .cupon table{font-size:14px}
+  .src{font-size:12px;color:var(--soluk);margin-top:18px;text-align:center}
+  @media (max-width:720px){
+    body{padding:16px 8px 40px}
+    .race,.cupon{padding:14px}
+    table{font-size:12px}
+    th,td{padding:6px}
+  }
+  .olbg{margin-top:16px;border-top:1px solid #e4e7ec;padding-top:12px}
+  .olbg h4{font-size:15px;margin:0 0 8px}
+  .olbg-ozet{background:#f8f9fb;border:1px solid #e4e7ec;border-radius:8px;padding:10px 12px;font-size:13px;margin:0 0 10px}
+  .olbg-at{border-top:1px dashed #e4e7ec;padding:9px 0 7px}
+  .olbg-at:first-of-type{border-top:0;padding-top:0}
+  .olbg-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:14px}
+  .olbg-head strong{color:#000}
+  .olbg-oran{font-weight:700;white-space:nowrap}
+  .olbg-yorum{font-size:13px;margin:4px 0 0}
+  .olbg-yorum strong{color:#111}
+  .olbg-bos{min-height:18px;border-bottom:1px dashed #e4e7ec;margin-top:4px}
+</style>
+<style>.dikkat{color:#ff5f6d;font-weight:700}</style>
+<style>.kosmaz{color:#ff5f6d;font-weight:700}</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Newcastle 1-8. Koşular — 05.12.2026</h1>
+  <p class="sub">Newcastle · Pist: sentetik Tapeta · Saatler TSİ’dir (GMT; İngiltere saati +3). Kullanıcının verdiği ilk 8 yabancı koşu korunmuştur: 15:20-18:50 UK = 18:20-21:50 TSİ. TJK yalnızca kapsam ve saat kontrolü için kullanıldı.</p>
+
+  <div class="legend">
+    <div class="legend-row"><span class="legend-red"></span><strong>Kırmızı satır:</strong> Oddschecker Most Popular Bets pastasında doğrulanan atlar; veri alınamayan koşularda kırmızı işaret yok.</div>
+    <div class="legend-row"><span class="legend-hidden">GİZLENEN</span><strong>Gizlenen at:</strong> Popüler bahis listesi dışında kalan, ancak oranı sıkışık ve olumlu açı taşıyan at.</div>
+    <div class="legend-row"><strong>ATR 1-2-3:</strong> At The Races kartındaki üçlü sıralama; hücrelerde yalnızca 1., 2. veya 3. gösterilir.</div>
+    <div class="legend-row"><strong>Non-runner:</strong> ATR kartında koşmadığı görülen atlar en altta, oranı — olarak gösterilir.</div>
+    <div class="legend-row"><strong>Wire:</strong> Yalnızca ATR pacechart konumundan alınır; 9-10 önde giden, 7-8 öne yakın, 4-6 orta grup, 1-3 geriden gelen.</div>
+  </div>
+
+  <!-- ================= KOŞU 1 ================= -->
+  <section class="race">
+    <h2>1. Koşu — 15:20</h2>
+    <p class="meta">Class 3 · 200 m 42 · 11 koşucu (11 kayıtlı; N/R: yok) · sentetik Tapeta · Draw Advantage: veri ATR kartından alınmıştır.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum">1 - Bragbor: Son yarışında yeniden kazanarak formuna döndü; daha önce daha düşük handikap puanıyla bu pistte kazanmıştı. Pistte başarılı antrenörü var, 2000-2400 metrede etkili ve sentetik zemini seviyor. Tekrar kazanma şansı yüksek. 7 - Roi De Coeur: Wolverhampton’da son yarışını 2 1/4 boy farkla kazanarak ikileme yaptı. 1600-2000 metre aralığında ve sentetikte etkili; istikrarlı biçimde gelişiyor. Handikap puanı yükseldi ama yine de iyi koşabilir. 9 - Humble Spark: Uzun süren kazanamama serisini geçen yarışta iki boy farkla bitirdi. Eski formuna göre hâlâ uygun bir puanda, 2200-3200 metrede ve sentetikte etkili. Daha güçlü rakipler karşısında tekrarı kolay olmayabilir.</p>
+      <p class="atr-uzman-secim"><strong>Seçimler:</strong> 1. 1 - Bragbor, 2. 7 - Roi De Coeur, 3. 9 - Humble Spark</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>Wire adayı: 4 - Canvas (9/10)</p>
+      <p>1 - Bragbor (6/10) - orta grup</p>
+      <p>2 - Kilcrea Rock (4/10) - orta grup</p>
+      <p>3 - Rochfortbridge (3/10) - geriden gelen</p>
+      <p>4 - Canvas (9/10) - önde giden</p>
+      <p>5 - Stoneacre Donny (5/10) - orta grup</p>
+      <p>6 - Rajapour (2/10) - geriden gelen</p>
+      <p>7 - Roi De Coeur (8/10) - öne yakın</p>
+      <p>8 - Eddaari (6/10) - orta grup</p>
+      <p>9 - Humble Spark (4/10) - orta grup</p>
+      <p>10 - Izzari (3/10) - geriden gelen</p>
+      <p>11 - Jujubella (4/10) - orta grup</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>1</td><td>Bragbor</td><td>—</td><td>1.</td><td></td></tr>
+        <tr class="popular"><td>2</td><td>Kilcrea Rock</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>3</td><td>Rochfortbridge</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>4</td><td>Canvas</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>5</td><td>Stoneacre Donny</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>6</td><td>Rajapour</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>7</td><td>Roi De Coeur</td><td>—</td><td>2.</td><td></td></tr>
+        <tr class="popular"><td>8</td><td>Eddaari</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>9</td><td>Humble Spark</td><td>—</td><td>3.</td><td></td></tr>
+        <tr class="popular"><td>10</td><td>Izzari</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>11</td><td>Jujubella</td><td>—</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">ATR Verdict (Türkçe): ATR, 7 - Roi De Coeur’in üst üste üçüncü galibiyetini bekliyor; 1 - Bragbor ve 9 - Humble Spark başlıca rakipler.</p>
+    <p class="note">Geegeez Summary bu araştırmada erişilemedi; kaynakta olmayan ek yorum yazılmadı.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Bragbor</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Kilcrea Rock</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Rochfortbridge</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Canvas</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Stoneacre Donny</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Rajapour</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Roi De Coeur</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Eddaari</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - Humble Spark</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - Izzari</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>11 - Jujubella</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 2 ================= -->
+  <section class="race">
+    <h2>2. Koşu — 15:50</h2>
+    <p class="meta">Class 3 · 000 m 5 · 5 koşucu (5 kayıtlı; N/R: yok) · sentetik Tapeta · Draw Advantage: veri ATR kartından alınmıştır.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum">1 - Ezenli: Sentetik pistteki ilk yarışında, çıkışta aksamasına rağmen 1400 metrede kolay kazandı. Daha uzun mesafe ona uyabilir ve gelişim payı var. Üst üste kazanma şansı bulunuyor. 2 - El Ra'ady: İlk yarışında piyasadan bekleneni veremeyip dört boy geride kaldı. Antrenörü formda, babası üst düzey bir mil koşucusu ve annesi 2000 metrede başarılıydı. Mesafe artışıyla gelişmesi beklenebilir. 5 - Zeriya: Son yarışında sentetik piste dönünce şimdiye kadarki en iyi performansını gösterip iki boy farkla üçüncü oldu. 1600 metrede etkili ve daha uzun mesafeyi de kaldırabilir. Gelişime açık.</p>
+      <p class="atr-uzman-secim"><strong>Seçimler:</strong> 1. 1 - Ezenli, 2. 2 - El Ra'ady, 3. 5 - Zeriya</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>Wire adayı: 2 - El Ra'ady (7/10)</p>
+      <p>1 - Ezenli (2/10) - geriden gelen</p>
+      <p>2 - El Ra'ady (7/10) - öne yakın</p>
+      <p>5 - Zeriya (5/10) - orta grup</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>1</td><td>Ezenli</td><td>—</td><td>1.</td><td></td></tr>
+        <tr><td>2</td><td>El Ra'ady</td><td>—</td><td>2.</td><td></td></tr>
+        <tr class="popular"><td>3</td><td>Gods Watching</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>4</td><td>Midyan</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>5</td><td>Zeriya</td><td>—</td><td>3.</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">ATR Verdict (Türkçe): ATR, 2 - El Ra'ady'nin ilk yarışındaki formu tersine çevirebileceğini düşünüyor; 1 - Ezenli ve 5 - Zeriya da <span class="dikkat">dikkate</span> alınmalı.</p>
+    <p class="note">Geegeez Summary bu araştırmada erişilemedi; kaynakta olmayan ek yorum yazılmadı.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Ezenli</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - El Ra'ady</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Gods Watching</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Midyan</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Zeriya</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 3 ================= -->
+  <section class="race">
+    <h2>3. Koşu — 16:20</h2>
+    <p class="meta">Class 6 · 700 m 14 · 14 koşucu (14 kayıtlı; N/R: yok) · sentetik Tapeta · Draw Advantage: veri ATR kartından alınmıştır.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum">1 - Eagle Storm: Son yarışında mesafe uzatıp handikapta 3/4 boy farkla kazandı ve ikileme yaptı. Antrenörü formda, 1400-1600 metrede etkili ve sentetik zemini seviyor. Hat-trick için yine güçlü aday. 2 - Northern Exposure: Handikap başlangıcında gelişip son yarışında bu puanla iki boy geride kaldı. 1400 metrede etkili; sentetik piste dönüşte son performansını ileri taşıyabilirse şansı var. 5 - Texting: Son yarışında bu puan seviyesinde üç boy geride kaldı. 1400-1600 metrede etkili, sentetikte istikrarlı koşuyor. Yine ilk üç için mücadele edebilir.</p>
+      <p class="atr-uzman-secim"><strong>Seçimler:</strong> 1. 1 - Eagle Storm, 2. 2 - Northern Exposure, 3. 5 - Texting</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>Wire adayı: 13 - Aurora Valkyrie (8/10)</p>
+      <p>1 - Eagle Storm (4/10) - orta grup</p>
+      <p>2 - Northern Exposure (4/10) - orta grup</p>
+      <p>3 - Espresso Breeze (2/10) - geriden gelen</p>
+      <p>4 - Shabby (2/10) - geriden gelen</p>
+      <p>5 - Texting (6/10) - orta grup</p>
+      <p>6 - Dodgem (7/10) - öne yakın</p>
+      <p>7 - Orfilia (6/10) - orta grup</p>
+      <p>8 - Hello You Ten (7/10) - öne yakın</p>
+      <p>9 - Mollisha (7/10) - öne yakın</p>
+      <p>10 - Harry Who (4/10) - orta grup</p>
+      <p>11 - Halcon (5/10) - orta grup</p>
+      <p>12 - Rum Point (4/10) - orta grup</p>
+      <p>13 - Aurora Valkyrie (8/10) - öne yakın</p>
+      <p>14 - Kaiulani Spirit (4/10) - orta grup</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>1</td><td>Eagle Storm</td><td>—</td><td>1.</td><td></td></tr>
+        <tr class="popular"><td>2</td><td>Northern Exposure</td><td>—</td><td>2.</td><td></td></tr>
+        <tr class="popular"><td>3</td><td>Espresso Breeze</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>4</td><td>Shabby</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>5</td><td>Texting</td><td>—</td><td>3.</td><td></td></tr>
+        <tr class="popular"><td>6</td><td>Dodgem</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>7</td><td>Orfilia</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>8</td><td>Hello You Ten</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>9</td><td>Mollisha</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>10</td><td>Harry Who</td><td>—</td><td>—</td><td></td></tr>
+        <tr><td>11</td><td>Halcon</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>12</td><td>Rum Point</td><td>—</td><td>—</td><td></td></tr>
+        <tr><td>13</td><td>Aurora Valkyrie</td><td>—</td><td>—</td><td></td></tr>
+        <tr><td>14</td><td>Kaiulani Spirit</td><td>—</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">ATR Verdict (Türkçe): ATR, 1 - Eagle Storm’un üçte üç yapmasını bekliyor; 2 - Northern Exposure ve 5 - Texting en ciddi rakipler.</p>
+    <p class="note">Geegeez Summary bu araştırmada erişilemedi; kaynakta olmayan ek yorum yazılmadı.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Eagle Storm</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Northern Exposure</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Espresso Breeze</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Shabby</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Texting</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Dodgem</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Orfilia</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Hello You Ten</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - Mollisha</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - Harry Who</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>11 - Halcon</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>12 - Rum Point</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>13 - Aurora Valkyrie</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>14 - Kaiulani Spirit</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 4 ================= -->
+  <section class="race">
+    <h2>4. Koşu — 16:50</h2>
+    <p class="meta">Class 3 · 700 m 14 · 6 koşucu (6 kayıtlı; N/R: yok) · sentetik Tapeta · Draw Advantage: veri ATR kartından alınmıştır.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum">1 - Anzanda: Babası Too Darn Hot olan tayın annesi 1600 metrede başarılıydı ve kardeşi Poptronic 2400 metrede üst düzey performans gösterdi. Antrenörü formda, iyi bir iki yaşlı ekibinden geliyor. İlk yarışında iyi koşması beklenebilir. 2 - On A Boat That Day: İlk yarışında bu pistte 3 boy farkla üçüncü oldu. 1400 metrede etkili, sentetik zemini seviyor ve daha fazlasını yapabilecek görüntü verdi. İkinci yarışında gelişebilir. 3 - Quite Simple: Southwell’deki son yarışında ilk koşusuna yakın bir performans gösterdi. 1300 metre civarında etkili, yeni ahıra geçtikten sonra gelişime açık. Mesafe kısalması yardımcı olabilir.</p>
+      <p class="atr-uzman-secim"><strong>Seçimler:</strong> 1. 1 - Anzanda, 2. 2 - On A Boat That Day, 3. 3 - Quite Simple</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>Wire adayı: 3 - Quite Simple (8/10)</p>
+      <p>2 - On A Boat That Day (2/10) - geriden gelen</p>
+      <p>3 - Quite Simple (8/10) - öne yakın</p>
+      <p>5 - Wadacre Gabriel (5/10) - orta grup</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>1</td><td>Anzanda</td><td>—</td><td>1.</td><td></td></tr>
+        <tr class="popular"><td>2</td><td>On A Boat That Day</td><td>—</td><td>2.</td><td></td></tr>
+        <tr class="popular"><td>3</td><td>Quite Simple</td><td>—</td><td>3.</td><td></td></tr>
+        <tr class="popular"><td>4</td><td>Seethingsastheyare</td><td>—</td><td>—</td><td></td></tr>
+        <tr><td>5</td><td>Wadacre Gabriel</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>6</td><td>Zollmans</td><td>—</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">ATR Verdict (Türkçe): ATR, 2 - On A Boat That Day’i deneyimi nedeniyle öne çıkarıyor; 1 - Anzanda ve 6 - Zollmans diğer <span class="dikkat">dikkat</span> çekenler.</p>
+    <p class="note">Geegeez Summary bu araştırmada erişilemedi; kaynakta olmayan ek yorum yazılmadı.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Anzanda</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - On A Boat That Day</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Quite Simple</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Seethingsastheyare</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Wadacre Gabriel</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Zollmans</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 5 ================= -->
+  <section class="race">
+    <h2>5. Koşu — 17:20</h2>
+    <p class="meta">Class 3 · 500 m · 9 koşucu (9 kayıtlı; N/R: yok) · sentetik Tapeta · Draw Advantage: veri ATR kartından alınmıştır.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum">7 - Starmade: Son yarışında 1 1/4 boy geride kaldı; ilk kez yanlık takıyor ve antrenörü formda. 1000-1200 metrede, iyi zeminde ve sentetikte etkili. Kısa mesafeye dönüşte gelişirse kazanabilir. 8 - Kinetic Force: Son yarışında 1000 metrede yarım boy farkla kazanarak yeniden formunu buldu. Bu mesafede etkili ve genel olarak istikrarlı. Yükselen puanına rağmen yine ciddi rakip. 6 - Ancient State: Eylül ayında 1000 metrede kazanıp son yarışında 2 boy geride üçüncü oldu. İlk kez gözlük takıyor ve son kazanım puanından yalnızca 1 puan yüksek. İyi formuyla öne çıkıyor.</p>
+      <p class="atr-uzman-secim"><strong>Seçimler:</strong> 1. 7 - Starmade, 2. 8 - Kinetic Force, 3. 6 - Ancient State</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>Wire adayı: 1 - Tatterstall (10/10)</p>
+      <p>1 - Tatterstall (10/10) - önde giden</p>
+      <p>2 - Marching Mac (9/10) - önde giden</p>
+      <p>3 - Gaeli (4/10) - orta grup</p>
+      <p>5 - Another Abbot (10/10) - önde giden</p>
+      <p>6 - Ancient State (9/10) - önde giden</p>
+      <p>7 - Starmade (4/10) - orta grup</p>
+      <p>8 - Kinetic Force (6/10) - orta grup</p>
+      <p>9 - Rikki Tiki Tavi (6/10) - orta grup</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>1</td><td>Tatterstall</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>2</td><td>Marching Mac</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>3</td><td>Gaeli</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>4</td><td>The Caltonian</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>5</td><td>Another Abbot</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>6</td><td>Ancient State</td><td>—</td><td>3.</td><td></td></tr>
+        <tr class="popular"><td>7</td><td>Starmade</td><td>—</td><td>1.</td><td></td></tr>
+        <tr class="popular"><td>8</td><td>Kinetic Force</td><td>—</td><td>2.</td><td></td></tr>
+        <tr class="popular"><td>9</td><td>Rikki Tiki Tavi</td><td>—</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">ATR Verdict (Türkçe): ATR, 7 - Starmade’i öne çıkarıyor; 8 - Kinetic Force, 6 - Ancient State ve 1 - Tatterstall diğer adaylar.</p>
+    <p class="note">Geegeez Summary bu araştırmada erişilemedi; kaynakta olmayan ek yorum yazılmadı.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Tatterstall</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Marching Mac</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Gaeli</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - The Caltonian</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Another Abbot</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Ancient State</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Starmade</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Kinetic Force</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - Rikki Tiki Tavi</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 6 ================= -->
+  <section class="race">
+    <h2>6. Koşu — 17:50</h2>
+    <p class="meta">Class 5 · 600 m · 9 koşucu (11 kayıtlı; N/R: 8 - Mr Dreamseller, 11 - Woolridge (ex5)) · sentetik Tapeta · Draw Advantage: veri ATR kartından alınmıştır.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum">2 - Storm Esme: Son yarışında 1200 metrede burunla kazanıp formunu sürdürdü. Yanlıkların performansına büyük katkısı oldu ancak yükselen handikap puanı işi zorlaştırıyor. 5 - Jimmy Knocker: İki hafta önce bu pist ve mesafede yarım boy farkla kazanarak yeniden formunu buldu. Sentetik zeminde 1200 metrede etkili ve tekrar iyi koşabilir. 6 - Secret Guest: Son yarışında bu puanla bir boy geride kaldı. En iyi mesafesi 1200 metre, sentetikte başarılı ve puanı düşüyor. Mesafeye dönüşü lehine olabilir.</p>
+      <p class="atr-uzman-secim"><strong>Seçimler:</strong> 1. 2 - Storm Esme, 2. 5 - Jimmy Knocker, 3. 6 - Secret Guest</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>Wire adayı: 3 - Go Victor (8/10)</p>
+      <p>1 - Mythical Phoenix (3/10) - geriden gelen</p>
+      <p>2 - Storm Esme (5/10) - orta grup</p>
+      <p>3 - Go Victor (8/10) - öne yakın</p>
+      <p>4 - Prince Of Pillo (3/10) - geriden gelen</p>
+      <p>5 - Jimmy Knocker (4/10) - orta grup</p>
+      <p>6 - Secret Guest (5/10) - orta grup</p>
+      <p>7 - Raatea (4/10) - orta grup</p>
+      <p>9 - Wise Crack (3/10) - geriden gelen</p>
+      <p>10 - Come On Eibhlin (2/10) - geriden gelen</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>1</td><td>Mythical Phoenix</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>2</td><td>Storm Esme</td><td>—</td><td>1.</td><td></td></tr>
+        <tr class="popular"><td>3</td><td>Go Victor</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>4</td><td>Prince Of Pillo</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>5</td><td>Jimmy Knocker</td><td>—</td><td>2.</td><td></td></tr>
+        <tr class="popular"><td>6</td><td>Secret Guest</td><td>—</td><td>3.</td><td></td></tr>
+        <tr class="popular"><td>7</td><td>Raatea</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>9</td><td>Wise Crack</td><td>—</td><td>—</td><td></td></tr>
+        <tr><td>10</td><td>Come On Eibhlin</td><td>—</td><td>—</td><td></td></tr>
+        <tr><td>8</td><td class="nr">Mr Dreamseller</td><td>—</td><td>—</td><td>N/R</td></tr>
+        <tr><td>11</td><td class="nr">Woolridge (ex5)</td><td>—</td><td>—</td><td>N/R</td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">ATR Verdict (Türkçe): ATR, 3 - Go Victor’un formunu sürdürmesini bekliyor; 2 - Storm Esme ve 5 - Jimmy Knocker başlıca rakipler.</p>
+    <p class="note">Geegeez Summary bu araştırmada erişilemedi; kaynakta olmayan ek yorum yazılmadı.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Mythical Phoenix</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Storm Esme</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Go Victor</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Prince Of Pillo</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Jimmy Knocker</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Secret Guest</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Raatea</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Mr Dreamseller <span class="kosmaz" title="Çıkan at - koşmaz">koşmaz</span></strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - Wise Crack</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - Come On Eibhlin</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>11 - Woolridge (ex5) <span class="kosmaz" title="Çıkan at - koşmaz">koşmaz</span></strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 7 ================= -->
+  <section class="race">
+    <h2>7. Koşu — 18:20</h2>
+    <p class="meta">Class 6 · 500 m · 10 koşucu (10 kayıtlı; N/R: yok) · sentetik Tapeta · Draw Advantage: veri ATR kartından alınmıştır.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum">1 - Frantic: Wolverhampton’da son yarışında yarım boy farkla ikinci olarak formuna döndü. Geniş çekilişi dezavantaj olabilir ancak kısa mesafede gelişme gösterdi ve ciddi aday. 3 - King's Crown: Son yarışında sınıf düşüşünden yararlanıp 3/4 boy farkla kazandı. Eski performanslarına göre hâlâ uygun handikap puanında ve yine iyi koşabilir. 2 - Lion's House: Southwell’de son yarışında iki boy farkla geride kaldı ancak sonuçtan daha iyi koştu. Kısa mesafede etkili, sentetikte bu pistte iyi gidiyor ve adaylar arasında.</p>
+      <p class="atr-uzman-secim"><strong>Seçimler:</strong> 1. 1 - Frantic, 2. 3 - King's Crown, 3. 2 - Lion's House</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>Wire adayı: 5 - Justmyluck (8/10)</p>
+      <p>1 - Frantic (6/10) - orta grup</p>
+      <p>2 - Lion's House (5/10) - orta grup</p>
+      <p>3 - King's Crown (4/10) - orta grup</p>
+      <p>4 - Koffee And Kale (3/10) - geriden gelen</p>
+      <p>5 - Justmyluck (8/10) - öne yakın</p>
+      <p>6 - The Tunguska Event (2/10) - geriden gelen</p>
+      <p>7 - Tommy Mcjohn (2/10) - geriden gelen</p>
+      <p>8 - Powernap (7/10) - öne yakın</p>
+      <p>10 - Dinamo (4/10) - orta grup</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>1</td><td>Frantic</td><td>—</td><td>1.</td><td></td></tr>
+        <tr><td>2</td><td>Lion's House</td><td>—</td><td>3.</td><td></td></tr>
+        <tr><td>3</td><td>King's Crown</td><td>—</td><td>2.</td><td></td></tr>
+        <tr class="popular"><td>4</td><td>Koffee And Kale</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>5</td><td>Justmyluck</td><td>—</td><td>—</td><td></td></tr>
+        <tr><td>6</td><td>The Tunguska Event</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>7</td><td>Tommy Mcjohn</td><td>—</td><td>—</td><td></td></tr>
+        <tr><td>8</td><td>Powernap</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>9</td><td>Bonito Cavalo</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>10</td><td>Dinamo</td><td>—</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">ATR Verdict (Türkçe): ATR, 5 - Justmyluck’ın tekrar kazanmasını bekliyor; 3 - King's Crown ve 1 - Frantic diğer adaylar.</p>
+    <p class="note">Geegeez Summary bu araştırmada erişilemedi; kaynakta olmayan ek yorum yazılmadı.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Frantic</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Lion's House</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - King's Crown</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Koffee And Kale</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Justmyluck</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - The Tunguska Event</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Tommy Mcjohn</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Powernap</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - Bonito Cavalo</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - Dinamo</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 8 ================= -->
+  <section class="race">
+    <h2>8. Koşu — 18:50</h2>
+    <p class="meta">Class 6 · 700 m 14 · 8 koşucu (8 kayıtlı; N/R: yok) · sentetik Tapeta · Draw Advantage: veri ATR kartından alınmıştır.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum">3 - Profit Street: Wolverhampton’da son yarışında üç boy geride kalsa da sonuçtan daha iyi koştu. Son kazanma puanından 2 puan düşük ve yeniden takılan gözlükler yardımcı olabilir. 4 - Lessay: Wolverhampton’da son yarışında 1 1/2 boy geride kaldı. 1400 metrede ve sentetikte formu genel olarak iyi; rekabetçi kalması beklenebilir. 1 - Starliner: Son yarışında 1600 metrede ikinci olurken kazanana 2 boy farkla geçildi. 1400-2000 metrede etkili, bu pistte başarılı ve mesafe kısalması lehine.</p>
+      <p class="atr-uzman-secim"><strong>Seçimler:</strong> 1. 3 - Profit Street, 2. 4 - Lessay, 3. 1 - Starliner</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>Wire adayı: 3 - Profit Street (7/10)</p>
+      <p>1 - Starliner (3/10) - geriden gelen</p>
+      <p>2 - Bobby Joe Leg (4/10) - orta grup</p>
+      <p>3 - Profit Street (7/10) - öne yakın</p>
+      <p>4 - Lessay (2/10) - geriden gelen</p>
+      <p>5 - Tomorrow Day (5/10) - orta grup</p>
+      <p>6 - Pit Boss (6/10) - orta grup</p>
+      <p>7 - Ana Emaraaty (7/10) - öne yakın</p>
+      <p>8 - Coulsty Exchange (7/10) - öne yakın</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>1</td><td>Starliner</td><td>—</td><td>3.</td><td></td></tr>
+        <tr class="popular"><td>2</td><td>Bobby Joe Leg</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>3</td><td>Profit Street</td><td>—</td><td>1.</td><td></td></tr>
+        <tr class="popular"><td>4</td><td>Lessay</td><td>—</td><td>2.</td><td></td></tr>
+        <tr class="popular"><td>5</td><td>Tomorrow Day</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>6</td><td>Pit Boss</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>7</td><td>Ana Emaraaty</td><td>—</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>8</td><td>Coulsty Exchange</td><td>—</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">ATR Verdict (Türkçe): ATR, 5 - Tomorrow Day’in bu pistteki üstünlüğünü sürdürmesini bekliyor; 4 - Lessay ve 1 - Starliner <span class="dikkat">dikkat</span> çeken rakipler.</p>
+    <p class="note">Geegeez Summary bu araştırmada erişilemedi; kaynakta olmayan ek yorum yazılmadı.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Starliner</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Bobby Joe Leg</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Profit Street</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Lessay</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Tomorrow Day</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Pit Boss</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Ana Emaraaty</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Coulsty Exchange</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <p class="src">Kaynaklar: ATR kartı, ATR Expert View, ATR 1-2-3 ve pacechart; Geegeez Newcastle kart listesi; Oddschecker translate.goog en iyi ondalık fiyat ve oc.charts; OLBG event sayfaları. Geegeez Summary metinleri bu oturumda erişilemediği için rapora eklenmedi.</p>
+</div>
+</body>
+</html>
