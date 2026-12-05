@@ -625,6 +625,109 @@ a:active {
   }
 }
 
+/* Archive */
+.breadcrumb {
+  padding-block: var(--space-md);
+}
+
+.breadcrumb ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2xs) var(--space-sm);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--font-outlier);
+  font-size: var(--text-xs);
+  letter-spacing: 0.02em;
+  color: var(--color-muted);
+}
+
+.breadcrumb li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.breadcrumb li + li::before {
+  content: "/";
+  color: var(--color-rule);
+}
+
+.breadcrumb a {
+  color: var(--color-muted);
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  color: var(--color-ink);
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+
+.arsiv-gun {
+  padding-block: var(--space-lg);
+}
+
+.arsiv-gun + .arsiv-gun {
+  border-top: var(--rule-hair) solid var(--color-rule);
+}
+
+.arsiv-gun h3 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-sm);
+  font-size: var(--text-lg);
+}
+
+.arsiv-sayi {
+  font-family: var(--font-outlier);
+  font-size: var(--text-xs);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: var(--color-muted);
+}
+
+.arsiv-liste {
+  display: grid;
+  gap: var(--space-xs);
+  margin: var(--space-sm) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.arsiv-liste li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-2xs) var(--space-sm);
+}
+
+.arsiv-sehir {
+  flex: 0 0 10ch;
+  font-family: var(--font-outlier);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-muted);
+}
+
+.arsiv-liste a {
+  color: var(--color-ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--color-rule);
+}
+
+.arsiv-liste a:hover {
+  border-bottom-color: var(--color-ink);
+}
+
+@media (max-width: 40rem) {
+  .arsiv-sehir {
+    flex-basis: 100%;
+  }
+}
 
 /* ===== Spoodyman Global ek stilleri ===== */
 .wordmark small{font-family:var(--font-body);font-size:var(--text-sm);font-weight:500;letter-spacing:0;color:var(--color-paper-3)}
