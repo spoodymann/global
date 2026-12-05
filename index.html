@@ -5,18 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Spoodyman Global | Yabancı At Yarışı Raporları</title>
   <meta name="description" content="İngiltere, ABD, Kanada ve Fransa at yarışı raporları, hız figürleri ve analizler.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 
 <style data-sp-gate>
 html.sp-locked body > *:not(#sp-gate){display:none!important}
-#sp-gate{position:fixed;inset:0;z-index:2147483647;background:#08131f;display:flex;align-items:center;justify-content:center;padding:20px;color:#e9f1f7;font-family:"Segoe UI",Roboto,Arial,sans-serif}
-.sp-kart{background:#0e1f31;border:1px solid #1d3348;border-radius:14px;max-width:380px;width:100%;padding:28px;box-shadow:0 20px 60px rgba(0,0,0,.55)}
-.sp-kart h1{margin:0 0 6px;font-size:18px;letter-spacing:1.2px}
-.sp-kart h1 span{color:#19d3c5}
-.sp-kart p{color:#8fa8bd;font-size:13px;margin:0 0 16px}
-.sp-kart input{width:100%;box-sizing:border-box;padding:11px 12px;border-radius:8px;border:1px solid #1d3348;background:#122a41;color:#fff;font-size:14px}
-.sp-kart button{margin-top:10px;width:100%;padding:11px;border:0;border-radius:8px;background:#19d3c5;color:#08131f;font-weight:700;cursor:pointer;font-size:14px}
-#sp-hata{color:#ff5f6d;height:16px;margin:10px 0 0!important;font-size:12px!important}
+#sp-gate{position:fixed;inset:0;z-index:2147483647;background:var(--color-ink);display:flex;align-items:center;justify-content:center;padding:20px;color:var(--color-paper);font-family:var(--font-body)}
+.sp-kart{background:var(--color-sheet);border-top:var(--rule-bar) solid var(--color-accent);max-width:420px;width:100%;padding:var(--space-xl);color:var(--color-ink)}
+.sp-kart h1{margin:0 0 var(--space-xs);font-family:var(--font-display);font-size:var(--text-2xl);font-weight:600;letter-spacing:-0.02em;line-height:1}
+.sp-kart h1 span{color:var(--color-muted)}
+.sp-kart p{color:var(--color-muted);font-size:var(--text-sm);margin:0 0 var(--space-md)}
+.sp-kart input{width:100%;box-sizing:border-box;min-height:48px;padding:0 var(--space-md);border:var(--rule-hair) solid var(--color-muted);border-radius:0;background:var(--color-paper);color:var(--color-ink);font:400 var(--text-md)/1.4 var(--font-body)}
+.sp-kart button{margin-top:var(--space-sm);width:100%;min-height:48px;border:var(--rule-hair) solid var(--color-accent);border-radius:2px;background:var(--color-accent);color:var(--color-accent-ink);font:500 var(--text-md)/1 var(--font-display);cursor:pointer}
+.sp-kart button:hover{background:var(--color-accent-2)}
+#sp-hata{color:var(--color-error);height:16px;margin:var(--space-xs) 0 0!important;font-size:var(--text-sm)!important}
 </style>
 <script>
 (function(){
@@ -79,103 +83,136 @@ html.sp-locked body > *:not(#sp-gate){display:none!important}
 </script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav">
-      <a href="index.html" class="logo">SPOODY<span>MAN</span> <small class="logo-alt">GLOBAL</small></a>
-      <nav>
+  <a class="skip" href="#main">İçeriğe geç</a>
+  <header class="masthead">
+    <div class="container masthead__top">
+      <a class="wordmark" href="index.html" aria-label="Spoodyman Global ana sayfa">SPOODY<span>MAN</span> <small>Global</small></a>
+      <p class="edition">Yabancı raporlar<span>Ücretsiz günlük analiz</span></p>
+    </div>
+    <div class="container masthead__nav">
+      <nav aria-label="Ana menü">
         <ul class="nav-links">
-          <li><a href="index.html" class="active">Ana Sayfa</a></li>
+          <li><a href="index.html" aria-current="page">Ana Sayfa</a></li>
           <li><a href="raporlar.html">Raporlar</a></li>
           <li><a href="hakkinda.html">Hakkında</a></li>
-          <li><a href="https://spoodymann.github.io/spoodymann/" target="_blank" rel="noopener">Türkiye Raporları ↗</a></li>
+          <li><a href="https://spoodymann.github.io/spoodymann/" target="_blank" rel="noopener">Türkiye Raporları</a></li>
         </ul>
       </nav>
+      <a class="today" href="index.html#raporlar">Yayındaki raporlar</a>
     </div>
   </header>
 
-  <section class="hero">
-    <div class="container">
-      <h1>Yabancı At Yarışı Raporları &amp; <span>Analizler</span></h1>
-      <p>İngiltere, ABD, Kanada ve Fransa koşuları için güncel form, tempo, hız figürü ve oran analizleri. Ücretsiz, sade ve her gün yenilenir.</p>
-      <div>
-        <a href="raporlar.html" class="btn">Raporları Görüntüle</a>
-        <a href="hakkinda.html" class="btn btn-outline" style="margin-left: 10px;">Raporları Nasıl Okuruz?</a>
-      </div>
-    </div>
-  </section>
-
-  <main class="container">
-    <section class="section">
-      <div class="stats-grid">
-        <div class="stat-card"><div class="value">14</div><div class="label">Yayındaki Rapor</div></div>
-        <div class="stat-card"><div class="value">2</div><div class="label">Ülke</div></div>
-        <div class="stat-card"><div class="value">4 Aralık 2026 – 5 Aralık 2026</div><div class="label">Yayın Aralığı</div></div>
-        <div class="stat-card"><div class="value">0₺</div><div class="label">Abonelik Gerekmez</div></div>
+  <main id="main">
+    <section class="hero" aria-labelledby="sayfa-baslik">
+      <div class="container hero__grid">
+        <h1 id="sayfa-baslik">Yabancı at yarışı raporları</h1>
+        <p class="lead">İngiltere, ABD, Kanada ve Fransa için form, tempo ve hız figürü analizleri.</p>
+        <p class="hero__action"><a href="#raporlar">Raporlara git</a></p>
       </div>
     </section>
 
-    <section class="section">
-      <h2 class="section-title">Son Raporlar</h2>
-      <div class="cards-grid">
+    <section class="index" id="raporlar" aria-labelledby="raporlar-baslik">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="raporlar-baslik">Yayındaki raporlar</h2>
+          <p class="section-note">Son iki gün.</p>
+        </div>
+        <div class="cards-grid">
 <article class="card" data-ulke="ABD">
   <div class="meta"><span class="tag">ABD</span><span>5 Aralık 2026</span></div>
-  <h3><a href="rapor/2026-12-05_belmont-park_1-9.html">Belmont Park 5 Aralık 2026 · 1-9. Koşular</a></h3>
+  <h3><a href="rapor/2026-12-05_belmont-park_1-9.html">Belmont Park 5 Aralık 2026, 1-9. Koşular</a></h3>
   <p class="desc">Enstantane kart: M/L ve canlı oranlar, E hız figürleri, Beyer son 3, DRF seçim/yorum, sınıf ve claim/purse hareketi.</p>
 </article>
 <article class="card" data-ulke="ABD">
   <div class="meta"><span class="tag">ABD</span><span>5 Aralık 2026</span></div>
-  <h3><a href="rapor/2026-12-05_charles-town_1-6.html">Charles Town 5 Aralık 2026 · 1-6. Koşular</a></h3>
+  <h3><a href="rapor/2026-12-05_charles-town_1-6.html">Charles Town 5 Aralık 2026, 1-6. Koşular</a></h3>
   <p class="desc">Enstantane kart: M/L ve canlı oranlar, E hız figürleri, Beyer son 3, DRF seçim/yorum, sınıf ve claim/purse hareketi.</p>
 </article>
 <article class="card" data-ulke="ABD">
   <div class="meta"><span class="tag">ABD</span><span>5 Aralık 2026</span></div>
-  <h3><a href="rapor/2026-12-05_gulfstream_1-8.html">Gulfstream Park 5 Aralık 2026 · 1-8. Koşular</a></h3>
+  <h3><a href="rapor/2026-12-05_fair-grounds_1-8.html">Fair Grounds 5 Aralık 2026, 1-8. Koşular</a></h3>
   <p class="desc">Enstantane kart: M/L ve canlı oranlar, E hız figürleri, Beyer son 3, DRF seçim/yorum, sınıf ve claim/purse hareketi.</p>
-</article>
-<article class="card" data-ulke="DİĞER">
-  <div class="meta"><span class="tag">DİĞER</span><span>5 Aralık 2026</span></div>
-  <h3><a href="rapor/2026-12-05_chantilly_1-8_yorum.html">Chantilly_1 8_Yorum 5 Aralık 2026 · 1-8. Koşular · Yorum</a></h3>
-  <p class="desc">Güncel yarış raporu.</p>
-</article>
-<article class="card" data-ulke="DİĞER">
-  <div class="meta"><span class="tag">DİĞER</span><span>5 Aralık 2026</span></div>
-  <h3><a href="rapor/2026-12-05_fair-grounds_1-8.html">Fair Grounds_1 8 5 Aralık 2026 · 1-8. Koşular</a></h3>
-  <p class="desc">Güncel yarış raporu.</p>
-</article>
-<article class="card" data-ulke="DİĞER">
-  <div class="meta"><span class="tag">DİĞER</span><span>5 Aralık 2026</span></div>
-  <h3><a href="rapor/2026-12-05_oaklawn-park_1-8.html">Oaklawn Park_1 8 5 Aralık 2026 · 1-8. Koşular</a></h3>
-  <p class="desc">Güncel yarış raporu.</p>
-</article>
-<article class="card" data-ulke="DİĞER">
-  <div class="meta"><span class="tag">DİĞER</span><span>5 Aralık 2026</span></div>
-  <h3><a href="rapor/2026-12-05_turfway-park_1-8.html">Turfway Park_1 8 5 Aralık 2026 · 1-8. Koşular</a></h3>
-  <p class="desc">Güncel yarış raporu.</p>
 </article>
 <article class="card" data-ulke="ABD">
-  <div class="meta"><span class="tag">ABD</span><span>4 Aralık 2026</span></div>
-  <h3><a href="rapor/2026-12-04_belmont-park_1-8.html">Belmont Park 4 Aralık 2026 · 1-8. Koşular</a></h3>
+  <div class="meta"><span class="tag">ABD</span><span>5 Aralık 2026</span></div>
+  <h3><a href="rapor/2026-12-05_gulfstream_1-8.html">Gulfstream Park 5 Aralık 2026, 1-8. Koşular</a></h3>
   <p class="desc">Enstantane kart: M/L ve canlı oranlar, E hız figürleri, Beyer son 3, DRF seçim/yorum, sınıf ve claim/purse hareketi.</p>
+</article>
+<article class="card" data-ulke="ABD">
+  <div class="meta"><span class="tag">ABD</span><span>5 Aralık 2026</span></div>
+  <h3><a href="rapor/2026-12-05_oaklawn-park_1-8.html">Oaklawn Park 5 Aralık 2026, 1-8. Koşular</a></h3>
+  <p class="desc">Enstantane kart: M/L ve canlı oranlar, E hız figürleri, Beyer son 3, DRF seçim/yorum, sınıf ve claim/purse hareketi.</p>
+</article>
+<article class="card" data-ulke="ABD">
+  <div class="meta"><span class="tag">ABD</span><span>5 Aralık 2026</span></div>
+  <h3><a href="rapor/2026-12-05_turfway-park_1-8.html">Turfway Park 5 Aralık 2026, 1-8. Koşular</a></h3>
+  <p class="desc">Enstantane kart: M/L ve canlı oranlar, E hız figürleri, Beyer son 3, DRF seçim/yorum, sınıf ve claim/purse hareketi.</p>
+</article>
+<article class="card" data-ulke="FRANSA">
+  <div class="meta"><span class="tag">Fransa</span><span>5 Aralık 2026</span></div>
+  <h3><a href="rapor/2026-12-05_chantilly_1-8_yorum.html">Chantilly 5 Aralık 2026, 1-8. Koşular, Yorum</a></h3>
+  <p class="desc">Canalturf / ZEturf / Equidia yorumları, banko ve Oddschecker oran tablosu.</p>
+</article>
+<article class="card" data-ulke="İNGİLTERE">
+  <div class="meta"><span class="tag">İngiltere</span><span>4 Aralık 2026</span></div>
+  <h3><a href="rapor/2026-12-04_newcastle_1-8.html">Newcastle 4 Aralık 2026, 1-8. Koşular</a></h3>
+  <p class="desc">Geegeez özeti, ATR Expert View ve 1-2-3, ATR pacechart wire adayı, Oddschecker oranları ve OLBG at yorumları.</p>
 </article>
 
+        </div>
+        <p class="more"><a href="raporlar.html">Tüm raporları gör</a></p>
       </div>
-      <p style="margin-top: 20px;"><a href="raporlar.html">Tüm raporları gör &rarr;</a></p>
     </section>
 
-    <section class="section">
-      <h2 class="section-title">Rapor Türleri</h2>
-      <ul>
-        <li><strong>İngiltere:</strong> Geegeez özeti, ATR Expert View / 1-2-3, ATR pacechart ile wire adayı, OLBG at bazlı yorumlar.</li>
-        <li><strong>ABD &amp; Kanada:</strong> Enstantane kart, E hız figürleri, DRF Beyer / analist seçimleri, sınıf ve claim/purse hareketi.</li>
-        <li><strong>Fransa:</strong> Canalturf, ZEturf ve Equidia yorumları, banko ve gerçek popüler bahis oranları.</li>
-      </ul>
+    <section class="band band--ink" aria-label="Yayın bilgileri">
+      <div class="container">
+        <div class="facts facts--four">
+          <div class="fact"><b class="num">14</b><span>Yayındaki rapor</span></div>
+          <div class="fact"><b class="num">3</b><span>Ülke</span></div>
+          <div class="fact"><b class="fact-date">4 Aralık 2026 ile 5 Aralık 2026</b><span>Yayın aralığı</span></div>
+          <div class="fact"><b class="num">0₺</b><span>Abonelik yok</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="guides" aria-labelledby="turler-baslik">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="turler-baslik">Rapor türleri</h2>
+          <p class="section-note">Ülkeye göre.</p>
+        </div>
+        <div class="guide-list">
+          <article class="guide-row">
+            <h3>İngiltere</h3>
+            <p>Geegeez özeti, ATR Expert View ve 1-2-3, ATR pacechart ile wire adayı, OLBG at bazlı yorumlar.</p>
+          </article>
+          <article class="guide-row">
+            <h3>ABD ve Kanada</h3>
+            <p>Enstantane kart, E hız figürleri, DRF Beyer ve analist seçimleri, sınıf ve claim/purse hareketi.</p>
+          </article>
+          <article class="guide-row">
+            <h3>Fransa</h3>
+            <p>Canalturf, ZEturf ve Equidia yorumları, banko ve gerçek popüler bahis oranları.</p>
+          </article>
+        </div>
+      </div>
     </section>
   </main>
 
 
   <footer class="site-footer">
-    <div class="container">
-      <p>&copy; 2026 Spoodyman Global. Tüm hakları saklıdır. İçerikler bilgilendirme amaçlıdır, bahis önerisi içermez. İletişim: <a href="mailto:spoodymann@gmail.com">spoodymann@gmail.com</a></p>
+    <div class="container footer-grid">
+      <p class="footer-wordmark">SPOODY<span>MAN</span> <small>Global</small></p>
+      <ul class="footer-links">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="raporlar.html">Raporlar</a></li>
+        <li><a href="hakkinda.html">Hakkında</a></li>
+        <li><a href="https://spoodymann.github.io/spoodymann/" target="_blank" rel="noopener">Türkiye Raporları</a></li>
+      </ul>
+      <div class="footer-legal">
+        <p>© 2026 Spoodyman Global. İçerikler bilgilendirme amaçlıdır, bahis önerisi içermez.</p>
+        <p>İletişim: <a href="mailto:spoodymann@gmail.com">spoodymann@gmail.com</a></p>
+      </div>
     </div>
   </footer>
 </body>

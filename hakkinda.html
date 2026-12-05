@@ -5,18 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Hakkında | Spoodyman Global</title>
   <meta name="description" content="Spoodyman Global hakkında ve yabancı yarış raporlarının okunması.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 
 <style data-sp-gate>
 html.sp-locked body > *:not(#sp-gate){display:none!important}
-#sp-gate{position:fixed;inset:0;z-index:2147483647;background:#08131f;display:flex;align-items:center;justify-content:center;padding:20px;color:#e9f1f7;font-family:"Segoe UI",Roboto,Arial,sans-serif}
-.sp-kart{background:#0e1f31;border:1px solid #1d3348;border-radius:14px;max-width:380px;width:100%;padding:28px;box-shadow:0 20px 60px rgba(0,0,0,.55)}
-.sp-kart h1{margin:0 0 6px;font-size:18px;letter-spacing:1.2px}
-.sp-kart h1 span{color:#19d3c5}
-.sp-kart p{color:#8fa8bd;font-size:13px;margin:0 0 16px}
-.sp-kart input{width:100%;box-sizing:border-box;padding:11px 12px;border-radius:8px;border:1px solid #1d3348;background:#122a41;color:#fff;font-size:14px}
-.sp-kart button{margin-top:10px;width:100%;padding:11px;border:0;border-radius:8px;background:#19d3c5;color:#08131f;font-weight:700;cursor:pointer;font-size:14px}
-#sp-hata{color:#ff5f6d;height:16px;margin:10px 0 0!important;font-size:12px!important}
+#sp-gate{position:fixed;inset:0;z-index:2147483647;background:var(--color-ink);display:flex;align-items:center;justify-content:center;padding:20px;color:var(--color-paper);font-family:var(--font-body)}
+.sp-kart{background:var(--color-sheet);border-top:var(--rule-bar) solid var(--color-accent);max-width:420px;width:100%;padding:var(--space-xl);color:var(--color-ink)}
+.sp-kart h1{margin:0 0 var(--space-xs);font-family:var(--font-display);font-size:var(--text-2xl);font-weight:600;letter-spacing:-0.02em;line-height:1}
+.sp-kart h1 span{color:var(--color-muted)}
+.sp-kart p{color:var(--color-muted);font-size:var(--text-sm);margin:0 0 var(--space-md)}
+.sp-kart input{width:100%;box-sizing:border-box;min-height:48px;padding:0 var(--space-md);border:var(--rule-hair) solid var(--color-muted);border-radius:0;background:var(--color-paper);color:var(--color-ink);font:400 var(--text-md)/1.4 var(--font-body)}
+.sp-kart button{margin-top:var(--space-sm);width:100%;min-height:48px;border:var(--rule-hair) solid var(--color-accent);border-radius:2px;background:var(--color-accent);color:var(--color-accent-ink);font:500 var(--text-md)/1 var(--font-display);cursor:pointer}
+.sp-kart button:hover{background:var(--color-accent-2)}
+#sp-hata{color:var(--color-error);height:16px;margin:var(--space-xs) 0 0!important;font-size:var(--text-sm)!important}
 </style>
 <script>
 (function(){
@@ -79,53 +83,80 @@ html.sp-locked body > *:not(#sp-gate){display:none!important}
 </script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav">
-      <a href="index.html" class="logo">SPOODY<span>MAN</span> <small class="logo-alt">GLOBAL</small></a>
-      <nav>
+  <a class="skip" href="#main">İçeriğe geç</a>
+  <header class="masthead">
+    <div class="container masthead__top">
+      <a class="wordmark" href="index.html" aria-label="Spoodyman Global ana sayfa">SPOODY<span>MAN</span> <small>Global</small></a>
+      <p class="edition">Yabancı raporlar<span>Ücretsiz günlük analiz</span></p>
+    </div>
+    <div class="container masthead__nav">
+      <nav aria-label="Ana menü">
         <ul class="nav-links">
           <li><a href="index.html">Ana Sayfa</a></li>
           <li><a href="raporlar.html">Raporlar</a></li>
-          <li><a href="hakkinda.html" class="active">Hakkında</a></li>
-          <li><a href="https://spoodymann.github.io/spoodymann/" target="_blank" rel="noopener">Türkiye Raporları ↗</a></li>
+          <li><a href="hakkinda.html" aria-current="page">Hakkında</a></li>
+          <li><a href="https://spoodymann.github.io/spoodymann/" target="_blank" rel="noopener">Türkiye Raporları</a></li>
         </ul>
       </nav>
+      <a class="today" href="index.html#raporlar">Yayındaki raporlar</a>
     </div>
   </header>
 
-  <main class="container section">
-    <h1 class="section-title" style="font-size: 1.8rem;">Hakkında</h1>
-    <div class="report-body">
-      <p>
-        Spoodyman Global, yurt dışındaki at yarışlarını Türkçe takip etmek isteyenler için hazırlanmış
-        bağımsız bir rapor arşividir. Türkiye raporları <a href="https://spoodymann.github.io/spoodymann/" target="_blank" rel="noopener">Spoodyman</a> sitesinde yayınlanır.
-      </p>
-      <h2>Kaynaklar</h2>
-      <ul>
-        <li><strong>İngiltere:</strong> Geegeez, At The Races (Expert View, 1-2-3 ve pacechart), OLBG, Oddschecker.</li>
-        <li><strong>ABD &amp; Kanada:</strong> Equibase Entries Plus, DRF (Beyer, Analysis &amp; Picks, Key Race, Positive ROI), TJK programı, Oddschecker.</li>
-        <li><strong>Fransa:</strong> Canalturf, ZEturf, Equidia, ParisTurf ve Oddschecker.</li>
-      </ul>
-      <h2>Raporları Nasıl Okumalı?</h2>
-      <p>
-        Her rapor kendi biçiminde kilitlidir. İngiltere raporlarında <strong>wire adayı</strong> At The Races
-        pacechart beklenen konumundan (1-10) türetilir; analist yorumu yalnızca ikincil teyittir.
-        ABD enstantane raporlarında satır sırası sabah hattına (M/L) göredir; canlı oran yalnızca Oran sütununda görünür.
-        Kırmızı satırlar Oddschecker “Most Popular Bets” verisidir; tahminci oyları ayrı ve mavi gösterilir.
-      </p>
-      <h2>İçerik Politikamız</h2>
-      <ul>
-        <li>Raporlar tamamen ücretsizdir; abonelik ya da ödeme talep etmeyiz.</li>
-        <li>Yayınlanan içerikler bilgilendirme amaçlıdır, bahis önerisi içermez.</li>
-        <li>Yalnızca son iki günün raporları yayında kalır; eski raporlar arşivlenmez.</li>
-      </ul>
+  <main id="main" class="about">
+    <div class="container">
+      <div class="about__grid">
+        <header class="about__head">
+          <h1>Hakkında</h1>
+          <p class="lead">Yurt dışı at yarışlarını Türkçe takip edenler için bağımsız bir rapor arşivi.</p>
+        </header>
+
+        <article class="about__body">
+          <p>Türkiye raporları <a href="https://spoodymann.github.io/spoodymann/" target="_blank" rel="noopener">Spoodyman</a> sitesinde yayınlanır.</p>
+
+          <h2 id="kaynaklar">Kaynaklar</h2>
+          <ul>
+            <li><strong>İngiltere:</strong> Geegeez, At The Races (Expert View, 1-2-3 ve pacechart), OLBG, Oddschecker.</li>
+            <li><strong>ABD &amp; Kanada:</strong> Equibase Entries Plus, DRF (Beyer, Analysis &amp; Picks, Key Race, Positive ROI), TJK programı, Oddschecker.</li>
+            <li><strong>Fransa:</strong> Canalturf, ZEturf, Equidia, ParisTurf ve Oddschecker.</li>
+          </ul>
+
+          <h2 id="okuma">Raporları Nasıl Okumalı?</h2>
+          <p>Her rapor kendi biçiminde kilitlidir. İngiltere raporlarında <strong>wire adayı</strong> At The Races pacechart beklenen konumundan (1-10) türetilir; analist yorumu yalnızca ikincil teyittir. ABD enstantane raporlarında satır sırası sabah hattına (M/L) göredir; canlı oran yalnızca Oran sütununda görünür. Kırmızı satırlar Oddschecker “Most Popular Bets” verisidir; tahminci oyları ayrı ve mavi gösterilir.</p>
+
+          <h2 id="politika">İçerik Politikamız</h2>
+          <ul>
+            <li>Raporlar tamamen ücretsizdir; abonelik ya da ödeme talep etmeyiz.</li>
+            <li>Yayınlanan içerikler bilgilendirme amaçlıdır, bahis önerisi içermez.</li>
+            <li>Yalnızca son iki günün raporları yayında kalır; eski raporlar arşivlenmez.</li>
+          </ul>
+        </article>
+
+        <aside class="about__aside" aria-labelledby="icindekiler">
+          <h2 id="icindekiler">İçindekiler</h2>
+          <ol>
+            <li><a href="#kaynaklar">Kaynaklar</a></li>
+            <li><a href="#okuma">Raporları Nasıl Okumalı?</a></li>
+            <li><a href="#politika">İçerik Politikamız</a></li>
+          </ol>
+        </aside>
+      </div>
     </div>
   </main>
 
 
   <footer class="site-footer">
-    <div class="container">
-      <p>&copy; 2026 Spoodyman Global. Tüm hakları saklıdır. İçerikler bilgilendirme amaçlıdır, bahis önerisi içermez. İletişim: <a href="mailto:spoodymann@gmail.com">spoodymann@gmail.com</a></p>
+    <div class="container footer-grid">
+      <p class="footer-wordmark">SPOODY<span>MAN</span> <small>Global</small></p>
+      <ul class="footer-links">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="raporlar.html">Raporlar</a></li>
+        <li><a href="hakkinda.html">Hakkında</a></li>
+        <li><a href="https://spoodymann.github.io/spoodymann/" target="_blank" rel="noopener">Türkiye Raporları</a></li>
+      </ul>
+      <div class="footer-legal">
+        <p>© 2026 Spoodyman Global. İçerikler bilgilendirme amaçlıdır, bahis önerisi içermez.</p>
+        <p>İletişim: <a href="mailto:spoodymann@gmail.com">spoodymann@gmail.com</a></p>
+      </div>
     </div>
   </footer>
 </body>

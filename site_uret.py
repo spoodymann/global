@@ -28,14 +28,15 @@ GATE_COOKIE = "spoody_global"
 _GATE = """
 <style data-sp-gate>
 html.sp-locked body > *:not(#sp-gate){display:none!important}
-#sp-gate{position:fixed;inset:0;z-index:2147483647;background:#08131f;display:flex;align-items:center;justify-content:center;padding:20px;color:#e9f1f7;font-family:"Segoe UI",Roboto,Arial,sans-serif}
-.sp-kart{background:#0e1f31;border:1px solid #1d3348;border-radius:14px;max-width:380px;width:100%;padding:28px;box-shadow:0 20px 60px rgba(0,0,0,.55)}
-.sp-kart h1{margin:0 0 6px;font-size:18px;letter-spacing:1.2px}
-.sp-kart h1 span{color:#19d3c5}
-.sp-kart p{color:#8fa8bd;font-size:13px;margin:0 0 16px}
-.sp-kart input{width:100%;box-sizing:border-box;padding:11px 12px;border-radius:8px;border:1px solid #1d3348;background:#122a41;color:#fff;font-size:14px}
-.sp-kart button{margin-top:10px;width:100%;padding:11px;border:0;border-radius:8px;background:#19d3c5;color:#08131f;font-weight:700;cursor:pointer;font-size:14px}
-#sp-hata{color:#ff5f6d;height:16px;margin:10px 0 0!important;font-size:12px!important}
+#sp-gate{position:fixed;inset:0;z-index:2147483647;background:var(--color-ink);display:flex;align-items:center;justify-content:center;padding:20px;color:var(--color-paper);font-family:var(--font-body)}
+.sp-kart{background:var(--color-sheet);border-top:var(--rule-bar) solid var(--color-accent);max-width:420px;width:100%;padding:var(--space-xl);color:var(--color-ink)}
+.sp-kart h1{margin:0 0 var(--space-xs);font-family:var(--font-display);font-size:var(--text-2xl);font-weight:600;letter-spacing:-0.02em;line-height:1}
+.sp-kart h1 span{color:var(--color-muted)}
+.sp-kart p{color:var(--color-muted);font-size:var(--text-sm);margin:0 0 var(--space-md)}
+.sp-kart input{width:100%;box-sizing:border-box;min-height:48px;padding:0 var(--space-md);border:var(--rule-hair) solid var(--color-muted);border-radius:0;background:var(--color-paper);color:var(--color-ink);font:400 var(--text-md)/1.4 var(--font-body)}
+.sp-kart button{margin-top:var(--space-sm);width:100%;min-height:48px;border:var(--rule-hair) solid var(--color-accent);border-radius:2px;background:var(--color-accent);color:var(--color-accent-ink);font:500 var(--text-md)/1 var(--font-display);cursor:pointer}
+.sp-kart button:hover{background:var(--color-accent-2)}
+#sp-hata{color:var(--color-error);height:16px;margin:var(--space-xs) 0 0!important;font-size:var(--text-sm)!important}
 </style>
 <script>
 (function(){
@@ -110,14 +111,20 @@ AYLAR = {
 PISTLER = [
     ("chelmsford", "İNGİLTERE", "Chelmsford City", 0, "uk"),
     ("southwell", "İNGİLTERE", "Southwell", 0, "uk"),
+    ("newcastle", "İNGİLTERE", "Newcastle", 0, "uk"),
     ("belmont-park", "ABD", "Belmont Park", 1, "abd"),
     ("charles-town", "ABD", "Charles Town", 1, "abd"),
     ("del-mar", "ABD", "Del Mar", 1, "abd"),
+    ("fair-grounds", "ABD", "Fair Grounds", 1, "abd"),
     ("gulfstream", "ABD", "Gulfstream Park", 1, "abd"),
     ("laurel-park", "ABD", "Laurel Park", 1, "abd"),
+    ("oaklawn-park", "ABD", "Oaklawn Park", 1, "abd"),
+    ("penn-national", "ABD", "Penn National", 1, "abd"),
     ("turf-paradise", "ABD", "Turf Paradise", 1, "abd"),
+    ("turfway-park", "ABD", "Turfway Park", 1, "abd"),
     ("woodbine", "KANADA", "Woodbine", 2, "abd"),
     ("pornichet", "FRANSA", "Pornichet", 3, "fr"),
+    ("chantilly", "FRANSA", "Chantilly", 3, "fr"),
 ]
 
 ACIKLAMA = {
@@ -127,13 +134,15 @@ ACIKLAMA = {
 }
 
 ULKE_SIRASI = {"İNGİLTERE": 0, "ABD": 1, "KANADA": 2, "FRANSA": 3}
+ULKE_ADI = {"İNGİLTERE": "İngiltere", "ABD": "ABD", "KANADA": "Kanada", "FRANSA": "Fransa", "DİĞER": "Diğer"}
 
 
 def pist_bilgisi(slug: str):
+    temel = re.sub(r"_\d+-\d+(?:_yorum)?$", "", slug)
     for onek, ulke, pist, sira, tur in PISTLER:
-        if slug.startswith(onek):
+        if temel.startswith(onek):
             return ulke, pist, sira, tur
-    return "DİĞER", slug.replace("-", " ").title(), 9, "diger"
+    return "DİĞER", temel.replace("-", " ").replace("_", " ").title(), 9, "diger"
 
 
 def raporlari_topla() -> list[dict]:
@@ -173,12 +182,12 @@ def tarih_tr(d: date) -> str:
 def kart(r: dict) -> str:
     baslik = f"{r['pist']} {tarih_tr(r['tarih'])}"
     if r["aralik"]:
-        baslik += f" · {r['aralik']}. Koşular"
+        baslik += f", {r['aralik']}. Koşular"
     if r["yorum"]:
-        baslik += " · Yorum"
+        baslik += ", Yorum"
     return (
         f'<article class="card" data-ulke="{html.escape(r["ulke"])}">\n'
-        f'  <div class="meta"><span class="tag">{html.escape(r["ulke"])}</span><span>{tarih_tr(r["tarih"])}</span></div>\n'
+        f'  <div class="meta"><span class="tag">{html.escape(ULKE_ADI.get(r["ulke"], r["ulke"]))}</span><span>{tarih_tr(r["tarih"])}</span></div>\n'
         f'  <h3><a href="rapor/{html.escape(r["dosya"].name)}">{html.escape(baslik)}</a></h3>\n'
         f'  <p class="desc">{html.escape(ACIKLAMA.get(r["tur"], "Güncel yarış raporu."))}</p>\n'
         f'</article>\n'
@@ -187,8 +196,8 @@ def kart(r: dict) -> str:
 
 def sayfa(baslik: str, aciklama: str, govde: str, aktif: str, script: str = "") -> str:
     def menu(href: str, ad: str, key: str) -> str:
-        aktif_sinif = ' class="active"' if key == aktif else ""
-        return f'<li><a href="{href}"{aktif_sinif}>{ad}</a></li>'
+        aktif_attr = ' aria-current="page"' if key == aktif else ""
+        return f'<li><a href="{href}"{aktif_attr}>{ad}</a></li>'
 
     return f'''<!DOCTYPE html>
 <html lang="tr">
@@ -197,28 +206,46 @@ def sayfa(baslik: str, aciklama: str, govde: str, aktif: str, script: str = "") 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{html.escape(baslik)}</title>
   <meta name="description" content="{html.escape(aciklama)}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 {GATE_HEAD}</head>
 <body>
-  <header class="site-header">
-    <div class="container nav">
-      <a href="index.html" class="logo">SPOODY<span>MAN</span> <small class="logo-alt">GLOBAL</small></a>
-      <nav>
+  <a class="skip" href="#main">İçeriğe geç</a>
+  <header class="masthead">
+    <div class="container masthead__top">
+      <a class="wordmark" href="index.html" aria-label="Spoodyman Global ana sayfa">SPOODY<span>MAN</span> <small>Global</small></a>
+      <p class="edition">Yabancı raporlar<span>Ücretsiz günlük analiz</span></p>
+    </div>
+    <div class="container masthead__nav">
+      <nav aria-label="Ana menü">
         <ul class="nav-links">
           {menu("index.html", "Ana Sayfa", "ana")}
           {menu("raporlar.html", "Raporlar", "raporlar")}
           {menu("hakkinda.html", "Hakkında", "hakkinda")}
-          <li><a href="{ANA_SITE}" target="_blank" rel="noopener">Türkiye Raporları ↗</a></li>
+          <li><a href="{ANA_SITE}" target="_blank" rel="noopener">Türkiye Raporları</a></li>
         </ul>
       </nav>
+      <a class="today" href="index.html#raporlar">Yayındaki raporlar</a>
     </div>
   </header>
 
 {govde}
 
   <footer class="site-footer">
-    <div class="container">
-      <p>&copy; 2026 Spoodyman Global. Tüm hakları saklıdır. İçerikler bilgilendirme amaçlıdır, bahis önerisi içermez. İletişim: <a href="mailto:spoodymann@gmail.com">spoodymann@gmail.com</a></p>
+    <div class="container footer-grid">
+      <p class="footer-wordmark">SPOODY<span>MAN</span> <small>Global</small></p>
+      <ul class="footer-links">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="raporlar.html">Raporlar</a></li>
+        <li><a href="hakkinda.html">Hakkında</a></li>
+        <li><a href="{ANA_SITE}" target="_blank" rel="noopener">Türkiye Raporları</a></li>
+      </ul>
+      <div class="footer-legal">
+        <p>© 2026 Spoodyman Global. İçerikler bilgilendirme amaçlıdır, bahis önerisi içermez.</p>
+        <p>İletişim: <a href="mailto:spoodymann@gmail.com">spoodymann@gmail.com</a></p>
+      </div>
     </div>
   </footer>
 {script}</body>
@@ -230,47 +257,65 @@ def ana_sayfa(raporlar: list[dict]) -> str:
     kartlar = "".join(kart(r) for r in raporlar[:8])
     ulke_sayisi = len({r["ulke"] for r in raporlar})
     if len(raporlar) >= 2:
-        gun = f"{tarih_tr(min(r['tarih'] for r in raporlar))} – {tarih_tr(max(r['tarih'] for r in raporlar))}"
+        gun = f"{tarih_tr(min(r['tarih'] for r in raporlar))} ile {tarih_tr(max(r['tarih'] for r in raporlar))}"
     elif raporlar:
         gun = tarih_tr(raporlar[0]["tarih"])
     else:
-        gun = "—"
-    govde = f'''  <section class="hero">
-    <div class="container">
-      <h1>Yabancı At Yarışı Raporları &amp; <span>Analizler</span></h1>
-      <p>İngiltere, ABD, Kanada ve Fransa koşuları için güncel form, tempo, hız figürü ve oran analizleri. Ücretsiz, sade ve her gün yenilenir.</p>
-      <div>
-        <a href="raporlar.html" class="btn">Raporları Görüntüle</a>
-        <a href="hakkinda.html" class="btn btn-outline" style="margin-left: 10px;">Raporları Nasıl Okuruz?</a>
-      </div>
-    </div>
-  </section>
-
-  <main class="container">
-    <section class="section">
-      <div class="stats-grid">
-        <div class="stat-card"><div class="value">{len(raporlar)}</div><div class="label">Yayındaki Rapor</div></div>
-        <div class="stat-card"><div class="value">{ulke_sayisi}</div><div class="label">Ülke</div></div>
-        <div class="stat-card"><div class="value">{html.escape(gun)}</div><div class="label">Yayın Aralığı</div></div>
-        <div class="stat-card"><div class="value">0₺</div><div class="label">Abonelik Gerekmez</div></div>
+        gun = "Yayın yok"
+    govde = f'''  <main id="main">
+    <section class="hero" aria-labelledby="sayfa-baslik">
+      <div class="container hero__grid">
+        <h1 id="sayfa-baslik">Yabancı at yarışı raporları</h1>
+        <p class="lead">İngiltere, ABD, Kanada ve Fransa için form, tempo ve hız figürü analizleri.</p>
+        <p class="hero__action"><a href="#raporlar">Raporlara git</a></p>
       </div>
     </section>
 
-    <section class="section">
-      <h2 class="section-title">Son Raporlar</h2>
-      <div class="cards-grid">
+    <section class="index" id="raporlar" aria-labelledby="raporlar-baslik">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="raporlar-baslik">Yayındaki raporlar</h2>
+          <p class="section-note">Son iki gün.</p>
+        </div>
+        <div class="cards-grid">
 {kartlar}
+        </div>
+        <p class="more"><a href="raporlar.html">Tüm raporları gör</a></p>
       </div>
-      <p style="margin-top: 20px;"><a href="raporlar.html">Tüm raporları gör &rarr;</a></p>
     </section>
 
-    <section class="section">
-      <h2 class="section-title">Rapor Türleri</h2>
-      <ul>
-        <li><strong>İngiltere:</strong> Geegeez özeti, ATR Expert View / 1-2-3, ATR pacechart ile wire adayı, OLBG at bazlı yorumlar.</li>
-        <li><strong>ABD &amp; Kanada:</strong> Enstantane kart, E hız figürleri, DRF Beyer / analist seçimleri, sınıf ve claim/purse hareketi.</li>
-        <li><strong>Fransa:</strong> Canalturf, ZEturf ve Equidia yorumları, banko ve gerçek popüler bahis oranları.</li>
-      </ul>
+    <section class="band band--ink" aria-label="Yayın bilgileri">
+      <div class="container">
+        <div class="facts facts--four">
+          <div class="fact"><b class="num">{len(raporlar)}</b><span>Yayındaki rapor</span></div>
+          <div class="fact"><b class="num">{ulke_sayisi}</b><span>Ülke</span></div>
+          <div class="fact"><b class="fact-date">{html.escape(gun)}</b><span>Yayın aralığı</span></div>
+          <div class="fact"><b class="num">0₺</b><span>Abonelik yok</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="guides" aria-labelledby="turler-baslik">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="turler-baslik">Rapor türleri</h2>
+          <p class="section-note">Ülkeye göre.</p>
+        </div>
+        <div class="guide-list">
+          <article class="guide-row">
+            <h3>İngiltere</h3>
+            <p>Geegeez özeti, ATR Expert View ve 1-2-3, ATR pacechart ile wire adayı, OLBG at bazlı yorumlar.</p>
+          </article>
+          <article class="guide-row">
+            <h3>ABD ve Kanada</h3>
+            <p>Enstantane kart, E hız figürleri, DRF Beyer ve analist seçimleri, sınıf ve claim/purse hareketi.</p>
+          </article>
+          <article class="guide-row">
+            <h3>Fransa</h3>
+            <p>Canalturf, ZEturf ve Equidia yorumları, banko ve gerçek popüler bahis oranları.</p>
+          </article>
+        </div>
+      </div>
     </section>
   </main>
 '''
@@ -297,19 +342,32 @@ def rapor_sayfasi(raporlar: list[dict]) -> str:
   });
 </script>
 '''
-    govde = f'''  <main class="container section">
-    <h1 class="section-title" style="font-size: 1.8rem;">Tüm Raporlar</h1>
-    <p style="color: var(--text-dim); margin-bottom: 18px;">En güncel yabancı yarış raporları, en yeniden eskiye sıralanır. Yalnızca son iki günün raporları yayında tutulur.</p>
-    <div class="filter-bar">
-      <button class="active" data-ulke="TUMU">Tümü ({len(raporlar)})</button>
-      <button data-ulke="İNGİLTERE">İngiltere</button>
-      <button data-ulke="ABD">ABD</button>
-      <button data-ulke="KANADA">Kanada</button>
-      <button data-ulke="FRANSA">Fransa</button>
-    </div>
-    <div class="cards-grid">
+    govde = f'''  <main id="main">
+    <section class="hero" aria-labelledby="sayfa-baslik">
+      <div class="container hero__grid">
+        <h1 id="sayfa-baslik">Tüm raporlar</h1>
+        <p class="lead">En güncel yabancı yarış raporları, en yeniden eskiye.</p>
+      </div>
+    </section>
+
+    <section class="index" aria-labelledby="raporlar-baslik">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="raporlar-baslik">Yayındaki raporlar</h2>
+          <p class="section-note">Son iki gün.</p>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Ülkeye göre filtrele">
+          <button class="active" data-ulke="TUMU">Tümü ({len(raporlar)})</button>
+          <button data-ulke="İNGİLTERE">İngiltere</button>
+          <button data-ulke="ABD">ABD</button>
+          <button data-ulke="KANADA">Kanada</button>
+          <button data-ulke="FRANSA">Fransa</button>
+        </div>
+        <div class="cards-grid">
 {kartlar}
-    </div>
+        </div>
+      </div>
+    </section>
   </main>
 '''
     return sayfa("Raporlar | Spoodyman Global",
@@ -318,32 +376,44 @@ def rapor_sayfasi(raporlar: list[dict]) -> str:
 
 
 def hakkinda_sayfasi() -> str:
-    govde = '''  <main class="container section">
-    <h1 class="section-title" style="font-size: 1.8rem;">Hakkında</h1>
-    <div class="report-body">
-      <p>
-        Spoodyman Global, yurt dışındaki at yarışlarını Türkçe takip etmek isteyenler için hazırlanmış
-        bağımsız bir rapor arşividir. Türkiye raporları <a href="https://spoodymann.github.io/spoodymann/" target="_blank" rel="noopener">Spoodyman</a> sitesinde yayınlanır.
-      </p>
-      <h2>Kaynaklar</h2>
-      <ul>
-        <li><strong>İngiltere:</strong> Geegeez, At The Races (Expert View, 1-2-3 ve pacechart), OLBG, Oddschecker.</li>
-        <li><strong>ABD &amp; Kanada:</strong> Equibase Entries Plus, DRF (Beyer, Analysis &amp; Picks, Key Race, Positive ROI), TJK programı, Oddschecker.</li>
-        <li><strong>Fransa:</strong> Canalturf, ZEturf, Equidia, ParisTurf ve Oddschecker.</li>
-      </ul>
-      <h2>Raporları Nasıl Okumalı?</h2>
-      <p>
-        Her rapor kendi biçiminde kilitlidir. İngiltere raporlarında <strong>wire adayı</strong> At The Races
-        pacechart beklenen konumundan (1-10) türetilir; analist yorumu yalnızca ikincil teyittir.
-        ABD enstantane raporlarında satır sırası sabah hattına (M/L) göredir; canlı oran yalnızca Oran sütununda görünür.
-        Kırmızı satırlar Oddschecker “Most Popular Bets” verisidir; tahminci oyları ayrı ve mavi gösterilir.
-      </p>
-      <h2>İçerik Politikamız</h2>
-      <ul>
-        <li>Raporlar tamamen ücretsizdir; abonelik ya da ödeme talep etmeyiz.</li>
-        <li>Yayınlanan içerikler bilgilendirme amaçlıdır, bahis önerisi içermez.</li>
-        <li>Yalnızca son iki günün raporları yayında kalır; eski raporlar arşivlenmez.</li>
-      </ul>
+    govde = f'''  <main id="main" class="about">
+    <div class="container">
+      <div class="about__grid">
+        <header class="about__head">
+          <h1>Hakkında</h1>
+          <p class="lead">Yurt dışı at yarışlarını Türkçe takip edenler için bağımsız bir rapor arşivi.</p>
+        </header>
+
+        <article class="about__body">
+          <p>Türkiye raporları <a href="https://spoodymann.github.io/spoodymann/" target="_blank" rel="noopener">Spoodyman</a> sitesinde yayınlanır.</p>
+
+          <h2 id="kaynaklar">Kaynaklar</h2>
+          <ul>
+            <li><strong>İngiltere:</strong> Geegeez, At The Races (Expert View, 1-2-3 ve pacechart), OLBG, Oddschecker.</li>
+            <li><strong>ABD &amp; Kanada:</strong> Equibase Entries Plus, DRF (Beyer, Analysis &amp; Picks, Key Race, Positive ROI), TJK programı, Oddschecker.</li>
+            <li><strong>Fransa:</strong> Canalturf, ZEturf, Equidia, ParisTurf ve Oddschecker.</li>
+          </ul>
+
+          <h2 id="okuma">Raporları Nasıl Okumalı?</h2>
+          <p>Her rapor kendi biçiminde kilitlidir. İngiltere raporlarında <strong>wire adayı</strong> At The Races pacechart beklenen konumundan (1-10) türetilir; analist yorumu yalnızca ikincil teyittir. ABD enstantane raporlarında satır sırası sabah hattına (M/L) göredir; canlı oran yalnızca Oran sütununda görünür. Kırmızı satırlar Oddschecker “Most Popular Bets” verisidir; tahminci oyları ayrı ve mavi gösterilir.</p>
+
+          <h2 id="politika">İçerik Politikamız</h2>
+          <ul>
+            <li>Raporlar tamamen ücretsizdir; abonelik ya da ödeme talep etmeyiz.</li>
+            <li>Yayınlanan içerikler bilgilendirme amaçlıdır, bahis önerisi içermez.</li>
+            <li>Yalnızca son iki günün raporları yayında kalır; eski raporlar arşivlenmez.</li>
+          </ul>
+        </article>
+
+        <aside class="about__aside" aria-labelledby="icindekiler">
+          <h2 id="icindekiler">İçindekiler</h2>
+          <ol>
+            <li><a href="#kaynaklar">Kaynaklar</a></li>
+            <li><a href="#okuma">Raporları Nasıl Okumalı?</a></li>
+            <li><a href="#politika">İçerik Politikamız</a></li>
+          </ol>
+        </aside>
+      </div>
     </div>
   </main>
 '''
@@ -389,21 +459,43 @@ def main() -> None:
     RAPOR.mkdir(parents=True, exist_ok=True)
     (KOK / "css").mkdir(parents=True, exist_ok=True)
 
-    kaynak_css = Path(r"C:\Users\Monster\OneDrive\Belgeler\GitHub\spoodyman\css\style.css")
+    kaynak_css = None
+    for ad in ("spoodyman", "spoodymann"):
+        aday = KOK.parent / ad / "css" / "style.css"
+        if aday.exists():
+            kaynak_css = aday
+            break
+    if kaynak_css is None:
+        kaynak_css = Path(r"C:\Users\Monster\OneDrive\Belgeler\GitHub\spoodyman\css\style.css")
     if kaynak_css.exists():
-        shutil.copyfile(kaynak_css, KOK / "css" / "style.css")
+        for ad in ("style.css", "tokens.css", "base.css"):
+            kaydet = kaynak_css.parent / ad
+            if kaydet.exists():
+                shutil.copyfile(kaydet, KOK / "css" / ad)
     css_yolu = KOK / "css" / "style.css"
     ek = """
 /* ===== Spoodyman Global ek stilleri ===== */
-.logo-alt{font-size:.62rem;letter-spacing:1.5px;color:var(--text-dim);vertical-align:middle;margin-left:4px}
-.filter-bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
-.filter-bar button{background:var(--card);border:1px solid var(--border);color:var(--text-dim);padding:7px 15px;border-radius:999px;cursor:pointer;font-size:.85rem;font-weight:600}
-.filter-bar button:hover,.filter-bar button.active{background:var(--accent);border-color:var(--accent);color:#0f1419}
+.wordmark small{font-family:var(--font-body);font-size:var(--text-sm);font-weight:500;letter-spacing:0;color:var(--color-paper-3)}
+.footer-wordmark small{font-family:var(--font-body);font-size:var(--text-sm);font-weight:500;letter-spacing:0;color:var(--color-muted)}
+.footer-legal p+p{margin-top:var(--space-xs)}
+.footer-legal a{color:var(--color-ink);text-decoration:underline;text-decoration-color:var(--color-accent);text-underline-offset:0.16em}
+strong{font-weight:500}
+.facts--four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.fact b.fact-date{font-family:var(--font-display);font-size:var(--text-lg);font-weight:500;letter-spacing:-0.01em;line-height:1.2}
+.filter-bar{display:flex;flex-wrap:wrap;gap:var(--space-lg);margin-block:var(--space-lg) var(--space-md)}
+.filter-bar button{min-height:44px;padding:0 var(--space-xs);border:0;border-bottom:var(--rule-bar) solid transparent;background:transparent;color:var(--color-muted);font:500 var(--text-sm)/1.4 var(--font-body);cursor:pointer}
+.filter-bar button:hover{color:var(--color-ink)}
+.filter-bar button:active{color:var(--color-ink-2)}
+.filter-bar button.active{color:var(--color-ink);border-bottom-color:var(--color-accent)}
+.filter-bar button:disabled{opacity:0.55;cursor:not-allowed}
+@media (max-width:60rem){.facts--four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:40rem){.facts--four{grid-template-columns:minmax(0,1fr)}}
 """
-    icerik = css_yolu.read_text(encoding="utf-8")
-    if "/* ===== Spoodyman Global ek stilleri ===== */" not in icerik:
-        with open(css_yolu, "a", encoding="utf-8") as f:
-            f.write("\n" + ek)
+    if css_yolu.exists():
+        icerik = css_yolu.read_text(encoding="utf-8")
+        if "/* ===== Spoodyman Global ek stilleri ===== */" not in icerik:
+            with open(css_yolu, "a", encoding="utf-8") as f:
+                f.write("\n" + ek)
 
     # Kalıcı kural (AGENTS.md madde 33): yeni gün yayınlandığında eskileri sil.
     # Tutulan küme yalnızca en yeni iki takvim günüdür; sitemap ve kartlar da
