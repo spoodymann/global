@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+
+<style data-sp-gate>
+html.sp-locked body > *:not(#sp-gate){display:none!important}
+#sp-gate{position:fixed;inset:0;z-index:2147483647;background:var(--color-ink);display:flex;align-items:center;justify-content:center;padding:20px;color:var(--color-paper);font-family:var(--font-body)}
+.sp-kart{background:var(--color-sheet);border-top:var(--rule-bar) solid var(--color-accent);max-width:420px;width:100%;padding:var(--space-xl);color:var(--color-ink)}
+.sp-kart h1{margin:0 0 var(--space-xs);font-family:var(--font-display);font-size:var(--text-2xl);font-weight:600;letter-spacing:-0.02em;line-height:1}
+.sp-kart h1 span{color:var(--color-muted)}
+.sp-kart p{color:var(--color-muted);font-size:var(--text-sm);margin:0 0 var(--space-md)}
+.sp-kart input{width:100%;box-sizing:border-box;min-height:48px;padding:0 var(--space-md);border:var(--rule-hair) solid var(--color-muted);border-radius:0;background:var(--color-paper);color:var(--color-ink);font:400 var(--text-md)/1.4 var(--font-body)}
+.sp-kart button{margin-top:var(--space-sm);width:100%;min-height:48px;border:var(--rule-hair) solid var(--color-accent);border-radius:2px;background:var(--color-accent);color:var(--color-accent-ink);font:500 var(--text-md)/1 var(--font-display);cursor:pointer}
+.sp-kart button:hover{background:var(--color-accent-2)}
+#sp-hata{color:var(--color-error);height:16px;margin:var(--space-xs) 0 0!important;font-size:var(--text-sm)!important}
+</style>
+<script>
+(function(){
+  var TUZ='spoodyman-global-2026', OZET='6fe2b7e9b97b78674567d9f3f2bd0b3c0a7035515feffd36903261b03e6b5fcf', COOKIE='spoody_global';
+  var PATH = location.pathname.indexOf('/global/') === 0 ? '/global/' : '/';
+  function ozet(s){
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(TUZ + s))
+      .then(function(b){
+        return Array.prototype.map.call(new Uint8Array(b), function(x){
+          return ('0' + x.toString(16)).slice(-2);
+        }).join('');
+      });
+  }
+  function girisli(){
+    return document.cookie.split('; ').some(function(c){ return c === COOKIE + '=' + OZET; });
+  }
+  function ga(){
+    if(window.__sp_ga) return;
+    window.__sp_ga = 1;
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', 'G-N0CWBQ8K4X');
+    var s = document.createElement('script');
+    s.async = 1;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-N0CWBQ8K4X';
+    document.head.appendChild(s);
+  }
+  function ac(){
+    document.documentElement.classList.remove('sp-locked');
+    var g = document.getElementById('sp-gate');
+    if(g) g.remove();
+    ga();
+  }
+  if(girisli()){ ac(); return; }
+  document.documentElement.classList.add('sp-locked');
+  document.addEventListener('DOMContentLoaded', function(){
+    if(document.getElementById('sp-gate')) return;
+    var d = document.createElement('div');
+    d.id = 'sp-gate';
+    d.innerHTML = '<div class="sp-kart"><h1>SPOODYMAN <span>GLOBAL</span></h1>' +
+      '<p>Raporları görüntülemek için şifre girin.</p>' +
+      '<form id="sp-form"><input id="sp-sifre" type="password" autocomplete="current-password" placeholder="Şifre" required>' +
+      '<button type="submit">Giriş</button></form><p id="sp-hata"></p></div>';
+    document.body.appendChild(d);
+    document.getElementById('sp-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      ozet(document.getElementById('sp-sifre').value).then(function(h){
+        if(h === OZET){
+          document.cookie = COOKIE + '=' + OZET + '; path=' + PATH + '; max-age=315360000; SameSite=Lax; Secure';
+          ac();
+        } else {
+          document.getElementById('sp-hata').textContent = 'Şifre hatalı.';
+        }
+      });
+    });
+  });
+})();
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pont de Vivaux — 6 Aralık 2026</title>
+<style>
+  :root{
+    --kirmizi:#b00020; --kirmizi-acik:#fdecec;
+    --turuncu:#8a5a00; --turuncu-acik:#fff3cd;
+    --yesil:#1f6b3a; --yesil-acik:#eaf5ee;
+    --mavi:#1f5f99; --mavi-acik:#eef5fb;
+    --mor:#5b2d8e; --mor-acik:#f3ecfa;
+    --cizgi:#ddd; --metin:#222; --soluk:#666;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:28px 16px 60px;background:#f4f5f7;color:var(--metin);font-family:"Segoe UI",Arial,sans-serif;line-height:1.5}
+  .wrap{max-width:1120px;margin:0 auto}
+  h1{font-size:26px;margin:0 0 6px}
+  .sub{color:var(--soluk);margin:0 0 18px}
+  .legend{background:#fff;border:1px solid var(--cizgi);border-radius:10px;padding:12px 14px;margin-bottom:18px;font-size:14px}
+  .legend-row{display:flex;align-items:center;gap:8px;margin:4px 0}
+  .legend-red{display:inline-block;width:18px;height:18px;background:var(--kirmizi-acik);border-left:4px solid var(--kirmizi)}
+  .legend-hidden{display:inline-block;background:var(--turuncu-acik);color:var(--turuncu);padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .race{background:#fff;border:1px solid var(--cizgi);border-radius:12px;padding:20px;margin:0 0 22px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+  .race h2{font-size:21px;margin:0 0 4px}
+  .race .meta{color:var(--soluk);font-size:14px;margin:0 0 14px}
+  .summary{list-style:none;padding:12px 14px;margin:0 0 16px;background:#f8f9fb;border:1px solid #e4e7ec;border-radius:8px}
+  .summary li{margin:5px 0;font-size:14px}
+  .summary strong{color:#111}
+  .verdict{border-left:4px solid var(--yesil);background:var(--yesil-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 12px;font-size:14px}
+  .verdict strong{color:var(--yesil)}
+  .atrview{border-left:4px solid var(--mavi);background:var(--mavi-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 12px;font-size:14px}
+  .atrview strong{color:var(--mavi)}
+  .atrview p.atr-uzman-secim{color:var(--soluk);font-size:13px;margin-top:8px}
+  .wire{border-left:4px solid var(--mor);background:var(--mor-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 16px;font-size:14px}
+  .wire strong{color:var(--mor)}
+  .verdict p,.atrview p,.wire p{margin:6px 0}
+  .verdict p:first-of-type,.atrview p:first-of-type,.wire p:first-of-type{margin-top:8px}
+  h3{font-size:16px;margin:18px 0 10px}
+  table{width:100%;border-collapse:collapse;margin-top:8px;font-size:14px}
+  th,td{padding:8px 10px;border-bottom:1px solid #e7e7e7;text-align:left;vertical-align:top}
+  th{background:#2f3337;color:#fff;font-weight:600}
+  td:nth-child(1),td:nth-child(3),td:nth-child(4){white-space:nowrap}
+  tr.popular td{color:var(--kirmizi);background:var(--kirmizi-acik);font-weight:600}
+  tr.popular td:first-child{border-left:4px solid var(--kirmizi)}
+  .hidden{display:inline-block;background:var(--turuncu-acik);color:var(--turuncu);padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .nr{color:#888;text-decoration:line-through}
+  .note{font-size:13px;color:var(--soluk);margin-top:10px}
+  .cupon{background:#fff;border:2px solid #2f3337;border-radius:12px;padding:20px;margin:0 0 22px}
+  .cupon h2{font-size:21px;margin:0 0 10px}
+  .cupon table{font-size:14px}
+  .src{font-size:12px;color:var(--soluk);margin-top:18px;text-align:center}
+  @media (max-width:720px){
+    body{padding:16px 8px 40px}
+    .race,.cupon{padding:14px}
+    table{font-size:12px}
+    th,td{padding:6px}
+  }
+  .race h2{font-size:19px;color:#222;font-weight:700;margin:0 0 6px}
+  .analiz{padding:10px 12px;background:#f7f9fb;border-left:3px solid #2f6f4f;margin:8px 0 10px}
+  .analiz p{margin:6px 0}
+  .analiz .etiket{font-weight:700;color:#2f6f4f;font-size:12.5px}
+  .analiz strong{color:#000}
+  .banko{background:#eaf5ee;border-left:4px solid #1f6b3a;padding:9px 12px;margin:0 0 12px;font-size:14px}
+  .banko strong{color:#14512b}
+  .fr{color:#1f5f99;font-weight:600;white-space:nowrap}
+  .ozet{margin:0 0 22px}
+  .ozet h2{font-size:18px;margin:0 0 8px}
+  table td:nth-child(1),table td:nth-child(4){white-space:nowrap}
+  .olbg{margin-top:16px;border-top:1px solid #e4e7ec;padding-top:12px}
+  .olbg h4{font-size:15px;margin:0 0 8px}
+  .olbg-ozet{background:#f8f9fb;border:1px solid #e4e7ec;border-radius:8px;padding:10px 12px;font-size:13px;margin:0 0 10px}
+  .olbg-at{border-top:1px dashed #e4e7ec;padding:9px 0 7px}
+  .olbg-at:first-of-type{border-top:0;padding-top:0}
+  .olbg-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:14px}
+  .olbg-head strong{color:#000}
+  .olbg-oran{font-weight:700;white-space:nowrap}
+  .olbg-yorum{font-size:13px;margin:4px 0 0}
+  .olbg-yorum strong{color:#111}
+  .olbg-bos{min-height:18px;border-bottom:1px dashed #e4e7ec;margin-top:4px}
+  .tipster-secimler{margin-top:22px;border-top:2px solid #1f6b3a;padding-top:12px;font-size:14px}
+   .tipster-secimler>h4{font-size:16px;color:#14512b;margin:0 0 8px}
+   .tipster-secimler p{margin:5px 0;line-height:1.6}
+   .tipster-secimler strong{color:#14512b}
+</style>
+<style>.dikkat{color:#ff5f6d;font-weight:700}</style>
+<style>.kosmaz{color:#ff5f6d;font-weight:700}</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Pont de Vivaux — 6 Aralık 2026</h1>
+  <p class="sub">Fransa · 7 koşu · saatler TSİ · at no/jokey Canalturf, oran Oddschecker, FR oy Equidia</p>
+  <div class="legend">
+    <div class="legend-row">Kırmızı satır = Oddschecker “Most Popular Bets” (gerçek bahis popülerliği); pasta kaç at gösterirse o kadar, veri yoksa kırmızı yok.</div>
+    <div class="legend-row">FR oy = Equidia topluluğunun 1. sıra oyu; yalnızca ilk üç aday, mavi yüzde olarak.</div>
+    <div class="legend-row">Banko = Canalturf BASE / ZEturf 1. sıra / Equidia Bases; kaynak adı yazılır.</div>
+    <div class="legend-row">Oran = Oddschecker en iyi ondalık fiyat; düşükten yükseğe sıralı.</div>
+    <div class="legend-row">N/R = koşmaz; tabloda en altta, oran — olarak gösterilir.</div>
+  </div>
+  <section class="ozet">
+    <h2>Banko özeti — kim kimi öneriyor?</h2>
+    <table>
+      <thead><tr><th>Koşu</th><th>Canalturf</th><th>ZEturf</th><th>Equidia</th><th>Ortak</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>2 - SEESHAUPT</td><td>3 - KARAMA AL LEITH</td><td>4 - HADITOUNI, 7 - LIKE LINDY</td><td>yok</td></tr>
+        <tr><td>2</td><td>9 - NUEVO QUARTZ</td><td>2 - KALSARIKANNIT</td><td>10 - XAARTA, 2 - KALSARIKANNIT</td><td>2 - KALSARIKANNIT</td></tr>
+        <tr><td>3</td><td>3 - CAMELOT CITY</td><td>8 - AMSTERDAM'S LAW</td><td>8 - AMSTERDAM'S LAW, 6 - MAJESTIC PEARL</td><td>8 - AMSTERDAM'S LAW</td></tr>
+        <tr><td>4</td><td>2 - KALAHANI</td><td>1 - COMME QUOI</td><td>1 - COMME QUOI, 6 - GOWAY</td><td>1 - COMME QUOI</td></tr>
+        <tr><td>5</td><td>1 - LEVER DE RIDEAU</td><td>6 - SORBETTO</td><td>6 - SORBETTO</td><td>6 - SORBETTO</td></tr>
+        <tr><td>6</td><td>1 - RAW ENERGY</td><td>1 - RAW ENERGY</td><td>1 - RAW ENERGY, 3 - CAPMAN FAL</td><td>1 - RAW ENERGY</td></tr>
+        <tr><td>7</td><td>1 - LA REINE CHRIS</td><td>1 - LA REINE CHRIS</td><td>1 - LA REINE CHRIS</td><td>1 - LA REINE CHRIS</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>1. Koşu — 18:42</h2>
+    <p class="meta">PRIX DE LA BONNE MERE · handikap, 1.500 m, PSF (kum), sol el, 3 yaş, 11 at, toplam ödül 19.200 €.</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>Canalturf (Vincent Mutrel): Marseille-Pont de Vivaux'nun 1.500 metrelik sentetik kum pistinde koşulacak Prix de la Bonne Mère için bu analiz, forma ve pist uygunluğuna dair somut verilere dayanıyor. Sağlam bir temel olarak <strong>2 - SEESHAUPT</strong>, 36 değeriyle 61 kilo taşıyor; bu profilde elde ettiği son galibiyete ve jokeyiyle oturmuş uyumuna güveniyor. Düzenli şanslar arasında <strong>3 - KARAMA AL LEITH</strong>, kasım ayı başında bu parkurda 33 değerle baştan sona öne giderek kazanmıştı; <strong>4 - HADITOUNI</strong> ise on üç gün önce aynı pistte bir satın alınabilir at koşusunu kazanarak güncel yarış gücünü doğruladı. Cazip sürpriz adayları arasında <strong>7 - LIKE LINDY</strong>, handicapper'ın değerini aşağı çekmesi ve Chantilly'nin sentetik pistindeki dördüncülüğüyle <span class="dikkat">dikkat</span> çekiyor; <strong>5 - RASSENI CHOP</strong> bu pistte zaten bir derece elde etmiş, <strong>11 - BALTA</strong> ise alt sıralarda 53 kiloluk avantajlı ağırlığıyla iyi bir orandan yer hedefliyor.</p>
+      <p>ZEturf: <strong>3 - KARAMA AL LEITH</strong> için teyit bekleniyor. Karama Al Leith, Vivaux'daki ilk çıkışını bu parkurda kaçırmamış ve güçlü atlara yakışır biçimde kazanmıştı. Bu kez handikaplara dönüyor ama startlardaki dış numarasına rağmen ZEturf'ün amiral gemisi Z5'te ikinci kez kazanmaya uygun görünüyor. Asıl olarak, bu pistte bir satın alınabilir at koşusunda adeta gezintiye çıkan <strong>4 - HADITOUNI</strong>'den çekinmesi gerekecek. Kısa süre önce satın alınan <strong>7 - LIKE LINDY</strong>, Christophe Escuder'in ahırına yeni katıldı ve ilk günden destekçi bulacak. <strong>1 - WALWOOD</strong> bu kez Coralie Pacaut'nun kilo indiriminden yararlanabilecek. Son çıkışı gerçeği yansıtmayacak kadar kötü olan <strong>2 - SEESHAUPT</strong> ile referans koşusunu yeni kazanan <strong>9 - BEWARE OF THE BEAR</strong> ise daha sonra değerlendirilecek.</p>
+      <p>Equidia: 23 Kasım'da burada, iyi düzeyli bir satın alınabilir at koşusunu ikna edici biçimde kazanan <strong>4 - HADITOUNI</strong>, handikaplara beklenen dönüşünü yapıyor. Güneydoğu'ya yeni gelen <strong>7 - LIKE LINDY</strong>, özellikle kumu sevdiği için ilk çıkışından itibaren yakından izlenmeli. Formunu belirgin biçimde yeniden bulan <strong>3 - KARAMA AL LEITH</strong>, bu alışılmadık profile özellikle uyum sağlayan <strong>1 - WALWOOD</strong> gibi öne çıkabilir.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf BASE — <strong>2 - SEESHAUPT</strong> (ZEturf 1. sıra <strong>3 - KARAMA AL LEITH</strong>; Equidia Bases <strong>4 - HADITOUNI</strong>, <strong>7 - LIKE LINDY</strong>).</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>4</td><td>HADITOUNI</td><td>BESNIER H.</td><td>3.75</td><td class="fr">%41</td></tr>
+        <tr><td>3</td><td>KARAMA AL LEITH</td><td>ORANI ANT.</td><td>4.33</td><td class="fr">%43</td></tr>
+        <tr><td>7</td><td>LIKE LINDY</td><td>CLAUDIC J.</td><td>6.5</td><td class="fr">%11</td></tr>
+        <tr><td>1</td><td>WALWOOD</td><td>PACAUT MME COR.</td><td>7.5</td><td class="fr"></td></tr>
+        <tr><td>9</td><td>BEWARE OF THE BEAR</td><td>MENDIZABAL I.</td><td>10</td><td class="fr"></td></tr>
+        <tr><td>2</td><td>SEESHAUPT</td><td>GRANDIN MAR.</td><td>11</td><td class="fr"></td></tr>
+        <tr><td>5</td><td>RASSENI CHOP</td><td>TRULLIER T.</td><td>15</td><td class="fr"></td></tr>
+        <tr><td>8</td><td>SANTA LUZIA</td><td>VELON MLLE M.</td><td>15</td><td class="fr"></td></tr>
+        <tr><td>11</td><td>BALTA</td><td>CRASTUS A.</td><td>15</td><td class="fr"></td></tr>
+        <tr><td>6</td><td>VIDA ROSA</td><td>HAMELIN A.</td><td>15</td><td class="fr"></td></tr>
+        <tr><td>10</td><td>RUN AROUND</td><td>ASTIER NIC.</td><td>21</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>2. Koşu — 19:17</h2>
+    <p class="meta">PRIX JOHN CHARDOME · satın alınabilir at koşusu (réclamer), 2.600 m, PSF (kum), sol el, 3 yaş, 10 at, toplam ödül 11.500 €.</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>Canalturf (Vincent Mutrel): Marseille Pont de Vivaux'nun 2.600 metrelik sentetik kum parkurunda 3 yaşlı atlara ayrılmış satın alınabilir at koşusu Prix John Chardome'da <strong>9 - NUEVO QUARTZ</strong> sağlam bir temel oluşturuyor. Bu tay, bu kategoride üst üste iki ikincilik alıyor; bunlardan biri 11 Kasım'da tam bu pistte kazandığı dereceydi ve 54 kiloluk ağırlık indiriminden de yararlanıyor. Düzenli şanslar arasında <strong>10 - XAARTA</strong>, satın alınabilir at koşularında oturmuş referanslara sahip ve somut gerekçelerle mesafeyi uzatmayı deniyor; bu seviyede son kez üçüncü olan ve dayanıklılık gerektiren parkurlardaki istikrarıyla tanınan <strong>5 - BELLA CRACK</strong> de aynı şekilde değerlendirilmeli. Sürpriz adayları arasında <strong>2 - KALSARIKANNIT</strong>, 15 Kasım'da Moulins'te 2.400 metrelik bir satın alınabilir at koşusunu kazanarak 58 kiloluk ağırlığa rağmen neden koşuda olduğunu gösterdi. Son olarak, son çıkışlarında düzenli olarak yer alan <strong>4 - CALICO ROCK</strong> ile satın alınabilir at koşularında kendini kanıtlamış ve 2 numaralı starttan çıkacak <strong>3 - LINDEN BLOSSOM</strong>, kombinasyonları zenginleştirecek cazip sürpriz adayları.</p>
+      <p>ZEturf: <strong>2 - KALSARIKANNIT</strong>, Fransa'ya dönüşünü geçenlerde Moulins'te kaçırmamıştı ve Antonio Orani ile aynı başarıyı tekrarlayabilir. <strong>4 - CALICO ROCK</strong>, bu satın alınabilir at koşusunun startında açık ara en iyi derecelere sahip. Bu tür turnuvalarda kendini kanıtlamış <strong>10 - XAARTA</strong>, pazar günü kumda ilk adımlarını atıyor. <strong>9 - NUEVO QUARTZ</strong> şu anda hedefini tam bulmuş değil ama o da bu yüzeyi ilk kez deneyecek. En iyi yaptıklarına bakıldığında <strong>6 - MISTER SOCKS</strong> ile bu vesileyle Hugo Besnier'ye emanet edilen <strong>5 - BELLA CRACK</strong> son sözlerini söylemiş değil.</p>
+      <p>Equidia: 26 Ekim'de Marseille-Borély'nin yapışkan zemininde rahat edemeyen <strong>10 - XAARTA</strong>, uygun koşul koşulları buluyor ve bu kez belirgin biçimde mesafe uzatılarak tam bir telafi hedefliyor. <strong>2 - KALSARIKANNIT</strong>, Fransa'ya dönüşünde çok emin biçimde kazanmıştı ve o da çok sayıda destekçi toplayacak. Kadronun en yüksek değerine sahip <strong>4 - CALICO ROCK</strong> boşuna supplement ödemedi. Formda olan <strong>9 - NUEVO QUARTZ</strong> da işin dışında değil.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> ZEturf 1. sıra ve Equidia Bases — <strong>2 - KALSARIKANNIT</strong> (Canalturf BASE <strong>9 - NUEVO QUARTZ</strong>; Equidia Bases <strong>10 - XAARTA</strong>).</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>4</td><td>CALICO ROCK</td><td>PACAUT MME COR.</td><td>5</td><td class="fr">%23</td></tr>
+        <tr><td>10</td><td>XAARTA</td><td>GRANDIN MAR.</td><td>5.5</td><td class="fr">%20</td></tr>
+        <tr><td>2</td><td>KALSARIKANNIT</td><td>ORANI ANT.</td><td>6</td><td class="fr">%48</td></tr>
+        <tr><td>5</td><td>BELLA CRACK</td><td>BESNIER H.</td><td>6.5</td><td class="fr"></td></tr>
+        <tr><td>9</td><td>NUEVO QUARTZ</td><td>VELON MLLE M.</td><td>7</td><td class="fr"></td></tr>
+        <tr><td>1</td><td>AMELIORE</td><td>GIREL ANT.</td><td>13</td><td class="fr"></td></tr>
+        <tr><td>6</td><td>MISTER SOCKS</td><td>LEBAS MME MAR.</td><td>13</td><td class="fr"></td></tr>
+        <tr><td>3</td><td>LINDEN BLOSSOM</td><td>CLAUDIC J.</td><td>19</td><td class="fr"></td></tr>
+        <tr><td>8</td><td>MAPWORLD</td><td>CRASTUS A.</td><td>29</td><td class="fr"></td></tr>
+        <tr><td>7</td><td>KING OF POP</td><td>MENDIZABAL I.</td><td>34</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>3. Koşu — 19:52</h2>
+    <p class="meta">PRIX PIERRE MASSOT · ilk galibiyet koşusu (maiden), 2.000 m, PSF (kum), sol el, 2 yaş, 12 at (1 koşmaz), toplam ödül 21.000 €.</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>Canalturf (Vincent Mutrel): Marseille-Pont de Vivaux'da 2.000 metrelik sentetik kumda, hiç kazanmamış 2 yaşlı taylara ayrılmış düz koşu Prix Pierre Massot'ta analiz, son performans ve parkur uygunluğu verilerine dayanıyor. Sağlam bir temel olarak <strong>3 - CAMELOT CITY</strong>, Marseille-Borély'de 1.800 metrede çıktığı ilk koşudaki altıncılığın ardından kayda değer bir gelişim güvencesi veriyor. Nicolas Perret tarafından çalıştırılan bu Camelot oğlu, startta 2 numaralı kulvardan çıkıyor ve hem sentetik yüzeye hem de mesafe uzamasına ölçülebilir bir gelişim payıyla yaklaşıyor. Düzenli şanslar arasında, hiç koşmamış <strong>10 - TROPEZIEN</strong> ile <strong>11 - ROUBO MONDIAL</strong>'in varlığı <span class="dikkat">dikkat</span> çekiyor. Birincisi, Patrice Cottier yönetiminde ve Hugo Besnier idaresinde olumlu antrenman haberleri alıyor; Nicolas Perret'in sunduğu ikincisi ise annesi tarafından Rosay üzerinden ilginç bir kökene sahip. Onların yanında <strong>1 - BOUDECHOU</strong>, sekiz koşuluk yerleşik bir deneyime, bir satın alınabilir at koşusu galibiyetine ve son dördüncülüğe dayanıyor; 58 kiloyla ve startlarda 6 numarayla çıkacak. Son olarak sürpriz adayları grubu, Christophe Escuder'in yetiştirdiği rekabetçi kısrakları bir araya getiriyor: bu seviyede istikrarlı olan (4., 2., 4.) ve Chantilly'deki dördüncülüğün ardından gelen <strong>6 - MAJESTIC PEARL</strong>, Vivaux'nun tam bu parkurunda son kez ikinci olan <strong>7 - TRUE ALICE</strong> ve Marie Vélon'un kilo indirimi sayesinde 53 kiloyla ağırlık açısından ideal konumda olan, hiç koşmamış <strong>12 - SILVER WOMAN</strong>.</p>
+      <p>ZEturf: İrlanda'da iki silik çıkışın ardından <strong>8 - AMSTERDAM'S LAW</strong>, Jérôme Reynier'in ahırına yeni katıldı ve teknik ekip ilk günden ona güveniyor. Son dönemde Maisons-Laffitte'te çok iyi çalıştı. En çok onun mizacını yönetmek gerekecek. <strong>6 - MAJESTIC PEARL</strong> deneyiminden yararlanacak ve o kötü şansı yakında kırması gerekiyor. Vivaux'nun 2.000 metresi ona tam uygun olmalı. <strong>1 - BOUDECHOU</strong> kısa süre önce Toulouse'da satın alındı ve Manon Scandella-Lacaille'ın kadrosuna katıldı. <strong>10 - TROPEZIEN</strong> hakkında pistlerde gurur okşayıcı söylentiler dolaşıyor. Son dönemde bu pistte gelişim gösteren <strong>7 - TRUE ALICE</strong> ile Borély'deki ilk adımlarına göre ilerleme kaydetmesi beklenen <strong>3 - CAMELOT CITY</strong> seçimimizi tamamlayacak.</p>
+      <p>Equidia: Fransa topraklarına yeni gelen <strong>8 - AMSTERDAM'S LAW</strong>'ın Deauville ve Chantilly'de koşu kayıtları vardı ama sonunda bu koşuya yönlendirildi. Böylece, çizgileri oldukça ilgi çekici olan <strong>6 - MAJESTIC PEARL</strong>'a tercih edilecek. 2 yaşında yetenek gösteren bir kısraktan gelen ve hiç koşmamış <strong>10 - TROPEZIEN</strong> yakından izlenmeli. Bu pistte son kez ikinci olan <strong>7 - TRUE ALICE</strong> de önemli bir aday.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> ZEturf 1. sıra ve Equidia Bases — <strong>8 - AMSTERDAM'S LAW</strong> (Canalturf BASE <strong>3 - CAMELOT CITY</strong>; Equidia Bases <strong>6 - MAJESTIC PEARL</strong>).</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>8</td><td>AMSTERDAM'S LAW</td><td>ORANI ANT.</td><td>3.75</td><td class="fr">%34</td></tr>
+        <tr><td>6</td><td>MAJESTIC PEARL</td><td>GRANDIN MAR.</td><td>4</td><td class="fr">%32</td></tr>
+        <tr><td>7</td><td>TRUE ALICE</td><td>HAMELIN A.</td><td>5.5</td><td class="fr">%16</td></tr>
+        <tr><td>1</td><td>BOUDECHOU</td><td>MENDIZABAL I.</td><td>7</td><td class="fr"></td></tr>
+        <tr><td>10</td><td>TROPEZIEN</td><td>BESNIER H.</td><td>8</td><td class="fr"></td></tr>
+        <tr><td>3</td><td>CAMELOT CITY</td><td>TRULLIER T.</td><td>11</td><td class="fr"></td></tr>
+        <tr><td>11</td><td>ROUBO MONDIAL</td><td>CRASTUS A.</td><td>15</td><td class="fr"></td></tr>
+        <tr><td>12</td><td>SILVER WOMAN</td><td>VELON MLLE M.</td><td>17</td><td class="fr"></td></tr>
+        <tr><td>5</td><td>MAKADELA</td><td>BRUNELLI MLLE M.</td><td>34</td><td class="fr"></td></tr>
+        <tr><td>9</td><td>I LOVE MY MUM</td><td>CLAUDIC J.</td><td>34</td><td class="fr"></td></tr>
+        <tr><td>4</td><td>LATINA TCHENE</td><td>GAUDEFFROY KEV.</td><td>41</td><td class="fr"></td></tr>
+        <tr><td>2</td><td class="nr">LIEBERMAN RUN</td><td>—</td><td>—</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>4. Koşu — 20:29</h2>
+    <p class="meta">PRIX DE BEAUDINARD · handikap, Classe 3, 2.000 m, PSF (kum), sol el, 9 at, toplam ödül 19.200 €.</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>Canalturf (Vincent Mutrel): Marseille Pont de Vivaux hipodromunun 2.000 metrelik sentetik kum pistinde koşulacak Prix de Beaudinard'da <strong>2 - KALAHANI</strong> sağlam bir temel oluşturuyor. Düzenli şanslar arasında <strong>1 - COMME QUOI</strong> 60 kilo taşıyor ama bu pistte bir derece elde ettikten sonra 2 numaralı kulvardan çıkacak. Yanında, geçen yıl aynı koşuyu kazanan ve 16 Kasım'da bu parkurda son kez ikinci olan <strong>6 - GOWAY</strong> var; Vivaux'nun sentetik yüzeyindeki yüksek başarı oranı da ona güç katıyor. Oranları hareketlendirmek için <strong>4 - PASSINGSHOT</strong>, 16 Kasım'daki referans koşuda dördüncülükle <span class="dikkat">dikkat</span> çekiyor ve cazip bir sürpriz adayı olarak görünüyor. Son olarak, 3 numaralı kulvarda 54 kilo taşıma avantajı bulunan ve kasım ayı başında bu özel parkurda ikinci olan <strong>9 - LADY VITESSE</strong>'e karşı özellikle <span class="dikkat">dikkatli</span> olmak gerekiyor.</p>
+      <p>ZEturf: <strong>1 - COMME QUOI</strong>, iki Z5 Ordre koştuktan sonra sınıf düşürüyor. 20 Haziran'da bu pistte Prix Gaston Defferre'de beşinci olmuştu. <strong>6 - GOWAY</strong>, geçen yıl bu Prix de Beaudinard'da kazandığı tacı korumaya çalışacak. O zaman 37 değerle koşuyordu, bu pazar ise 32 değerle... <strong>3 - GO LOVE</strong> her çıkışında güçleniyor ve bu kez podyuma çıkmayı umabilir. <strong>4 - PASSINGSHOT</strong>'un Marseille kumunda artık kendini kanıtlaması gerekmiyor. <strong>9 - LADY VITESSE</strong>, referans koşudaki tökezlemesinin ardından bize bir rövanş borçlu.</p>
+      <p>Equidia: Bir önceki çıkışında Marseille-Borély'de koşulan bir Quinté'de iyi bir ikincilik alan <strong>1 - COMME QUOI</strong>, hesabın uzağında olmamalı. Formda ve kendi bahçesinde olan <strong>6 - GOWAY</strong> geniş bir güveni hak ediyor. 16 Kasım'daki referans koşuda şanssızlık yaşayan <strong>3 - GO LOVE</strong> yeniden değerlendirilmeli; çünkü geçen yıl bu koşuda ikinci olmuştu. Son çıkışında kötü görünmeyen <strong>5 - MELBORA</strong> da onları izleyecek.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> ZEturf 1. sıra ve Equidia Bases — <strong>1 - COMME QUOI</strong> (Canalturf BASE <strong>2 - KALAHANI</strong>; Equidia Bases <strong>6 - GOWAY</strong>).</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>COMME QUOI</td><td>ORANI ANT.</td><td>3.75</td><td class="fr">%52</td></tr>
+        <tr><td>6</td><td>GOWAY</td><td>TRULLIER T.</td><td>4.33</td><td class="fr">%21</td></tr>
+        <tr><td>3</td><td>GO LOVE</td><td>CRASTUS A.</td><td>8</td><td class="fr"></td></tr>
+        <tr><td>4</td><td>PASSINGSHOT</td><td>GRANDIN MAR.</td><td>8</td><td class="fr"></td></tr>
+        <tr><td>5</td><td>MELBORA</td><td>BESNIER H.</td><td>8</td><td class="fr"></td></tr>
+        <tr><td>2</td><td>KALAHANI</td><td>HAMELIN A.</td><td>13</td><td class="fr">%7</td></tr>
+        <tr><td>8</td><td>CEDRUS</td><td>WALDHAUSER MLLE M.</td><td>13</td><td class="fr"></td></tr>
+        <tr><td>9</td><td>LADY VITESSE</td><td>MENDIZABAL I.</td><td>15</td><td class="fr"></td></tr>
+        <tr><td>7</td><td>ROOFTOP</td><td>VELON MLLE M.</td><td>17</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>5. Koşu — 21:02</h2>
+    <p class="meta">PRIX DE SAINTE-LUCIE · koşullu koşu (course à conditions), Classe 3, 2.000 m, PSF (kum), sol el, 8 at (1 koşmaz), toplam ödül 14.600 €.</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>Canalturf (Vincent Mutrel): 2.000 metrelik sentetik kum parkurunda koşulacak Prix de Sainte-Lucie'de <strong>1 - LEVER DE RIDEAU</strong>, Lyon-La Soie'nin sentetik pistinde elde ettiği son üçüncülük ve 42,5'lik yerleşik değeri sayesinde sağlam bir temel oluşturuyor. Düzenli şanslar arasında <strong>6 - SORBETTO</strong> sezona dönüş yapıyor ama Listed seviyesinde koştuktan sonra kayda değer bir sınıf düşüşünden yararlanıyor; <strong>3 - FRENCH COLORADO</strong> ise Marseille'nin Classe 2 koşularında sürekli bir istikrar sergiliyor. Sürpriz adayları arasında <strong>5 - VICTOR VITAE</strong>, Pont de Vivaux hipodromundaki tek denemesinde kazanmış ve 56 kiloluk avantajlı ağırlıkla çıkıyor. <strong>2 - JUST FOR MEME</strong> 35 değer bandında özenli bir görüntü veriyor; <strong>8 - MAMA STRALIA</strong> ise alt sıralarda 54,5 kiloluk net ağırlığı ve alt seviyede kazandığı deneyimle bir ölçüde <span class="dikkat">dikkat</span> çekiyor.</p>
+      <p>ZEturf: <strong>6 - SORBETTO</strong> birçok Listed koşuya katılmış ve bu koşullu koşuda birkaç basamak aşağı iniyor. Sezona dönüş olsa bile, bu kadroda güvenebileceğimiz bir at; kapasitesinin oldukça içinde. <strong>1 - LEVER DE RIDEAU</strong>, La Soie'de kumda iyi bir çıkış yaptı ve ciddi bir aday olarak öne çıkıyor! Favorimizin ahır arkadaşı <strong>5 - VICTOR VITAE</strong> kısırlaştırıldı ama son dönemde Vivaux pistinde iyi çalıştı. Bu hipodromdaki tek denemesinde rakiplerine üstünlük kurmuştu. Ondan çekinmek lazım! <strong>3 - FRENCH COLORADO</strong>, Marseille'nin diğer hipodromundaki bir Classe 2 koşusunda seçkin bir performansla geliyor. <strong>4 - KOMET CHOP <span class="kosmaz" title="Çıkan at - koşmaz">koşmaz</span></strong>, Deauville'deki son satın alınabilir at koşusunda 'titrememişti'.</p>
+      <p>Equidia: <strong>6 - SORBETTO</strong>, 22 Mayıs'ta Saint-Cloud'daki net galibiyetinden bu yana görülmedi ama kapasitesine uygun bir görev buluyor ve hayal kırıklığı yaratmaması gerekiyor. O gün onun arkasından gelen <strong>4 - KOMET CHOP <span class="kosmaz" title="Çıkan at - koşmaz">koşmaz</span></strong>, ileri kondisyonundan yararlanarak onu daha fazla zorlamayı deneyebilir. 'Seroul' ekibinin <strong>1 - LEVER DE RIDEAU</strong>'su, 61 kilo altında bile, ve gerekli bir bacak açma koşusunun ardından <strong>8 - MAMA STRALIA</strong>, sıradan figüranlardan daha fazlası olacak.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> ZEturf 1. sıra ve Equidia Bases — <strong>6 - SORBETTO</strong> (Canalturf BASE <strong>1 - LEVER DE RIDEAU</strong>).</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>6</td><td>SORBETTO</td><td>ORANI ANT.</td><td>2.88</td><td class="fr">%70</td></tr>
+        <tr><td>1</td><td>LEVER DE RIDEAU</td><td>GRANDIN MAR.</td><td>4.33</td><td class="fr">%19</td></tr>
+        <tr><td>3</td><td>FRENCH COLORADO</td><td>CRASTUS A.</td><td>7.5</td><td class="fr"></td></tr>
+        <tr><td>8</td><td>MAMA STRALIA</td><td>BESNIER H.</td><td>7.5</td><td class="fr"></td></tr>
+        <tr><td>2</td><td>JUST FOR MEME</td><td>VELON MLLE M.</td><td>8.5</td><td class="fr">%5</td></tr>
+        <tr><td>5</td><td>VICTOR VITAE</td><td>WALDHAUSER MLLE M.</td><td>9</td><td class="fr"></td></tr>
+        <tr><td>7</td><td>ROSENINSEL</td><td>HAMELIN A.</td><td>15</td><td class="fr"></td></tr>
+        <tr><td>4</td><td class="nr">KOMET CHOP</td><td>—</td><td>—</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>6. Koşu — 21:34</h2>
+    <p class="meta">PRIX DES AZAROLIERS · handikap, Classe 4, 2.600 m, PSF (kum), sol el, 14 at (4 koşmaz), toplam ödül 16.300 €.</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>Canalturf (Vincent Mutrel): Marseille-Vivaux'nun sentetik kum pistinde 2.600 metre mesafede koşulacak Prix des Azaroliers'de <strong>1 - RAW ENERGY</strong>, 60 kilo taşımasına rağmen bu pistteki son galibiyetinin ivmesiyle sağlam bir temel oluşturuyor. Büyük bir düzenli şans olarak <strong>4 - RABBAH</strong>, son galibiyetinin ardından güncel formunu doğruluyor ve zorlu bir parkurda startlarda 3 numaradan yararlanıyor. Bu seviyede de rekabetçi olan <strong>3 - CAPMAN FAL</strong>, <span class="dikkat">dikkat</span> çekici bir performansın ardından handikap kategorisine dönüyor ve ciddi gerekçelere sahip; ağırlık skalasında 7 numaralı startla avantajlı konumda bulunan <strong>6 - AL HABISSET</strong> de öyle. İstikrarlarını doğrulayabilecek sürpriz adayları arasında <strong>2 - AMERICANO</strong>, üst üste dereceler alıyor ve dış numarasına rağmen bu koşuya güvencelerle geliyor. Bu seçimi tamamlamak için startta 5 numaralı kulvarda iyi konumlanan <strong>5 - BAGAZ</strong> ile alt sıralarda 52 kiloyla avantajlı bir durumdan yararlanan <strong>10 - HASHTAG JOA</strong>, bu rekabetin oranlarını hareketlendirebilecek cazip sürpriz adayları.</p>
+      <p>ZEturf: <strong>1 - RAW ENERGY</strong>, Vivaux'daki ilk çıkışını bir satın alınabilir at koşusunda kaçırmamış ve geçen yıl Mont-de-Marsan'da handikabını 30 değerle kazanmıştı. Bu pazar bir kilo daha az taşıyor. Bütün ışıklar yeşil! Şu anda bulutların üzerinde olan <strong>3 - CAPMAN FAL</strong>, günün parkurunda %100 başarı gösteriyor ve oyunlarınız için iyi bir dayanak noktası oluşturuyor. 'Poulidor' <strong>2 - AMERICANO</strong>, tıpkı cesur <strong>7 - LAGOONE CHOPE</strong> gibi, çabalarının bir kupa ile ödüllendirilmesini hak ediyor. Beş libre daha fazla ağırlıkla baş etmek zorunda kalacak <strong>4 - RABBAH</strong> ile kusursuz <strong>8 - BLANCHE SACREE</strong>, dereceler için son sözlerini söylemiş değil.</p>
+      <p>Equidia: <strong>1 - RAW ENERGY</strong>, bu pistte bir satın alınabilir at koşusunda oldukça emin biçimde kazanmıştı. Supplement ödenen at, handikaplara dönüşünde bunu tekrarlayabilir. <strong>3 - CAPMAN FAL</strong> haftalardır iyi performanslar sıralıyor ve bir öncelik oluşturuyor; Vivaux'ya dönüşünde güzel bir final çabası gösteren <strong>2 - AMERICANO</strong> gibi. Son çıkışında çekici olan <strong>7 - LAGOONE CHOPE</strong> da ciddiye alınmalı.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf BASE, ZEturf 1. sıra ve Equidia Bases — <strong>1 - RAW ENERGY</strong> (Equidia Bases <strong>3 - CAPMAN FAL</strong>).</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>RAW ENERGY</td><td>TRULLIER T.</td><td>5</td><td class="fr">%32</td></tr>
+        <tr><td>2</td><td>AMERICANO</td><td>SANTIAGO MLLE D.</td><td>5</td><td class="fr">%21</td></tr>
+        <tr><td>3</td><td>CAPMAN FAL</td><td>VELON MLLE M.</td><td>5</td><td class="fr">%21</td></tr>
+        <tr><td>7</td><td>LAGOONE CHOPE</td><td>ASTIER NIC.</td><td>6</td><td class="fr"></td></tr>
+        <tr><td>4</td><td>RABBAH</td><td>BESNIER H.</td><td>8</td><td class="fr"></td></tr>
+        <tr><td>8</td><td>BLANCHE SACREE</td><td>CRASTUS A.</td><td>13</td><td class="fr"></td></tr>
+        <tr><td>5</td><td>BAGAZ</td><td>MENDIZABAL I.</td><td>15</td><td class="fr"></td></tr>
+        <tr><td>6</td><td>AL HABISSET</td><td>ORANI ANT.</td><td>15</td><td class="fr"></td></tr>
+        <tr><td>10</td><td>HASHTAG JOA</td><td>D'JJI ADA.</td><td>17</td><td class="fr"></td></tr>
+        <tr><td>9</td><td>PORT SANTA PONSA</td><td>GAUDEFFROY KEV.</td><td>26</td><td class="fr"></td></tr>
+        <tr><td>11</td><td class="nr">ZELICA</td><td>—</td><td>—</td><td class="fr"></td></tr>
+        <tr><td>12</td><td class="nr">SEKKU</td><td>—</td><td>—</td><td class="fr"></td></tr>
+        <tr><td>13</td><td class="nr">CAPABLE</td><td>—</td><td>—</td><td class="fr"></td></tr>
+        <tr><td>14</td><td class="nr">LIANE</td><td>—</td><td>—</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>7. Koşu — 22:06</h2>
+    <p class="meta">PRIX DES SOCIETAIRES DE LA SOCIETE HIPPIQUE DE MARSEILLE · handikap, 1.500 m, PSF (kum), sol el, 7 at, toplam ödül 17.300 €.</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>Canalturf (Vincent Mutrel): Pont-de-Vivaux'nun 1.500 metrelik sentetik kum pistinde koşulacak Prix des Sociétaires de la Société Hippique de Marseille'nın sağlam temeli olarak <strong>1 - LA REINE CHRIS</strong> ikna edici güvenceler sunuyor. Sadece üç resmî çıkışta bir galibiyet ve iki derece elde eden bu kısrak, 1 numaralı starttan çıkacak; bu da 59 kiloluk en ağır yükü taşımayı dengeleyen, kıvrımlı parkurda stratejik bir avantaj. Düzenli şanslar arasında <strong>2 - LOVELY WARRIOR</strong>, on bir çıkış ve 39.932 € kazançla kadronun en sağlam deneyimini ortaya koyuyor; ayrıca 2 numaralı kulvardan üst üste iki üçüncülükle geliyor. Ona, bu sonbaharda handikap kategorisinde zaten kazanan ve Antonio Orani idaresinde Marseille pistinde kendini kanıtlamış <strong>3 - LA BARAKA</strong> destek veriyor. Sürpriz adayları tarafında <strong>7 - SAINTE ROMY</strong>'nin adaylığı, bu parkurda son üçüncülüğü ve 53 kiloluk avantajlı ağırlığı sayesinde özel bir <span class="dikkat">dikkat</span> hak ediyor; 3 numaralı startta 57 kiloyla ideal konumlanan <strong>4 - LUDWIG DER ZWEITE</strong> ise son iki denemesinde derecelere tutunarak gelişim payını koruyor.</p>
+      <p>ZEturf: <strong>1 - LA REINE CHRIS</strong> etkileyici bir sicile sahip ve handikaplardaki ilk adımlarında güçlü bir vuruş yapabilir. <strong>3 - LA BARAKA</strong> son dönemde Fontainebleau'nun düzlüğünden pek hoşlanmadı. Ondan önce Borély'de iki ciddi rakip olan La Belle Isola ve Azamra'yı arkasında tutmuştu. Bu vesileyle keşfedeceği Vivaux profiline uyum sağlarsa gerçekten uzak olmayacak! <strong>2 - LOVELY WARRIOR</strong>, Avustralya gözlükleriyle beş denemede hiç ilk üçün dışına çıkmadı. Kısa süre önce satın alınan <strong>6 - BAZOUKA</strong>, Jérôme Reynier'in ahırına katıldı ve böyle bir kadroda değerlendirilmek ilginç olacak.</p>
+      <p>Equidia: Koşullu koşularda göze çarpan <strong>1 - LA REINE CHRIS</strong>, handikaplara en yüksek hedeflerle başlıyor. Kısa bir durgunluk döneminin ardından <strong>2 - LOVELY WARRIOR</strong> duygularını tamamen yeniden buldu ve son final çabası gözden kaçmayan <strong>5 - NOVA FOR EVER</strong>'ın önünde tutulacak. <strong>3 - LA BARAKA</strong>, 34,5 değerle çıktığı ilk denemesinde öne çıkamadı ama onu hesap dışı bırakmak riskli olur.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf BASE, ZEturf 1. sıra ve Equidia Bases — <strong>1 - LA REINE CHRIS</strong>.</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>LA REINE CHRIS</td><td>GRANDIN MAR.</td><td>3.75</td><td class="fr">%63</td></tr>
+        <tr><td>2</td><td>LOVELY WARRIOR</td><td>BESNIER H.</td><td>4</td><td class="fr">%24</td></tr>
+        <tr><td>3</td><td>LA BARAKA</td><td>ORANI ANT.</td><td>4.5</td><td class="fr">%7</td></tr>
+        <tr><td>5</td><td>NOVA FOR EVER</td><td>VELON MLLE M.</td><td>6.5</td><td class="fr"></td></tr>
+        <tr><td>6</td><td>BAZOUKA</td><td>WALDHAUSER MLLE M.</td><td>10</td><td class="fr"></td></tr>
+        <tr><td>4</td><td>LUDWIG DER ZWEITE</td><td>HAMELIN A.</td><td>11</td><td class="fr"></td></tr>
+        <tr><td>7</td><td>SAINTE ROMY</td><td>MENDIZABAL I.</td><td>15</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <p class="src">Kaynak: Canalturf (partants, yorum, seçim), ZEturf (yorum, sıralama), Equidia (yorum, Bases, topluluk 1. sıra oyu), Oddschecker (en iyi ondalık oran). 6 Aralık 2026, Pont de Vivaux (Marseille). Oddschecker bu kartta Most Popular Bets pastası yayınlamadı; kırmızı satır yok.</p>
+</div>
+</body>
+</html>
