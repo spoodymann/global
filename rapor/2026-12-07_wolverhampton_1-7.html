@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+
+<style data-sp-gate>
+html.sp-locked body > *:not(#sp-gate){display:none!important}
+#sp-gate{position:fixed;inset:0;z-index:2147483647;background:var(--color-ink);display:flex;align-items:center;justify-content:center;padding:20px;color:var(--color-paper);font-family:var(--font-body)}
+.sp-kart{background:var(--color-sheet);border-top:var(--rule-bar) solid var(--color-accent);max-width:420px;width:100%;padding:var(--space-xl);color:var(--color-ink)}
+.sp-kart h1{margin:0 0 var(--space-xs);font-family:var(--font-display);font-size:var(--text-2xl);font-weight:600;letter-spacing:-0.02em;line-height:1}
+.sp-kart h1 span{color:var(--color-muted)}
+.sp-kart p{color:var(--color-muted);font-size:var(--text-sm);margin:0 0 var(--space-md)}
+.sp-kart input{width:100%;box-sizing:border-box;min-height:48px;padding:0 var(--space-md);border:var(--rule-hair) solid var(--color-muted);border-radius:0;background:var(--color-paper);color:var(--color-ink);font:400 var(--text-md)/1.4 var(--font-body)}
+.sp-kart button{margin-top:var(--space-sm);width:100%;min-height:48px;border:var(--rule-hair) solid var(--color-accent);border-radius:2px;background:var(--color-accent);color:var(--color-accent-ink);font:500 var(--text-md)/1 var(--font-display);cursor:pointer}
+.sp-kart button:hover{background:var(--color-accent-2)}
+#sp-hata{color:var(--color-error);height:16px;margin:var(--space-xs) 0 0!important;font-size:var(--text-sm)!important}
+</style>
+<script>
+(function(){
+  var TUZ='spoodyman-global-2026', OZET='6fe2b7e9b97b78674567d9f3f2bd0b3c0a7035515feffd36903261b03e6b5fcf', COOKIE='spoody_global';
+  var PATH = location.pathname.indexOf('/global/') === 0 ? '/global/' : '/';
+  function ozet(s){
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(TUZ + s))
+      .then(function(b){
+        return Array.prototype.map.call(new Uint8Array(b), function(x){
+          return ('0' + x.toString(16)).slice(-2);
+        }).join('');
+      });
+  }
+  function girisli(){
+    return document.cookie.split('; ').some(function(c){ return c === COOKIE + '=' + OZET; });
+  }
+  function ga(){
+    if(window.__sp_ga) return;
+    window.__sp_ga = 1;
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', 'G-N0CWBQ8K4X');
+    var s = document.createElement('script');
+    s.async = 1;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-N0CWBQ8K4X';
+    document.head.appendChild(s);
+  }
+  function ac(){
+    document.documentElement.classList.remove('sp-locked');
+    var g = document.getElementById('sp-gate');
+    if(g) g.remove();
+    ga();
+  }
+  if(girisli()){ ac(); return; }
+  document.documentElement.classList.add('sp-locked');
+  document.addEventListener('DOMContentLoaded', function(){
+    if(document.getElementById('sp-gate')) return;
+    var d = document.createElement('div');
+    d.id = 'sp-gate';
+    d.innerHTML = '<div class="sp-kart"><h1>SPOODYMAN <span>GLOBAL</span></h1>' +
+      '<p>Raporları görüntülemek için şifre girin.</p>' +
+      '<form id="sp-form"><input id="sp-sifre" type="password" autocomplete="current-password" placeholder="Şifre" required>' +
+      '<button type="submit">Giriş</button></form><p id="sp-hata"></p></div>';
+    document.body.appendChild(d);
+    document.getElementById('sp-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      ozet(document.getElementById('sp-sifre').value).then(function(h){
+        if(h === OZET){
+          document.cookie = COOKIE + '=' + OZET + '; path=' + PATH + '; max-age=315360000; SameSite=Lax; Secure';
+          ac();
+        } else {
+          document.getElementById('sp-hata').textContent = 'Şifre hatalı.';
+        }
+      });
+    });
+  });
+})();
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wolverhampton 1-7. Koşular — 07.12.2026</title>
+<style>
+  :root{
+    --kirmizi:#b00020; --kirmizi-acik:#fdecec;
+    --turuncu:#8a5a00; --turuncu-acik:#fff3cd;
+    --yesil:#1f6b3a; --yesil-acik:#eaf5ee;
+    --mavi:#1f5f99; --mavi-acik:#eef5fb;
+    --mor:#5b2d8e; --mor-acik:#f3ecfa;
+    --cizgi:#ddd; --metin:#222; --soluk:#666;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:28px 16px 60px;background:#f4f5f7;color:var(--metin);font-family:"Segoe UI",Arial,sans-serif;line-height:1.5}
+  .wrap{max-width:1120px;margin:0 auto}
+  h1{font-size:26px;margin:0 0 6px}
+  .sub{color:var(--soluk);margin:0 0 18px}
+  .legend{background:#fff;border:1px solid var(--cizgi);border-radius:10px;padding:12px 14px;margin-bottom:18px;font-size:14px}
+  .legend-row{display:flex;align-items:center;gap:8px;margin:4px 0}
+  .legend-red{display:inline-block;width:18px;height:18px;background:var(--kirmizi-acik);border-left:4px solid var(--kirmizi)}
+  .legend-hidden{display:inline-block;background:var(--turuncu-acik);color:var(--turuncu);padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .race{background:#fff;border:1px solid var(--cizgi);border-radius:12px;padding:20px;margin:0 0 22px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+  .race h2{font-size:21px;margin:0 0 4px}
+  .race .meta{color:var(--soluk);font-size:14px;margin:0 0 14px}
+  .summary{list-style:none;padding:12px 14px;margin:0 0 16px;background:#f8f9fb;border:1px solid #e4e7ec;border-radius:8px}
+  .summary li{margin:5px 0;font-size:14px}
+  .summary strong{color:#111}
+  .verdict{border-left:4px solid var(--yesil);background:var(--yesil-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 12px;font-size:14px}
+  .verdict strong{color:var(--yesil)}
+  .atrview{border-left:4px solid var(--mavi);background:var(--mavi-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 12px;font-size:14px}
+  .atrview strong{color:var(--mavi)}
+  .atrview p.atr-uzman-secim{color:var(--soluk);font-size:13px;margin-top:8px}
+  .wire{border-left:4px solid var(--mor);background:var(--mor-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 16px;font-size:14px}
+  .wire strong{color:var(--mor)}
+  .verdict p,.atrview p,.wire p{margin:6px 0}
+  .verdict p:first-of-type,.atrview p:first-of-type,.wire p:first-of-type{margin-top:8px}
+  h3{font-size:16px;margin:18px 0 10px}
+  table{width:100%;border-collapse:collapse;margin-top:8px;font-size:14px}
+  th,td{padding:8px 10px;border-bottom:1px solid #e7e7e7;text-align:left;vertical-align:top}
+  th{background:#2f3337;color:#fff;font-weight:600}
+  td:nth-child(1),td:nth-child(3),td:nth-child(4){white-space:nowrap}
+  tr.popular td{color:var(--kirmizi);background:var(--kirmizi-acik);font-weight:600}
+  tr.popular td:first-child{border-left:4px solid var(--kirmizi)}
+  .hidden{display:inline-block;background:var(--turuncu-acik);color:var(--turuncu);padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .nr{color:#888;text-decoration:line-through}
+  .note{font-size:13px;color:var(--soluk);margin-top:10px}
+  .cupon{background:#fff;border:2px solid #2f3337;border-radius:12px;padding:20px;margin:0 0 22px}
+  .cupon h2{font-size:21px;margin:0 0 10px}
+  .cupon table{font-size:14px}
+  .src{font-size:12px;color:var(--soluk);margin-top:18px;text-align:center}
+  @media (max-width:720px){
+    body{padding:16px 8px 40px}
+    .race,.cupon{padding:14px}
+    table{font-size:12px}
+    th,td{padding:6px}
+  }
+  .olbg{margin-top:16px;border-top:1px solid #e4e7ec;padding-top:12px}
+  .olbg h4{font-size:15px;margin:0 0 8px}
+  .olbg-ozet{background:#f8f9fb;border:1px solid #e4e7ec;border-radius:8px;padding:10px 12px;font-size:13px;margin:0 0 10px}
+  .olbg-at{border-top:1px dashed #e4e7ec;padding:9px 0 7px}
+  .olbg-at:first-of-type{border-top:0;padding-top:0}
+  .olbg-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:14px}
+  .olbg-head strong{color:#000}
+  .olbg-oran{font-weight:700;white-space:nowrap}
+  .olbg-yorum{font-size:13px;margin:4px 0 0}
+  .olbg-yorum strong{color:#111}
+  .olbg-bos{min-height:18px;border-bottom:1px dashed #e4e7ec;margin-top:4px}
+</style>
+<style>.dikkat{color:#ff5f6d;font-weight:700}</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Wolverhampton 1-7. Koşular — 07.12.2026</h1>
+  <p class="sub">T-90 raporu · Saatler TSİ · Zemin: standart Tapeta · Oranlar Oddschecker en iyi ondalık fiyatları · TJK yalnızca 7 koşuluk kart kapsamı için kullanıldı; koşu ve at numaraları yabancı karttan alındı.</p>
+
+  <div class="legend">
+    <div class="legend-row">Kırmızı satır = Oddschecker Most Popular Bets pastasındaki gerçek ilk beş dilim.</div>
+    <div class="legend-row">GİZLENEN = ilk beş popüler bahis dışında oranı sıkışık kalan at; popülerlik gerçek olasılık değildir.</div>
+    <div class="legend-row">ATR 1-2-3 = At The Races kartındaki sıralama; hücrede yalnızca 1. / 2. / 3. gösterilir.</div>
+    <div class="legend-row">Non-runner = T-90 kartında koşmayan at; satırı tabloya alınmaz, yorum başlığında koşmaz olarak belirtilir.</div>
+    <div class="legend-row">Çekiliş hipotezi ve wire: ATR pacechart data-width/10; 9-10 önde giden, 7-8 öne yakın, 4-6 orta grup, 1-3 geriden gelen.</div>
+  </div>
+
+  <!-- ================= KOŞU 1 ================= -->
+  <section class="race">
+    <h2>1. Koşu — 20:00</h2>
+    <p class="meta">6. sınıf · 1600 metre · 13 at kayıtlı - 0 koşmaz · zemin: standart Tapeta · Çekiliş hipotezi: Wolverhampton düz ve keskin virajlı; kısa mesafelerde düşük kulvar ve erken pozisyon önemli olabilir.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>2 Eagle Storm</strong> Birçok yeni handikap atı ilgi çekse de Eagle Storm'un henüz sınırına ulaşmadığı düşünülüyor; Newcastle'daki cumartesi galibiyetinin cezasına rağmen kazanması bekleniyor.</p>
+      <p><strong>7 Lopefernza</strong> Geçen yıl kazanan ahırın temsilcisi Lopefernza bu mesafede daha fazlasını gösterebilir ve en ciddi rakip olarak görülüyor.</p>
+      <p><strong>1 Sovereigns High</strong> Sovereigns High için de şans belirtiliyor.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum">None - Eagle Storm: Ayrı Expert View notu yok. 7 - Lopefernza: Kempton'da 8 200 metreda 4 pound daha düşük handikapla yarım boyla kazandı; bu pist ve mesafede etkili, mesafe ona uygun ve hâlâ gelişebilir. 1 - Sovereigns High: Kempton'da 2 pound daha yüksek handikapla 3¼ boy yenilerek formuna döndü; genellikle geriden gelir, 6-7 200 metre etkili ve uzayan mesafe avantaj olabilir.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>1 - Sovereigns High (0/10) - veri yok</p>
+      <p>2 - Eagle Storm (ex6) (0/10) - veri yok</p>
+      <p>3 - Storm Force Ten (0/10) - veri yok</p>
+      <p>4 - Passerine (0/10) - veri yok</p>
+      <p>5 - Cinq Coins (0/10) - veri yok</p>
+      <p>6 - Arkenforce (0/10) - veri yok</p>
+      <p>7 - Lopefernza (0/10) - veri yok</p>
+      <p>8 - Wild Mary's Rose (0/10) - veri yok</p>
+      <p>9 - Hey Dude (0/10) - veri yok</p>
+      <p>10 - Agnes Hathaway (0/10) - veri yok</p>
+      <p>11 - Stansfield Dream (0/10) - veri yok</p>
+      <p>12 - Aminaty (0/10) - veri yok</p>
+      <p>13 - Alice Rocks (0/10) - veri yok</p>
+      <p>wire adayı yok</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>2</td><td>Eagle Storm (ex6)</td><td>2.1</td><td>—</td><td>Popüler bahis</td></tr>
+        <tr><td>7</td><td>Lopefernza</td><td>6</td><td>2.</td><td></td></tr>
+        <tr><td>1</td><td>Sovereigns High</td><td>6.5</td><td>3.</td><td></td></tr>
+        <tr class="popular"><td>6</td><td>Arkenforce</td><td>10</td><td>—</td><td>Popüler bahis</td></tr>
+        <tr><td>4</td><td>Passerine</td><td>17</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>8</td><td>Wild Mary's Rose</td><td>19</td><td>—</td><td>Popüler bahis</td></tr>
+        <tr class="popular"><td>3</td><td>Storm Force Ten</td><td>21</td><td>—</td><td>Popüler bahis</td></tr>
+        <tr><td>5</td><td>Cinq Coins</td><td>34</td><td>—</td><td></td></tr>
+        <tr><td>9</td><td>Hey Dude</td><td>41</td><td>—</td><td></td></tr>
+        <tr><td>12</td><td>Aminaty</td><td>41</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>11</td><td>Stansfield Dream</td><td>51</td><td>—</td><td>Popüler bahis</td></tr>
+        <tr><td>13</td><td>Alice Rocks</td><td>81</td><td>—</td><td></td></tr>
+        <tr><td>10</td><td>Agnes Hathaway</td><td>126</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Pacechartta en yüksek konum ve kırmızı pasta birlikte okunmalı; kırmızı satır yalnızca Oddschecker pastasının ilk beş gerçek diliminden alınmıştır.</p>
+    <p class="note">Oddschecker fiyatı olmayan atlar tabloya alınmadı; yorumlarda adı geçen koşmaz at varsa başlığında ayrıca belirtilmiştir.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <p class="olbg-ozet"><strong>OLBG özeti:</strong> OLBG event-id sayfası tarandı; yorum bulunmayan atların alanı boş bırakıldı.</p>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Eagle Storm (ex6)</strong><span class="olbg-oran">2.1</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Lopefernza</strong><span class="olbg-oran">6</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Sovereigns High</strong><span class="olbg-oran">6.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Arkenforce</strong><span class="olbg-oran">10</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Passerine</strong><span class="olbg-oran">17</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Wild Mary's Rose</strong><span class="olbg-oran">19</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Storm Force Ten</strong><span class="olbg-oran">21</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Cinq Coins</strong><span class="olbg-oran">34</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - Hey Dude</strong><span class="olbg-oran">41</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>12 - Aminaty</strong><span class="olbg-oran">41</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>11 - Stansfield Dream</strong><span class="olbg-oran">51</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>13 - Alice Rocks</strong><span class="olbg-oran">81</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - Agnes Hathaway</strong><span class="olbg-oran">126</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 2 ================= -->
+  <section class="race">
+    <h2>2. Koşu — 20:30</h2>
+    <p class="meta">4. sınıf · 1400 metre · 7 at kayıtlı - 0 koşmaz · zemin: standart Tapeta · Çekiliş hipotezi: Wolverhampton düz ve keskin virajlı; kısa mesafelerde düşük kulvar ve erken pozisyon önemli olabilir.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>7 Wedding</strong> Wedding tecrübeli olması nedeniyle öne çıkıyor; Selhurst'ın önünde bitirmesi bekleniyor, ancak ikisi de daha çok ikincilik mücadelesi veriyor olabilir.</p>
+      <p><strong>3 Hasita</strong> Hasita'nın deneyimsiz bir çırakla koşacak olması soru işareti olsa da ahır değişikliğindeki ilk startında güçlü form iddiası taşıyor.</p>
+      <p><strong>5 Rajiba</strong> Buna rağmen mesafeye dönüş yapan Rajiba yenilmesi gereken at olarak öne çıkıyor.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum">7 - Wedding: Tecrübeli; ancak bu mesafede etkisi henüz kesinleşmiş değil. 5 - Rajiba: Lingfield'da kısa ve keskin pistte 111 günlük aradan sonra ikinci oldu; mesafe artışı ve koşu kondisyonu lehine. 3 - Hasita: Son startında 14 atlı koşuda üçüncü oldu; son düzlükte yer bulup iyi bitirdi, ancak ilk kez sentetikte koşacak.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>1 - Acclamique (0/10) - veri yok</p>
+      <p>3 - Hasita (0/10) - veri yok</p>
+      <p>5 - Rajiba (0/10) - veri yok</p>
+      <p>7 - Wedding (0/10) - veri yok</p>
+      <p>wire adayı yok</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>5</td><td>Rajiba</td><td>2.1</td><td>2.</td><td>Popüler bahis</td></tr>
+        <tr class="popular"><td>7</td><td>Wedding</td><td>2.75</td><td>1.</td><td>Popüler bahis</td></tr>
+        <tr class="popular"><td>3</td><td>Hasita</td><td>7</td><td>3.</td><td>Popüler bahis</td></tr>
+        <tr class="popular"><td>6</td><td>Selhurst</td><td>13</td><td>—</td><td>Popüler bahis</td></tr>
+        <tr class="popular"><td>2</td><td>Du Val</td><td>41</td><td>—</td><td>Popüler bahis</td></tr>
+        <tr><td>1</td><td>Acclamique</td><td>81</td><td>—</td><td></td></tr>
+        <tr><td>4</td><td>Our Elaine</td><td>101</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Pacechartta en yüksek konum ve kırmızı pasta birlikte okunmalı; kırmızı satır yalnızca Oddschecker pastasının ilk beş gerçek diliminden alınmıştır.</p>
+    <p class="note">Oddschecker fiyatı olmayan atlar tabloya alınmadı; yorumlarda adı geçen koşmaz at varsa başlığında ayrıca belirtilmiştir.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <p class="olbg-ozet"><strong>OLBG özeti:</strong> OLBG event-id sayfası tarandı; yorum bulunmayan atların alanı boş bırakıldı.</p>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Rajiba</strong><span class="olbg-oran">2.1</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Wedding</strong><span class="olbg-oran">2.75</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Hasita</strong><span class="olbg-oran">7</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Selhurst</strong><span class="olbg-oran">13</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Du Val</strong><span class="olbg-oran">41</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Acclamique</strong><span class="olbg-oran">81</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Our Elaine</strong><span class="olbg-oran">101</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 3 ================= -->
+  <section class="race">
+    <h2>3. Koşu — 21:00</h2>
+    <p class="meta">3. sınıf · 1400 metre · 10 at kayıtlı - 0 koşmaz · zemin: standart Tapeta · Çekiliş hipotezi: Wolverhampton düz ve keskin virajlı; kısa mesafelerde düşük kulvar ve erken pozisyon önemli olabilir.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>1 Ambience</strong> Son iki startında bu pist ve mesafede tabela yapan Ambience ölçütü belirliyor.</p>
+      <p><strong>2 Angelcatcher</strong> İlk startlarından gelişime açık birkaç at var; bunlardan Angelcatcher iki hafta önce Newcastle'da üçüncü olurken olumlu sinyaller verdi.</p>
+      <p><strong>10 Taaeqaa</strong> İki yaşlı atları ilk startlarında kazandıran bir ahırdan gelen Taaeqaa için para hareketi önemli olur.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum">2 - Angelcatcher: Newcastle'da ilk startında 7 200 metreda üçüncü oldu; sentetikte etkili olması ve gelişmesi bekleniyor. 1 - Ambience: Bu pist ve mesafede iki kez koşup tabela yaptı; yer bulduğunda güçlü bitirebiliyor, ancak güçlü tempo şart. 9 - Spell Catcher: Son startında yavaş çıkış sonrası 2 boy yenildi; ilk galibiyet koşusunda daha fazlasını göstermesi gerekiyor.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>1 - Ambience (0/10) - veri yok</p>
+      <p>2 - Angelcatcher (0/10) - veri yok</p>
+      <p>5 - Goldsmith Avenue (0/10) - veri yok</p>
+      <p>8 - Saffron Bay (0/10) - veri yok</p>
+      <p>9 - Spell Catcher (0/10) - veri yok</p>
+      <p>wire adayı yok</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>2</td><td>Angelcatcher</td><td>2.75</td><td>1.</td><td>Popüler bahis</td></tr>
+        <tr class="popular"><td>1</td><td>Ambience</td><td>4</td><td>2.</td><td>Popüler bahis</td></tr>
+        <tr class="popular"><td>3</td><td>Astral Mist</td><td>5</td><td>—</td><td>Popüler bahis</td></tr>
+        <tr class="popular"><td>4</td><td>Girl From Havana</td><td>11</td><td>—</td><td>Popüler bahis</td></tr>
+        <tr><td>10</td><td>Taaeqaa</td><td>15</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>9</td><td>Spell Catcher</td><td>17</td><td>3.</td><td>Popüler bahis</td></tr>
+        <tr><td>7</td><td>Never In Question</td><td>21</td><td>—</td><td></td></tr>
+        <tr><td>8</td><td>Saffron Bay</td><td>23</td><td>—</td><td></td></tr>
+        <tr><td>6</td><td>Harpers Wonder</td><td>251</td><td>—</td><td></td></tr>
+        <tr><td>5</td><td>Goldsmith Avenue</td><td>301</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Pacechartta en yüksek konum ve kırmızı pasta birlikte okunmalı; kırmızı satır yalnızca Oddschecker pastasının ilk beş gerçek diliminden alınmıştır.</p>
+    <p class="note">Oddschecker fiyatı olmayan atlar tabloya alınmadı; yorumlarda adı geçen koşmaz at varsa başlığında ayrıca belirtilmiştir.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <p class="olbg-ozet"><strong>OLBG özeti:</strong> OLBG event-id sayfası tarandı; yorum bulunmayan atların alanı boş bırakıldı.</p>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Angelcatcher</strong><span class="olbg-oran">2.75</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Ambience</strong><span class="olbg-oran">4</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Astral Mist</strong><span class="olbg-oran">5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Girl From Havana</strong><span class="olbg-oran">11</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - Taaeqaa</strong><span class="olbg-oran">15</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - Spell Catcher</strong><span class="olbg-oran">17</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Never In Question</strong><span class="olbg-oran">21</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Saffron Bay</strong><span class="olbg-oran">23</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Harpers Wonder</strong><span class="olbg-oran">251</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Goldsmith Avenue</strong><span class="olbg-oran">301</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 4 ================= -->
+  <section class="race">
+    <h2>4. Koşu — 21:30</h2>
+    <p class="meta">5. sınıf · 1400 metre · 12 at kayıtlı - 1 koşmaz · zemin: standart Tapeta · Çekiliş hipotezi: Wolverhampton düz ve keskin virajlı; kısa mesafelerde düşük kulvar ve erken pozisyon önemli olabilir.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>5 Queue Dos</strong> Koşu oldukça rekabetçi görünüyor; geçen ayki bu pist ve mesafe formunu daha iyi şartlarla tersine çevirmesi beklenen Queue Dos tercih ediliyor.</p>
+      <p><strong>2 Giorgio M koşmaz</strong> Giorgio M ile ilgili önceki pist ve mesafe formu kaynak özetinde anılıyor, ancak T-90 kartında koşmayacak görünüyor.</p>
+      <p><strong>11 Red Hat Eagle</strong> Red Hat Eagle, Bold Suitor ve Mythical Composer da iyi koşması beklenen diğer atlar olarak belirtiliyor.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum">3 - Mythical Composer: Son iki startında 14 ve 11 atlı koşularda üçüncü oldu; yavaş çıkışlarına rağmen daha önde yarışma eğilimi ve iyi kulvarı avantaj. 2 - Giorgio M: Son startında bu pist ve mesafede 1 pound düşük handikapla formuna koştu; 12 200 metreda etkili, sentetikte koşabiliyor ve gelişti. 11 - Red Hat Eagle: Son üç 7 200 metre startında ilk üçte yer aldı; hafif sıklet ve başlığın geri takılması olumlu.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>1 - This Farh (1/10) - geriden gelen</p>
+      <p>2 - Giorgio M (0/10) - veri yok</p>
+      <p>3 - Mythical Composer (0/10) - veri yok</p>
+      <p>4 - City Cyclone (0/10) - veri yok</p>
+      <p>5 - Queue Dos (0/10) - veri yok</p>
+      <p>6 - Follow Your Heart (0/10) - veri yok</p>
+      <p>7 - Bold Suitor (0/10) - veri yok</p>
+      <p>8 - Francesi (0/10) - veri yok</p>
+      <p>9 - Tea Sea (0/10) - veri yok</p>
+      <p>10 - Mumayaz (0/10) - veri yok</p>
+      <p>11 - Red Hat Eagle (0/10) - veri yok</p>
+      <p>12 - The Childe Of Hale (0/10) - veri yok</p>
+      <p>wire adayı yok</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>3</td><td>Mythical Composer</td><td>4.33</td><td>1.</td><td>Popüler bahis</td></tr>
+        <tr><td>11</td><td>Red Hat Eagle</td><td>4.33</td><td>3.</td><td></td></tr>
+        <tr class="popular"><td>5</td><td>Queue Dos</td><td>6.5</td><td>—</td><td>Popüler bahis</td></tr>
+        <tr><td>1</td><td>This Farh</td><td>8</td><td>—</td><td></td></tr>
+        <tr><td>12</td><td>The Childe Of Hale</td><td>10</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>6</td><td>Follow Your Heart</td><td>13</td><td>—</td><td>Popüler bahis</td></tr>
+        <tr class="popular"><td>7</td><td>Bold Suitor</td><td>13</td><td>—</td><td>Popüler bahis</td></tr>
+        <tr class="popular"><td>4</td><td>City Cyclone</td><td>17</td><td>—</td><td>Popüler bahis</td></tr>
+        <tr><td>8</td><td>Francesi</td><td>17</td><td>—</td><td></td></tr>
+        <tr><td>9</td><td>Tea Sea</td><td>23</td><td>—</td><td></td></tr>
+        <tr><td>10</td><td>Mumayaz</td><td>67</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Pacechartta en yüksek konum ve kırmızı pasta birlikte okunmalı; kırmızı satır yalnızca Oddschecker pastasının ilk beş gerçek diliminden alınmıştır.</p>
+    <p class="note">Oddschecker fiyatı olmayan atlar tabloya alınmadı; yorumlarda adı geçen koşmaz at varsa başlığında ayrıca belirtilmiştir.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <p class="olbg-ozet"><strong>OLBG özeti:</strong> OLBG event-id sayfası tarandı; yorum bulunmayan atların alanı boş bırakıldı.</p>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Mythical Composer</strong><span class="olbg-oran">4.33</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>11 - Red Hat Eagle</strong><span class="olbg-oran">4.33</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Queue Dos</strong><span class="olbg-oran">6.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - This Farh</strong><span class="olbg-oran">8</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>12 - The Childe Of Hale</strong><span class="olbg-oran">10</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Follow Your Heart</strong><span class="olbg-oran">13</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Bold Suitor</strong><span class="olbg-oran">13</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - City Cyclone</strong><span class="olbg-oran">17</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Francesi</strong><span class="olbg-oran">17</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - Tea Sea</strong><span class="olbg-oran">23</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - Mumayaz</strong><span class="olbg-oran">67</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 5 ================= -->
+  <section class="race">
+    <h2>5. Koşu — 22:00</h2>
+    <p class="meta">2. sınıf · 3600 metre · 10 at kayıtlı - 0 koşmaz · zemin: standart Tapeta · Çekiliş hipotezi: Wolverhampton düz ve keskin virajlı; kısa mesafelerde düşük kulvar ve erken pozisyon önemli olabilir.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>9 Affettuoso</strong> Bazı atların kanıtlaması gerekenler var; buna karşın bir hafta önce bu pist ve mesafede ahır değişikliğindeki ilk startını etkileyici biçimde kazanan, altı pound ceza taşıyacak olsa da bunu karşılayabilecek Affettuoso nap olarak öne çıkıyor.</p>
+      <p><strong>5 Solarize</strong> Solarize bu mesafede denemeye değer görünüyor; yarışı kaldırabilirse ana rakip olabilir.</p>
+      <p><strong>1 Manxman</strong> Manxman ve Littlecote da <span class="dikkat">dikkate</span> alınması gereken diğer atlar.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum">None - Affettuoso: Ayrı Expert View notu yok. 3 - Tactician: Son formu yeterli değil; bu mesafede daha fazlasını göstermesi gerekiyor. 1 - Manxman: İki milde güçlü formu var; yüksek sıklet taşısa da temiz bir koşu bulursa şansı bulunuyor.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>1 - Manxman (0/10) - veri yok</p>
+      <p>2 - Deira Mile (0/10) - veri yok</p>
+      <p>3 - Tactician (0/10) - veri yok</p>
+      <p>4 - Atherstone Warrior (0/10) - veri yok</p>
+      <p>5 - Solarize (0/10) - veri yok</p>
+      <p>6 - Littlecote (0/10) - veri yok</p>
+      <p>7 - Spartan Army (0/10) - veri yok</p>
+      <p>8 - Sax Appeal (0/10) - veri yok</p>
+      <p>9 - Affettuoso (ex6) (0/10) - veri yok</p>
+      <p>10 - Charging Thunder (0/10) - veri yok</p>
+      <p>wire adayı yok</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>9</td><td>Affettuoso (ex6)</td><td>2.38</td><td>—</td><td>Popüler bahis</td></tr>
+        <tr class="popular"><td>5</td><td>Solarize</td><td>4.33</td><td>—</td><td>Popüler bahis</td></tr>
+        <tr><td>1</td><td>Manxman</td><td>7.5</td><td>3.</td><td></td></tr>
+        <tr><td>3</td><td>Tactician</td><td>15</td><td>2.</td><td></td></tr>
+        <tr><td>6</td><td>Littlecote</td><td>15</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>7</td><td>Spartan Army</td><td>19</td><td>—</td><td>Popüler bahis</td></tr>
+        <tr class="popular"><td>10</td><td>Charging Thunder</td><td>21</td><td>—</td><td>Popüler bahis</td></tr>
+        <tr class="popular"><td>4</td><td>Atherstone Warrior</td><td>23</td><td>—</td><td>Popüler bahis</td></tr>
+        <tr><td>8</td><td>Sax Appeal</td><td>23</td><td>—</td><td></td></tr>
+        <tr><td>2</td><td>Deira Mile</td><td>51</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Pacechartta en yüksek konum ve kırmızı pasta birlikte okunmalı; kırmızı satır yalnızca Oddschecker pastasının ilk beş gerçek diliminden alınmıştır.</p>
+    <p class="note">Oddschecker fiyatı olmayan atlar tabloya alınmadı; yorumlarda adı geçen koşmaz at varsa başlığında ayrıca belirtilmiştir.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <p class="olbg-ozet"><strong>OLBG özeti:</strong> OLBG event-id sayfası tarandı; yorum bulunmayan atların alanı boş bırakıldı.</p>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - Affettuoso (ex6)</strong><span class="olbg-oran">2.38</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Solarize</strong><span class="olbg-oran">4.33</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Manxman</strong><span class="olbg-oran">7.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Tactician</strong><span class="olbg-oran">15</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Littlecote</strong><span class="olbg-oran">15</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Spartan Army</strong><span class="olbg-oran">19</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - Charging Thunder</strong><span class="olbg-oran">21</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Atherstone Warrior</strong><span class="olbg-oran">23</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Sax Appeal</strong><span class="olbg-oran">23</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Deira Mile</strong><span class="olbg-oran">51</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 6 ================= -->
+  <section class="race">
+    <h2>6. Koşu — 22:30</h2>
+    <p class="meta">3. sınıf · 1200 metre · 9 at kayıtlı - 0 koşmaz · zemin: standart Tapeta · Çekiliş hipotezi: Wolverhampton düz ve keskin virajlı; kısa mesafelerde düşük kulvar ve erken pozisyon önemli olabilir.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>5 Paris Babe</strong> Fransa'da bir zamanlar faydalı olan Paris Babe'in James Owen için başarılı bir başlangıç yapması şaşırtıcı olmaz.</p>
+      <p><strong>2 Makerstoun</strong> Uzun ara vermesi Makerstoun için endişe yaratıyor, ancak son startında Kempton'da yarışın sonlarına kadar önde kaldı ve 6 200 metre ona uyabilir.</p>
+      <p><strong>3 Alfa Kellenic</strong> Alfa Kellenic iki hafta önce burada daha güçlü bir kapanış yaparak sırasının yaklaştığını gösterdi.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum">4 - Silent Strike: Bu pist ve mesafede iki kez yaklaştı; son startında yalnızca iki boy yenildi, kilo düşüyor ve jokey değişikliği <span class="dikkat">dikkat</span> çekiyor. 1 - Desert Falcon: Bu pist ve mesafede son startında önde gidip bir 200 metre kala yakalandı; bir pound düşük handikapla yine tempo seçeneği. 2 - Knebworth: Son formu zayıf olsa da mesafe ve koşu şartları uygun olursa toparlanabilir.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>1 - Desert Falcon (0/10) - veri yok</p>
+      <p>2 - Knebworth (0/10) - veri yok</p>
+      <p>3 - Alfa Kellenic (0/10) - veri yok</p>
+      <p>4 - Silent Strike (0/10) - veri yok</p>
+      <p>5 - Makerstoun (0/10) - veri yok</p>
+      <p>6 - Jel Pepper (0/10) - veri yok</p>
+      <p>7 - Paris Babe (0/10) - veri yok</p>
+      <p>8 - Seven Questions (0/10) - veri yok</p>
+      <p>9 - El Bufalo (0/10) - veri yok</p>
+      <p>wire adayı yok</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>5</td><td>Makerstoun</td><td>3.75</td><td>—</td><td>Popüler bahis</td></tr>
+        <tr class="popular"><td>3</td><td>Alfa Kellenic</td><td>4.5</td><td>—</td><td>Popüler bahis</td></tr>
+        <tr class="popular"><td>4</td><td>Silent Strike</td><td>6</td><td>1.</td><td>Popüler bahis</td></tr>
+        <tr class="popular"><td>1</td><td>Desert Falcon</td><td>6.5</td><td>2.</td><td>Popüler bahis</td></tr>
+        <tr><td>2</td><td>Knebworth</td><td>10</td><td>3.</td><td></td></tr>
+        <tr><td>7</td><td>Paris Babe</td><td>15</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>6</td><td>Jel Pepper</td><td>21</td><td>—</td><td>Popüler bahis</td></tr>
+        <tr><td>8</td><td>Seven Questions</td><td>21</td><td>—</td><td></td></tr>
+        <tr><td>9</td><td>El Bufalo</td><td>26</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Pacechartta en yüksek konum ve kırmızı pasta birlikte okunmalı; kırmızı satır yalnızca Oddschecker pastasının ilk beş gerçek diliminden alınmıştır.</p>
+    <p class="note">Oddschecker fiyatı olmayan atlar tabloya alınmadı; yorumlarda adı geçen koşmaz at varsa başlığında ayrıca belirtilmiştir.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <p class="olbg-ozet"><strong>OLBG özeti:</strong> OLBG event-id sayfası tarandı; yorum bulunmayan atların alanı boş bırakıldı.</p>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Makerstoun</strong><span class="olbg-oran">3.75</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Alfa Kellenic</strong><span class="olbg-oran">4.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Silent Strike</strong><span class="olbg-oran">6</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Desert Falcon</strong><span class="olbg-oran">6.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Knebworth</strong><span class="olbg-oran">10</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Paris Babe</strong><span class="olbg-oran">15</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Jel Pepper</strong><span class="olbg-oran">21</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Seven Questions</strong><span class="olbg-oran">21</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - El Bufalo</strong><span class="olbg-oran">26</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 7 ================= -->
+  <section class="race">
+    <h2>7. Koşu — 23:00</h2>
+    <p class="meta">6. sınıf · 1600 metre · 13 at kayıtlı - 1 koşmaz · zemin: standart Tapeta · Çekiliş hipotezi: Wolverhampton düz ve keskin virajlı; kısa mesafelerde düşük kulvar ve erken pozisyon önemli olabilir.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>9 Metallic</strong> İrlanda'da koştuğu yarışlardan daha kolay bir görev bulacak olan Metallic, ahır değişikliğindeki ilk startında ilgi çekiyor.</p>
+      <p><strong>6 Snaafy</strong> Snaafy, Bennyworth ve ikinci tercih Karakula Dancer da değerlendirmeye giriyor.</p>
+      <p><strong>10 Bennyworth</strong> Bennyworth de öne çıkanlar arasında.</p>
+      <p><strong>1 Karakula Dancer</strong> Karakula Dancer ikinci tercih olarak belirtiliyor.</p>
+      <p><strong>5 Mooncoin</strong> Buna rağmen geçen ay yeni bağlantılarıyla umut veren bir başlangıç yapan Mooncoin'in hâlâ gelişim payı var.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum">5 - Mooncoin: Daha güçlü bir handikapta ilk handikap startında geriden gelip üçüncü oldu; aynı handikapla koşuyor ve gelişim payı yüksek. 10 - Bennyworth: Son formu karışık; bu mesafede tempo lehine gelişirse mücadeleye girebilir. 1 - Karakula Dancer: Son startını kazanarak yükseldi; 3 pound ceza taşısa da aynı seviyede tekrar etkili olabilir.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>1 - Karakula Dancer (0/10) - veri yok</p>
+      <p>2 - Aneirin's Sword (0/10) - veri yok</p>
+      <p>3 - Sunshine And Roses (0/10) - veri yok</p>
+      <p>4 - New Bay Star (0/10) - veri yok</p>
+      <p>5 - Mooncoin (0/10) - veri yok</p>
+      <p>6 - Snaafy (0/10) - veri yok</p>
+      <p>7 - Battle Hymn (0/10) - veri yok</p>
+      <p>8 - Thestral (0/10) - veri yok</p>
+      <p>9 - Metallic (0/10) - veri yok</p>
+      <p>10 - Bennyworth (0/10) - veri yok</p>
+      <p>11 - Sorted (0/10) - veri yok</p>
+      <p>12 - Lapidarist (0/10) - veri yok</p>
+      <p>13 - Rogue Desire (0/10) - veri yok</p>
+      <p>wire adayı yok</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>5</td><td>Mooncoin</td><td>2.88</td><td>1.</td><td>Popüler bahis</td></tr>
+        <tr class="popular"><td>9</td><td>Metallic</td><td>4.5</td><td>—</td><td>Popüler bahis</td></tr>
+        <tr class="popular"><td>4</td><td>New Bay Star</td><td>7</td><td>—</td><td>Popüler bahis</td></tr>
+        <tr class="popular"><td>1</td><td>Karakula Dancer</td><td>7.5</td><td>3.</td><td>Popüler bahis</td></tr>
+        <tr><td>6</td><td>Snaafy</td><td>8.5</td><td>—</td><td></td></tr>
+        <tr><td>10</td><td>Bennyworth</td><td>19</td><td>2.</td><td></td></tr>
+        <tr><td>7</td><td>Battle Hymn</td><td>26</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>11</td><td>Sorted</td><td>26</td><td>—</td><td>Popüler bahis</td></tr>
+        <tr><td>12</td><td>Lapidarist</td><td>29</td><td>—</td><td></td></tr>
+        <tr><td>2</td><td>Aneirin's Sword</td><td>41</td><td>—</td><td></td></tr>
+        <tr><td>3</td><td>Sunshine And Roses</td><td>41</td><td>—</td><td></td></tr>
+        <tr><td>8</td><td>Thestral</td><td>41</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Pacechartta en yüksek konum ve kırmızı pasta birlikte okunmalı; kırmızı satır yalnızca Oddschecker pastasının ilk beş gerçek diliminden alınmıştır.</p>
+    <p class="note">Oddschecker fiyatı olmayan atlar tabloya alınmadı; yorumlarda adı geçen koşmaz at varsa başlığında ayrıca belirtilmiştir.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <p class="olbg-ozet"><strong>OLBG özeti:</strong> OLBG event-id sayfası tarandı; yorum bulunmayan atların alanı boş bırakıldı.</p>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Mooncoin</strong><span class="olbg-oran">2.88</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - Metallic</strong><span class="olbg-oran">4.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - New Bay Star</strong><span class="olbg-oran">7</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Karakula Dancer</strong><span class="olbg-oran">7.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Snaafy</strong><span class="olbg-oran">8.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - Bennyworth</strong><span class="olbg-oran">19</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Battle Hymn</strong><span class="olbg-oran">26</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>11 - Sorted</strong><span class="olbg-oran">26</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>12 - Lapidarist</strong><span class="olbg-oran">29</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Aneirin's Sword</strong><span class="olbg-oran">41</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Sunshine And Roses</strong><span class="olbg-oran">41</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Thestral</strong><span class="olbg-oran">41</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <p class="src">Kaynak: Geegeez Summary (race id 467977-467983); ATR Wolverhampton 07-December-2026 kartı, Expert View, 1-2-3 ve pacechart; Oddschecker Wolverhampton 17:00-20:00 yarış sayfaları ve oc.charts Most Popular Bets; OLBG Wolverhampton event_id 1144609-1144616. 02:00 ön üretimi kullanılmadı. Bu rapor analiz amaçlıdır.</p>
+</div>
+</body>
+</html>
