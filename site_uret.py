@@ -112,6 +112,7 @@ PISTLER = [
     ("chelmsford", "İNGİLTERE", "Chelmsford City", 0, "uk"),
     ("southwell", "İNGİLTERE", "Southwell", 0, "uk"),
     ("newcastle", "İNGİLTERE", "Newcastle", 0, "uk"),
+    ("wolverhampton", "İNGİLTERE", "Wolverhampton", 0, "uk"),
     ("belmont-park", "ABD", "Belmont Park", 1, "abd"),
     ("charles-town", "ABD", "Charles Town", 1, "abd"),
     ("del-mar", "ABD", "Del Mar", 1, "abd"),
