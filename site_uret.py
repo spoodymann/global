@@ -147,9 +147,12 @@ def pist_bilgisi(slug: str):
 
 
 def raporlari_topla() -> list[dict]:
+    yollar = {}
+    for f in list(KAYNAK.glob("20??-??-??_*.html")) + list(RAPOR.glob("20??-??-??_*.html")):
+        yollar.setdefault(f.name, f)
     dosyalar = []
-    for f in KAYNAK.glob("20??-??-??_*.html"):
-        m = re.match(r"^(\d{4})-(\d{2})-(\d{2})_([^.]+)\.html$", f.name)
+    for name, f in yollar.items():
+        m = re.match(r"^(\d{4})-(\d{2})-(\d{2})_([^.]+)\.html$", name)
         if not m:
             continue
         tarih = date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
@@ -158,6 +161,7 @@ def raporlari_topla() -> list[dict]:
         ulke, pist, sira, tur = pist_bilgisi(slug)
         dosyalar.append({
             "dosya": f,
+            "kaynak": "kaynak" if f.parent == KAYNAK else "arsiv",
             "tarih": tarih,
             "ulke": ulke,
             "pist": pist,
@@ -169,11 +173,9 @@ def raporlari_topla() -> list[dict]:
 
     if not dosyalar:
         return []
-    en_yeni = max(d["tarih"] for d in dosyalar)
-    eski_sinir = en_yeni - timedelta(days=1)
-    secili = [d for d in dosyalar if d["tarih"] >= eski_sinir]
-    secili.sort(key=lambda d: (-d["tarih"].toordinal(), d["sira"], d["pist"], d["dosya"].name))
-    return secili
+    # Arşiv kuralı (madde 60): site raporları silinmez; tüm raporlar listelenir.
+    dosyalar.sort(key=lambda d: (-d["tarih"].toordinal(), d["sira"], d["pist"], d["dosya"].name))
+    return dosyalar
 
 
 def tarih_tr(d: date) -> str:
@@ -498,20 +500,11 @@ strong{font-weight:500}
             with open(css_yolu, "a", encoding="utf-8") as f:
                 f.write("\n" + ek)
 
-    # Kalıcı kural (AGENTS.md madde 33): yeni gün yayınlandığında eskileri sil.
-    # Tutulan küme yalnızca en yeni iki takvim günüdür; sitemap ve kartlar da
-    # aynı kümeden üretildiği için silinen rapor siteye geri dönmez.
-    tutulan = {r["dosya"].name for r in raporlar}
-    silinen = []
-    for eski in sorted(RAPOR.glob("*.html")):
-        if eski.name not in tutulan:
-            eski.unlink()
-            silinen.append(eski.name)
-    if silinen:
-        print("SITE TEMIZLIK: " + ", ".join(silinen))
+    # Kalıcı kural (AGENTS.md madde 60): site arşivi silinmez; tüm raporlar kalır.
     for r in raporlar:
-        kaynak_html = r["dosya"].read_text(encoding="utf-8", errors="replace")
-        (RAPOR / r["dosya"].name).write_text(kilitle(kaynak_html), encoding="utf-8")
+        if r.get("kaynak") == "kaynak":
+            kaynak_html = r["dosya"].read_text(encoding="utf-8", errors="replace")
+            (RAPOR / r["dosya"].name).write_text(kilitle(kaynak_html), encoding="utf-8")
 
     (KOK / "index.html").write_text(ana_sayfa(raporlar), encoding="utf-8")
     (KOK / "raporlar.html").write_text(rapor_sayfasi(raporlar), encoding="utf-8")
