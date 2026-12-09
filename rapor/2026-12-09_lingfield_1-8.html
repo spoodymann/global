@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+
+<style data-sp-gate>
+html.sp-locked body > *:not(#sp-gate){display:none!important}
+#sp-gate{position:fixed;inset:0;z-index:2147483647;background:var(--color-ink);display:flex;align-items:center;justify-content:center;padding:20px;color:var(--color-paper);font-family:var(--font-body)}
+.sp-kart{background:var(--color-sheet);border-top:var(--rule-bar) solid var(--color-accent);max-width:420px;width:100%;padding:var(--space-xl);color:var(--color-ink)}
+.sp-kart h1{margin:0 0 var(--space-xs);font-family:var(--font-display);font-size:var(--text-2xl);font-weight:600;letter-spacing:-0.02em;line-height:1}
+.sp-kart h1 span{color:var(--color-muted)}
+.sp-kart p{color:var(--color-muted);font-size:var(--text-sm);margin:0 0 var(--space-md)}
+.sp-kart input{width:100%;box-sizing:border-box;min-height:48px;padding:0 var(--space-md);border:var(--rule-hair) solid var(--color-muted);border-radius:0;background:var(--color-paper);color:var(--color-ink);font:400 var(--text-md)/1.4 var(--font-body)}
+.sp-kart button{margin-top:var(--space-sm);width:100%;min-height:48px;border:var(--rule-hair) solid var(--color-accent);border-radius:2px;background:var(--color-accent);color:var(--color-accent-ink);font:500 var(--text-md)/1 var(--font-display);cursor:pointer}
+.sp-kart button:hover{background:var(--color-accent-2)}
+#sp-hata{color:var(--color-error);height:16px;margin:var(--space-xs) 0 0!important;font-size:var(--text-sm)!important}
+</style>
+<script>
+(function(){
+  var TUZ='spoodyman-global-2026', OZET='6fe2b7e9b97b78674567d9f3f2bd0b3c0a7035515feffd36903261b03e6b5fcf', COOKIE='spoody_global';
+  var PATH = location.pathname.indexOf('/global/') === 0 ? '/global/' : '/';
+  function ozet(s){
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(TUZ + s))
+      .then(function(b){
+        return Array.prototype.map.call(new Uint8Array(b), function(x){
+          return ('0' + x.toString(16)).slice(-2);
+        }).join('');
+      });
+  }
+  function girisli(){
+    return document.cookie.split('; ').some(function(c){ return c === COOKIE + '=' + OZET; });
+  }
+  function ga(){
+    if(window.__sp_ga) return;
+    window.__sp_ga = 1;
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', 'G-N0CWBQ8K4X');
+    var s = document.createElement('script');
+    s.async = 1;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-N0CWBQ8K4X';
+    document.head.appendChild(s);
+  }
+  function ac(){
+    document.documentElement.classList.remove('sp-locked');
+    var g = document.getElementById('sp-gate');
+    if(g) g.remove();
+    ga();
+  }
+  if(girisli()){ ac(); return; }
+  document.documentElement.classList.add('sp-locked');
+  document.addEventListener('DOMContentLoaded', function(){
+    if(document.getElementById('sp-gate')) return;
+    var d = document.createElement('div');
+    d.id = 'sp-gate';
+    d.innerHTML = '<div class="sp-kart"><h1>SPOODYMAN <span>GLOBAL</span></h1>' +
+      '<p>Raporları görüntülemek için şifre girin.</p>' +
+      '<form id="sp-form"><input id="sp-sifre" type="password" autocomplete="current-password" placeholder="Şifre" required>' +
+      '<button type="submit">Giriş</button></form><p id="sp-hata"></p></div>';
+    document.body.appendChild(d);
+    document.getElementById('sp-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      ozet(document.getElementById('sp-sifre').value).then(function(h){
+        if(h === OZET){
+          document.cookie = COOKIE + '=' + OZET + '; path=' + PATH + '; max-age=315360000; SameSite=Lax; Secure';
+          ac();
+        } else {
+          document.getElementById('sp-hata').textContent = 'Şifre hatalı.';
+        }
+      });
+    });
+  });
+})();
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lingfield 1-8. Koşular — 09.12.2026</title>
+<style>
+  :root{
+    --kirmizi:#b00020; --kirmizi-acik:#fdecec;
+    --turuncu:#8a5a00; --turuncu-acik:#fff3cd;
+    --yesil:#1f6b3a; --yesil-acik:#eaf5ee;
+    --mavi:#1f5f99; --mavi-acik:#eef5fb;
+    --mor:#5b2d8e; --mor-acik:#f3ecfa;
+    --cizgi:#ddd; --metin:#222; --soluk:#666;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:28px 16px 60px;background:#f4f5f7;color:var(--metin);font-family:"Segoe UI",Arial,sans-serif;line-height:1.5}
+  .wrap{max-width:1120px;margin:0 auto}
+  h1{font-size:26px;margin:0 0 6px}
+  .sub{color:var(--soluk);margin:0 0 18px}
+  .legend{background:#fff;border:1px solid var(--cizgi);border-radius:10px;padding:12px 14px;margin-bottom:18px;font-size:14px}
+  .legend-row{display:flex;align-items:center;gap:8px;margin:4px 0}
+  .legend-red{display:inline-block;width:18px;height:18px;background:var(--kirmizi-acik);border-left:4px solid var(--kirmizi)}
+  .legend-hidden{display:inline-block;background:var(--turuncu-acik);color:var(--turuncu);padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .race{background:#fff;border:1px solid var(--cizgi);border-radius:12px;padding:20px;margin:0 0 22px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+  .race h2{font-size:21px;margin:0 0 4px}
+  .race .meta{color:var(--soluk);font-size:14px;margin:0 0 14px}
+  .summary{list-style:none;padding:12px 14px;margin:0 0 16px;background:#f8f9fb;border:1px solid #e4e7ec;border-radius:8px}
+  .summary li{margin:5px 0;font-size:14px}
+  .summary strong{color:#111}
+  .verdict{border-left:4px solid var(--yesil);background:var(--yesil-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 12px;font-size:14px}
+  .verdict strong{color:var(--yesil)}
+  .atrview{border-left:4px solid var(--mavi);background:var(--mavi-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 12px;font-size:14px}
+  .atrview strong{color:var(--mavi)}
+  .atrview p.atr-uzman-secim{color:var(--soluk);font-size:13px;margin-top:8px}
+  .wire{border-left:4px solid var(--mor);background:var(--mor-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 16px;font-size:14px}
+  .wire strong{color:var(--mor)}
+  .verdict p,.atrview p,.wire p{margin:6px 0}
+  .verdict p:first-of-type,.atrview p:first-of-type,.wire p:first-of-type{margin-top:8px}
+  h3{font-size:16px;margin:18px 0 10px}
+  table{width:100%;border-collapse:collapse;margin-top:8px;font-size:14px}
+  th,td{padding:8px 10px;border-bottom:1px solid #e7e7e7;text-align:left;vertical-align:top}
+  th{background:#2f3337;color:#fff;font-weight:600}
+  td:nth-child(1),td:nth-child(3),td:nth-child(4){white-space:nowrap}
+  tr.popular td{color:var(--kirmizi);background:var(--kirmizi-acik);font-weight:600}
+  tr.popular td:first-child{border-left:4px solid var(--kirmizi)}
+  .hidden{display:inline-block;background:var(--turuncu-acik);color:var(--turuncu);padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .nr{color:#888;text-decoration:line-through}
+  .note{font-size:13px;color:var(--soluk);margin-top:10px}
+  .cupon{background:#fff;border:2px solid #2f3337;border-radius:12px;padding:20px;margin:0 0 22px}
+  .cupon h2{font-size:21px;margin:0 0 10px}
+  .cupon table{font-size:14px}
+  .src{font-size:12px;color:var(--soluk);margin-top:18px;text-align:center}
+  @media (max-width:720px){
+    body{padding:16px 8px 40px}
+    .race,.cupon{padding:14px}
+    table{font-size:12px}
+    th,td{padding:6px}
+  }
+  .olbg{margin-top:16px;border-top:1px solid #e4e7ec;padding-top:12px}
+  .olbg h4{font-size:15px;margin:0 0 8px}
+  .olbg-ozet{background:#f8f9fb;border:1px solid #e4e7ec;border-radius:8px;padding:10px 12px;font-size:13px;margin:0 0 10px}
+  .olbg-at{border-top:1px dashed #e4e7ec;padding:9px 0 7px}
+  .olbg-at:first-of-type{border-top:0;padding-top:0}
+  .olbg-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:14px}
+  .olbg-head strong{color:#000}
+  .olbg-oran{font-weight:700;white-space:nowrap}
+  .olbg-yorum{font-size:13px;margin:4px 0 0}
+  .olbg-yorum strong{color:#111}
+  .olbg-bos{min-height:18px;border-bottom:1px dashed #e4e7ec;margin-top:4px}
+</style>
+<style>.dikkat{color:#ff5f6d;font-weight:700}</style>
+<style>.kosmaz{color:#ff5f6d;font-weight:700}</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Lingfield 1-8. Koşular — 09.12.2026</h1>
+  <p class="sub">Lingfield Park · 09.12.2026 · Zemin: <strong>Standard Polytrack</strong> · Saatler TSİ'dir; TJK yalnızca 8 koşuluk kapsam için kullanıldı, koşu numaraları yabancı kart sırasıdır. Baştaki sayılar yabancı karttaki at numarasıdır. Oranlar Oddschecker en iyi ondalık fiyatlarından alınmıştır.</p>
+
+  <div class="legend">
+    <div class="legend-row"><span class="legend-red"></span><strong>Kırmızı satır:</strong> Oddschecker Most Popular Bets pastasındaki gerçek atlar.</div>
+    <div class="legend-row"><span class="legend-hidden">GİZLENEN</span><strong>Gizlenen at:</strong> ilk popüler dilimlerin dışında oranı sıkışık ve olumlu açı taşıyan at.</div>
+    <div class="legend-row"><strong>ATR 1-2-3:</strong> At The Races sıralaması; hücrelerde yalnızca 1., 2., 3. veya — kullanılır.</div>
+    <div class="legend-row"><strong>Non-runner:</strong> ATR/Oddschecker kartında koşmaz görünen atlar satır sonunda ve oranı — olarak gösterilir.</div>
+    <div class="legend-row"><strong>Çekiliş:</strong> Lingfield AW'de kısa mesafede erken pozisyon, uzun mesafede tempo ve viraj konumu önemlidir.</div>
+  </div>
+
+  <!-- ================= KOŞU 1 ================= -->
+  <section class="race">
+    <h2>1. Koşu — 14:54</h2>
+    <p class="meta">Class 3 · Flat AW handikap/maiden koşusu · 7f 1y (yaklaşık metre) · 10 at (kayıtlı 10; 0 koşmaz) · Standard · Çekiliş hipotezi: Lingfield AW'de kısa mesafede pozisyonu erken alanlar avantajlı olabilir; uzun mesafede tempo ve viraj konumu daha belirleyici.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>8 - Sunday Slew</strong> </p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum"><strong>8 - Sunday Slew</strong> Buradaki ilk çıkışında novice yarışta kötü çıkışa rağmen 6 1/4 boy geride kalarak büyük umut vaat etti; sentetikte 1400 metrede etkili; gelişme kaydederse burada oldukça iddialı.</p>
+      <p class="atr-uzman-yorum"><strong>1 - Catch Canary</strong> 11 Mayıs; 160.000 avroluk Mehmas tayı; üst düzey maratoncu Lismore'un anne bir kardeşi; annesi 1800 metrede çok faydalıydı; üst düzey antrenör; derinliği olmayan yarışta ilk çıkışında <span class="dikkat">dikkate</span> alınmalı.</p>
+      <p class="atr-uzman-yorum"><strong>4 - Force Field</strong> Son yarışında buradaki novice koşuda 3 boy geride kalarak ilk çıkışına göre gelişim gösterdi; sentetikte 1400 metrede etkili; bunu kazanmak için daha fazlasına ihtiyaç var.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>2 - Desert Move (5/10) - orta grup</p>
+      <p>3 - Deshaies (5/10) - orta grup</p>
+      <p>4 - Force Field (5/10) - orta grup</p>
+      <p>5 - My Boy Ronnie (4/10) - orta grup</p>
+      <p>8 - Sunday Slew (3/10) - geriden gelen</p>
+      <p>10 - Sueboys (3/10) - geriden gelen</p>
+      <p>Wire adayı yok.</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>8</td><td>Sunday Slew</td><td>1.91</td><td>1.</td><td>ATR 1.</td></tr>
+        <tr class="popular"><td>1</td><td>Catch Canary</td><td>3.75</td><td>2.</td><td>ATR 2.</td></tr>
+        <tr class="popular"><td>7</td><td>Sadeed</td><td>5</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>4</td><td>Force Field</td><td>12</td><td>3.</td><td>ATR 3.</td></tr>
+        <tr class="popular"><td>5</td><td>My Boy Ronnie</td><td>29</td><td>—</td><td></td></tr>
+        <tr><td>3</td><td>Deshaies</td><td>34</td><td>—</td><td></td></tr>
+        <tr><td>6</td><td>Pitcairn Island</td><td>41</td><td>—</td><td></td></tr>
+        <tr><td>9</td><td>Nia Miss</td><td>67</td><td>—</td><td></td></tr>
+        <tr><td>2</td><td>Desert Move</td><td>101</td><td>—</td><td></td></tr>
+        <tr><td>10</td><td>Sueboys</td><td>201</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Oddschecker fiyatları T-90 anındaki en iyi ondalık fiyatlardır; koşmaz atlar tablo sonunda tutuldu.</p>
+    <p class="note">Pacechart wire filtresi yorumlardan bağımsız tutuldu; pace konumu 6/10 ve altındaysa wire adayı verilmedi.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Sunday Slew</strong><span class="olbg-oran">1.91</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Catch Canary</strong><span class="olbg-oran">3.75</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Sadeed</strong><span class="olbg-oran">5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Force Field</strong><span class="olbg-oran">12</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - My Boy Ronnie</strong><span class="olbg-oran">29</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Deshaies</strong><span class="olbg-oran">34</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Pitcairn Island</strong><span class="olbg-oran">41</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - Nia Miss</strong><span class="olbg-oran">67</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Desert Move</strong><span class="olbg-oran">101</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - Sueboys</strong><span class="olbg-oran">201</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 2 ================= -->
+  <section class="race">
+    <h2>2. Koşu — 15:24</h2>
+    <p class="meta">Class 4 · Flat AW handikap/maiden koşusu · 6f (yaklaşık metre) · 10 at (kayıtlı 10; 0 koşmaz) · Standard · Çekiliş hipotezi: Lingfield AW'de kısa mesafede pozisyonu erken alanlar avantajlı olabilir; uzun mesafede tempo ve viraj konumu daha belirleyici.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>9 - Kahala Heat</strong> </p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum"><strong>9 - Kahala Heat</strong> 18 Şub; Too Darn Hot kısrağı; 2000 metrede başarılı Sahara King'in öz kardeşi; annesi 1400 metrede faydalıydı; üst düzey antrenör; ilk çıkışında çok fazla <span class="dikkat">dikkate</span> alınmalı.</p>
+      <p class="atr-uzman-yorum"><strong>10 - Persian Coast</strong> Son yarışında Newcastle'daki novice koşuda 2 boy geride üçüncü olarak ilk çıkışına benzer bir seviye sergiledi; 1200 metrede etkili, sentetiğe uyumlu; bu yarışta bariz form şansına sahip.</p>
+      <p class="atr-uzman-yorum"><strong>4 - Public Affection</strong> Southwell'deki son ilk galibiyet yarışında aradan dönüp 2 1/2 boy geride ikinci olarak formunu yansıttı; ilk kez gözlük; hızlı çimde ve sentetikte 1200 metrede etkili; takı denendiği için şimdi iddialı.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>2 - Brigand (8/10) - öne yakın</p>
+      <p>4 - Public Affection (8/10) - öne yakın</p>
+      <p>5 - Starman Waiting (2/10) - geriden gelen</p>
+      <p>6 - The Dark Prince (1/10) - geriden gelen</p>
+      <p>8 - Harriet Vane (3/10) - geriden gelen</p>
+      <p>10 - Persian Coast (8/10) - öne yakın</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>7</td><td>The Honey Thief</td><td>2.88</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>4</td><td>Public Affection</td><td>3.5</td><td>3.</td><td>ATR 3.</td></tr>
+        <tr class="popular"><td>10</td><td>Persian Coast</td><td>5</td><td>2.</td><td>ATR 2.</td></tr>
+        <tr class="popular"><td>9</td><td>Kahala Heat</td><td>6.5</td><td>1.</td><td>ATR 1.</td></tr>
+        <tr><td>6</td><td>The Dark Prince</td><td>15</td><td>—</td><td></td></tr>
+        <tr><td>1</td><td>Babybojangles</td><td>29</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>2</td><td>Brigand</td><td>41</td><td>—</td><td></td></tr>
+        <tr><td>5</td><td>Starman Waiting</td><td>41</td><td>—</td><td></td></tr>
+        <tr><td>3</td><td>Potters Liberty</td><td>67</td><td>—</td><td></td></tr>
+        <tr><td>8</td><td>Harriet Vane</td><td>151</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Oddschecker fiyatları T-90 anındaki en iyi ondalık fiyatlardır; koşmaz atlar tablo sonunda tutuldu.</p>
+    <p class="note">Pacechart wire filtresi yorumlardan bağımsız tutuldu; pace konumu 6/10 ve altındaysa wire adayı verilmedi.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Eighty Eight</strong><span class="olbg-oran">67</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Alembic</strong><span class="olbg-oran">151</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Goldfinder</strong><span class="olbg-oran">15</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - The Bay Warrior</strong><span class="olbg-oran">41</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Perzaaneh</strong><span class="olbg-oran">3.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Soy Loco</strong><span class="olbg-oran">41</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Beachborough Girl</strong><span class="olbg-oran">29</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>11 - Opal Rose</strong><span class="olbg-oran"></span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>12 - Private Project</strong><span class="olbg-oran"></span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>14 - Monks Mead</strong><span class="olbg-oran"></span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Katalyst</strong><span class="olbg-oran">2.88</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>13 - Pure Theory</strong><span class="olbg-oran"></span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>15 - Sporty Socks</strong><span class="olbg-oran"></span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - Liberty Bird</strong><span class="olbg-oran">6.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - Metallic <span class="kosmaz" title="Çıkan at - koşmaz">koşmaz</span></strong><span class="olbg-oran">5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 3 ================= -->
+  <section class="race">
+    <h2>3. Koşu — 15:54</h2>
+    <p class="meta">Class 6 · Flat AW handikap/maiden koşusu · 4f (yaklaşık metre) · 15 at (kayıtlı 15; 1 koşmaz) · Standard · Çekiliş hipotezi: Lingfield AW'de kısa mesafede pozisyonu erken alanlar avantajlı olabilir; uzun mesafede tempo ve viraj konumu daha belirleyici.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>8 - Alembic</strong> </p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum"><strong>8 - Alembic</strong> Son yarışında Newcastle'daki handikap koşuda boğaz operasyonu sonrası beklentilerin altında kalarak 7 boy geride kaldı; ilk kez yanaklık; 1600 metrede etkili, daha uzunu yapabilmeli, sentetikte koşar; bu 2400 metrelik mesafede denenmeye değer.</p>
+      <p class="atr-uzman-yorum"><strong>3 - Eighty Eight</strong> Son yarışında 57 handikap puanıyla 2 boy geride üçüncü olarak formunu yansıttı, burada aynı puanda; 1800-2400 metrelerde etkili, yumuşak ve iyi pistte koşar ama sentetiğe uygun; yeni ahırında tekrar forma girdi, eski İrlanda performanslarına göre avantajlı handikap puanını koruyor.</p>
+      <p class="atr-uzman-yorum"><strong>6 - Goldfinder</strong> Son yarışında Kempton'daki handikap koşuda mesafeyi çıkaramayarak 9 boy geride kaldı; öncesinde iyi formdaydı; ilk kez siperlik; 1600-2400 metrelerde etkili, artık daha uzun mesafelere ihtiyaç duyabilir, sentetikte koşar; handikap puanı düşüyor ancak daha fazlasına ihtiyacı var.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>1 - Beachborough Girl (4/10) - orta grup</p>
+      <p>2 - Soy Loco (6/10) - orta grup</p>
+      <p>3 - Eighty Eight (5/10) - orta grup</p>
+      <p>4 - Perzaaneh (3/10) - geriden gelen</p>
+      <p>5 - The Bay Warrior (9/10) - önde giden</p>
+      <p>6 - Goldfinder (4/10) - orta grup</p>
+      <p>7 - Katalyst (6/10) - orta grup</p>
+      <p>8 - Alembic (6/10) - orta grup</p>
+      <p>9 - Liberty Bird (6/10) - orta grup</p>
+      <p>10 - Metallic <span class="kosmaz" title="Çıkan at - koşmaz">koşmaz</span> (4/10) - orta grup</p>
+      <p>11 - Opal Rose (4/10) - orta grup</p>
+      <p>12 - Private Project (4/10) - orta grup</p>
+      <p>13 - Pure Theory (6/10) - orta grup</p>
+      <p>14 - Monks Mead (4/10) - orta grup</p>
+      <p>15 - Sporty Socks (7/10) - öne yakın</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>3</td><td>Eighty Eight</td><td>2.5</td><td>2.</td><td>ATR 2.</td></tr>
+        <tr class="popular"><td>8</td><td>Alembic</td><td>4.33</td><td>1.</td><td>ATR 1.</td></tr>
+        <tr class="popular"><td>6</td><td>Goldfinder</td><td>6</td><td>3.</td><td>ATR 3.</td></tr>
+        <tr><td>5</td><td>The Bay Warrior</td><td>12</td><td>—</td><td></td></tr>
+        <tr><td>4</td><td>Perzaaneh</td><td>15</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>2</td><td>Soy Loco</td><td>19</td><td>—</td><td></td></tr>
+        <tr><td>1</td><td>Beachborough Girl</td><td>26</td><td>—</td><td></td></tr>
+        <tr><td>11</td><td>Opal Rose</td><td>26</td><td>—</td><td></td></tr>
+        <tr><td>12</td><td>Private Project</td><td>26</td><td>—</td><td></td></tr>
+        <tr><td>14</td><td>Monks Mead</td><td>34</td><td>—</td><td></td></tr>
+        <tr><td>7</td><td>Katalyst</td><td>41</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>13</td><td>Pure Theory</td><td>51</td><td>—</td><td></td></tr>
+        <tr><td>15</td><td>Sporty Socks</td><td>51</td><td>—</td><td></td></tr>
+        <tr><td>9</td><td>Liberty Bird</td><td>67</td><td>—</td><td></td></tr>
+        <tr><td>10</td><td class="nr">Metallic</td><td>—</td><td>—</td><td>N/R</td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Oddschecker fiyatları T-90 anındaki en iyi ondalık fiyatlardır; koşmaz atlar tablo sonunda tutuldu.</p>
+    <p class="note">Pacechart wire filtresi yorumlardan bağımsız tutuldu; pace konumu 6/10 ve altındaysa wire adayı verilmedi.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Notable Charm</strong><span class="olbg-oran">6</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Calshot Spit</strong><span class="olbg-oran">26</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Stitching Wheel</strong><span class="olbg-oran">2.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Beggarman</strong><span class="olbg-oran">15</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Everest</strong><span class="olbg-oran">19</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Abila</strong><span class="olbg-oran">41</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Lunar Power</strong><span class="olbg-oran">12</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 4 ================= -->
+  <section class="race">
+    <h2>4. Koşu — 16:24</h2>
+    <p class="meta">Class 6 · Flat AW handikap/maiden koşusu · 7f 170y (yaklaşık metre) · 7 at (kayıtlı 7; 0 koşmaz) · Standard · Çekiliş hipotezi: Lingfield AW'de kısa mesafede pozisyonu erken alanlar avantajlı olabilir; uzun mesafede tempo ve viraj konumu daha belirleyici.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>6 - Notable Charm</strong> </p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum"><strong>6 - Notable Charm</strong> Son yarışında burada 2 libre daha düşük handikap puanıyla yarım boy farkla handikap koşu kazanıp ilk galibiyetine ulaşarak en iyi performansını sergiledi; 2400-3200 metrelerde etkili, yumuşak, hızlı çimde ve sentetikte koşar; maratoncu olarak daha fazlasını vaat ediyor.</p>
+      <p class="atr-uzman-yorum"><strong>3 - Stitching Wheel</strong> Son yarışında Chelmsford'da 1 libre daha yüksek handikap puanıyla şanssız bir yarış geçirip geç gelerek 3 1/2 boy geride kaldı; 2400-2800 metrelerde etkili, sert pistte ve sentetikte koşar; bu 3200 metrelik mesafede denenmeye kesinlikle değer.</p>
+      <p class="atr-uzman-yorum"><strong>2 - Everest</strong> Southwell'deki son handikap engelli yarışında her türlü şansa sahip olmasına rağmen formunun altında kalarak gerilerde kaldı; öncesinde iyi formdaydı; 2000-3200 metrelerde etkili, en iyi performansını sentetikte verir; en iyi formuna dönerse şansı var.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>1 - Calshot Spit (7/10) - öne yakın</p>
+      <p>2 - Everest (5/10) - orta grup</p>
+      <p>3 - Stitching Wheel (6/10) - orta grup</p>
+      <p>4 - Beggarman (2/10) - geriden gelen</p>
+      <p>5 - Lunar Power (6/10) - orta grup</p>
+      <p>6 - Notable Charm (7/10) - öne yakın</p>
+      <p>7 - Abila (3/10) - geriden gelen</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>6</td><td>Notable Charm</td><td>2.63</td><td>1.</td><td>ATR 1.</td></tr>
+        <tr class="popular"><td>1</td><td>Calshot Spit</td><td>4.33</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>3</td><td>Stitching Wheel</td><td>4.33</td><td>2.</td><td>ATR 2.</td></tr>
+        <tr class="popular"><td>4</td><td>Beggarman</td><td>9</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>2</td><td>Everest</td><td>12</td><td>3.</td><td>ATR 3.</td></tr>
+        <tr><td>7</td><td>Abila</td><td>51</td><td>—</td><td></td></tr>
+        <tr><td>5</td><td>Lunar Power</td><td>67</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Oddschecker fiyatları T-90 anındaki en iyi ondalık fiyatlardır; koşmaz atlar tablo sonunda tutuldu.</p>
+    <p class="note">Pacechart wire filtresi yorumlardan bağımsız tutuldu; pace konumu 6/10 ve altındaysa wire adayı verilmedi.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Barry The Worm</strong><span class="olbg-oran">67</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Chapmans Peak</strong><span class="olbg-oran">4.33</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Two And Two</strong><span class="olbg-oran">12</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Tie Fighter</strong><span class="olbg-oran">4.33</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Pimentel</strong><span class="olbg-oran">2.63</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - Real Gold</strong><span class="olbg-oran"></span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Davorge Nation</strong><span class="olbg-oran">51</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>12 - Poetic Grace</strong><span class="olbg-oran"></span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Militzie</strong><span class="olbg-oran">9</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Venetian Romance</strong><span class="olbg-oran"></span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - Case Study</strong><span class="olbg-oran"></span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>11 - Miss Ayala</strong><span class="olbg-oran"></span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 5 ================= -->
+  <section class="race">
+    <h2>5. Koşu — 16:54</h2>
+    <p class="meta">Class 6 · Flat AW handikap/maiden koşusu · 7f 1y (yaklaşık metre) · 12 at (kayıtlı 12; 1 koşmaz) · Standard · Çekiliş hipotezi: Lingfield AW'de kısa mesafede pozisyonu erken alanlar avantajlı olabilir; uzun mesafede tempo ve viraj konumu daha belirleyici.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>10 - Real Gold</strong> </p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum"><strong>10 - Real Gold</strong> Son yarışında burada gözlük denenerek 3 libre daha düşük handikap puanıyla boyun farkıyla handikap koşu kazanıp ilk galibiyetine ulaştı ve en iyi performansını sergiledi; geniş kulvar; 1200/1400 metrede etkili, sentetikte koşar; bir kez kazandıktan sonra devamını getirebilir.</p>
+      <p class="atr-uzman-yorum"><strong>2 - Two And Two</strong> Son yarışında burada 2 libre daha düşük handikap puanıyla yarım boy farkla handikap koşu kazanarak formuna kavuştu; 1000-1400 metrelerde etkili, muhtemelen her pistte koşar; küçük puan artışından sonra yine iyi koşabilir.</p>
+      <p class="atr-uzman-yorum"><strong>5 - Barry The Worm</strong> Son yarışında 55 handikap puanıyla şanssız bir yarış geçirip potada 1 1/2 boy geride üçüncü oldu, burada aynı puanda; 1200/1400 metrede etkili, en iyi performansını sentetikte verir; makul handikap puanında, iyi koşabilir.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>1 - Chapman's Peak <span class="kosmaz" title="Çıkan at - koşmaz">koşmaz</span> (6/10) - orta grup</p>
+      <p>2 - Two And Two (7/10) - öne yakın</p>
+      <p>3 - Tie Fighter (2/10) - geriden gelen</p>
+      <p>4 - Militzie (5/10) - orta grup</p>
+      <p>5 - Barry The Worm (5/10) - orta grup</p>
+      <p>6 - Pimentel (4/10) - orta grup</p>
+      <p>7 - Davorge Nation (6/10) - orta grup</p>
+      <p>8 - Venetian Romance (5/10) - orta grup</p>
+      <p>9 - Case Study (7/10) - öne yakın</p>
+      <p>10 - Real Gold (7/10) - öne yakın</p>
+      <p>11 - Miss Ayala (6/10) - orta grup</p>
+      <p>12 - Poetic Grace (6/10) - orta grup</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>5</td><td>Barry The Worm</td><td>2.75</td><td>3.</td><td>ATR 3.</td></tr>
+        <tr class="popular"><td>2</td><td>Two And Two</td><td>6.5</td><td>2.</td><td>ATR 2.</td></tr>
+        <tr><td>3</td><td>Tie Fighter</td><td>8</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>6</td><td>Pimentel</td><td>10</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>10</td><td>Real Gold</td><td>13</td><td>1.</td><td>ATR 1.</td></tr>
+        <tr><td>7</td><td>Davorge Nation</td><td>17</td><td>—</td><td></td></tr>
+        <tr><td>12</td><td>Poetic Grace</td><td>17</td><td>—</td><td></td></tr>
+        <tr><td>4</td><td>Militzie</td><td>29</td><td>—</td><td></td></tr>
+        <tr><td>8</td><td>Venetian Romance</td><td>29</td><td>—</td><td></td></tr>
+        <tr><td>9</td><td>Case Study</td><td>34</td><td>—</td><td></td></tr>
+        <tr><td>11</td><td>Miss Ayala</td><td>151</td><td>—</td><td></td></tr>
+        <tr><td>1</td><td class="nr">Chapman's Peak</td><td>—</td><td>—</td><td>N/R</td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Oddschecker fiyatları T-90 anındaki en iyi ondalık fiyatlardır; koşmaz atlar tablo sonunda tutuldu.</p>
+    <p class="note">Pacechart wire filtresi yorumlardan bağımsız tutuldu; pace konumu 6/10 ve altındaysa wire adayı verilmedi.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Nuevo Slovo</strong><span class="olbg-oran">2.75</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - Diamond Dreamer</strong><span class="olbg-oran">34</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Level Up</strong><span class="olbg-oran">6.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Sheik Yerbouti</strong><span class="olbg-oran">17</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Balon Dor</strong><span class="olbg-oran">29</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Jm Jhingree</strong><span class="olbg-oran">29</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - Everydaysasaturday</strong><span class="olbg-oran">13</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Trafalger</strong><span class="olbg-oran">10</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Far Too Fizzy <span class="kosmaz" title="Çıkan at - koşmaz">koşmaz</span></strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Micks Spirit</strong><span class="olbg-oran">8</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 6 ================= -->
+  <section class="race">
+    <h2>6. Koşu — 17:24</h2>
+    <p class="meta">Class 6 · Flat AW handikap/maiden koşusu · 5f 6y (yaklaşık metre) · 10 at (kayıtlı 10; 3 koşmaz) · Good · Çekiliş hipotezi: Lingfield AW'de kısa mesafede pozisyonu erken alanlar avantajlı olabilir; uzun mesafede tempo ve viraj konumu daha belirleyici.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>9 - Diamond Dreamer</strong> </p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum"><strong>9 - Diamond Dreamer</strong> Son yarışında burada 1 libre daha yüksek handikap puanıyla 1000 metreye inerken 2 1/4 boy geride kalarak formunu yansıttı; 1000/1200 metrede etkili, yumuşak, hızlı çimde ve sentetikte koşar; rekabetçi ağırlıkta, taktikler kilit görünüyor.</p>
+      <p class="atr-uzman-yorum"><strong>5 - Nuevo Slovo</strong> Son yarışında burada gözlük denenerek 2 libre daha düşük handikap puanıyla baş farkıyla handikap koşu kazanırken potaya güçlü girdi; 1000 metrede etkili, 1200 metreyi ucu ucuna çıkarır, sert piste uyumlu; küçük puan artışından sonra yine şansı var.</p>
+      <p class="atr-uzman-yorum"><strong>1 - Far Too Fizzy <span class="kosmaz" title="Çıkan at - koşmaz">koşmaz</span></strong> Son yarışında 4 libre artışla 65 handikap puanında 8 boy geride dokuzuncu olarak zayıf bir performans sergiledi, burada aynı puanda; antrenör formda; 1200 metrede etkili, sentetiğe uygun; son zamanlarda istikrarsız, handikap puanı zorlayabilir.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>1 - Far Too Fizzy <span class="kosmaz" title="Çıkan at - koşmaz">koşmaz</span> (4/10) - orta grup</p>
+      <p>2 - Level Up (8/10) - öne yakın</p>
+      <p>3 - Mick's Spirit <span class="kosmaz" title="Çıkan at - koşmaz">koşmaz</span> (7/10) - öne yakın</p>
+      <p>4 - Jm Jhingree (9/10) - önde giden</p>
+      <p>5 - Nuevo Slovo (5/10) - orta grup</p>
+      <p>6 - Trafalger (7/10) - öne yakın</p>
+      <p>7 - Sheik Yerbouti (7/10) - öne yakın</p>
+      <p>8 - Balon D'or <span class="kosmaz" title="Çıkan at - koşmaz">koşmaz</span> (4/10) - orta grup</p>
+      <p>9 - Diamond Dreamer (5/10) - orta grup</p>
+      <p>10 - Everydaysasaturday (4/10) - orta grup</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>5</td><td>Nuevo Slovo</td><td>3</td><td>2.</td><td>ATR 2.</td></tr>
+        <tr class="popular"><td>9</td><td>Diamond Dreamer</td><td>5.5</td><td>1.</td><td>ATR 1.</td></tr>
+        <tr class="popular"><td>2</td><td>Level Up</td><td>6.5</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>7</td><td>Sheik Yerbouti</td><td>8.5</td><td>—</td><td></td></tr>
+        <tr><td>4</td><td>Jm Jhingree</td><td>11</td><td>—</td><td></td></tr>
+        <tr><td>10</td><td>Everydaysasaturday</td><td>13</td><td>—</td><td></td></tr>
+        <tr><td>6</td><td>Trafalger</td><td>15</td><td>—</td><td></td></tr>
+        <tr><td>1</td><td class="nr">Far Too Fizzy</td><td>—</td><td>—</td><td>N/R</td></tr>
+        <tr><td>3</td><td class="nr">Mick's Spirit</td><td>—</td><td>—</td><td>N/R</td></tr>
+        <tr><td>8</td><td class="nr">Balon D'or</td><td>—</td><td>—</td><td>N/R</td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Oddschecker fiyatları T-90 anındaki en iyi ondalık fiyatlardır; koşmaz atlar tablo sonunda tutuldu.</p>
+    <p class="note">Pacechart wire filtresi yorumlardan bağımsız tutuldu; pace konumu 6/10 ve altındaysa wire adayı verilmedi.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Hucklesbrook</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - Intervention</strong><span class="olbg-oran">5.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Seven Questions</strong><span class="olbg-oran">3</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Kolkata Knight</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Tenbob Tommy</strong><span class="olbg-oran">—</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Brosay</strong><span class="olbg-oran">6.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Supreme King</strong><span class="olbg-oran">11</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Logi Bear</strong><span class="olbg-oran">15</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Akirra</strong><span class="olbg-oran">8.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 7 ================= -->
+  <section class="race">
+    <h2>7. Koşu — 17:54</h2>
+    <p class="meta">Class 4 · Flat AW handikap/maiden koşusu · 6f (yaklaşık metre) · 9 at (kayıtlı 9; 0 koşmaz) · Standard · Çekiliş hipotezi: Lingfield AW'de kısa mesafede pozisyonu erken alanlar avantajlı olabilir; uzun mesafede tempo ve viraj konumu daha belirleyici.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>9 - Intervention</strong> </p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum"><strong>9 - Intervention</strong> Bu yarışı geçen yıl kazandı; son yarışında Chelmsford'da bu handikap puanıyla 3/4 boy farkla handikap koşu kazanarak en iyi formuna döndü; 1000-1400 metrelerde etkili, iyi pistin her iki durumunda ve sentetikte koşar; ceza almadı, bir kez daha şanslı.</p>
+      <p class="atr-uzman-yorum"><strong>1 - Hucklesbrook</strong> Son yarışında burada bu handikap puanıyla 1 1/4 boy geride kalarak formunu yansıttı; ilk kez yanaklık; antrenör formda; 1000/1200 metrede etkili, sert pistte ve sentetikte koşar, yumuşak pisti yapabilir; iyi formda ve yine iyi koşabilir.</p>
+      <p class="atr-uzman-yorum"><strong>3 - Kolkata Knight</strong> Son yarışında Kempton'da 1 libre daha düşük handikap puanıyla yarım boy geride kalarak formunu yansıttı; aradan dönüyor; 1000/1200 metrede etkili, sert piste uyumlu; makul handikap puanında, iyi koşabilir.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>1 - Hucklesbrook (5/10) - orta grup</p>
+      <p>2 - Brosay (3/10) - geriden gelen</p>
+      <p>3 - Kolkata Knight (6/10) - orta grup</p>
+      <p>4 - Supreme King (4/10) - orta grup</p>
+      <p>5 - Seven Questions (7/10) - öne yakın</p>
+      <p>6 - Logi Bear (6/10) - orta grup</p>
+      <p>7 - Akirra (10/10) - önde giden</p>
+      <p>8 - Tenbob Tommy (9/10) - önde giden</p>
+      <p>9 - Intervention (8/10) - öne yakın</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>1</td><td>Hucklesbrook</td><td>5</td><td>2.</td><td>ATR 2.</td></tr>
+        <tr class="popular"><td>9</td><td>Intervention</td><td>5</td><td>1.</td><td>ATR 1.</td></tr>
+        <tr class="popular"><td>3</td><td>Kolkata Knight</td><td>6.5</td><td>3.</td><td>ATR 3.</td></tr>
+        <tr class="popular"><td>5</td><td>Seven Questions</td><td>6.5</td><td>—</td><td></td></tr>
+        <tr><td>8</td><td>Tenbob Tommy</td><td>8</td><td>—</td><td></td></tr>
+        <tr><td>2</td><td>Brosay</td><td>10</td><td>—</td><td></td></tr>
+        <tr><td>4</td><td>Supreme King</td><td>12</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>6</td><td>Logi Bear</td><td>15</td><td>—</td><td></td></tr>
+        <tr><td>7</td><td>Akirra</td><td>81</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Oddschecker fiyatları T-90 anındaki en iyi ondalık fiyatlardır; koşmaz atlar tablo sonunda tutuldu.</p>
+    <p class="note">Pacechart wire filtresi yorumlardan bağımsız tutuldu; pace konumu 6/10 ve altındaysa wire adayı verilmedi.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Druids Glen</strong><span class="olbg-oran">8</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Caledonian</strong><span class="olbg-oran">81</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Metallo</strong><span class="olbg-oran">6.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Epictetus</strong><span class="olbg-oran">5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Kings Hand</strong><span class="olbg-oran">10</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>13 - Salvezza</strong><span class="olbg-oran"></span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>12 - Sir Edward Lear</strong><span class="olbg-oran"></span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Moonlight Warrior</strong><span class="olbg-oran">6.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>11 - Jack Sparowe</strong><span class="olbg-oran"></span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - Marsh Benham</strong><span class="olbg-oran">5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - Rogue Exile</strong><span class="olbg-oran"></span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>14 - Wind Summer</strong><span class="olbg-oran"></span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Cancan In The Rain <span class="kosmaz" title="Çıkan at - koşmaz">koşmaz</span></strong><span class="olbg-oran">15</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Felix Gem <span class="kosmaz" title="Çıkan at - koşmaz">koşmaz</span></strong><span class="olbg-oran">12</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 8 ================= -->
+  <section class="race">
+    <h2>8. Koşu — 18:24</h2>
+    <p class="meta">Class 5 · Flat AW handikap/maiden koşusu · 2f (yaklaşık metre) · 14 at (kayıtlı 14; 3 koşmaz) · Standard · Çekiliş hipotezi: Lingfield AW'de kısa mesafede pozisyonu erken alanlar avantajlı olabilir; uzun mesafede tempo ve viraj konumu daha belirleyici.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>8 - Druids Glen</strong> </p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum"><strong>8 - Druids Glen</strong> Dundalk'taki son ilk galibiyet yarışında çok fazla ganyan almasına rağmen ancak 4 boy geride dördüncü olabildi; ilk kez gözlük; çok sayıda Grup 1 galibi Lake Victoria'nın kardeşi; üst düzey İrlanda ahırı adına şimdi handikap yarışına geçerken gelişmesi muhtemel.</p>
+      <p class="atr-uzman-yorum"><strong>3 - Metallo</strong> Son yarışında Chelmsford'da 1 libre daha düşük handikap puanıyla 1 boy geride kalarak formunu yansıttı; 1600-2000 metrelerde etkili, sert pistte ve sentetikte koşar; yine çok yakın bitirmeli.</p>
+      <p class="atr-uzman-yorum"><strong>6 - Cancan In The Rain <span class="kosmaz" title="Çıkan at - koşmaz">koşmaz</span></strong> Son yarışında burada bu handikap puanıyla önü kapanarak 3 boy geride kaldı; antrenör formda; 1400/1600 metrede etkili, sert pistte koşar, Newmarket July pistini sever; son kazandığı handikap puanının altına geriledi, şanslı.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>1 - Epictetus (5/10) - orta grup</p>
+      <p>2 - King's Hand <span class="kosmaz" title="Çıkan at - koşmaz">koşmaz</span> (2/10) - geriden gelen</p>
+      <p>3 - Metallo (6/10) - orta grup</p>
+      <p>4 - Felix Gem <span class="kosmaz" title="Çıkan at - koşmaz">koşmaz</span> (6/10) - orta grup</p>
+      <p>5 - Moonlight Warrior (5/10) - orta grup</p>
+      <p>6 - Cancan In The Rain <span class="kosmaz" title="Çıkan at - koşmaz">koşmaz</span> (5/10) - orta grup</p>
+      <p>7 - Caledonian (3/10) - geriden gelen</p>
+      <p>8 - Druids Glen (7/10) - öne yakın</p>
+      <p>9 - Marsh Benham (5/10) - orta grup</p>
+      <p>10 - Rogue Exile (5/10) - orta grup</p>
+      <p>11 - Jack Sparowe (3/10) - geriden gelen</p>
+      <p>12 - Sir Edward Lear (7/10) - öne yakın</p>
+      <p>13 - Salvezza (9/10) - önde giden</p>
+      <p>14 - Wind Summer (6/10) - orta grup</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>8</td><td>Druids Glen</td><td>3.5</td><td>1.</td><td>ATR 1.</td></tr>
+        <tr class="popular"><td>3</td><td>Metallo</td><td>6</td><td>2.</td><td>ATR 2.</td></tr>
+        <tr class="popular"><td>7</td><td>Caledonian</td><td>6.5</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>1</td><td>Epictetus</td><td>7.5</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>13</td><td>Salvezza</td><td>8.5</td><td>—</td><td></td></tr>
+        <tr><td>12</td><td>Sir Edward Lear</td><td>15</td><td>—</td><td></td></tr>
+        <tr><td>5</td><td>Moonlight Warrior</td><td>21</td><td>—</td><td></td></tr>
+        <tr><td>11</td><td>Jack Sparowe</td><td>29</td><td>—</td><td></td></tr>
+        <tr><td>9</td><td>Marsh Benham</td><td>34</td><td>—</td><td></td></tr>
+        <tr><td>10</td><td>Rogue Exile</td><td>41</td><td>—</td><td></td></tr>
+        <tr><td>14</td><td>Wind Summer</td><td>81</td><td>—</td><td></td></tr>
+        <tr><td>2</td><td class="nr">King's Hand</td><td>—</td><td>—</td><td>N/R</td></tr>
+        <tr><td>4</td><td class="nr">Felix Gem</td><td>—</td><td>—</td><td>N/R</td></tr>
+        <tr><td>6</td><td class="nr">Cancan In The Rain</td><td>—</td><td>—</td><td>N/R</td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Oddschecker fiyatları T-90 anındaki en iyi ondalık fiyatlardır; koşmaz atlar tablo sonunda tutuldu.</p>
+    <p class="note">Pacechart wire filtresi yorumlardan bağımsız tutuldu; pace konumu 6/10 ve altındaysa wire adayı verilmedi.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+    </div>
+  </section>
+
+  <p class="src">Kaynak: Geegeez/gg.co.uk Summary ve kartları; ATR Lingfield 09-December-2026 kartı, Expert View, 1-2-3 ve pacechart; Oddschecker Lingfield 11:54-15:24 yarış sayfaları ve Most Popular Bets pastası; OLBG Lingfield event sayfaları. Bu sayfa yalnızca analiz amaçlıdır.</p>
+</div>
+</body>
+</html>
