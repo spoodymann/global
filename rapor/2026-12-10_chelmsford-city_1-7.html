@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+
+<style data-sp-gate>
+html.sp-locked body > *:not(#sp-gate){display:none!important}
+#sp-gate{position:fixed;inset:0;z-index:2147483647;background:var(--color-ink);display:flex;align-items:center;justify-content:center;padding:20px;color:var(--color-paper);font-family:var(--font-body)}
+.sp-kart{background:var(--color-sheet);border-top:var(--rule-bar) solid var(--color-accent);max-width:420px;width:100%;padding:var(--space-xl);color:var(--color-ink)}
+.sp-kart h1{margin:0 0 var(--space-xs);font-family:var(--font-display);font-size:var(--text-2xl);font-weight:600;letter-spacing:-0.02em;line-height:1}
+.sp-kart h1 span{color:var(--color-muted)}
+.sp-kart p{color:var(--color-muted);font-size:var(--text-sm);margin:0 0 var(--space-md)}
+.sp-kart input{width:100%;box-sizing:border-box;min-height:48px;padding:0 var(--space-md);border:var(--rule-hair) solid var(--color-muted);border-radius:0;background:var(--color-paper);color:var(--color-ink);font:400 var(--text-md)/1.4 var(--font-body)}
+.sp-kart button{margin-top:var(--space-sm);width:100%;min-height:48px;border:var(--rule-hair) solid var(--color-accent);border-radius:2px;background:var(--color-accent);color:var(--color-accent-ink);font:500 var(--text-md)/1 var(--font-display);cursor:pointer}
+.sp-kart button:hover{background:var(--color-accent-2)}
+#sp-hata{color:var(--color-error);height:16px;margin:var(--space-xs) 0 0!important;font-size:var(--text-sm)!important}
+</style>
+<script>
+(function(){
+  var TUZ='spoodyman-global-2026', OZET='6fe2b7e9b97b78674567d9f3f2bd0b3c0a7035515feffd36903261b03e6b5fcf', COOKIE='spoody_global';
+  var PATH = location.pathname.indexOf('/global/') === 0 ? '/global/' : '/';
+  function ozet(s){
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(TUZ + s))
+      .then(function(b){
+        return Array.prototype.map.call(new Uint8Array(b), function(x){
+          return ('0' + x.toString(16)).slice(-2);
+        }).join('');
+      });
+  }
+  function girisli(){
+    return document.cookie.split('; ').some(function(c){ return c === COOKIE + '=' + OZET; });
+  }
+  function ga(){
+    if(window.__sp_ga) return;
+    window.__sp_ga = 1;
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', 'G-N0CWBQ8K4X');
+    var s = document.createElement('script');
+    s.async = 1;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-N0CWBQ8K4X';
+    document.head.appendChild(s);
+  }
+  function ac(){
+    document.documentElement.classList.remove('sp-locked');
+    var g = document.getElementById('sp-gate');
+    if(g) g.remove();
+    ga();
+  }
+  if(girisli()){ ac(); return; }
+  document.documentElement.classList.add('sp-locked');
+  document.addEventListener('DOMContentLoaded', function(){
+    if(document.getElementById('sp-gate')) return;
+    var d = document.createElement('div');
+    d.id = 'sp-gate';
+    d.innerHTML = '<div class="sp-kart"><h1>SPOODYMAN <span>GLOBAL</span></h1>' +
+      '<p>Raporları görüntülemek için şifre girin.</p>' +
+      '<form id="sp-form"><input id="sp-sifre" type="password" autocomplete="current-password" placeholder="Şifre" required>' +
+      '<button type="submit">Giriş</button></form><p id="sp-hata"></p></div>';
+    document.body.appendChild(d);
+    document.getElementById('sp-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      ozet(document.getElementById('sp-sifre').value).then(function(h){
+        if(h === OZET){
+          document.cookie = COOKIE + '=' + OZET + '; path=' + PATH + '; max-age=315360000; SameSite=Lax; Secure';
+          ac();
+        } else {
+          document.getElementById('sp-hata').textContent = 'Şifre hatalı.';
+        }
+      });
+    });
+  });
+})();
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chelmsford City 1-7. Koşular — 10.12.2026</title>
+<style>
+  :root{
+    --kirmizi:#b00020; --kirmizi-acik:#fdecec;
+    --turuncu:#8a5a00; --turuncu-acik:#fff3cd;
+    --yesil:#1f6b3a; --yesil-acik:#eaf5ee;
+    --mavi:#1f5f99; --mavi-acik:#eef5fb;
+    --mor:#5b2d8e; --mor-acik:#f3ecfa;
+    --cizgi:#ddd; --metin:#222; --soluk:#666;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:28px 16px 60px;background:#f4f5f7;color:var(--metin);font-family:"Segoe UI",Arial,sans-serif;line-height:1.5}
+  .wrap{max-width:1120px;margin:0 auto}
+  h1{font-size:26px;margin:0 0 6px}
+  .sub{color:var(--soluk);margin:0 0 18px}
+  .legend{background:#fff;border:1px solid var(--cizgi);border-radius:10px;padding:12px 14px;margin-bottom:18px;font-size:14px}
+  .legend-row{display:flex;align-items:center;gap:8px;margin:4px 0}
+  .legend-red{display:inline-block;width:18px;height:18px;background:var(--kirmizi-acik);border-left:4px solid var(--kirmizi)}
+  .legend-hidden{display:inline-block;background:var(--turuncu-acik);color:var(--turuncu);padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .race{background:#fff;border:1px solid var(--cizgi);border-radius:12px;padding:20px;margin:0 0 22px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+  .race h2{font-size:21px;margin:0 0 4px}
+  .race .meta{color:var(--soluk);font-size:14px;margin:0 0 14px}
+  .summary{list-style:none;padding:12px 14px;margin:0 0 16px;background:#f8f9fb;border:1px solid #e4e7ec;border-radius:8px}
+  .summary li{margin:5px 0;font-size:14px}
+  .summary strong{color:#111}
+  .verdict{border-left:4px solid var(--yesil);background:var(--yesil-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 12px;font-size:14px}
+  .verdict strong{color:var(--yesil)}
+  .atrview{border-left:4px solid var(--mavi);background:var(--mavi-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 12px;font-size:14px}
+  .atrview strong{color:var(--mavi)}
+  .atrview p.atr-uzman-secim{color:var(--soluk);font-size:13px;margin-top:8px}
+  .wire{border-left:4px solid var(--mor);background:var(--mor-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 16px;font-size:14px}
+  .wire strong{color:var(--mor)}
+  .verdict p,.atrview p,.wire p{margin:6px 0}
+  .verdict p:first-of-type,.atrview p:first-of-type,.wire p:first-of-type{margin-top:8px}
+  h3{font-size:16px;margin:18px 0 10px}
+  table{width:100%;border-collapse:collapse;margin-top:8px;font-size:14px}
+  th,td{padding:8px 10px;border-bottom:1px solid #e7e7e7;text-align:left;vertical-align:top}
+  th{background:#2f3337;color:#fff;font-weight:600}
+  td:nth-child(1),td:nth-child(3),td:nth-child(4){white-space:nowrap}
+  tr.popular td{color:var(--kirmizi);background:var(--kirmizi-acik);font-weight:600}
+  tr.popular td:first-child{border-left:4px solid var(--kirmizi)}
+  .hidden{display:inline-block;background:var(--turuncu-acik);color:var(--turuncu);padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .nr{color:#888;text-decoration:line-through}
+  .note{font-size:13px;color:var(--soluk);margin-top:10px}
+  .cupon{background:#fff;border:2px solid #2f3337;border-radius:12px;padding:20px;margin:0 0 22px}
+  .cupon h2{font-size:21px;margin:0 0 10px}
+  .cupon table{font-size:14px}
+  .src{font-size:12px;color:var(--soluk);margin-top:18px;text-align:center}
+  @media (max-width:720px){
+    body{padding:16px 8px 40px}
+    .race,.cupon{padding:14px}
+    table{font-size:12px}
+    th,td{padding:6px}
+  }
+  .olbg{margin-top:16px;border-top:1px solid #e4e7ec;padding-top:12px}
+  .olbg h4{font-size:15px;margin:0 0 8px}
+  .olbg-ozet{background:#f8f9fb;border:1px solid #e4e7ec;border-radius:8px;padding:10px 12px;font-size:13px;margin:0 0 10px}
+  .olbg-at{border-top:1px dashed #e4e7ec;padding:9px 0 7px}
+  .olbg-at:first-of-type{border-top:0;padding-top:0}
+  .olbg-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:14px}
+  .olbg-head strong{color:#000}
+  .olbg-oran{font-weight:700;white-space:nowrap}
+  .olbg-yorum{font-size:13px;margin:4px 0 0}
+  .olbg-yorum strong{color:#111}
+  .olbg-bos{min-height:18px;border-bottom:1px dashed #e4e7ec;margin-top:4px}
+</style>
+<style>.dikkat{color:#ff5f6d;font-weight:700}</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Chelmsford City 1-7. Koşular — 10.12.2026</h1>
+  <p class="sub">Chelmsford City · T-90 raporu · Zemin: <strong>Standard (yapay pist)</strong> · Saatler TSİ’dir; yabancı kartın 17:00-20:00 İngiltere saatleri 19:30-22:30 TSİ olarak eşlendi. Baştaki sayılar yabancı kartın at numarasıdır. Oranlar Oddschecker en iyi ondalık fiyatlarından alınmıştır.</p>
+
+  <div class="legend">
+    <div class="legend-row"><span class="legend-red"></span><strong>Kırmızı satır:</strong> Oddschecker Most Popular Bets pastasındaki gerçek atlar; pasta kaç dilim gösteriyorsa o kadar.</div>
+    <div class="legend-row"><span class="legend-hidden">GİZLENEN</span><strong>Gizlenen at:</strong> popüler pasta dışında kalan, ancak oranı sıkışık ve kaynaklarda destek bulan at.</div>
+    <div class="legend-row"><strong>ATR 1-2-3:</strong> At The Races kartındaki 1., 2. ve 3. seçim. Expert View notları yalnızca bu üç at için verilir.</div>
+    <div class="legend-row"><strong>Non-runner:</strong> Oddschecker’da 0/9999 fiyatlı atlar tabloya alınmadı; satırları tamamen kaldırıldı.</div>
+    <div class="legend-row"><strong>Çekiliş:</strong> Chelmsford’da ilk yarıda yer almak genel olarak olumlu; kısa mesafelerde erken hız ve içe yakın çekiliş önemlidir.</div>
+  </div>
+
+  <!-- ================= KOŞU 1 ================= -->
+  <section class="race">
+    <h2>1. Koşu — 19:30</h2>
+    <p class="meta">Class 6 · Chelmsford City koşusu · 1.200 m · 12 at (13 kayıtlı; 1 koşmaz) · Standard yapay pist · Çekiliş hipotezi: ilk yarıda yer almak avantajlı, pacechart önde gidenleri ayrıca gösteriyor.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>4 Black Cuillin</strong> Black Cuillin, Wolverhampton’da on gün önceki farklı galibiyetinin ardından ilgi görecek; ancak daha güçlü grupta ve 200 metre daha uzun mesafede aynı taktiği uygulayıp uygulayamayacağı görülmeli.</p>
+      <p><strong>1 Lilywhite Hart</strong> Lilywhite Hart, 16 gün önce Lingfield’da bugünkü rakiplerinin birkaçını geride bırakarak ikinci oldu.</p>
+      <p><strong>3 Hemustbeanangel</strong> Hemustbeanangel ve 2 Seathegulls o yarışta arkasında fena görünmedi.</p>
+      <p><strong>2 Seathegulls</strong> Moore ekürisinin atı, Billy Loughnane’ın binmesiyle ileri gidebilir.</p>
+      <p><strong>8 Sovereign Dawn</strong> Sovereign Dawn, Adam Kirby ile ilk kez koşarken piyasada yakından izlenmeli.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum"><strong>6 - Pride's Queen</strong> Son yarışında Wolverhampton’da bir boy farkla, 0,5 kg yüksek handikapla kazandı; ilk kez kapalı gözlük takacak. 1200-1400 metrede etkili ve yapay pistte koşuyor; yeni ekipmanla ciddi rakip.</p>
+      <p class="atr-uzman-yorum"><strong>1 - Lilywhite Hart</strong> Son yarışında Lingfield’da 0,5 kg düşük handikapla burun farkıyla ikinci oldu; 1200-1400 metrede etkili ve yapay pistte koşuyor. Yeni ekipman korunursa son performansını geliştirebilir.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>4 - Black Cuillin (ex6) (9/10) - önde giden</p>
+      <p>6 - Pride's Queen (8/10) - öne yakın</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>4</td><td>Black Cuillin</td><td>2.5</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>2</td><td>Seathegulls</td><td>3</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>1</td><td>Lilywhite Hart</td><td>5.5</td><td>3.</td><td>ATR 3.</td></tr>
+        <tr class="popular"><td>3</td><td>Hemustbeanangel</td><td>7.5</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>6</td><td>Pride's Queen</td><td>13</td><td>2.</td><td>ATR 2.</td></tr>
+        <tr><td>7</td><td>Get On That Baby</td><td>13</td><td>—</td><td></td></tr>
+        <tr><td>12</td><td>Dancingonthestars</td><td>21</td><td>—</td><td></td></tr>
+        <tr><td>9</td><td>Adelaides Turn</td><td>23</td><td>—</td><td></td></tr>
+        <tr><td>8</td><td>Sovereign Dawn</td><td>26</td><td>—</td><td></td></tr>
+        <tr><td>10</td><td>Steamy Wonder</td><td>67</td><td>—</td><td></td></tr>
+        <tr><td>11</td><td>Independent Roze</td><td>67</td><td>—</td><td></td></tr>
+        <tr><td>13</td><td>Lucky Larry</td><td>67</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Chelmsford’da ilk yarıda yer almak ve erken pozisyon almak genel olarak olumlu; bu koşuda pacechart’ın en yüksek konumlu atları ayrıca izlenmeli.</p>
+    <p class="note">Oddschecker pastası yalnızca doğrulanmış popüler bahis atlarını işaretledi; diğer sıralamalar oran ve ATR 1-2-3 ile birlikte okunmalı.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Lilywhite Hart</strong><span class="olbg-oran">5.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Seathegulls</strong><span class="olbg-oran">3</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Hemustbeanangel</strong><span class="olbg-oran">7.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Black Cuillin</strong><span class="olbg-oran">2.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Pride's Queen</strong><span class="olbg-oran">13</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Get On That Baby</strong><span class="olbg-oran">13</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Sovereign Dawn</strong><span class="olbg-oran">26</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - Adelaides Turn</strong><span class="olbg-oran">23</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - Steamy Wonder</strong><span class="olbg-oran">67</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>11 - Independent Roze</strong><span class="olbg-oran">67</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>12 - Dancingonthestars</strong><span class="olbg-oran">21</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>13 - Lucky Larry</strong><span class="olbg-oran">67</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 2 ================= -->
+  <section class="race">
+    <h2>2. Koşu — 20:00</h2>
+    <p class="meta">Class 6 · Chelmsford City koşusu · 1.400 m · 4 at (4 kayıtlı; 0 koşmaz) · Standard yapay pist · Çekiliş hipotezi: ilk yarıda yer almak avantajlı, pacechart önde gidenleri ayrıca gösteriyor.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>4 Alfey Moon</strong> Bu, ikinci ve üçüncü startlarının verdiği umudu doğrulaması için Alfey Moon adına iyi bir fırsat.</p>
+      <p><strong>1 One Nine Seven</strong> One Nine Seven en ciddi rakip olarak görülüyor; zayıf yarışta şansı var.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum"><strong>1 - One Nine Seven</strong> Son yarışında Lingfield’da 3 boy geride dördüncü oldu; 1400 metrede etkili ve yapay pistte koşuyor. Gelişime açık, bu seviyede şansı var.</p>
+      <p class="atr-uzman-yorum"><strong>4 - Alfey Moon</strong> Son yarışında Wolverhampton’da 1400 metreye dönüşte beş boydan fazla geride kaldı; ilk kez kapüşon takacak. 1400 metre ona uygun, jokey değişikliği <span class="dikkat">dikkat</span> çekiyor ve kazanabilir.</p>
+      <p class="atr-uzman-yorum"><strong>2 - Hoosier</strong> Son yarışında Kempton’da 1600 metreye çıkınca 8 boy geride kaldı; en iyi performansı 1200 metredeydi. Sınıf düşüşü avantaj, ancak mesafe kısalırken daha fazlası gerekiyor.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>2 - Hoosier (8/10) - öne yakın</p>
+      <p>4 - Alfey Moon (8/10) - öne yakın</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>4</td><td>Alfey Moon</td><td>1.91</td><td>2.</td><td>ATR 2.</td></tr>
+        <tr class="popular"><td>1</td><td>One Nine Seven</td><td>5</td><td>1.</td><td>ATR 1.</td></tr>
+        <tr class="popular"><td>3</td><td>Turbo Shandy</td><td>5.5</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>2</td><td>Hoosier</td><td>6.5</td><td>3.</td><td>ATR 3.</td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Chelmsford’da ilk yarıda yer almak ve erken pozisyon almak genel olarak olumlu; bu koşuda pacechart’ın en yüksek konumlu atları ayrıca izlenmeli.</p>
+    <p class="note">Oddschecker pastası yalnızca doğrulanmış popüler bahis atlarını işaretledi; diğer sıralamalar oran ve ATR 1-2-3 ile birlikte okunmalı.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - One Nine Seven</strong><span class="olbg-oran">5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Hoosier</strong><span class="olbg-oran">6.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Turbo Shandy</strong><span class="olbg-oran">5.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Alfey Moon</strong><span class="olbg-oran">1.91</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 3 ================= -->
+  <section class="race">
+    <h2>3. Koşu — 20:30</h2>
+    <p class="meta">Class 3 · Chelmsford City koşusu · 1.400 m · 6 at (6 kayıtlı; 0 koşmaz) · Standard yapay pist · Çekiliş hipotezi: ilk yarıda yer almak avantajlı, pacechart önde gidenleri ayrıca gösteriyor.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>3 Speed Basilica</strong> Speed Basilica <span class="dikkat">dikkat</span> çekici bir ilk koşucu.</p>
+      <p><strong>5 Yellow Mission</strong> Yellow Mission 1400 metreye dönüşte iyi koşmalı.</p>
+      <p><strong>1 Vallejo</strong> Bu, geçen ay Lingfield’daki başarısını tekrarlaması için Vallejo adına iyi bir fırsat.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum"><strong>1 - Vallejo</strong> Son yarışında Lingfield’da 1400 metrelik acemi koşusunu 2,5 boy farkla kazandı; bu mesafede etkili ve yapay piste uyumlu. Üst düzey eküride gelişim payı yüksek, cezasına rağmen yine kazanabilir.</p>
+      <p class="atr-uzman-yorum"><strong>3 - Speed Basilica</strong> İlk yarışında 38.000 avroluk St Mark’s Basilica tayı olarak <span class="dikkat">dikkat</span> çekiyor; The Gurkha dahil birkaç kazananın kardeşi. İlk startında, yapay pistte genç atlarla başarılı ekürisi için iyi koşabilir.</p>
+      <p class="atr-uzman-yorum"><strong>5 - Yellow Mission</strong> Son yarışında Lingfield’da 1400 metrelik koşuda 7 boy geride kaldı; 1200-1400 metrede etkili ve yapay pistte koşuyor. Doğal gelişime açık, ancak bu yarıştan sonra handikap koşuları daha uygun görünüyor.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>1 - Vallejo (10/10) - önde giden</p>
+      <p>6 - Divine Concerto (7/10) - öne yakın</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>1</td><td>Vallejo</td><td>1.73</td><td>1.</td><td>ATR 1.</td></tr>
+        <tr class="popular"><td>5</td><td>Yellow Mission</td><td>5</td><td>3.</td><td>ATR 3.</td></tr>
+        <tr class="popular"><td>3</td><td>Speed Basilica</td><td>7</td><td>2.</td><td>ATR 2.</td></tr>
+        <tr class="popular"><td>2</td><td>Idealise</td><td>8.5</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>4</td><td>Storm Bolt</td><td>26</td><td>—</td><td></td></tr>
+        <tr><td>6</td><td>Divine Concerto</td><td>81</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Chelmsford’da ilk yarıda yer almak ve erken pozisyon almak genel olarak olumlu; bu koşuda pacechart’ın en yüksek konumlu atları ayrıca izlenmeli.</p>
+    <p class="note">Oddschecker pastası yalnızca doğrulanmış popüler bahis atlarını işaretledi; diğer sıralamalar oran ve ATR 1-2-3 ile birlikte okunmalı.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Vallejo</strong><span class="olbg-oran">1.73</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Idealise</strong><span class="olbg-oran">8.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Speed Basilica</strong><span class="olbg-oran">7</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Storm Bolt</strong><span class="olbg-oran">26</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Yellow Mission</strong><span class="olbg-oran">5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Divine Concerto</strong><span class="olbg-oran">81</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 4 ================= -->
+  <section class="race">
+    <h2>4. Koşu — 21:00</h2>
+    <p class="meta">Class 4 · Chelmsford City koşusu · 2.000 m · 11 at (11 kayıtlı; 0 koşmaz) · Standard yapay pist · Çekiliş hipotezi: ilk yarıda yer almak avantajlı, pacechart önde gidenleri ayrıca gösteriyor.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>11 Queens Bandit</strong> Bu grubun en deneyimlisi Queens Bandit; beş hafta önce bu pist ve mesafede bir boyun farkla kaybettikten sonra bunu lehine çevirebilir.</p>
+      <p><strong>2 Dubaian Knight</strong> İlginç ilk koşucular var; bunların içinde Owen Burrows ekürisinden Dubaian Knight muhtemelen en çok beğenilen isim.</p>
+      <p><strong>8 Perfect Pairs</strong> Şampiyonluk peşindeki Andrew Balding’in Perfect Pairs ile iyi bir adayı var.</p>
+      <p><strong>5 Pride's King</strong> Pride’s King ve Mac’s Pride da ilk yarışlarında etkili olabilir.</p>
+      <p><strong>4 Mac's Pride</strong> Pride’s King ve Mac’s Pride da ilk yarışlarında etkili olabilir.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum"><strong>11 - Queens Bandit</strong> Son yarışında bu pistte handikapta bir boyun farkla ikinci olarak, mesafe artışıyla forma döndü. 1600-2000 metrede etkili ve yapay pistte koşuyor; bu seviyede ciddi aday.</p>
+      <p class="atr-uzman-yorum"><strong>8 - Perfect Pairs</strong> Kempton’daki ilk yarışında 10 boy geride kaldı; deneyim kazanması beklenebilir ve mesafe artışı ona uyabilir. Üst düzey eküride gelişim payı var.</p>
+      <p class="atr-uzman-yorum"><strong>2 - Dubaian Knight</strong> İlk yarışında 34.000 avroluk Isfahan tayı olarak birkaç kazananla kardeşliği bulunuyor; 2200 metrede etkili bir kardeşi var ve annesi 2000 metrede faydalıydı. İlk yarışında iyi koşabilir.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>11 - Queens Bandit (10/10) - önde giden</p>
+      <p>8 - Perfect Pairs (5/10) - orta grup</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>11</td><td>Queens Bandit</td><td>3.5</td><td>1.</td><td>ATR 1.</td></tr>
+        <tr><td>9</td><td>The Joy Of Sax</td><td>5.5</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>5</td><td>Pride's King</td><td>6</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>8</td><td>Perfect Pairs</td><td>7</td><td>2.</td><td>ATR 2.</td></tr>
+        <tr class="popular"><td>2</td><td>Dubaian Knight</td><td>7.5</td><td>3.</td><td>ATR 3.</td></tr>
+        <tr class="popular"><td>1</td><td>Civilon</td><td>12</td><td>—</td><td></td></tr>
+        <tr><td>4</td><td>Mac's Pride</td><td>15</td><td>—</td><td></td></tr>
+        <tr><td>7</td><td>Ice River</td><td>29</td><td>—</td><td></td></tr>
+        <tr><td>10</td><td>What A Go I've Had</td><td>34</td><td>—</td><td></td></tr>
+        <tr><td>3</td><td>Joseph Banks</td><td>201</td><td>—</td><td></td></tr>
+        <tr><td>6</td><td>Time To Spare</td><td>201</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Chelmsford’da ilk yarıda yer almak ve erken pozisyon almak genel olarak olumlu; bu koşuda pacechart’ın en yüksek konumlu atları ayrıca izlenmeli.</p>
+    <p class="note">Oddschecker pastası yalnızca doğrulanmış popüler bahis atlarını işaretledi; diğer sıralamalar oran ve ATR 1-2-3 ile birlikte okunmalı.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Civilon</strong><span class="olbg-oran">12</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Dubaian Knight</strong><span class="olbg-oran">7.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Joseph Banks</strong><span class="olbg-oran">201</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Mac's Pride</strong><span class="olbg-oran">15</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Pride's King</strong><span class="olbg-oran">6</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Time To Spare</strong><span class="olbg-oran">201</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Ice River</strong><span class="olbg-oran">29</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Perfect Pairs</strong><span class="olbg-oran">7</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - The Joy Of Sax</strong><span class="olbg-oran">5.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - What A Go I've Had</strong><span class="olbg-oran">34</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>11 - Queens Bandit</strong><span class="olbg-oran">3.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 5 ================= -->
+  <section class="race">
+    <h2>5. Koşu — 21:30</h2>
+    <p class="meta">Class 5 · Chelmsford City koşusu · 1.800 m · 11 at (11 kayıtlı; 0 koşmaz) · Standard yapay pist · Çekiliş hipotezi: ilk yarıda yer almak avantajlı, pacechart önde gidenleri ayrıca gösteriyor.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>6 Exotic Baby</strong> Exotic Baby, Wolverhampton’da geçen ay kazanarak formunu buldu ve yalnızca 2 kg yüksek handikapla yine kazanabilir.</p>
+      <p><strong>2 Solanna</strong> İkinci sırayı, iyi kazanma oranına sahip istikrarlı Solanna alabilir.</p>
+      <p><strong>1 R P Mcmurphy</strong> Geçerli mazeretleri olan R P Mcmurphy de <span class="dikkat">dikkate</span> alınmalı.</p>
+      <p><strong>4 American State</strong> American State, son galibiyetinden beri birkaç kez tabela yaptı ve diğer adaylar arasında düşünülmeli.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum"><strong>6 - Exotic Baby</strong> Son yarışında Wolverhampton’da mesafe artışıyla 2 boy farkla kazandı; antrenörü formda ve yapay piste uygun. Bu jokeyle iki galibiyeti var, yine kazanabilir.</p>
+      <p class="atr-uzman-yorum"><strong>2 - Solanna</strong> Son yarışında Newmarket’te 1 kg düşük handikapla bir boyun gerisinde kaldı; 2000-2400 metrede etkili ve yapay pistte koşuyor. Pist ve mesafe galibi, son yarışını geliştirirse şansı yüksek.</p>
+      <p class="atr-uzman-yorum"><strong>7 - Super Hit</strong> Son yarışında burada kapüşonun yeniden takılmasıyla 1,25 boy geride kaldı; 2000-2400 metrede etkili ve uygun handikapta. Yine yakın koşmalı.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>1 - R P Mcmurphy (8/10) - öne yakın</p>
+      <p>4 - American State (8/10) - öne yakın</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>5</td><td>Train In Vain</td><td>3.75</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>6</td><td>Exotic Baby</td><td>4.5</td><td>1.</td><td>ATR 1.</td></tr>
+        <tr><td>7</td><td>Super Hit</td><td>5</td><td>3.</td><td>ATR 3.</td></tr>
+        <tr class="popular"><td>4</td><td>American State</td><td>9</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>2</td><td>Solanna</td><td>11</td><td>2.</td><td>ATR 2.</td></tr>
+        <tr><td>1</td><td>R P Mcmurphy</td><td>12</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>8</td><td>Hexagonal</td><td>17</td><td>—</td><td></td></tr>
+        <tr><td>11</td><td>Now U Have It</td><td>23</td><td>—</td><td></td></tr>
+        <tr><td>10</td><td>Forca Timao</td><td>26</td><td>—</td><td></td></tr>
+        <tr><td>3</td><td>Show Biz Kid</td><td>29</td><td>—</td><td></td></tr>
+        <tr><td>9</td><td>La Mariposa</td><td>126</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Chelmsford’da ilk yarıda yer almak ve erken pozisyon almak genel olarak olumlu; bu koşuda pacechart’ın en yüksek konumlu atları ayrıca izlenmeli.</p>
+    <p class="note">Oddschecker pastası yalnızca doğrulanmış popüler bahis atlarını işaretledi; diğer sıralamalar oran ve ATR 1-2-3 ile birlikte okunmalı.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - R P Mcmurphy</strong><span class="olbg-oran">12</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Solanna</strong><span class="olbg-oran">11</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Show Biz Kid</strong><span class="olbg-oran">29</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - American State</strong><span class="olbg-oran">9</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Train In Vain</strong><span class="olbg-oran">3.75</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Exotic Baby</strong><span class="olbg-oran">4.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Super Hit</strong><span class="olbg-oran">5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Hexagonal</strong><span class="olbg-oran">17</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - La Mariposa</strong><span class="olbg-oran">126</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - Forca Timao</strong><span class="olbg-oran">26</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>11 - Now U Have It</strong><span class="olbg-oran">23</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 6 ================= -->
+  <section class="race">
+    <h2>6. Koşu — 22:00</h2>
+    <p class="meta">Class 4 · Chelmsford City koşusu · 1.800 m · 9 at (9 kayıtlı; 0 koşmaz) · Standard yapay pist · Çekiliş hipotezi: ilk yarıda yer almak avantajlı, pacechart önde gidenleri ayrıca gösteriyor.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>9 Nada Two</strong> Nada Two, mesafeyi kısaltıp dönüş yarışını geride bıraktıktan sonra daha iyi koşabilir.</p>
+      <p><strong>5 Lean D'Aislingean</strong> Lean D’Aislingean ve ikinci tercih 2 All You Can Be de kazanma potansiyeli gösterdi.</p>
+      <p><strong>2 All You Can Be</strong> Lean D’Aislingean ve ikinci tercih 2 All You Can Be de kazanma potansiyeli gösterdi.</p>
+      <p><strong>3 Big Money</strong> Big Money bu yıl üç yarışında da ikinci oldu; tutumu iyi ve cevabı o olabilir.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum"><strong>3 - Big Money</strong> Son yarışında Newcastle’da 1600 metreye dönüşte yarım boy geride ikinci oldu; 1200-1400 metrede etkili ve yapay pistte koşuyor. İstikrarlı, burada kazanabilir.</p>
+      <p class="atr-uzman-yorum"><strong>9 - Nada Two</strong> Uzun aradan sonra Lingfield’da 1600 metreye çıkınca 6,25 boy geride kaldı; öncesinde iyi formu vardı. 1600 metrede etkili, mesafe kısalınca gelişmesi bekleniyor.</p>
+      <p class="atr-uzman-yorum"><strong>2 - All You Can Be</strong> Son yarışında Newcastle’da 1600 metrede bir buçuk boy geride kaldı; 1400 metre ve yapay pist ona uygun. Güçlü bir at, rekabetçi kalmalı.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>5 - Lean D'aislingean (8/10) - öne yakın</p>
+      <p>3 - Big Money (7/10) - öne yakın</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>3</td><td>Big Money</td><td>2.88</td><td>1.</td><td>ATR 1.</td></tr>
+        <tr class="popular"><td>2</td><td>All You Can Be</td><td>3</td><td>3.</td><td>ATR 3.</td></tr>
+        <tr class="popular"><td>5</td><td>Lean D'aislingean</td><td>5</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>9</td><td>Nada Two</td><td>5</td><td>2.</td><td>ATR 2.</td></tr>
+        <tr><td>1</td><td>Allthemcs</td><td>51</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>8</td><td>Annie Sioux</td><td>51</td><td>—</td><td></td></tr>
+        <tr><td>6</td><td>Micro Flame</td><td>81</td><td>—</td><td></td></tr>
+        <tr><td>4</td><td>Crack O'nine</td><td>151</td><td>—</td><td></td></tr>
+        <tr><td>7</td><td>Quipster</td><td>201</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Chelmsford’da ilk yarıda yer almak ve erken pozisyon almak genel olarak olumlu; bu koşuda pacechart’ın en yüksek konumlu atları ayrıca izlenmeli.</p>
+    <p class="note">Oddschecker pastası yalnızca doğrulanmış popüler bahis atlarını işaretledi; diğer sıralamalar oran ve ATR 1-2-3 ile birlikte okunmalı.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Allthemcs</strong><span class="olbg-oran">51</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - All You Can Be</strong><span class="olbg-oran">3</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Big Money</strong><span class="olbg-oran">2.88</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Crack O'nine</strong><span class="olbg-oran">151</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Lean D'aislingean</strong><span class="olbg-oran">5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Micro Flame</strong><span class="olbg-oran">81</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Quipster</strong><span class="olbg-oran">201</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Annie Sioux</strong><span class="olbg-oran">51</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - Nada Two</strong><span class="olbg-oran">5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 7 ================= -->
+  <section class="race">
+    <h2>7. Koşu — 22:30</h2>
+    <p class="meta">Class 2 · Chelmsford City koşusu · 1.800 m · 7 at (8 kayıtlı; 1 koşmaz) · Standard yapay pist · Çekiliş hipotezi: ilk yarıda yer almak avantajlı, pacechart önde gidenleri ayrıca gösteriyor.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>5 Advancing</strong> Advancing geçen hafta Kempton’da yeniden canlandı ve yine istediği şartları bulursa yarışı yönlendirebilir.</p>
+      <p><strong>1 Asuka</strong> Hat-trick arayan Asuka ve 7 Elan D’or koşu içinde onun hemen arkasında olacak.</p>
+      <p><strong>7 Elan D'or</strong> Hat-trick arayan Asuka ve Elan D’or koşu içinde onun hemen arkasında olacak.</p>
+      <p><strong>2 Cosi Bello</strong> Cosi Bello, Kempton’da yenilmez yapay pist rekorunu kaybederken hiç de kötü değildi.</p>
+      <p><strong>4 Two Tempting</strong> Two Tempting de kendini gösterebilir.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum"><strong>1 - Asuka</strong> Son yarışında Wolverhampton’da 1 boy farkla kazanarak duble yaptı; 1200-1400 metrede etkili ve yapay pistte koşuyor. Gelişim payı var, hat-trick için şansı bulunuyor.</p>
+      <p class="atr-uzman-yorum"><strong>7 - Elan D'or</strong> Son yarışında Kempton’da 2000 metrede üç çeyrek boy farkla kazandı; üst düzey pist antrenörüyle yapay pistte etkili. Sınıf yükselişi ve handikap artışı işi zorlaştırıyor, ancak göz ardı edilmemeli.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>1 - Asuka (8/10) - öne yakın</p>
+      <p>7 - Elan D'or (8/10) - öne yakın</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>1</td><td>Asuka</td><td>2.88</td><td>1.</td><td>ATR 1.</td></tr>
+        <tr class="popular"><td>2</td><td>Cosi Bello</td><td>4.33</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>3</td><td>Hard Endeavor</td><td>5</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>4</td><td>Two Tempting</td><td>8</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>5</td><td>Advancing</td><td>8.5</td><td>—</td><td></td></tr>
+        <tr><td>7</td><td>Elan D'or</td><td>15</td><td>3.</td><td>ATR 3.</td></tr>
+        <tr><td>6</td><td>Tarkhan</td><td>201</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Chelmsford’da ilk yarıda yer almak ve erken pozisyon almak genel olarak olumlu; bu koşuda pacechart’ın en yüksek konumlu atları ayrıca izlenmeli.</p>
+    <p class="note">Oddschecker pastası yalnızca doğrulanmış popüler bahis atlarını işaretledi; diğer sıralamalar oran ve ATR 1-2-3 ile birlikte okunmalı.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Asuka</strong><span class="olbg-oran">2.88</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Cosi Bello</strong><span class="olbg-oran">4.33</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Hard Endeavor</strong><span class="olbg-oran">5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Two Tempting</strong><span class="olbg-oran">8</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Advancing</strong><span class="olbg-oran">8.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Tarkhan</strong><span class="olbg-oran">201</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Elan D'or</strong><span class="olbg-oran">15</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <p class="src">Kaynak: ATR Chelmsford City 10-December-2026 kartı, 1-2-3, gerçek Expert View ve pacechart; Geegeez Summary; Oddschecker tarihli yarış sayfaları, data-best-dig ve Most Popular Bets pastası; OLBG Chelmsford City event_id sayfaları. Bu sayfa yalnızca analiz amaçlıdır.</p>
+</div>
+</body>
+</html>
