@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+
+<style data-sp-gate>
+html.sp-locked body > *:not(#sp-gate){display:none!important}
+#sp-gate{position:fixed;inset:0;z-index:2147483647;background:var(--color-ink);display:flex;align-items:center;justify-content:center;padding:20px;color:var(--color-paper);font-family:var(--font-body)}
+.sp-kart{background:var(--color-sheet);border-top:var(--rule-bar) solid var(--color-accent);max-width:420px;width:100%;padding:var(--space-xl);color:var(--color-ink)}
+.sp-kart h1{margin:0 0 var(--space-xs);font-family:var(--font-display);font-size:var(--text-2xl);font-weight:600;letter-spacing:-0.02em;line-height:1}
+.sp-kart h1 span{color:var(--color-muted)}
+.sp-kart p{color:var(--color-muted);font-size:var(--text-sm);margin:0 0 var(--space-md)}
+.sp-kart input{width:100%;box-sizing:border-box;min-height:48px;padding:0 var(--space-md);border:var(--rule-hair) solid var(--color-muted);border-radius:0;background:var(--color-paper);color:var(--color-ink);font:400 var(--text-md)/1.4 var(--font-body)}
+.sp-kart button{margin-top:var(--space-sm);width:100%;min-height:48px;border:var(--rule-hair) solid var(--color-accent);border-radius:2px;background:var(--color-accent);color:var(--color-accent-ink);font:500 var(--text-md)/1 var(--font-display);cursor:pointer}
+.sp-kart button:hover{background:var(--color-accent-2)}
+#sp-hata{color:var(--color-error);height:16px;margin:var(--space-xs) 0 0!important;font-size:var(--text-sm)!important}
+</style>
+<script>
+(function(){
+  var TUZ='spoodyman-global-2026', OZET='6fe2b7e9b97b78674567d9f3f2bd0b3c0a7035515feffd36903261b03e6b5fcf', COOKIE='spoody_global';
+  var PATH = location.pathname.indexOf('/global/') === 0 ? '/global/' : '/';
+  function ozet(s){
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(TUZ + s))
+      .then(function(b){
+        return Array.prototype.map.call(new Uint8Array(b), function(x){
+          return ('0' + x.toString(16)).slice(-2);
+        }).join('');
+      });
+  }
+  function girisli(){
+    return document.cookie.split('; ').some(function(c){ return c === COOKIE + '=' + OZET; });
+  }
+  function ga(){
+    if(window.__sp_ga) return;
+    window.__sp_ga = 1;
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', 'G-N0CWBQ8K4X');
+    var s = document.createElement('script');
+    s.async = 1;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-N0CWBQ8K4X';
+    document.head.appendChild(s);
+  }
+  function ac(){
+    document.documentElement.classList.remove('sp-locked');
+    var g = document.getElementById('sp-gate');
+    if(g) g.remove();
+    ga();
+  }
+  if(girisli()){ ac(); return; }
+  document.documentElement.classList.add('sp-locked');
+  document.addEventListener('DOMContentLoaded', function(){
+    if(document.getElementById('sp-gate')) return;
+    var d = document.createElement('div');
+    d.id = 'sp-gate';
+    d.innerHTML = '<div class="sp-kart"><h1>SPOODYMAN <span>GLOBAL</span></h1>' +
+      '<p>Raporları görüntülemek için şifre girin.</p>' +
+      '<form id="sp-form"><input id="sp-sifre" type="password" autocomplete="current-password" placeholder="Şifre" required>' +
+      '<button type="submit">Giriş</button></form><p id="sp-hata"></p></div>';
+    document.body.appendChild(d);
+    document.getElementById('sp-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      ozet(document.getElementById('sp-sifre').value).then(function(h){
+        if(h === OZET){
+          document.cookie = COOKIE + '=' + OZET + '; path=' + PATH + '; max-age=315360000; SameSite=Lax; Secure';
+          ac();
+        } else {
+          document.getElementById('sp-hata').textContent = 'Şifre hatalı.';
+        }
+      });
+    });
+  });
+})();
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chantilly — 10 Aralık 2026</title>
+<style>
+  :root{
+    --kirmizi:#b00020; --kirmizi-acik:#fdecec;
+    --turuncu:#8a5a00; --turuncu-acik:#fff3cd;
+    --yesil:#1f6b3a; --yesil-acik:#eaf5ee;
+    --mavi:#1f5f99; --mavi-acik:#eef5fb;
+    --mor:#5b2d8e; --mor-acik:#f3ecfa;
+    --cizgi:#ddd; --metin:#222; --soluk:#666;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:28px 16px 60px;background:#f4f5f7;color:var(--metin);font-family:"Segoe UI",Arial,sans-serif;line-height:1.5}
+  .wrap{max-width:1120px;margin:0 auto}
+  h1{font-size:26px;margin:0 0 6px}
+  .sub{color:var(--soluk);margin:0 0 18px}
+  .legend{background:#fff;border:1px solid var(--cizgi);border-radius:10px;padding:12px 14px;margin-bottom:18px;font-size:14px}
+  .legend-row{display:flex;align-items:center;gap:8px;margin:4px 0}
+  .legend-red{display:inline-block;width:18px;height:18px;background:var(--kirmizi-acik);border-left:4px solid var(--kirmizi)}
+  .legend-hidden{display:inline-block;background:var(--turuncu-acik);color:var(--turuncu);padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .race{background:#fff;border:1px solid var(--cizgi);border-radius:12px;padding:20px;margin:0 0 22px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+  .race h2{font-size:21px;margin:0 0 4px}
+  .race .meta{color:var(--soluk);font-size:14px;margin:0 0 14px}
+  .summary{list-style:none;padding:12px 14px;margin:0 0 16px;background:#f8f9fb;border:1px solid #e4e7ec;border-radius:8px}
+  .summary li{margin:5px 0;font-size:14px}
+  .summary strong{color:#111}
+  .verdict{border-left:4px solid var(--yesil);background:var(--yesil-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 12px;font-size:14px}
+  .verdict strong{color:var(--yesil)}
+  .atrview{border-left:4px solid var(--mavi);background:var(--mavi-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 12px;font-size:14px}
+  .atrview strong{color:var(--mavi)}
+  .atrview p.atr-uzman-secim{color:var(--soluk);font-size:13px;margin-top:8px}
+  .wire{border-left:4px solid var(--mor);background:var(--mor-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 16px;font-size:14px}
+  .wire strong{color:var(--mor)}
+  .verdict p,.atrview p,.wire p{margin:6px 0}
+  .verdict p:first-of-type,.atrview p:first-of-type,.wire p:first-of-type{margin-top:8px}
+  h3{font-size:16px;margin:18px 0 10px}
+  table{width:100%;border-collapse:collapse;margin-top:8px;font-size:14px}
+  th,td{padding:8px 10px;border-bottom:1px solid #e7e7e7;text-align:left;vertical-align:top}
+  th{background:#2f3337;color:#fff;font-weight:600}
+  td:nth-child(1),td:nth-child(3),td:nth-child(4){white-space:nowrap}
+  tr.popular td{color:var(--kirmizi);background:var(--kirmizi-acik);font-weight:600}
+  tr.popular td:first-child{border-left:4px solid var(--kirmizi)}
+  .hidden{display:inline-block;background:var(--turuncu-acik);color:var(--turuncu);padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .nr{color:#888;text-decoration:line-through}
+  .note{font-size:13px;color:var(--soluk);margin-top:10px}
+  .cupon{background:#fff;border:2px solid #2f3337;border-radius:12px;padding:20px;margin:0 0 22px}
+  .cupon h2{font-size:21px;margin:0 0 10px}
+  .cupon table{font-size:14px}
+  .src{font-size:12px;color:var(--soluk);margin-top:18px;text-align:center}
+  @media (max-width:720px){
+    body{padding:16px 8px 40px}
+    .race,.cupon{padding:14px}
+    table{font-size:12px}
+    th,td{padding:6px}
+  }
+  .race h2{font-size:19px;color:#222;font-weight:700;margin:0 0 6px}
+  .analiz{padding:10px 12px;background:#f7f9fb;border-left:3px solid #2f6f4f;margin:8px 0 10px}
+  .analiz p{margin:6px 0}
+  .analiz .etiket{font-weight:700;color:#2f6f4f;font-size:12.5px}
+  .analiz strong{color:#000}
+  .banko{background:#eaf5ee;border-left:4px solid #1f6b3a;padding:9px 12px;margin:0 0 12px;font-size:14px}
+  .banko strong{color:#14512b}
+  .fr{color:#1f5f99;font-weight:600;white-space:nowrap}
+  .ozet{margin:0 0 22px}
+  .ozet h2{font-size:18px;margin:0 0 8px}
+  table td:nth-child(1),table td:nth-child(4){white-space:nowrap}
+  .olbg{margin-top:16px;border-top:1px solid #e4e7ec;padding-top:12px}
+  .olbg h4{font-size:15px;margin:0 0 8px}
+  .olbg-ozet{background:#f8f9fb;border:1px solid #e4e7ec;border-radius:8px;padding:10px 12px;font-size:13px;margin:0 0 10px}
+  .olbg-at{border-top:1px dashed #e4e7ec;padding:9px 0 7px}
+  .olbg-at:first-of-type{border-top:0;padding-top:0}
+  .olbg-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:14px}
+  .olbg-head strong{color:#000}
+  .olbg-oran{font-weight:700;white-space:nowrap}
+  .olbg-yorum{font-size:13px;margin:4px 0 0}
+  .olbg-yorum strong{color:#111}
+  .olbg-bos{min-height:18px;border-bottom:1px dashed #e4e7ec;margin-top:4px}
+  .tipster-secimler{margin-top:22px;border-top:2px solid #1f6b3a;padding-top:12px;font-size:14px}
+   .tipster-secimler>h4{font-size:16px;color:#14512b;margin:0 0 8px}
+   .tipster-secimler p{margin:5px 0;line-height:1.6}
+   .tipster-secimler strong{color:#14512b}
+</style>
+<style>.dikkat{color:#ff5f6d;font-weight:700}</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Chantilly — 10 Aralık 2026</h1>
+  <p class="sub">Fransa · 8 koşu · TSİ saatleriyle · Şartlı koşular ve handikaplar</p>
+  <div class="legend">
+    <div class="legend-row">Kırmızı satır = Oddschecker “Most Popular Bets” (gerçek bahis popülerliği).</div>
+    <div class="legend-row">Mavi “FR oy” = Equidia topluluğunun birincilik oyu (yalnızca ilk üç aday).</div>
+    <div class="legend-row">“Banko” = Canalturf BASE / ZEturf 1. sıra / Equidia Bases; kaynak adı belirtilir.</div>
+    <div class="legend-row">“<span class="dikkat">dikkat</span>” geçen yerler kırmızı ve kalındır; at adları “no - At İsmi” biçimindedir.</div>
+    <div class="legend-row">Oranlar Oddschecker en iyi ondalık fiyatıdır; N/R varsa tablo altında oran “—” olur.</div>
+  </div>
+  <section class="ozet">
+    <h2>Banko özeti — kim kimi öneriyor?</h2>
+    <table>
+      <thead><tr><th>Koşu</th><th>Canalturf</th><th>ZEturf</th><th>Equidia</th><th>Ortak</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>2 - REACH THE SKY, 3 - PRINCIPE</td><td>2 - REACH THE SKY</td><td>2 - REACH THE SKY</td><td>2 - REACH THE SKY</td></tr>
+        <tr><td>2</td><td>2 - NAMAARI, 4 - DAYTONA LOVE</td><td>2 - NAMAARI</td><td>2 - NAMAARI</td><td>2 - NAMAARI</td></tr>
+        <tr><td>3</td><td>1 - RENCONTRE SPORTIVE, 6 - FASHION CITY</td><td>6 - FASHION CITY</td><td>1 - RENCONTRE SPORTIVE</td><td>—</td></tr>
+        <tr><td>4</td><td>7 - PLETHO, 5 - URESHII</td><td>12 - ALTARIS</td><td>7 - PLETHO</td><td>—</td></tr>
+        <tr><td>5</td><td>8 - MANA SIS, 6 - KARKHOV</td><td>8 - MANA SIS</td><td>8 - MANA SIS, 6 - KARKHOV</td><td>8 - MANA SIS</td></tr>
+        <tr><td>6</td><td>7 - HARTWOOD MAN, 4 - OLAF</td><td>7 - HARTWOOD MAN</td><td>7 - HARTWOOD MAN</td><td>7 - HARTWOOD MAN</td></tr>
+        <tr><td>7</td><td>1 - BENIMARU, 6 - CIRCO MASSIMO</td><td>4 - MARKSWOMAN</td><td>1 - BENIMARU, 6 - CIRCO MASSIMO</td><td>—</td></tr>
+        <tr><td>8</td><td>1 - ALATEMAGICBABY, 2 - LONDONPOLO</td><td>13 - MELANIES JOY</td><td>1 - ALATEMAGICBABY</td><td>—</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>1. Koşu — 13:42</h2>
+    <p class="meta">1900 m · Şartlı koşu (Course à conditions) · 4 yaş ve üstü · 7 at</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p><strong>2 - REACH THE SKY</strong> (C. Soumillon) ve <strong>3 - PRINCIPE</strong> bu kadroda güzel bir teorik şansa sahip. Almanya'dan iddialı gelen <strong>4 - SEDANO</strong>'ya da <span class="dikkat">dikkat</span> etmek gerekiyor.</p>
+      <p>En iyi haliyle tecrübeli <strong>2 - REACH THE SKY</strong>, bu 1. sınıf koşuda kesinlikle çok sayıda oy toplayacak. Bu pistte benzer bir kadroda aldığı cesaret verici üçüncülükle dönen <strong>3 - PRINCIPE</strong> ile böyle bir rakip topluluğunun seviyesine fazlasıyla uygun olan ama mart ayından beri görülmeyen <strong>1 - BELIEVER</strong>, Patrice Cottier'nin atının en ufak zaafını kollayacak. İstikrarlı <strong>4 - SEDANO</strong> ile <strong>6 - SERIE</strong> ise daha çok derece hedefliyor.</p>
+      <p>Son startında <strong>2 - REACH THE SKY</strong>, Bordeaux-Le Bouscat'ta bu kategoride zaferi kıl payı kaçırdı. Sentetik kum pistte kendini kanıtlamış olan at, zorlu bir rakip olacak. Geçen ay Deauville'de bu mesafede sırasıyla üçüncü ve dördüncü olan <strong>3 - PRINCIPE</strong> ile <strong>4 - SEDANO</strong>, sınıf dönüşü yapan <strong>1 - BELIEVER</strong> ile birlikte muhalefeti yönetecek.</p>
+      <p><strong>3 - PRINCIPE</strong>: Bu seviyede üçüncü olmayı başardı; özellikle <strong>4 - SEDANO</strong> ve <strong>5 - WANDERLUST</strong>'u geride bıraktı.</p>
+      <p><strong>1 - BELIEVER</strong>: Bir dönüş koşusunda daha önce kazanmıştı. İlk startından itibaren takip edilmeli!</p>
+      <p><strong>2 - REACH THE SKY</strong>: Bu pistte ve bu seviyede daha önce kazandı. Banko!</p>
+      <p><strong>4 - SEDANO</strong>: Güzel bir istikrar sergiliyor ve podyumda bir yer hedefleyecek.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf, ZEturf ve Equidia — <strong>2 - REACH THE SKY</strong></p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>BELIEVER</td><td>T. BACHELOT</td><td>7,5</td><td class="fr">9%</td></tr>
+        <tr class="popular"><td>2</td><td>REACH THE SKY</td><td>C. SOUMILLON</td><td>2,38</td><td class="fr">76%</td></tr>
+        <tr class="popular"><td>3</td><td>PRINCIPE</td><td>PC. BOUDOT</td><td>3,5</td><td class="fr">7%</td></tr>
+        <tr><td>4</td><td>SEDANO</td><td>A. MADAMET</td><td>9,5</td><td class="fr"></td></tr>
+        <tr><td>5</td><td>WANDERLUST</td><td>A. HAMELIN</td><td>15</td><td class="fr"></td></tr>
+        <tr><td>6</td><td>SERIE</td><td>A. LEMAITRE</td><td>13</td><td class="fr"></td></tr>
+        <tr><td>7</td><td>DIVINE CHRISNAT</td><td>M. VELON</td><td>19</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - BELIEVER</strong><span class="olbg-oran">7,5</span></div>
+        <p class="olbg-yorum"><strong>Karl_Pro68</strong>: Sezon açılışında kazanmasının ardından mart ayında bu pist ve mesafedeki 1. sınıf koşuda dördüncü olurken (bitişe doğru toparlanarak) iyi bir performans sergiledi. Üst düzey bir jokeyle iyi bir koşu çıkarma şansı var.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - REACH THE SKY</strong><span class="olbg-oran">2,38</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - PRINCIPE</strong><span class="olbg-oran">3,5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - SEDANO</strong><span class="olbg-oran">9,5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - WANDERLUST</strong><span class="olbg-oran">15</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - SERIE</strong><span class="olbg-oran">13</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - DIVINE CHRISNAT</strong><span class="olbg-oran">19</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="race">
+    <h2>2. Koşu — 14:17</h2>
+    <p class="meta">1600 m · Şartlı koşu · 2 yaşlı dişi taylar (hiç koşmamış) · 9 at</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>Zellie'nin (Prix Marcel Boussac galibi) kız kardeşi olarak iyi bir soydan gelen <strong>2 - NAMAARI</strong> büyük ilgi görecek. O da iyi bir soydan gelen <strong>4 - DAYTONA LOVE</strong> ile genç atlarda başarılı bir ekibe bağlı <strong>5 - PRINCESS WOODED</strong> de rağbet görecek.</p>
+      <p>İyi soydan gelen <strong>2 - NAMAARI</strong>, hiç koşmamış iki yaşlı dişi taylara ayrılan bu koşuda tercihimiz olacak. Francis-Henri Graffard'ın atına karşı muhalefeti, sabahları antrenmanda yeteneklerini gösteren <strong>9 - GOLDEN ZARAK</strong> ile hakkında olumlu söylentiler dolaşan <strong>4 - DAYTONA LOVE</strong> yönetebilir. İlginç kökenlere sahip <strong>5 - PRINCESS WOODED</strong> ile <span class="dikkat">dikkat</span> edilmesi gereken <strong>8 - MAS QUE NADA</strong> da seçkimizi tamamlayacak.</p>
+      <p>Zellie'nin (Prix Marcel Boussac, Gr.1 galibi) öz kız kardeşi olan <strong>2 - NAMAARI</strong>, ilk startında gürültülü bir giriş yapabilir. Gr.2'de derece alan bir atın kız kardeşi olan <strong>4 - DAYTONA LOVE</strong> da ilk yarışından itibaren büyük hedefler taşıyacak; ailesinde bir Listed galibi bulunan <strong>1 - MAID DREAM</strong> ile iyi at Mayyadah'ın kızı <strong>5 - PRINCESS WOODED</strong> da öyle.</p>
+      <p><strong>1 - MAID DREAM</strong>: Kardeşi Royal Zabeel iyi bir yarış kariyeri sürdürdü ve bir Listed kazandı.</p>
+      <p><strong>2 - NAMAARI</strong>: Zellie'nin öz kız kardeşi; Zellie en üst düzeyde kazanmıştı.</p>
+      <p><strong>4 - DAYTONA LOVE</strong>: Kız kardeşi Stateira İrlanda'da bir Gr.2'de üçüncü oldu.</p>
+      <p><strong>5 - PRINCESS WOODED</strong>: İyi at Mayyadah'tan geliyor ve çok becerikli bir ekiple sunuluyor.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf, ZEturf ve Equidia — <strong>2 - NAMAARI</strong></p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>MAID DREAM</td><td>A. LEMAITRE</td><td>8</td><td class="fr"></td></tr>
+        <tr><td>2</td><td>NAMAARI</td><td>PC. BOUDOT</td><td>3,25</td><td class="fr">73%</td></tr>
+        <tr><td>3</td><td>PUCELA</td><td>L. PLOMMEE</td><td>11</td><td class="fr"></td></tr>
+        <tr><td>4</td><td>DAYTONA LOVE</td><td>P. BAZIRE</td><td>15</td><td class="fr"></td></tr>
+        <tr><td>5</td><td>PRINCESS WOODED</td><td>A. MADAMET</td><td>8,5</td><td class="fr">7%</td></tr>
+        <tr class="popular"><td>6</td><td>VANAVALONA</td><td>E. VERHESTRAETEN</td><td>10</td><td class="fr"></td></tr>
+        <tr><td>7</td><td>BLUE VELVET</td><td>M. SEIDL</td><td>6</td><td class="fr"></td></tr>
+        <tr><td>8</td><td>MAS QUE NADA</td><td>C. SOUMILLON</td><td>6,5</td><td class="fr"></td></tr>
+        <tr><td>9</td><td>GOLDEN ZARAK</td><td>S. PASQUIER</td><td>8,5</td><td class="fr">7%</td></tr>
+      </tbody>
+    </table>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - MAID DREAM</strong><span class="olbg-oran">8</span></div>
+        <p class="olbg-yorum"><strong>Karl_Pro68</strong>: 1600 metrelik sentetik pistte, iki yaşındaki dişi taylara ayrılan açık bir koşu. Çok iyi bir soydan geliyor ve annesi yalnızca dört startta bir kez kazanmış. Önemli bir üst düzey jokey binmiş.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - NAMAARI</strong><span class="olbg-oran">3,25</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - PUCELA</strong><span class="olbg-oran">11</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - DAYTONA LOVE</strong><span class="olbg-oran">15</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - PRINCESS WOODED</strong><span class="olbg-oran">8,5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - VANAVALONA</strong><span class="olbg-oran">10</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - BLUE VELVET</strong><span class="olbg-oran">6</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - MAS QUE NADA</strong><span class="olbg-oran">6,5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - GOLDEN ZARAK</strong><span class="olbg-oran">8,5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="race">
+    <h2>3. Koşu — 14:52</h2>
+    <p class="meta">1600 m · Şartlı koşu (Classe 1) · 3 yaşlılar · 6 at</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p><strong>1 - RENCONTRE SPORTIVE</strong> burada yeniden adından söz ettirmek için güzel bir fırsat buluyor. Ancak kendisiyle aynı değere sahip <strong>6 - FASHION CITY</strong>'ye ağırlık verecek ve bu parkurda etkili olan <strong>3 - CHARLY</strong>'ye karşı <span class="dikkat">dikkatli</span> olacak.</p>
+      <p>İstikrarlı <strong>6 - FASHION CITY</strong> bu 1. sınıf koşuda güven hak ediyor. Ancak Mikel Delzangles'nin atı için iş baştan kazanılmış değil; zira böyle bir toplulukta vazgeçilmez olan <strong>1 - RENCONTRE SPORTIVE</strong> ile en iyi seviyesine yaklaşan <strong>3 - CHARLY</strong> de var. Mesafe kısalmasından kesinlikle avantaj sağlayacak <strong>5 - DEAL</strong> ile form zirvesindeki <strong>4 - MAXIMILIEN</strong> de varışta işleri karıştırmaya çalışacak.</p>
+      <p><strong>1 - RENCONTRE SPORTIVE</strong> son startında bir Listed'de onurlu bir sonuç aldı ve en yüksek hedeflerle sınıf düşürüyor. Yine de ilkbaharda Poule d'Essai (Gr.1) altıncısı olan <strong>6 - FASHION CITY</strong> ile bu parkuru seven <strong>3 - CHARLY</strong>'ye karşı <span class="dikkat">dikkatli</span> olmalı. <strong>4 - MAXIMILIEN</strong> az önce Marseille-Vivaux'da bir Classe 2'de otoriter bir şekilde kazandı ve bu pistteki ilk startında güzel bir kozu var.</p>
+      <p><strong>4 - MAXIMILIEN</strong>: Az önce kendinden yaşlı rakiplere karşı otoriter bir şekilde kazandı. Onay bekleniyor!</p>
+      <p><strong>1 - RENCONTRE SPORTIVE</strong>: Son bir Listed'deki derecesinin gösterdiğinden daha iyi koştu. Mutlaka yeniden değerlendirilmeli!</p>
+      <p><strong>3 - CHARLY</strong>: Son startında iyi bitirdi, <strong>6 - FASHION CITY</strong>'ye çok yakın tamamladı.</p>
+      <p><strong>6 - FASHION CITY</strong>: İlkbaharda Poule d'Essai'de (6.) kötü değildi ve geniş bir itibarı hak ediyor.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf ve Equidia — <strong>1 - RENCONTRE SPORTIVE</strong> · ZEturf ise <strong>6 - FASHION CITY</strong>'yi öne alıyor</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>RENCONTRE SPORTIVE</td><td>J. NICOLEAU</td><td>10</td><td class="fr">40%</td></tr>
+        <tr><td>2</td><td>AZURE DRAGON</td><td>PC. BOUDOT</td><td>6</td><td class="fr"></td></tr>
+        <tr><td>3</td><td>CHARLY</td><td>S. PASQUIER</td><td>4,33</td><td class="fr">17%</td></tr>
+        <tr><td>4</td><td>MAXIMILIEN</td><td>M. GRANDIN</td><td>6</td><td class="fr"></td></tr>
+        <tr><td>5</td><td>DEAL</td><td>H. JOURNIAC</td><td>5,5</td><td class="fr"></td></tr>
+        <tr class="popular"><td>6</td><td>FASHION CITY</td><td>A. HAMELIN</td><td>4</td><td class="fr">23%</td></tr>
+      </tbody>
+    </table>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - RENCONTRE SPORTIVE</strong><span class="olbg-oran">10</span></div>
+        <p class="olbg-yorum"><strong>Karl_Pro68</strong>: Formu 3-6-3-6-8; ancak son startında Deauville'de 1400 metrelik bir Listed koşusunda çok zorlu rakiplerle karşılaştı. Burada işi kolay ve büyük bir şansı var.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - AZURE DRAGON</strong><span class="olbg-oran">6</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - CHARLY</strong><span class="olbg-oran">4,33</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - MAXIMILIEN</strong><span class="olbg-oran">6</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - DEAL</strong><span class="olbg-oran">5,5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - FASHION CITY</strong><span class="olbg-oran">4</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="race">
+    <h2>4. Koşu — 15:27</h2>
+    <p class="meta">1600 m · Şartlı koşu · 2 yaşlı erkek taylar (hiç koşmamış) · 12 at</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>Kökenlerine bakıldığında <strong>7 - PLETHO</strong> ile <strong>5 - URESHII</strong> ilk startlarından itibaren öne çıkabilir. Klasik bir renge sahip <strong>1 - GANDARI</strong>'ya da <span class="dikkat">dikkat</span>.</p>
+      <p>Hiç koşmamış iki yaşlı erkek taylara ayrılan bu koşuda, iyi soydan gelen <strong>12 - ALTARIS</strong>, merhum Zarak'ın oğlu <strong>7 - PLETHO</strong> ve ilginç kökenlere sahip <strong>1 - GANDARI</strong>'nin adaylıklarını temkinli biçimde öne çıkaracağız. Hakkında olumlu söylentiler dolaşan <strong>6 - THE THUNDER</strong>, sabahları antrenmanda belli bir potansiyel gösteren <strong>5 - URESHII</strong> ve mükemmel Siyouni'den gelen <strong>4 - MYSTIC RIVER</strong> de ilk sıralar için meşru hedefler taşıyacak.</p>
+      <p>André ve Lavinia Fabre, hiç koşmamış atlara ayrılan bu koşuda çok iyi donanmış görünüyor. Delaware ve Environs'un yeğeni olan ve ikisi de çok iyi koşularda kendini göstermiş <strong>7 - PLETHO</strong> ile iyi at Faufiler'in oğlu <strong>5 - URESHII</strong>'yi sunuyorlar. İkisinin arasına, annesi 2 yaşında değer görmüş <strong>1 - GANDARI</strong>'yi koyalım. <strong>4 - MYSTIC RIVER</strong> de birçok Gr. atın yeğeni ve ilk startından itibaren geniş bir itibarı hak ediyor.</p>
+      <p><strong>1 - GANDARI</strong>: Annesi 2 yaşında galip gelmiş ve Prix de Diane ile Saint-Alary'ye kaydettirilmişti.</p>
+      <p><strong>4 - MYSTIC RIVER</strong>: Büyükannesi, Anabaa Blue'nun kız kardeşi ve yıldız Urban Sea'nin yeğeni olup birçok siyah tip dünyaya getirdi. <span class="dikkat">Dikkat</span>!</p>
+      <p><strong>5 - URESHII</strong>: Annesi Faufiler birkaç Listed koşusu kazandı. İlk startından itibaren takip edilmeli!</p>
+      <p><strong>7 - PLETHO</strong>: İyi bir ana soyundan geliyor ve zorlu bir ekiple sunuluyor.</p>
+      <p><strong>10 - JANIFLO</strong>: Kardeşi Signcastle City 2 yaşında Listed'de derece aldı. <span class="dikkat">Dikkat</span>!</p>
+      <p><strong>12 - ALTARIS</strong>: Kardeşi Reverso yarışta hızla kendini göstermişti.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf ve Equidia — <strong>7 - PLETHO</strong> · ZEturf ise <strong>12 - ALTARIS</strong>'i öne alıyor</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>1</td><td>GANDARI</td><td>P. REMOUE</td><td>13</td><td class="fr">6%</td></tr>
+        <tr><td>2</td><td>LAST BUT NOT LEAST</td><td>A. MADAMET</td><td>9</td><td class="fr"></td></tr>
+        <tr><td>3</td><td>MITIARO</td><td>C. BELMONT</td><td>34</td><td class="fr"></td></tr>
+        <tr><td>4</td><td>MYSTIC RIVER</td><td>C. SOUMILLON</td><td>4,33</td><td class="fr">8%</td></tr>
+        <tr><td>5</td><td>URESHII</td><td>S. PASQUIER</td><td>5,5</td><td class="fr"></td></tr>
+        <tr><td>6</td><td>THE THUNDER</td><td>D. PROVOST</td><td>12</td><td class="fr"></td></tr>
+        <tr><td>7</td><td>PLETHO</td><td>PC. BOUDOT</td><td>5</td><td class="fr">75%</td></tr>
+        <tr><td>8</td><td>MISTER LEHMANN</td><td>G. MEURY</td><td>21</td><td class="fr"></td></tr>
+        <tr><td>9</td><td>FLIGHTFORCE</td><td>T. BACHELOT</td><td>11</td><td class="fr"></td></tr>
+        <tr><td>10</td><td>JANIFLO</td><td>T. TRULLIER</td><td>17</td><td class="fr"></td></tr>
+        <tr><td>11</td><td>ZVETBAC</td><td>M. FAVRIAUX</td><td>15</td><td class="fr"></td></tr>
+        <tr><td>12</td><td>ALTARIS</td><td>H. JOURNIAC</td><td>9,5</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - GANDARI</strong><span class="olbg-oran">13</span></div>
+        <p class="olbg-yorum"><strong>Karl_Pro68</strong>: <strong>1 - GANDARI</strong> çok iyi bir soydan geliyor; dedesi ünlü aygır 'New Approach'. İki yaşındaki ilk startına çıkacak aygırlarla dolu bir koşu, ama bu kan hattı iyi görünüyor.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - LAST BUT NOT LEAST</strong><span class="olbg-oran">9</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - MITIARO</strong><span class="olbg-oran">34</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - MYSTIC RIVER</strong><span class="olbg-oran">4,33</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - URESHII</strong><span class="olbg-oran">5,5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - THE THUNDER</strong><span class="olbg-oran">12</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - PLETHO</strong><span class="olbg-oran">5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - MISTER LEHMANN</strong><span class="olbg-oran">21</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - FLIGHTFORCE</strong><span class="olbg-oran">11</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - JANIFLO</strong><span class="olbg-oran">17</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>11 - ZVETBAC</strong><span class="olbg-oran">15</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>12 - ALTARIS</strong><span class="olbg-oran">9,5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="race">
+    <h2>5. Koşu — 16:12</h2>
+    <p class="meta">1900 m · Handikap (divisé) · 4 yaş ve üstü · 15 at</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>Julien Resimont bu kadroda iyi temsil ediliyor: üst üste iki ikincilikle gelen <strong>8 - MANA SIS</strong> ve az önce Vivaux'da kazanan <strong>6 - KARKHOV</strong>. Sonradan eklenen <strong>12 - NOT SO SILLY</strong> onlara zor anlar yaşatabilir.</p>
+      <p>En iyi haliyle ve gününe yakın olan <strong>8 - MANA SIS</strong> bu handikapta bahisleriniz için sağlam bir dayanak oluşturuyor. Ancak Julian Resimont'nin atı öncelikle, iyi yolda olan ve binicisinin kilo indiriminden yeniden yararlanan <strong>11 - LANDARYNA</strong> ile böyle bir toplulukta vazgeçilmez olan <strong>10 - BECH RIVER</strong>'ın adaylıklarından çekinmeli. Son haftalarda form yakalayan <strong>4 - JOAO</strong>, son olarak Deauville kumunda <span class="dikkat">dikkat</span> çeken <strong>12 - NOT SO SILLY</strong> ve yükselişte olup 20 değerde artık rekabetçi hale gelen <strong>3 - DIEGO D'ARTOIS</strong> biraz geriden gelecek. Genelde övgüye değer bir istikrar gösteren <strong>7 - KATANA DES ROCS</strong> ile sentetik kumda rahat olan <strong>2 - PACO</strong> ise sürpriz avcılarını memnun edecek.</p>
+      <p><strong>8 - MANA SIS</strong> son iki startında zaferi kıl payı kaçırdı ve zorlu bir rakip olacak. Yine de antrenman arkadaşı, az önce Marseille-Vivaux'da kazanan <strong>6 - KARKHOV</strong> ile son startında bu pistte iyi bitiren <strong>10 - BECH RIVER</strong>'a karşı <span class="dikkat">dikkatli</span> olmalı. <strong>12 - NOT SO SILLY</strong>, Léa Bails ile iyi anlaşıyor ve formda olan <strong>4 - JOAO</strong> gibi podyumda bir yer hedefleyecek.</p>
+      <p><strong>4 - JOAO</strong>: Forma döndü ve mantıken ciddi hedefleri olacak.</p>
+      <p><strong>12 - NOT SO SILLY</strong>: Ekimde bu pistte (2.) çok iyi bir performans sergilemişti.</p>
+      <p><strong>10 - BECH RIVER</strong>: Son startında bu parkurda hoş bir şekilde bitirdi.</p>
+      <p><strong>2 - PACO</strong>: Eski parlaklığı yok ama böyle bir toplulukta derece almaya hâlâ muktedir.</p>
+      <p><strong>6 - KARKHOV</strong>: Forma döndü, az önce Marseille-Vivaux'da kazandı ve iki kilo fazla ağırlığa rağmen tekrar kazanabilecek gibi görünüyor.</p>
+      <p><strong>8 - MANA SIS</strong>: Son iki seferinde zaferi kıl payı kaçırdı. Vazgeçilmez banko!</p>
+      <p><strong>7 - KATANA DES ROCS</strong>: Her zaman elinden gelenin en iyisini veriyor ve iyi bir yarışın ardından derece alabilecek gibi görünüyor.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf, ZEturf ve Equidia — <strong>8 - MANA SIS</strong></p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>TATOO</td><td>A. MADAMET</td><td>12</td><td class="fr"></td></tr>
+        <tr><td>2</td><td>PACO</td><td>H. BOUTIN</td><td>13</td><td class="fr"></td></tr>
+        <tr><td>3</td><td>DIEGO D'ARTOIS</td><td>B. KALYSBEK UULU</td><td>26</td><td class="fr"></td></tr>
+        <tr><td>4</td><td>JOAO</td><td>P. CHEYER</td><td>13</td><td class="fr"></td></tr>
+        <tr><td>5</td><td>BLESSED BIRD</td><td>L. GROSSO</td><td>67</td><td class="fr"></td></tr>
+        <tr><td>6</td><td>KARKHOV</td><td>D. SANTIAGO</td><td>7</td><td class="fr">8%</td></tr>
+        <tr><td>7</td><td>KATANA DES ROCS</td><td>F. VALLE SKAR</td><td>10</td><td class="fr"></td></tr>
+        <tr><td>8</td><td>MANA SIS</td><td>M. GRANDIN</td><td>2,38</td><td class="fr">69%</td></tr>
+        <tr><td>9</td><td>MAGURO</td><td>C. CARBONI</td><td>41</td><td class="fr"></td></tr>
+        <tr><td>10</td><td>BECH RIVER</td><td>A. MOLINS</td><td>9,5</td><td class="fr"></td></tr>
+        <tr><td>11</td><td>LANDARYNA</td><td>A. DUQUESNOY</td><td>12</td><td class="fr"></td></tr>
+        <tr><td>12</td><td>NOT SO SILLY</td><td>L. BAILS</td><td>12</td><td class="fr">8%</td></tr>
+        <tr><td>13</td><td>WHATEVER IT COSTS</td><td>M. MARQUETTE</td><td>51</td><td class="fr"></td></tr>
+        <tr><td>14</td><td>IL RITORNO</td><td>S. TISON</td><td>19</td><td class="fr"></td></tr>
+        <tr><td>15</td><td>PADDY WHITE HEART</td><td>R. MANGIONE</td><td>34</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - TATOO</strong><span class="olbg-oran">12</span></div>
+        <p class="olbg-yorum"><strong>Karl_Pro68</strong>: <strong>1 - TATOO</strong> daha önce fena olmayan bir form gösterdikten sonra son startında yarış boyunca çok çektiği için at durduruldu. Sakinleşirse bugün 1900 metrelik bu koşuda çok daha yakın olabilir (11 gün önce engel koşusunda bir tazeleme yaptı), yani formda olmalı.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - PACO</strong><span class="olbg-oran">13</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - DIEGO D'ARTOIS</strong><span class="olbg-oran">26</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - JOAO</strong><span class="olbg-oran">13</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - BLESSED BIRD</strong><span class="olbg-oran">67</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - KARKHOV</strong><span class="olbg-oran">7</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - KATANA DES ROCS</strong><span class="olbg-oran">10</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - MANA SIS</strong><span class="olbg-oran">2,38</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - MAGURO</strong><span class="olbg-oran">41</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - BECH RIVER</strong><span class="olbg-oran">9,5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>11 - LANDARYNA</strong><span class="olbg-oran">12</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>12 - NOT SO SILLY</strong><span class="olbg-oran">12</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>13 - WHATEVER IT COSTS</strong><span class="olbg-oran">51</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>14 - IL RITORNO</strong><span class="olbg-oran">19</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>15 - PADDY WHITE HEART</strong><span class="olbg-oran">34</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="race">
+    <h2>6. Koşu — 16:47</h2>
+    <p class="meta">1900 m · Handikap (divisé) · 4 yaş ve üstü · 15 at</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>Bu handikapta tercihlerimiz, bu seviyede üst üste iki podyumla gelen ve kumda olan <strong>7 - HARTWOOD MAN</strong> ile 26 Kasım'da bu parkurda onu yenmiş olan <strong>4 - OLAF</strong> ve en ağır kiloya rağmen rekabetçi olan <strong>1 - ORANGE VIF</strong>'ten yana olacak.</p>
+      <p>Şu an formda olan <strong>7 - HARTWOOD MAN</strong> bu handikapta rekabetçi görünüyor. Ancak en iyi haline dönen <strong>4 - OLAF</strong>, Valérie Dissaux'nin atına, genelde övgüye değer bir istikrar gösteren <strong>10 - PALAZZO</strong> ile birlikte güzel bir karşılık verecek gibi. Değer ölçeğinde düşen <strong>3 - CAREGIVER</strong>, ilk kez tam atgözlüğü takan <strong>6 - JACK OF TRADES</strong> ve binicisinin kilo indirimi sayesinde iyi konumlanan <strong>12 - GRECIAN RULER</strong> kombinasyon bahisleriniz için birer seçenek oluşturuyor. Tecrübeli <strong>1 - ORANGE VIF</strong> ile <strong>11 - JOUKOVKA</strong> da varışta işleri karıştırabilecek durumda.</p>
+      <p><strong>7 - HARTWOOD MAN</strong> üst üste birkaç iyi performansla geliyor ve yeni bir zafere çok yakın görünüyor. Kariyerinde ilk kez atgözlüğü takan <strong>6 - JACK OF TRADES</strong>, alt sıralarda iyi konumlanan <strong>15 - RHEINLAND</strong> ve büyük formda olan <strong>4 - OLAF</strong> ile birlikte muhalefeti yönetecek.</p>
+      <p><strong>6 - JACK OF TRADES</strong>: İlk kez atgözlüğü takmasından büyük bir performans çıkarmak için yararlanabilir.</p>
+      <p><strong>1 - ORANGE VIF</strong>: Eylülde 24 değerde kazanmıştı. <span class="dikkat">Dikkat</span>!</p>
+      <p><strong>7 - HARTWOOD MAN</strong>: İyi performansları sürdürüyor ve mantıken çok sayıda taraftar bulacak.</p>
+      <p><strong>8 - ANIELSKA</strong>: Dönüş koşusunun ardından kesinlikle ilerleyecek. <span class="dikkat">Dikkat</span>!</p>
+      <p><strong>10 - PALAZZO</strong>: Ağır zemindeki iyi denemelerinin ardından geliyor ve sentetik kuma dönüşünde onaylamaya çalışacak.</p>
+      <p><strong>4 - OLAF</strong>: Formda ve meşru hedeflerle handikaplara dönüyor.</p>
+      <p><strong>15 - RHEINLAND</strong>: Bir kilo indirildi ve Warren Levesque'e tanınan üç libre indirimden yararlanacak.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf, ZEturf ve Equidia — <strong>7 - HARTWOOD MAN</strong></p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>ORANGE VIF</td><td>R. THOMAS</td><td>10</td><td class="fr"></td></tr>
+        <tr><td>2</td><td>GYP SEA</td><td>F. VERON</td><td>13</td><td class="fr"></td></tr>
+        <tr><td>3</td><td>CAREGIVER</td><td>R. MANGIONE</td><td>9</td><td class="fr">12%</td></tr>
+        <tr><td>4</td><td>OLAF</td><td>H. BOUTIN</td><td>5</td><td class="fr">15%</td></tr>
+        <tr><td>5</td><td>TWARAB</td><td>H. LEBOUC</td><td>17</td><td class="fr"></td></tr>
+        <tr><td>6</td><td>JACK OF TRADES</td><td>A. MADAMET</td><td>12</td><td class="fr"></td></tr>
+        <tr><td>7</td><td>HARTWOOD MAN</td><td>C. LECOEUVRE</td><td>3,5</td><td class="fr">53%</td></tr>
+        <tr><td>8</td><td>ANIELSKA</td><td>M. FAVRIAUX</td><td>26</td><td class="fr"></td></tr>
+        <tr><td>9</td><td>ANTICO</td><td>L. GALLO</td><td>21</td><td class="fr"></td></tr>
+        <tr><td>10</td><td>PALAZZO</td><td>M. GRANDIN</td><td>11</td><td class="fr"></td></tr>
+        <tr><td>11</td><td>JOUKOVKA</td><td>T. TRULLIER</td><td>17</td><td class="fr"></td></tr>
+        <tr><td>12</td><td>GRECIAN RULER</td><td>D. SANTIAGO</td><td>26</td><td class="fr"></td></tr>
+        <tr><td>13</td><td>KAHOUNA</td><td>M. FLEURY</td><td>13</td><td class="fr"></td></tr>
+        <tr><td>14</td><td>HARMATTAN</td><td>J. CLAUDIC</td><td>11</td><td class="fr"></td></tr>
+        <tr><td>15</td><td>RHEINLAND</td><td>W. LEVESQUE</td><td>17</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - ORANGE VIF</strong><span class="olbg-oran">10</span></div>
+        <p class="olbg-yorum"><strong>Karl_Pro68</strong>: <strong>1 - ORANGE VIF</strong>'in formu 1-4-1-4-0-7. Son startında bu pist ve mesafedeki 3. sınıf koşuda yedinci olurken bitişe doğru toparlanarak iyi bir performans sergiledi ve sezon başı formundan işaretler verdi.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - GYP SEA</strong><span class="olbg-oran">13</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - CAREGIVER</strong><span class="olbg-oran">9</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - OLAF</strong><span class="olbg-oran">5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - TWARAB</strong><span class="olbg-oran">17</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - JACK OF TRADES</strong><span class="olbg-oran">12</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - HARTWOOD MAN</strong><span class="olbg-oran">3,5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - ANIELSKA</strong><span class="olbg-oran">26</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - ANTICO</strong><span class="olbg-oran">21</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - PALAZZO</strong><span class="olbg-oran">11</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>11 - JOUKOVKA</strong><span class="olbg-oran">17</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>12 - GRECIAN RULER</strong><span class="olbg-oran">26</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>13 - KAHOUNA</strong><span class="olbg-oran">13</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>14 - HARMATTAN</strong><span class="olbg-oran">11</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>15 - RHEINLAND</strong><span class="olbg-oran">17</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="race">
+    <h2>7. Koşu — 17:22</h2>
+    <p class="meta">1900 m · Handikap (divisé) · 4 yaş ve üstü · 15 at</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>Geçen ay Deauville'in sentetik pistinde benzer bir toplulukta üçüncü olan <strong>1 - BENIMARU</strong> burada, 21 Kasım'da bu seviyede kazanan <strong>6 - CIRCO MASSIMO</strong> ile form yakalayan <strong>7 - ANTRIM</strong>'in önünde tutulacak.</p>
+      <p>İstikrarlı <strong>4 - MARKSWOMAN</strong>, aksilik olmazsa bu handikapın varışında yeniden etkin bir rol üstlenmeli. Şu an tam formda olan <strong>1 - BENIMARU</strong> ile en iyi halinde ama cezalı olan <strong>6 - CIRCO MASSIMO</strong>, Jonathan Leroy'nin atına karşı muhalefeti yönetecek. Form yakalayan <strong>10 - ART PIECE</strong>, iyi yolda olan <strong>12 - LOVE THE STARS</strong> ve binicisinin kilo indirimi sayesinde çok iyi konumlanan <strong>7 - ANTRIM</strong> de rağbet görecek. Faydalı <strong>15 - THE PRESIDENT</strong> ile tecrübeli <strong>14 - JUDICIOUS GAME</strong> ise potansiyel bozguncular!</p>
+      <p><strong>1 - BENIMARU</strong> güzel bir form döneminden geçiyor ve son denemelerinde bu seviyedeki rekabetçiliğini kanıtladı. Yine de son bir şartlı koşuda hoş bir şekilde kazanan <strong>6 - CIRCO MASSIMO</strong>'ya karşı <span class="dikkat">dikkatli</span> olmalı. Son startında iyi bitiren <strong>13 - CALLA FONDA</strong> sürpriz yapabilir; Nancy'de forma dönüş sinyali veren <strong>7 - ANTRIM</strong> da öyle.</p>
+      <p><strong>7 - ANTRIM</strong>: Birkaç başarısızlığın ardından az önce Nancy'de adından söz ettirdi. <span class="dikkat">Dikkat</span>!</p>
+      <p><strong>6 - CIRCO MASSIMO</strong>: Son startında bir Classe 4'te çok hoş bir şekilde kazandı ve handikaplara dönüşünde zorlu bir rakip olacak.</p>
+      <p><strong>4 - MARKSWOMAN</strong>: İyi performansları sürdürüyor ve finalde etkin bir rol üstlenmeli.</p>
+      <p><strong>12 - LOVE THE STARS</strong>: Yükselişte ve podyuma çıkabilir.</p>
+      <p><strong>1 - BENIMARU</strong>: Üst üste birkaç iyi performansla geliyor ve yeniden kazanmayı hak ediyor.</p>
+      <p><strong>13 - CALLA FONDA</strong>: Son startında iyi bitirdi ve 25,5 değerde yeniden adından söz ettirebilir.</p>
+      <p><strong>10 - ART PIECE</strong>: Güzel bir istikrar sergiliyor ve finalde etkin bir rol üstlenmeli.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf ve Equidia — <strong>1 - BENIMARU</strong> · ZEturf ise <strong>4 - MARKSWOMAN</strong>'ı öne alıyor</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>BENIMARU</td><td>M. FAVRIAUX</td><td>5,5</td><td class="fr">44%</td></tr>
+        <tr><td>2</td><td>BURATTINA</td><td>X. BERGERON</td><td>17</td><td class="fr"></td></tr>
+        <tr><td>3</td><td>HARRISON POINT</td><td>C. BELMONT</td><td>17</td><td class="fr"></td></tr>
+        <tr><td>4</td><td>MARKSWOMAN</td><td>A. DUQUESNOY</td><td>8,5</td><td class="fr"></td></tr>
+        <tr><td>5</td><td>DSCHINGIS POWER</td><td>P. CHEYER</td><td>41</td><td class="fr"></td></tr>
+        <tr><td>6</td><td>CIRCO MASSIMO</td><td>M. VELON</td><td>10</td><td class="fr">21%</td></tr>
+        <tr><td>7</td><td>ANTRIM</td><td>F. VALLE SKAR</td><td>6,5</td><td class="fr"></td></tr>
+        <tr><td>8</td><td>DANZICA GIRL</td><td>A. HAMELIN</td><td>11</td><td class="fr"></td></tr>
+        <tr><td>9</td><td>COMTE NOIR</td><td>A. NICCO</td><td>13</td><td class="fr"></td></tr>
+        <tr><td>10</td><td>ART PIECE</td><td>J. CLAUDIC</td><td>7,5</td><td class="fr">12%</td></tr>
+        <tr><td>11</td><td>AMOUAGE</td><td>T. TRULLIER</td><td>17</td><td class="fr"></td></tr>
+        <tr><td>12</td><td>LOVE THE STARS</td><td>L. GALLO</td><td>13</td><td class="fr"></td></tr>
+        <tr><td>13</td><td>CALLA FONDA</td><td>H. BOUTIN</td><td>19</td><td class="fr"></td></tr>
+        <tr><td>14</td><td>JUDICIOUS GAME</td><td>F. VERON</td><td>17</td><td class="fr"></td></tr>
+        <tr><td>15</td><td>THE PRESIDENT</td><td>H. LEBOUC</td><td>7,5</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - BENIMARU</strong><span class="olbg-oran">5,5</span></div>
+        <p class="olbg-yorum"><strong>Karl_Pro68</strong>: <strong>1 - BENIMARU</strong> istikrarlı bir at; bu yüzden 1900 metrelik bu koşuda en yüksek ağırlığı taşıyor. Son ikincilik ve üçüncülüğü, Deauville'de 1900 metredeki sağlam son startının ardından 5 yaşındaki bu aygırı tam anlamıyla iddialı konuma getiriyor.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - BURATTINA</strong><span class="olbg-oran">17</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - HARRISON POINT</strong><span class="olbg-oran">17</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - MARKSWOMAN</strong><span class="olbg-oran">8,5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - DSCHINGIS POWER</strong><span class="olbg-oran">41</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - CIRCO MASSIMO</strong><span class="olbg-oran">10</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - ANTRIM</strong><span class="olbg-oran">6,5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - DANZICA GIRL</strong><span class="olbg-oran">11</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - COMTE NOIR</strong><span class="olbg-oran">13</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - ART PIECE</strong><span class="olbg-oran">7,5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>11 - AMOUAGE</strong><span class="olbg-oran">17</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>12 - LOVE THE STARS</strong><span class="olbg-oran">13</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>13 - CALLA FONDA</strong><span class="olbg-oran">19</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>14 - JUDICIOUS GAME</strong><span class="olbg-oran">17</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>15 - THE PRESIDENT</strong><span class="olbg-oran">7,5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="race">
+    <h2>8. Koşu — 17:57</h2>
+    <p class="meta">1900 m · Handikap (divisé) · 4 yaş ve üstü · 15 at</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>Bu handikapta <strong>1 - ALATEMAGICBABY</strong> (geçen yıl aynı dönemde bu parkurda üçüncü), kuma dönen ve start kapılarında iyi konumlanan <strong>2 - LONDONPOLO</strong> ve üst üste iyi sonuçlarla gelen <strong>5 - MARQUES</strong>'in adaylıkları üzerinde durmak gerekiyor. Herkese iyi şanslar!</p>
+      <p><strong>13 - MELANIES JOY</strong>: vazgeçilmez bir banko! Metronom Melanies Joy, çok spekülatif Z5'in dayanağı olan bu handikapın varışında hayal kırıklığı yaratmamalı. Ona başlıca, en iyi halinde olan ve bu sentetik kum pistte başarılı <strong>5 - MARQUES</strong> ile ağır yüklü ama böyle bir toplulukta vazgeçilmez olan <strong>1 - ALATEMAGICBABY</strong> karşı çıkacak. Şu an formda olan <strong>9 - SCREEN SHOT</strong>, böyle bir toplulukta vazgeçilmez <strong>10 - HAVANA SIX</strong> ve değer ölçeğinde iki libre inip Pierre-Charles Boudot'ya verilen <strong>2 - LONDONPOLO</strong> ikinci sırada gelecek. Böyle bir kadronun seviyesine fazlasıyla uygun olan ama hazirandan beri görülmeyen <strong>4 - MIA JULIA</strong> ile yükselişte olan <strong>12 - GRAN HABANO</strong> sürpriz avcılarını memnun edecek.</p>
+      <p><strong>1 - ALATEMAGICBABY</strong> eylülde çok güçlü bir kadroda ikinci olmuştu ve herkesi dize getirebilir. Güzel bir istikrar sergileyen <strong>5 - MARQUES</strong>, ağırlık durumu iyileşen <strong>2 - LONDONPOLO</strong> ve iyi bir form döneminden geçen <strong>13 - MELANIES JOY</strong> ile birlikte muhalefeti yönetecek.</p>
+      <p><strong>9 - SCREEN SHOT</strong>: Deauville'de iyi bir performansla geliyor ve onaylamaya çalışacak.</p>
+      <p><strong>10 - HAVANA SIX</strong>: Kariyerinde ilk kez tam atgözlüğü takacak. <span class="dikkat">Dikkat</span>!</p>
+      <p><strong>1 - ALATEMAGICBABY</strong>: Daha güçlü kadrolarda kendini gösterdi. Potansiyel galip!</p>
+      <p><strong>5 - MARQUES</strong>: Son haftalarda kusursuz. İddialı!</p>
+      <p><strong>14 - ZOLIA</strong>: Yükselişte ve podyumda bir yer hedefleyecek.</p>
+      <p><strong>13 - MELANIES JOY</strong>: Güzel bir form döneminden geçiyor ve mantıken ciddi hedefleri olacak.</p>
+      <p><strong>2 - LONDONPOLO</strong>: Ağırlık durumu iyileşiyor ve Pierre-Charles Boudot'ya verilecek.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf ve Equidia — <strong>1 - ALATEMAGICBABY</strong> · ZEturf ise <strong>13 - MELANIES JOY</strong>'u öne alıyor</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>ALATEMAGICBABY</td><td>H. BOUTIN</td><td>9</td><td class="fr">45%</td></tr>
+        <tr><td>2</td><td>LONDONPOLO</td><td>PC. BOUDOT</td><td>8</td><td class="fr"></td></tr>
+        <tr><td>3</td><td>AGENT SIM</td><td>H. TABET</td><td>34</td><td class="fr"></td></tr>
+        <tr><td>4</td><td>MIA JULIA</td><td>A. MADAMET</td><td>8</td><td class="fr"></td></tr>
+        <tr><td>5</td><td>MARQUES</td><td>M. GRANDIN</td><td>4,5</td><td class="fr"></td></tr>
+        <tr><td>6</td><td>CAHAGNES</td><td>M. VELON</td><td>26</td><td class="fr"></td></tr>
+        <tr><td>7</td><td>HAMILTON</td><td>F. VALLE SKAR</td><td>23</td><td class="fr"></td></tr>
+        <tr><td>8</td><td>LEPARD</td><td>L. POGGIONOVO</td><td>34</td><td class="fr"></td></tr>
+        <tr><td>9</td><td>SCREEN SHOT</td><td>S. CHUETTE</td><td>9</td><td class="fr">9%</td></tr>
+        <tr><td>10</td><td>HAVANA SIX</td><td>R. MANGIONE</td><td>13</td><td class="fr"></td></tr>
+        <tr><td>11</td><td>OXALIS</td><td>P. REMOUE</td><td>34</td><td class="fr"></td></tr>
+        <tr><td>12</td><td>GRAN HABANO</td><td>E. VERHESTRAETEN</td><td>26</td><td class="fr"></td></tr>
+        <tr><td>13</td><td>MELANIES JOY</td><td>M. FAVRIAUX</td><td>4,5</td><td class="fr">21%</td></tr>
+        <tr><td>14</td><td>ZOLIA</td><td>T. BACHELOT</td><td>13</td><td class="fr"></td></tr>
+        <tr><td>15</td><td>NEWKIDONTHEBLOCK</td><td>D. SANTIAGO</td><td>23</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - ALATEMAGICBABY</strong><span class="olbg-oran">9</span></div>
+        <p class="olbg-yorum"><strong>Karl_Pro68</strong>: <strong>1 - ALATEMAGICBABY</strong> son startında dokuzuncu olarak hiçbir varlık gösteremedi; bu tuhaf bir aksilik. Ondan önce formu 4-2-2-1-2 idi ve en yüksek ağırlığı taşıması bariz yeteneğini gösteriyor.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - LONDONPOLO</strong><span class="olbg-oran">8</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - AGENT SIM</strong><span class="olbg-oran">34</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - MIA JULIA</strong><span class="olbg-oran">8</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - MARQUES</strong><span class="olbg-oran">4,5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - CAHAGNES</strong><span class="olbg-oran">26</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - HAMILTON</strong><span class="olbg-oran">23</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - LEPARD</strong><span class="olbg-oran">34</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - SCREEN SHOT</strong><span class="olbg-oran">9</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - HAVANA SIX</strong><span class="olbg-oran">13</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>11 - OXALIS</strong><span class="olbg-oran">34</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>12 - GRAN HABANO</strong><span class="olbg-oran">26</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>13 - MELANIES JOY</strong><span class="olbg-oran">4,5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>14 - ZOLIA</strong><span class="olbg-oran">13</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>15 - NEWKIDONTHEBLOCK</strong><span class="olbg-oran">23</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <p class="src">Kaynak: Canalturf (partants, Stéphane Davy pronostiği, ZEturf pronostiği), Equidia (Freddy Boersch analizi ve topluluk oyları), Oddschecker (en iyi oranlar ve Most Popular Bets). Saatler TSİ'dir; at adları kaynak dilde bırakılmıştır.</p>
+</div>
+</body>
+</html>
