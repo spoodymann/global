@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+
+<style data-sp-gate>
+html.sp-locked body > *:not(#sp-gate){display:none!important}
+#sp-gate{position:fixed;inset:0;z-index:2147483647;background:var(--color-ink);display:flex;align-items:center;justify-content:center;padding:20px;color:var(--color-paper);font-family:var(--font-body)}
+.sp-kart{background:var(--color-sheet);border-top:var(--rule-bar) solid var(--color-accent);max-width:420px;width:100%;padding:var(--space-xl);color:var(--color-ink)}
+.sp-kart h1{margin:0 0 var(--space-xs);font-family:var(--font-display);font-size:var(--text-2xl);font-weight:600;letter-spacing:-0.02em;line-height:1}
+.sp-kart h1 span{color:var(--color-muted)}
+.sp-kart p{color:var(--color-muted);font-size:var(--text-sm);margin:0 0 var(--space-md)}
+.sp-kart input{width:100%;box-sizing:border-box;min-height:48px;padding:0 var(--space-md);border:var(--rule-hair) solid var(--color-muted);border-radius:0;background:var(--color-paper);color:var(--color-ink);font:400 var(--text-md)/1.4 var(--font-body)}
+.sp-kart button{margin-top:var(--space-sm);width:100%;min-height:48px;border:var(--rule-hair) solid var(--color-accent);border-radius:2px;background:var(--color-accent);color:var(--color-accent-ink);font:500 var(--text-md)/1 var(--font-display);cursor:pointer}
+.sp-kart button:hover{background:var(--color-accent-2)}
+#sp-hata{color:var(--color-error);height:16px;margin:var(--space-xs) 0 0!important;font-size:var(--text-sm)!important}
+</style>
+<script>
+(function(){
+  var TUZ='spoodyman-global-2026', OZET='6fe2b7e9b97b78674567d9f3f2bd0b3c0a7035515feffd36903261b03e6b5fcf', COOKIE='spoody_global';
+  var PATH = location.pathname.indexOf('/global/') === 0 ? '/global/' : '/';
+  function ozet(s){
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(TUZ + s))
+      .then(function(b){
+        return Array.prototype.map.call(new Uint8Array(b), function(x){
+          return ('0' + x.toString(16)).slice(-2);
+        }).join('');
+      });
+  }
+  function girisli(){
+    return document.cookie.split('; ').some(function(c){ return c === COOKIE + '=' + OZET; });
+  }
+  function ga(){
+    if(window.__sp_ga) return;
+    window.__sp_ga = 1;
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', 'G-N0CWBQ8K4X');
+    var s = document.createElement('script');
+    s.async = 1;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-N0CWBQ8K4X';
+    document.head.appendChild(s);
+  }
+  function ac(){
+    document.documentElement.classList.remove('sp-locked');
+    var g = document.getElementById('sp-gate');
+    if(g) g.remove();
+    ga();
+  }
+  if(girisli()){ ac(); return; }
+  document.documentElement.classList.add('sp-locked');
+  document.addEventListener('DOMContentLoaded', function(){
+    if(document.getElementById('sp-gate')) return;
+    var d = document.createElement('div');
+    d.id = 'sp-gate';
+    d.innerHTML = '<div class="sp-kart"><h1>SPOODYMAN <span>GLOBAL</span></h1>' +
+      '<p>Raporları görüntülemek için şifre girin.</p>' +
+      '<form id="sp-form"><input id="sp-sifre" type="password" autocomplete="current-password" placeholder="Şifre" required>' +
+      '<button type="submit">Giriş</button></form><p id="sp-hata"></p></div>';
+    document.body.appendChild(d);
+    document.getElementById('sp-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      ozet(document.getElementById('sp-sifre').value).then(function(h){
+        if(h === OZET){
+          document.cookie = COOKIE + '=' + OZET + '; path=' + PATH + '; max-age=315360000; SameSite=Lax; Secure';
+          ac();
+        } else {
+          document.getElementById('sp-hata').textContent = 'Şifre hatalı.';
+        }
+      });
+    });
+  });
+})();
+</script>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>X Analizi · Belmont Park - 12.12.2026</title><style>
+:root{--bg:#0f1115;--card:#171a21;--line:#262b36;--tx:#e8ebf0;--dim:#9aa3b2;--acc:#6ea8fe;--warn:#f0b429;--ok:#4ade80}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 -apple-system,Segoe UI,Roboto,Arial,sans-serif;padding:26px;max-width:1600px}
+h1{font-size:24px;margin:0 0 6px}
+.meta{color:var(--dim);font-size:13px;margin:0 0 26px;border-left:3px solid var(--warn);padding-left:10px}
+section{margin-bottom:40px}
+h2{font-size:19px;border-left:4px solid var(--acc);padding-left:10px;margin:0 0 2px}
+.sub{color:var(--dim);font-size:13px;margin:0 0 14px 14px}
+.genel{background:#141821;border:1px dashed var(--line);border-radius:10px;padding:10px 14px;margin:0 0 16px;font-size:14px;color:#cfd6e2}
+article{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:13px 16px;margin-bottom:12px}
+h3{margin:0 0 8px;font-size:15.5px}
+ul{margin:0;padding-left:18px}
+li{margin:5px 0}
+strong{color:#fff}
+.tag{display:inline-block;font-size:11px;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-right:6px}
+.no-x{color:var(--warn)}
+.src{color:var(--dim);font-size:12px;margin-top:8px}
+.kart{color:var(--dim);font-size:12.5px;margin:0 0 6px}
+table + article{margin-top:16px}
+table.sonuc th{background:#16321f;color:#dfe9e2}
+table.sonuc td:nth-child(2){color:var(--ok)}
+.yorum{color:#cfd6e2;font-size:14px;border-left:3px solid var(--acc);padding-left:10px;margin:10px 0 0}
+.analizler p{margin:7px 0;padding-left:10px;border-left:2px solid var(--line)}
+.oran{color:var(--ok);font-size:12px;font-weight:700;margin-left:2px}
+.analizler p:first-child{margin-top:4px}
+.fcr{margin:18px 0;background:#f7f2df;border:3px solid #0b5d33;border-radius:14px;overflow:hidden;max-width:640px;color:#12231a}
+.fcr-head{background:linear-gradient(180deg,#13894e,#0a5a31);color:#fff;padding:12px 14px 10px;text-align:center;position:relative}
+.fcr-logo{position:absolute;left:10px;top:50%;transform:translateY(-50%);width:66px;height:46px;border-radius:50%;background:#f4ecd0;color:#0a5a31;font-size:8px;font-weight:800;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.1;padding:5px}
+.fcr-title{font-size:21px;font-weight:900;letter-spacing:.5px}
+.fcr-brand{font-size:12px;font-style:italic;color:#cfe9d8;margin-top:-2px}
+.fcr-sub{font-size:10px;letter-spacing:2px;color:#d7ecdf;margin-top:5px}
+.fcr-stats{background:#fff;padding:10px;display:flex;gap:12px;justify-content:center;align-items:center;font-size:13px;color:#0a5a31;border-bottom:2px solid #e3dcc0}
+.fcr-stats b{font-size:15px}
+.fcr-stats i{color:#c9c2a5;font-style:normal}
+.fcr-rows{padding:6px 8px}
+.fcr-row{display:grid;grid-template-columns:36px 1fr 118px 46px;gap:6px;align-items:center;padding:7px 6px;border-radius:8px;background:#fdfaf0;margin:4px 0;border:1px solid #ece5cd}
+.fcr-row:nth-child(even){background:#f5f0dd}
+.fcr-n{font-weight:900;color:#0a8a45;font-size:13px}
+.fcr-l1{display:flex;align-items:center;gap:6px;font-weight:800;font-size:13px}
+.fcr-surf{font-size:8.5px;font-weight:800;padding:1px 5px;border-radius:3px;background:#2b2b2b;color:#fff;letter-spacing:.5px}
+.fcr-surf.turf{background:#1f8f4e}
+.fcr-surf.off-turf{background:#2f7f6f}
+.fcr-l2{font-size:10px;color:#6b6552;font-weight:600}
+.fcr-win{display:flex;align-items:center;gap:6px;margin-top:2px;font-size:12px}
+.fcr-tag{background:#0f9d58;color:#fff;font-size:9px;font-weight:800;padding:1px 6px;border-radius:3px}
+.fcr-amt{color:#0f7a3d;font-weight:900}
+.fcr-at{font-size:11.5px}
+.fcr-tep{display:flex;gap:3px;justify-content:flex-end;flex-wrap:wrap}
+.fcr-c{width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10.5px;font-weight:800;border:2px solid #cfc7a9;background:#fff;color:#222}
+.fcr-c.yellow{background:#f4c20d}
+.fcr-c.green{background:#3fae5a;color:#fff}
+.fcr-c.blue{background:#2f80ed;color:#fff}
+.fcr-c.red{background:#e23b3b;color:#fff}
+.fcr-c.black{background:#1b1b1b;color:#fff}
+.fcr-c.white{background:#fff}
+.fcr-c.purple{background:#8b5cf6;color:#fff}
+.fcr-c.orange{background:#f97316;color:#fff}
+.fcr-confcell{text-align:right}
+.fcr-conf{font-size:10px;letter-spacing:0}
+.fcr-star{color:#d9d2b8}
+.fcr-star.on{color:#e8a90c}
+.fcr-foot{background:#0a5a31;color:#e8f2ea;font-size:10px;letter-spacing:1px;padding:8px 12px;text-align:center}
+u{text-decoration:underline;text-decoration-color:var(--acc);text-decoration-thickness:2px;text-underline-offset:3px;color:#fff}
+u.zor{text-decoration-color:var(--warn);color:var(--warn)}
+</style></head>
+<body>
+<h1>X Analizi · Belmont Park - 12.12.2026</h1>
+<p class="meta">Rapor yalnızca X (Twitter) paylaşımlarındaki bilgilerden üretilmiştir. TJK verisi sadece kapsam ve saat için kullanıldı; TJK tabanlı tahmin yazılmadı. Yeterli paylaşım bulunmayan koşularda tahmin üretilmemiştir.</p>
+
+<section class="ulke-bolumu" data-ulke="ABD" data-hipodrom="Belmont Park" data-tarih="12.12.2026">
+  <h2>ABD - Belmont Park (12.12.2026) | 1. Koşu: 19.40 | Hazırlık Başlangıcı: 17.40</h2>
+  <p class="sub">9 koşu · Saatler TS (UTC+3) · Kaynak: @kriptolllloji akışı (Takip Edilenler + Sana Özel)</p>
+  <p class="genel">TJK günlük programında Belmont Park&#x27;ın 9 koşusu yer alıyor (19.40–23.40 TS, tamamı Tapeta, 1100–1700 m). NYRA aynı gün 10 koşuluk kart duyuruyor ve 16.10 ET&#x27;teki 10. koşu (gece koşusu) TJK programında bulunmuyor; bu nedenle 10. koşu rapora alınmadı. @Gilly_Capper&#x27;ın &#x27;Best Bet&#x27;i olan 10. koşu #1 VANDERBILT da aynı nedenle rapora taşınmadı. Koşu numaraları X&#x27;te &#x27;R2&#x27;, &#x27;R3&#x27;, &#x27;R4&#x27;, &#x27;R8&#x27;, &#x27;R9&#x27; olarak geçiyor ve kadro numaralarıyla uyumlu.<br>Tarama: @kriptolllloji hesabında Takip Edilenler akışı 291, Sana Özel akışı 202 gönderi; ayrıca 8 hipodrom araması (Belmont Park araması 41 gönderi) tarandı. Göreli etiketi gün olan gönderiler (&#x27;5d&#x27;, &#x27;13d&#x27;, &#x27;29d&#x27;, &#x27;30d&#x27;, &#x27;41d&#x27;, &#x27;59d&#x27;) eski sayıldı ve kullanılmadı; yalnızca saniye/dakika/saat etiketli bugünkü gönderiler değerlendirildi.<br>Bu sürüm 6 hesabın 7 gönderisine dayanıyor: @Gilly_Capper, @Heavygambler, @TheSystemsBets, @MrMagicsPicks, @DRFGrening ve @juandfaneite. 5, 6 ve 7. koşular için X&#x27;te güncel yorumlu paylaşım bulunamadı; o koşulara tahmin yazılmadı.<br>Kullanılmayanlar: canlı yayın/izlenme duyuruları (@RazorSharpPicks, @SportsMoney_Net), İspanyolca/Portekizce abonelik tanıtımları (@Leandrocar55846, @vipbetven, @LiderKenny, @los300finales ve &#x27;Yapay Zeka ile yapıldı&#x27; etiketli @audiohipismo), sadece numara listesi paylaşanlar (@JLDangeloDuran, @Chi33198Jos, @rafael_pac37735, @JJPignoloni), kupon/promosyon gönderileri (@OnurBukey, @LongshotMaster, @Somobomb18) ve seçimleri &#x27;Daha fazla göster&#x27;de kesilen @ThoroQuant (yalnızca &#x27;A: #8&#x27; görünüyor, at adı yok). Analiz metni olmayan kart/link paylaşımları (@ArmchairHndcp, @WinningAngle, @lauren_schaap, @thestaggieman, @InTheMoneyMedia) da kaynak yapılmadı.<br>At ismi doğrulaması: TJK kadrosunda bulunmayan isimler taşınmadı. @TheNYRA&#x27;nın 6. koşu galibi AMELIA&#x27;S ECHO ve gece koşusu galibi GO DHARMA, @joesantos_33&#x27;ün açılışta andığı Aerial Affair kadroda yer almadığı için rapora alınmadı. @DRFGrening&#x27;in açılış galibi #7 FIVEDOLLARSFORSOX ise kadroyla birebir eşleşti. Rapor arşiv niteliğinde: 1. koşunun sonucu derleme sırasında X&#x27;te paylaşılmış durumdaydı.</p><p class='kart'>Kart özeti · 9 koşu · X'te yorumlu analiz bulunan: 6</p><table><thead><tr><th>Koşu</th><th>Saat</th><th>Mesafe / Pist</th><th>X'in işaret ettiği</th><th>Oran</th><th>Zorluk</th></tr></thead><tbody><tr><td class='num'>1</td><td>19.40</td><td>1700m Tapeta</td><td>#8 FLEET N READY</td><td class='num'>5/2</td><td></td></tr><tr><td class='num'>2</td><td>20.10</td><td>1100m Tapeta</td><td>#6 BOSUN</td><td class='num'>5/2</td><td></td></tr><tr><td class='num'>3</td><td>20.39</td><td>1200m Tapeta</td><td>#4 VEKOMANCER</td><td class='num'>7/2</td><td>⚠ Zor / denk</td></tr><tr><td class='num'>4</td><td>21.08</td><td>1700m Tapeta</td><td>#6 TOUGH STREET</td><td class='num'>8/1+</td><td></td></tr><tr><td class='num'>5</td><td>21.38</td><td>1200m Tapeta</td><td>-</td><td class='num'>-</td><td></td></tr><tr><td class='num'>6</td><td>22.08</td><td>1200m Tapeta</td><td>-</td><td class='num'>-</td><td></td></tr><tr><td class='num'>7</td><td>22.38</td><td>1700m Tapeta</td><td>-</td><td class='num'>-</td><td></td></tr><tr><td class='num'>8</td><td>23.09</td><td>1700m Tapeta</td><td>#5 FELIXYN</td><td class='num'>-</td><td>⚠ Zor / denk</td></tr><tr><td class='num'>9</td><td>23.40</td><td>1700m Tapeta</td><td>#6 SECURED LANDING</td><td class='num'>12/1+</td><td></td></tr></tbody></table>
+  <article class="kosu-raporu" data-kosu="1">
+    <h3>1. Koşu - 19.40 | 1700m | Tapeta | MAIDEN SATIŞ KOŞUSU</h3>
+    <ul><li><strong>Öne Çıkan Atlar:</strong> <u>#8 FLEET N READY</u> (5/2), #7 FIVEDOLLARSFORSOX (9/2)</li><li><strong>Analiz ve Tahmin Özeti:</strong><div class="analizler"><p>@MrMagicsPicks <span class="oran">(%22 · 2/9)</span> günün kartında Belmont&#x27;un ilk üç koşusunu tek gönderide veriyor; 11.40 ET açılışında <u>#8 FLEET N READY</u>&#x27;i &#x27;to win&#x27;, 5/2 sabah oranı ve %2 stake ile seçmiş. Gerekçe yazmıyor, isim + sabah oranı + stake yüzdesinden oluşan bir tercih listesi paylaşıyor.</p><p>@DRFGrening açılışı koşu sonrası aktarıyor: 220 bin dolarlık yıllık satın alımı olan #7 FIVEDOLLARSFORSOX 9/2 ile iç kulvardan &#x27;battling back&#x27; (geri dönerek) 16 bin dolarlık maiden claiming koşusunu kazandı; jokey @jockeyfranco, ahır @clementstable / @westpointtbred. Kadrodaki <u>#8 FLEET N READY</u>&#x27;nin koşu içindeki akıbeti X paylaşımlarında yer almıyor.</p></div></li><li><strong>Sürpriz / Dikkat Çekilenler:</strong> #7 FIVEDOLLARSFORSOX — 220 bin dolarlık satın alım, 16 bin dolarlık claiming&#x27;de iç kulvardan geri dönüşle açılışı aldı; sonuç X&#x27;te yalnızca @DRFGrening&#x27;den geldi.</li><li class="src">Kaynak: @MrMagicsPicks, @DRFGrening</li></ul>
+  </article>
+  <article class="kosu-raporu" data-kosu="2">
+    <h3>2. Koşu - 20.10 | 1100m | Tapeta | OPSİYONEL SATIŞ KOŞUSU</h3>
+    <ul><li><strong>Öne Çıkan Atlar:</strong> <u>#6 BOSUN</u> (5/2)</li><li><strong>Analiz ve Tahmin Özeti:</strong><div class="analizler"><p>@Gilly_Capper <span class="oran">(%100 · 3/3)</span> Belmont kartının &#x27;Second Best&#x27;ini 2. koşuya koyuyor: <u>#6 BOSUN</u>. Gerekçe metni paylaşımın kesilen kısmında kaldı; kartın geri kalanında değer adaylarına (R3, R4, R9) ayrı ayrı oran verdiği görülüyor, 2. koşuda tek at taahhüdü #6 BOSUN.</p><p>@MrMagicsPicks <span class="oran">(%22 · 2/9)</span> aynı ata sabah oranıyla geliyor: <u>#6 BOSUN</u> &#x27;to win&#x27;, 5/2 sabah oranı, %2 stake.</p><p>@juandfaneite kısa ve net yazıyor: 2. koşuda &#x27;Favorito CLARO&#x27; (net favori) olarak <u>#6 BOSUN</u>&#x27;u işaretliyor. Üç ayrı hesap aynı isimde buluşuyor, ayrışan bir aday yok.</p></div></li><li class="src">Kaynak: @Gilly_Capper, @MrMagicsPicks, @juandfaneite</li></ul>
+  </article>
+  <article class="kosu-raporu" data-kosu="3">
+    <h3>3. Koşu - 20.39 | 1200m | Tapeta | SATIŞ KOŞUSU</h3>
+    <ul><li><strong>Koşu Zorluğu:</strong> <u class="zor">KAYNAKLAR ÜÇE BÖLÜNMÜŞ — üç hesap üç ayrı isim veriyor (#4 VEKOMANCER 7/2, #5 MASCARA 5/1+, #11 PROUD FOOT 10/1); ayrıca TJK bülteninde #11 PROUD FOOT &#x27;Koşmaz&#x27; işaretli.</u></li><li><strong>Öne Çıkan Atlar:</strong> #4 VEKOMANCER (7/2), #5 MASCARA (5/1+), #11 PROUD FOOT (10/1)</li><li><strong>Analiz ve Tahmin Özeti:</strong><div class="analizler"><p>@Heavygambler <span class="oran">(%100 (1 örnek) · 1/1)</span> kartın en detaylı seyir notlarından birini bu koşuya yazmış: #11 PROUD FOOT (10/1) &#x27;gimmick play&#x27;. Son çıkışta çamur pistte (ki kan olarak çamura uygun değil) kapanışla öne geçip 2. olmuş; nisandaki galibiyeti verimli ama son koşularda daha zorlu rakiplerle karşılaşmış. Kötü start pozisyonuna rağmen bugün daha kolay bir grupla eşleştiğini belirtiyor. Not: TJK bülteninde #11 PROUD FOOT &#x27;Koşmaz&#x27; olarak işaretli.</p><p>@Gilly_Capper <span class="oran">(%100 · 3/3)</span> bu koşuda fiyat arıyor: #5 MASCARA 5/1 ve üzeri oranla &#x27;value play&#x27;. Metin, kartta ilginç fiyat atları olduğunu ve bariz favorilerin ötesine baktığını söylüyor.</p><p>@MrMagicsPicks <span class="oran">(%22 · 2/9)</span> ise favori tarafında: #4 VEKOMANCER &#x27;to win&#x27;, 7/2 sabah oranı, %2 stake. Gerekçe yazmıyor.</p></div></li><li><strong>Sürpriz / Dikkat Çekilenler:</strong> #11 PROUD FOOT 10/1 — çamurda kapanış yapan, bugün daha kolay grupla eşleşen isim; ancak TJK bülteninde koşmaz işaretli.</li><li class="src">Kaynak: @Heavygambler, @Gilly_Capper, @MrMagicsPicks</li></ul>
+  </article>
+  <article class="kosu-raporu" data-kosu="4">
+    <h3>4. Koşu - 21.08 | 1700m | Tapeta | SATIŞ KOŞUSU</h3>
+    <ul><li><strong>Öne Çıkan Atlar:</strong> <u>#6 TOUGH STREET</u> (8/1+)</li><li><strong>Analiz ve Tahmin Özeti:</strong><div class="analizler"><p>@Gilly_Capper <span class="oran">(%100 · 3/3)</span> Belmont kartındaki değer adaylarından birini 4. koşuya yazıyor: <u>#6 TOUGH STREET</u> 8/1 ve üzeri oranla &#x27;value play&#x27;. Gönderi, kartta ilginç fiyat atları olduğunu ve bariz favorilerin ötesine baktığını söylüyor; at bazlı gerekçe paylaşımın kesilen kısmında kaldığı için aktarılamıyor. Bu koşu için X&#x27;te ikinci bir yorumlu paylaşım bulunamadı.</p></div></li><li class="src">Kaynak: @Gilly_Capper</li></ul>
+  </article>
+  <article class="kosu-raporu" data-kosu="5">
+    <h3>5. Koşu - 21.38 | 1200m | Tapeta | MAIDEN OPSİYONEL SATIŞ KOŞUSU</h3>
+    <ul><li><strong>Öne Çıkan Atlar:</strong> <span class="no-x">Bu koşu için X üzerinde yeterli güncel analiz bulunamadı.</span></li></ul>
+  </article>
+  <article class="kosu-raporu" data-kosu="6">
+    <h3>6. Koşu - 22.08 | 1200m | Tapeta | SATIŞ KOŞUSU</h3>
+    <ul><li><strong>Öne Çıkan Atlar:</strong> <span class="no-x">Bu koşu için X üzerinde yeterli güncel analiz bulunamadı.</span></li></ul>
+  </article>
+  <article class="kosu-raporu" data-kosu="7">
+    <h3>7. Koşu - 22.38 | 1700m | Tapeta | SATIŞ KOŞUSU</h3>
+    <ul><li><strong>Öne Çıkan Atlar:</strong> <span class="no-x">Bu koşu için X üzerinde yeterli güncel analiz bulunamadı.</span></li></ul>
+  </article>
+  <article class="kosu-raporu" data-kosu="8">
+    <h3>8. Koşu - 23.09 | 1700m | Tapeta</h3>
+    <ul><li><strong>Koşu Zorluğu:</strong> <u class="zor">KAYNAKLAR İKİYE BÖLÜNMÜŞ — @TheSystemsBets #5 FELIXYN&#x27;i &#x27;günün en güçlü A&#x27;sı&#x27; ilan ederken @Heavygambler &#x27;sahada son dönemde en hızlı&#x27; diye #3 TWIRLY&#x27;yi öne alıyor; ikisi de diğerini ikinci sıraya yazıyor.</u></li><li><strong>Öne Çıkan Atlar:</strong> #3 TWIRLY (6/1), <u>#5 FELIXYN</u></li><li><strong>Analiz ve Tahmin Özeti:</strong><div class="analizler"><p>@Heavygambler <span class="oran">(%100 (1 örnek) · 1/1)</span> 8. koşuyu en detaylı analiz ettiği koşu yapmış: 3/5,1,8 kombinasyonuyla #3 TWIRLY (6/1) üzerinde duruyor; at son dönemde sahada en hızlı isim, kariyerinde 2/13 ama all-weather&#x27;da koşabildiğini zaten kanıtlamış. Son çıkışta Rudy R. Rodriguez tarafından claim edilmiş; antrenör claim sonrası %31, bu tür all-weather koşularında %24 ile at kazandırıyor. <u>#5 FELIXYN</u>&#x27;in de hızlı olduğunu ama 1/8 ve 4 ikincilikle &#x27;bridesmaid&#x27; (hep nedime) göründüğünü ekliyor.</p><p>@TheSystemsBets <span class="oran">(%100 (1 örnek) · 1/1)</span> tam tersi yönde: 10 koşuluk kartı &#x27;fast Tapeta&#x27; notuyla açıp <u>#5 FELIXYN</u>&#x27;i günün &#x27;en güçlü A&#x27;sı&#x27; ilan ediyor. Fiyat aradığı at ise 10. koşudan (TJK programında yer almayan koşu) olduğu için rapora taşınmadı.</p></div></li><li><strong>Sürpriz / Dikkat Çekilenler:</strong> #3 TWIRLY 6/1 — claim sonrası %31&#x27;lik ahır ve son dönem en hızlı derece; &#x27;A&#x27; seçkisi <u>#5 FELIXYN</u>&#x27;in karşısındaki fiyat adayı.</li><li class="src">Kaynak: @Heavygambler, @TheSystemsBets</li></ul>
+  </article>
+  <article class="kosu-raporu" data-kosu="9">
+    <h3>9. Koşu - 23.40 | 1700m | Tapeta | OPSİYONEL SATIŞ KOŞUSU</h3>
+    <ul><li><strong>Öne Çıkan Atlar:</strong> <u>#6 SECURED LANDING</u> (12/1+)</li><li><strong>Analiz ve Tahmin Özeti:</strong><div class="analizler"><p>@Gilly_Capper <span class="oran">(%100 · 3/3)</span> 9. koşuda fiyat arıyor: <u>#6 SECURED LANDING</u> 12/1 ve üzeri oranla &#x27;value play&#x27;. Metin, kartta bariz favorilerin ötesine baktığını söylüyor; at bazlı gerekçe paylaşımın kesilen kısmında kaldığı için aktarılamıyor. Bu koşu için X&#x27;te ikinci bir yorumlu paylaşım bulunamadı.</p></div></li><li class="src">Kaynak: @Gilly_Capper</li></ul>
+  </article>
+</section>
+</body></html>
