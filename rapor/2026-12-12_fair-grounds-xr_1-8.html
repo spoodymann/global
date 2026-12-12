@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+
+<style data-sp-gate>
+html.sp-locked body > *:not(#sp-gate){display:none!important}
+#sp-gate{position:fixed;inset:0;z-index:2147483647;background:var(--color-ink);display:flex;align-items:center;justify-content:center;padding:20px;color:var(--color-paper);font-family:var(--font-body)}
+.sp-kart{background:var(--color-sheet);border-top:var(--rule-bar) solid var(--color-accent);max-width:420px;width:100%;padding:var(--space-xl);color:var(--color-ink)}
+.sp-kart h1{margin:0 0 var(--space-xs);font-family:var(--font-display);font-size:var(--text-2xl);font-weight:600;letter-spacing:-0.02em;line-height:1}
+.sp-kart h1 span{color:var(--color-muted)}
+.sp-kart p{color:var(--color-muted);font-size:var(--text-sm);margin:0 0 var(--space-md)}
+.sp-kart input{width:100%;box-sizing:border-box;min-height:48px;padding:0 var(--space-md);border:var(--rule-hair) solid var(--color-muted);border-radius:0;background:var(--color-paper);color:var(--color-ink);font:400 var(--text-md)/1.4 var(--font-body)}
+.sp-kart button{margin-top:var(--space-sm);width:100%;min-height:48px;border:var(--rule-hair) solid var(--color-accent);border-radius:2px;background:var(--color-accent);color:var(--color-accent-ink);font:500 var(--text-md)/1 var(--font-display);cursor:pointer}
+.sp-kart button:hover{background:var(--color-accent-2)}
+#sp-hata{color:var(--color-error);height:16px;margin:var(--space-xs) 0 0!important;font-size:var(--text-sm)!important}
+</style>
+<script>
+(function(){
+  var TUZ='spoodyman-global-2026', OZET='6fe2b7e9b97b78674567d9f3f2bd0b3c0a7035515feffd36903261b03e6b5fcf', COOKIE='spoody_global';
+  var PATH = location.pathname.indexOf('/global/') === 0 ? '/global/' : '/';
+  function ozet(s){
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(TUZ + s))
+      .then(function(b){
+        return Array.prototype.map.call(new Uint8Array(b), function(x){
+          return ('0' + x.toString(16)).slice(-2);
+        }).join('');
+      });
+  }
+  function girisli(){
+    return document.cookie.split('; ').some(function(c){ return c === COOKIE + '=' + OZET; });
+  }
+  function ga(){
+    if(window.__sp_ga) return;
+    window.__sp_ga = 1;
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', 'G-N0CWBQ8K4X');
+    var s = document.createElement('script');
+    s.async = 1;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-N0CWBQ8K4X';
+    document.head.appendChild(s);
+  }
+  function ac(){
+    document.documentElement.classList.remove('sp-locked');
+    var g = document.getElementById('sp-gate');
+    if(g) g.remove();
+    ga();
+  }
+  if(girisli()){ ac(); return; }
+  document.documentElement.classList.add('sp-locked');
+  document.addEventListener('DOMContentLoaded', function(){
+    if(document.getElementById('sp-gate')) return;
+    var d = document.createElement('div');
+    d.id = 'sp-gate';
+    d.innerHTML = '<div class="sp-kart"><h1>SPOODYMAN <span>GLOBAL</span></h1>' +
+      '<p>Raporları görüntülemek için şifre girin.</p>' +
+      '<form id="sp-form"><input id="sp-sifre" type="password" autocomplete="current-password" placeholder="Şifre" required>' +
+      '<button type="submit">Giriş</button></form><p id="sp-hata"></p></div>';
+    document.body.appendChild(d);
+    document.getElementById('sp-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      ozet(document.getElementById('sp-sifre').value).then(function(h){
+        if(h === OZET){
+          document.cookie = COOKIE + '=' + OZET + '; path=' + PATH + '; max-age=315360000; SameSite=Lax; Secure';
+          ac();
+        } else {
+          document.getElementById('sp-hata').textContent = 'Şifre hatalı.';
+        }
+      });
+    });
+  });
+})();
+</script>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>X Analizi · Fair Grounds - 12.12.2026</title><style>
+:root{--bg:#0f1115;--card:#171a21;--line:#262b36;--tx:#e8ebf0;--dim:#9aa3b2;--acc:#6ea8fe;--warn:#f0b429;--ok:#4ade80}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 -apple-system,Segoe UI,Roboto,Arial,sans-serif;padding:26px;max-width:1600px}
+h1{font-size:24px;margin:0 0 6px}
+.meta{color:var(--dim);font-size:13px;margin:0 0 26px;border-left:3px solid var(--warn);padding-left:10px}
+section{margin-bottom:40px}
+h2{font-size:19px;border-left:4px solid var(--acc);padding-left:10px;margin:0 0 2px}
+.sub{color:var(--dim);font-size:13px;margin:0 0 14px 14px}
+.genel{background:#141821;border:1px dashed var(--line);border-radius:10px;padding:10px 14px;margin:0 0 16px;font-size:14px;color:#cfd6e2}
+article{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:13px 16px;margin-bottom:12px}
+h3{margin:0 0 8px;font-size:15.5px}
+ul{margin:0;padding-left:18px}
+li{margin:5px 0}
+strong{color:#fff}
+.tag{display:inline-block;font-size:11px;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-right:6px}
+.no-x{color:var(--warn)}
+.src{color:var(--dim);font-size:12px;margin-top:8px}
+.kart{color:var(--dim);font-size:12.5px;margin:0 0 6px}
+table + article{margin-top:16px}
+table.sonuc th{background:#16321f;color:#dfe9e2}
+table.sonuc td:nth-child(2){color:var(--ok)}
+.yorum{color:#cfd6e2;font-size:14px;border-left:3px solid var(--acc);padding-left:10px;margin:10px 0 0}
+.analizler p{margin:7px 0;padding-left:10px;border-left:2px solid var(--line)}
+.oran{color:var(--ok);font-size:12px;font-weight:700;margin-left:2px}
+.analizler p:first-child{margin-top:4px}
+.fcr{margin:18px 0;background:#f7f2df;border:3px solid #0b5d33;border-radius:14px;overflow:hidden;max-width:640px;color:#12231a}
+.fcr-head{background:linear-gradient(180deg,#13894e,#0a5a31);color:#fff;padding:12px 14px 10px;text-align:center;position:relative}
+.fcr-logo{position:absolute;left:10px;top:50%;transform:translateY(-50%);width:66px;height:46px;border-radius:50%;background:#f4ecd0;color:#0a5a31;font-size:8px;font-weight:800;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.1;padding:5px}
+.fcr-title{font-size:21px;font-weight:900;letter-spacing:.5px}
+.fcr-brand{font-size:12px;font-style:italic;color:#cfe9d8;margin-top:-2px}
+.fcr-sub{font-size:10px;letter-spacing:2px;color:#d7ecdf;margin-top:5px}
+.fcr-stats{background:#fff;padding:10px;display:flex;gap:12px;justify-content:center;align-items:center;font-size:13px;color:#0a5a31;border-bottom:2px solid #e3dcc0}
+.fcr-stats b{font-size:15px}
+.fcr-stats i{color:#c9c2a5;font-style:normal}
+.fcr-rows{padding:6px 8px}
+.fcr-row{display:grid;grid-template-columns:36px 1fr 118px 46px;gap:6px;align-items:center;padding:7px 6px;border-radius:8px;background:#fdfaf0;margin:4px 0;border:1px solid #ece5cd}
+.fcr-row:nth-child(even){background:#f5f0dd}
+.fcr-n{font-weight:900;color:#0a8a45;font-size:13px}
+.fcr-l1{display:flex;align-items:center;gap:6px;font-weight:800;font-size:13px}
+.fcr-surf{font-size:8.5px;font-weight:800;padding:1px 5px;border-radius:3px;background:#2b2b2b;color:#fff;letter-spacing:.5px}
+.fcr-surf.turf{background:#1f8f4e}
+.fcr-surf.off-turf{background:#2f7f6f}
+.fcr-l2{font-size:10px;color:#6b6552;font-weight:600}
+.fcr-win{display:flex;align-items:center;gap:6px;margin-top:2px;font-size:12px}
+.fcr-tag{background:#0f9d58;color:#fff;font-size:9px;font-weight:800;padding:1px 6px;border-radius:3px}
+.fcr-amt{color:#0f7a3d;font-weight:900}
+.fcr-at{font-size:11.5px}
+.fcr-tep{display:flex;gap:3px;justify-content:flex-end;flex-wrap:wrap}
+.fcr-c{width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10.5px;font-weight:800;border:2px solid #cfc7a9;background:#fff;color:#222}
+.fcr-c.yellow{background:#f4c20d}
+.fcr-c.green{background:#3fae5a;color:#fff}
+.fcr-c.blue{background:#2f80ed;color:#fff}
+.fcr-c.red{background:#e23b3b;color:#fff}
+.fcr-c.black{background:#1b1b1b;color:#fff}
+.fcr-c.white{background:#fff}
+.fcr-c.purple{background:#8b5cf6;color:#fff}
+.fcr-c.orange{background:#f97316;color:#fff}
+.fcr-confcell{text-align:right}
+.fcr-conf{font-size:10px;letter-spacing:0}
+.fcr-star{color:#d9d2b8}
+.fcr-star.on{color:#e8a90c}
+.fcr-foot{background:#0a5a31;color:#e8f2ea;font-size:10px;letter-spacing:1px;padding:8px 12px;text-align:center}
+u{text-decoration:underline;text-decoration-color:var(--acc);text-decoration-thickness:2px;text-underline-offset:3px;color:#fff}
+u.zor{text-decoration-color:var(--warn);color:var(--warn)}
+</style></head>
+<body>
+<h1>X Analizi · Fair Grounds - 12.12.2026</h1>
+<p class="meta">Rapor yalnızca X (Twitter) paylaşımlarındaki bilgilerden üretilmiştir. TJK verisi sadece kapsam ve saat için kullanıldı; TJK tabanlı tahmin yazılmadı. Yeterli paylaşım bulunmayan koşularda tahmin üretilmemiştir.</p>
+
+<section class="ulke-bolumu" data-ulke="ABD" data-hipodrom="Fair Grounds" data-tarih="12.12.2026">
+  <h2>ABD - Fair Grounds (12.12.2026) | 1. Koşu: 22.04 | Hazırlık Başlangıcı: 20.04</h2>
+  <p class="sub">8 koşu · Saatler TS (UTC+3) · Kaynak: @kriptolllloji akışı (Takip Edilenler + Sana Özel)</p>
+  <p class="genel">TJK günlük programında Fair Grounds&#x27;ın 8 koşusu listeleniyor (22.04–01.48 TS). Sahadaki kart ise Louisiana Champions Day nedeniyle 10 koşu (ilk start yerel saatle 12.00 CT = 21.00 TS). TJK numaralandırması X/Fair Grounds numaralandırmasından 2 geriden geliyor: TJK 1. koşu = X R3, TJK 8. koşu = X R10. Eşleşme at isimleriyle tek tek doğrulandı: @Heavygambler&#x27;ın &#x27;Race 4&#x27; dediği #3 CAJUN CAVIAR TJK 2. koşuda, @JoeyDaKRacing&#x27;in &#x27;race 6 of 10&#x27; dediği #2 TOUCHUPONASTAR TJK 4. koşuda, @fairgroundsnola&#x27;nın Sweet Hodges Sprint için sevdiği #4 DAPPER MOON TJK 6. koşuda, #3 HES STEELIN MYLADY TJK 8. koşuda. Saat doğrulaması da tutuyor: @formlinenews&#x27;un &#x27;Pick 6 race 5&#x27;te 2:08&#x27; notu X R5 = TJK 3. koşu (23.08) ile örtüşüyor.<br>@rafael_pac37735&#x27;in çekilen atlar listesi eşleştirmeyi birebir kilitliyor: X R3&#x27;te 4-7 = TJK 1. koşuda #4 CLEARLY MY STAR ve #7 JOJO BEAN (ikisi de TJK bülteninde &#x27;Koşmaz&#x27;), X R5&#x27;te 4-12 = TJK 3. koşuda #4 TENSAS CAMP ROAD ve #12 ISLAND CABANA, X R6&#x27;da 3-4 = TJK 4. koşuda #3 MANGUM ve #4 LETMIKEFIGUREITOUT, X R7&#x27;de 2-6 = TJK 5. koşuda #2 PEGASO ve #6 WICKED SECRET. Dört eşleşmenin tamamı TJK &#x27;Koşmaz&#x27; işaretleriyle aynı. X R1 ve R2 TJK programında yok; bu iki koşuya ait paylaşımlar (ör. @liam_ottley&#x27;in &#x27;Fair Grounds R1#5&#x27; notu) rapora taşınmadı.<br>Tarama: @kriptolllloji hesabında Takip Edilenler akışı 297, Sana Özel akışı 256 gönderi; ayrıca Fair Grounds araması 57 gönderi tarandı. Gönderi tarihleri göreli etiketlere güvenilmeden gönderi kimliğindeki mutlak zaman damgasından doğrulandı (etiketler bu çekimde tutarsız görünüyor); 11 Aralık ve öncesine ait paylaşımlar (ör. @formlinenews&#x27;un TOUCHUPONASTAR önizlemesi, @fairgroundsnola&#x27;nın Early Pick 5 notu, @dennis_trusty&#x27;nin 10 Aralık tanıtımı) kullanılmadı.<br>Bu sürüm 5 hesabın 7 gönderisine dayanıyor: @Heavygambler, @JoeyDaKRacing, @fairgroundsnola (3 paylaşım), @NotCloudyAllDay ve @rafael_pac37735 (çekilen atlar). Kartın 3, 5 ve 7. koşularında gerekçeli güncel paylaşım bulunamadı; bu koşulara tahmin yazılmadı. Koşular 22.04&#x27;te başlıyor, rapor yarış öncesi hazırlandı.<br>Kullanılmayanlar: canlı yayın/izlenme ve kupon tanıtımları (@1stbet, @Xpressbet, @MhjPicks, @theponypaper, @bitalih_tr, @DergisiYaris, @QandASportsZone, @JoeQuills, @formlinenews&#x27;un jackpot notu, @fairgroundsnola&#x27;nın kokteyl/Fan Day duyuruları), yalnızca numara dizisi verenler (@liam_ottley, @YarislarYabanci&#x27;nın altılı listesi), &#x27;Yapay Zeka ile yapıldı&#x27; etiketli veya AI üretimi yorum paylaşanlar (@CikiCikiBaBaAI, @allchalkai) ve İspanyolca abonelik tanıtımları (@DiegoABelloTor1). @YourBettingNews, @liam_ottley ve @QandASportsZone yalnızca link/görsel paylaştığı için yorum metni olmadan kullanılmadı.</p><p class='kart'>Kart özeti · 8 koşu · X'te yorumlu analiz bulunan: 5</p><table><thead><tr><th>Koşu</th><th>Saat</th><th>Mesafe / Pist</th><th>X'in işaret ettiği</th><th>Oran</th><th>Zorluk</th></tr></thead><tbody><tr><td class='num'>1</td><td>22.04</td><td>1700m Çim</td><td>#2 UNO PEA</td><td class='num'>-</td><td></td></tr><tr><td class='num'>2</td><td>22.36</td><td>1200m Kum</td><td>#3 CAJUN CAVIAR</td><td class='num'>-</td><td></td></tr><tr><td class='num'>3</td><td>23.08</td><td>1600m Çim</td><td>-</td><td class='num'>-</td><td></td></tr><tr><td class='num'>4</td><td>23.40</td><td>1800m Kum</td><td>#2 TOUCHUPONASTAR</td><td class='num'>-</td><td></td></tr><tr><td class='num'>5</td><td>00.12</td><td>1600m Çim</td><td>-</td><td class='num'>-</td><td></td></tr><tr><td class='num'>6</td><td>00.44</td><td>1200m Kum</td><td>#4 DAPPER MOON</td><td class='num'>-</td><td></td></tr><tr><td class='num'>7</td><td>01.16</td><td>1700m Çim</td><td>-</td><td class='num'>-</td><td></td></tr><tr><td class='num'>8</td><td>01.48</td><td>1200m Kum</td><td>#3 HES STEELIN MYLADY</td><td class='num'>-</td><td>⚠ Zor / denk</td></tr></tbody></table>
+  <article class="kosu-raporu" data-kosu="1">
+    <h3>1. Koşu - 22.04 | 1700m | Çim</h3>
+    <ul><li><strong>Öne Çıkan Atlar:</strong> <u>#2 UNO PEA</u></li><li><strong>Analiz ve Tahmin Özeti:</strong><div class="analizler"><p>@NotCloudyAllDay 12 Aralık kartı için yazdığı &#x27;THE WATCH&#x27; notunda Fair Grounds&#x27;ın 3. koşusunu (TJK 1. koşu) antrenör takibi olarak işaretliyor: &#x27;R3 – Trainer Watch – Munoz Cano – <u>#2 UNO PEA</u>&#x27;. Yani gerekçe atın kendi formu değil, Munoz Cano&#x27;nun o günkü niyeti; notta tempo/seyir veya pist yorumu yok. Bu, koşu için bulunan tek güncel paylaşım; ikinci bir bağımsız analist yok.</p></div></li><li class="src">Kaynak: @NotCloudyAllDay</li></ul>
+  </article>
+  <article class="kosu-raporu" data-kosu="2">
+    <h3>2. Koşu - 22.36 | 1200m | Kum</h3>
+    <ul><li><strong>Öne Çıkan Atlar:</strong> <u>#3 CAJUN CAVIAR</u></li><li><strong>Analiz ve Tahmin Özeti:</strong><div class="analizler"><p>@Heavygambler <span class="oran">(%100 (1 örnek) · 1/1)</span> koşuyu seyir (trip) tarafından okuyor ve X kartının 4. koşusu (TJK 2. koşu) için tek isim veriyor: &#x27;<u>#3 CAJUN CAVIAR</u> buradaki en hızlı at. Son çıkışta favoriydi, startta sıkıştı ve o gün bütün kazananların iki boy içinde kaldığı, yani bias&#x27;a karşı koşulan bir günde kapanmak zorunda kaldı. Buna rağmen öne geçmek için büyük bir hamle yaptı ve üç kafa farklı foto-finish&#x27;te kaybetti. Daha önce 4 ve 7&#x27;yi yenmişti. Bir şansı daha hak ediyor.&#x27; Atın daha önce yendiği 4 ve 7 numaralar, TJK kadrosundaki #4 COPPER KEY ve #7 MO CANTHARUS ile birebir örtüşüyor; yani not bu koşuya ait. Oran paylaşımda verilmemiş.</p></div></li><li class="src">Kaynak: @Heavygambler</li></ul>
+  </article>
+  <article class="kosu-raporu" data-kosu="3">
+    <h3>3. Koşu - 23.08 | 1600m | Çim | OPSİYONEL SATIŞ KOŞUSU</h3>
+    <ul><li><strong>Öne Çıkan Atlar:</strong> <span class="no-x">Bu koşu için X üzerinde yeterli güncel analiz bulunamadı.</span></li></ul>
+  </article>
+  <article class="kosu-raporu" data-kosu="4">
+    <h3>4. Koşu - 23.40 | 1800m | Kum</h3>
+    <ul><li><strong>Öne Çıkan Atlar:</strong> <u>#2 TOUCHUPONASTAR</u></li><li><strong>Analiz ve Tahmin Özeti:</strong><div class="analizler"><p>@JoeyDaKRacing (Joe Kristufek) Louisiana Champions Day kartında tek bir ismi öne çıkarıyor: &#x27;<u>#2 TOUCHUPONASTAR</u>, yıldızların en parlağı, klasikte üst üste beşinci kez koşuyor&#x27; diyor ve X kartının 6. koşusunu (TJK 4. koşu, 1800 m kum) işaret ediyor. Gerekçe at bazlı: seri galibiyet geçmişi ve günün en üst seviye klasik koşusu. Paylaşımda sabah oranı verilmemiş; ayrıca kendi seçimlerinin fairgroundsracecourse.com üzerinde yayınlandığını belirtiyor.</p><p>@fairgroundsnola aynı hesabın Crescent City 6 kuponunu aktarıyor: &#x27;@JoeyDaKRacing <u>#2 TOUCHUPONASTAR</u> ve #3 HES STEELIN MYLADY&#x27;ye yükleniyor, diğer ayaklarda değer arayan açık bir kupon kuruyor.&#x27; Yani bu koşuda tek at taahhüdü net; kuponda geçen #3 HES STEELIN MYLADY ise TJK 8. koşunun (X R10) atı ve ayrı bir bacak.</p></div></li><li class="src">Kaynak: @JoeyDaKRacing, @fairgroundsnola</li></ul>
+  </article>
+  <article class="kosu-raporu" data-kosu="5">
+    <h3>5. Koşu - 00.12 | 1600m | Çim | OPSİYONEL SATIŞ KOŞUSU</h3>
+    <ul><li><strong>Öne Çıkan Atlar:</strong> <span class="no-x">Bu koşu için X üzerinde yeterli güncel analiz bulunamadı.</span></li></ul>
+  </article>
+  <article class="kosu-raporu" data-kosu="6">
+    <h3>6. Koşu - 00.44 | 1200m | Kum</h3>
+    <ul><li><strong>Öne Çıkan Atlar:</strong> <u>#4 DAPPER MOON</u></li><li><strong>Analiz ve Tahmin Özeti:</strong><div class="analizler"><p>@fairgroundsnola &#x27;Louisiana Champions Day Signature Plays&#x27; paylaşımında @JoeyDaKRacing&#x27;in 125.000 dolarlık Sweet Hodges Sprint&#x27;te &#x27;<u>#4 DAPPER MOON</u>&#x27;u sevdiğini yazıyor (X R8 = TJK 6. koşu, 1200 m kum). Paylaşım kısa: oran ve at bazlı ek gerekçe (tempo, jokey, pist) verilmemiş, tercih doğrudan analistin adına atfen aktarılmış.</p></div></li><li class="src">Kaynak: @fairgroundsnola</li></ul>
+  </article>
+  <article class="kosu-raporu" data-kosu="7">
+    <h3>7. Koşu - 01.16 | 1700m | Çim</h3>
+    <ul><li><strong>Öne Çıkan Atlar:</strong> <span class="no-x">Bu koşu için X üzerinde yeterli güncel analiz bulunamadı.</span></li></ul>
+  </article>
+  <article class="kosu-raporu" data-kosu="8">
+    <h3>8. Koşu - 01.48 | 1200m | Kum</h3>
+    <ul><li><strong>Koşu Zorluğu:</strong> <u class="zor">DENK / KUPON AÇIK BIRAKILMIŞ — kaynak bu bacağı tek ata bağlamıyor; &#x27;diğer ayaklarda değer arayan&#x27; açık bir kupondan söz ediliyor.</u></li><li><strong>Öne Çıkan Atlar:</strong> <u>#3 HES STEELIN MYLADY</u></li><li><strong>Analiz ve Tahmin Özeti:</strong><div class="analizler"><p>@fairgroundsnola&#x27;nın Crescent City 6 paylaşımı bu bacağı da kapsıyor: @JoeyDaKRacing&#x27;in &#x27;<u>#3 HES STEELIN MYLADY</u>&#x27;yi öne aldığı, ancak kuponu tek ata bağlamadığı, diğer ayaklarda değer aradığı yazılıyor (X R10 = TJK 8. koşu, 1200 m kum). At bazlı tempo/seyir gerekçesi paylaşılmamış; tercih kupon kurgusu içinde verilmiş.</p></div></li><li class="src">Kaynak: @fairgroundsnola</li></ul>
+  </article>
+</section>
+</body></html>
