@@ -183,16 +183,19 @@ def tarih_tr(d: date) -> str:
 
 
 def kart(r: dict) -> str:
-    baslik = f"{r['pist']} {tarih_tr(r['tarih'])}"
+    xr = "-xr_" in r["dosya"].name
+    baslik = ("X Analizi · " if xr else "") + f"{r['pist']} {tarih_tr(r['tarih'])}"
     if r["aralik"]:
         baslik += f", {r['aralik']}. Koşular"
     if r["yorum"]:
         baslik += ", Yorum"
+    aciklama = ("X (Twitter) kaynaklı yorumlu analiz ve tahminler." if xr
+                else ACIKLAMA.get(r["tur"], "Güncel yarış raporu."))
     return (
         f'<article class="card" data-ulke="{html.escape(r["ulke"])}">\n'
         f'  <div class="meta"><span class="tag">{html.escape(ULKE_ADI.get(r["ulke"], r["ulke"]))}</span><span>{tarih_tr(r["tarih"])}</span></div>\n'
         f'  <h3><a href="rapor/{html.escape(r["dosya"].name)}">{html.escape(baslik)}</a></h3>\n'
-        f'  <p class="desc">{html.escape(ACIKLAMA.get(r["tur"], "Güncel yarış raporu."))}</p>\n'
+        f'  <p class="desc">{html.escape(aciklama)}</p>\n'
         f'</article>\n'
     )
 
