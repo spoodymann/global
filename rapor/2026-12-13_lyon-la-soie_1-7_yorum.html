@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+
+<style data-sp-gate>
+html.sp-locked body > *:not(#sp-gate){display:none!important}
+#sp-gate{position:fixed;inset:0;z-index:2147483647;background:var(--color-ink);display:flex;align-items:center;justify-content:center;padding:20px;color:var(--color-paper);font-family:var(--font-body)}
+.sp-kart{background:var(--color-sheet);border-top:var(--rule-bar) solid var(--color-accent);max-width:420px;width:100%;padding:var(--space-xl);color:var(--color-ink)}
+.sp-kart h1{margin:0 0 var(--space-xs);font-family:var(--font-display);font-size:var(--text-2xl);font-weight:600;letter-spacing:-0.02em;line-height:1}
+.sp-kart h1 span{color:var(--color-muted)}
+.sp-kart p{color:var(--color-muted);font-size:var(--text-sm);margin:0 0 var(--space-md)}
+.sp-kart input{width:100%;box-sizing:border-box;min-height:48px;padding:0 var(--space-md);border:var(--rule-hair) solid var(--color-muted);border-radius:0;background:var(--color-paper);color:var(--color-ink);font:400 var(--text-md)/1.4 var(--font-body)}
+.sp-kart button{margin-top:var(--space-sm);width:100%;min-height:48px;border:var(--rule-hair) solid var(--color-accent);border-radius:2px;background:var(--color-accent);color:var(--color-accent-ink);font:500 var(--text-md)/1 var(--font-display);cursor:pointer}
+.sp-kart button:hover{background:var(--color-accent-2)}
+#sp-hata{color:var(--color-error);height:16px;margin:var(--space-xs) 0 0!important;font-size:var(--text-sm)!important}
+</style>
+<script>
+(function(){
+  var TUZ='spoodyman-global-2026', OZET='6fe2b7e9b97b78674567d9f3f2bd0b3c0a7035515feffd36903261b03e6b5fcf', COOKIE='spoody_global';
+  var PATH = location.pathname.indexOf('/global/') === 0 ? '/global/' : '/';
+  function ozet(s){
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(TUZ + s))
+      .then(function(b){
+        return Array.prototype.map.call(new Uint8Array(b), function(x){
+          return ('0' + x.toString(16)).slice(-2);
+        }).join('');
+      });
+  }
+  function girisli(){
+    return document.cookie.split('; ').some(function(c){ return c === COOKIE + '=' + OZET; });
+  }
+  function ga(){
+    if(window.__sp_ga) return;
+    window.__sp_ga = 1;
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', 'G-N0CWBQ8K4X');
+    var s = document.createElement('script');
+    s.async = 1;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-N0CWBQ8K4X';
+    document.head.appendChild(s);
+  }
+  function ac(){
+    document.documentElement.classList.remove('sp-locked');
+    var g = document.getElementById('sp-gate');
+    if(g) g.remove();
+    ga();
+  }
+  if(girisli()){ ac(); return; }
+  document.documentElement.classList.add('sp-locked');
+  document.addEventListener('DOMContentLoaded', function(){
+    if(document.getElementById('sp-gate')) return;
+    var d = document.createElement('div');
+    d.id = 'sp-gate';
+    d.innerHTML = '<div class="sp-kart"><h1>SPOODYMAN <span>GLOBAL</span></h1>' +
+      '<p>Raporları görüntülemek için şifre girin.</p>' +
+      '<form id="sp-form"><input id="sp-sifre" type="password" autocomplete="current-password" placeholder="Şifre" required>' +
+      '<button type="submit">Giriş</button></form><p id="sp-hata"></p></div>';
+    document.body.appendChild(d);
+    document.getElementById('sp-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      ozet(document.getElementById('sp-sifre').value).then(function(h){
+        if(h === OZET){
+          document.cookie = COOKIE + '=' + OZET + '; path=' + PATH + '; max-age=315360000; SameSite=Lax; Secure';
+          ac();
+        } else {
+          document.getElementById('sp-hata').textContent = 'Şifre hatalı.';
+        }
+      });
+    });
+  });
+})();
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lyon la Soie — 13 Aralık 2026</title>
+<style>
+  :root{
+    --kirmizi:#b00020; --kirmizi-acik:#fdecec;
+    --turuncu:#8a5a00; --turuncu-acik:#fff3cd;
+    --yesil:#1f6b3a; --yesil-acik:#eaf5ee;
+    --mavi:#1f5f99; --mavi-acik:#eef5fb;
+    --mor:#5b2d8e; --mor-acik:#f3ecfa;
+    --cizgi:#ddd; --metin:#222; --soluk:#666;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:28px 16px 60px;background:#f4f5f7;color:var(--metin);font-family:"Segoe UI",Arial,sans-serif;line-height:1.5}
+  .wrap{max-width:1120px;margin:0 auto}
+  h1{font-size:26px;margin:0 0 6px}
+  .sub{color:var(--soluk);margin:0 0 18px}
+  .legend{background:#fff;border:1px solid var(--cizgi);border-radius:10px;padding:12px 14px;margin-bottom:18px;font-size:14px}
+  .legend-row{display:flex;align-items:center;gap:8px;margin:4px 0}
+  .legend-red{display:inline-block;width:18px;height:18px;background:var(--kirmizi-acik);border-left:4px solid var(--kirmizi)}
+  .legend-hidden{display:inline-block;background:var(--turuncu-acik);color:var(--turuncu);padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .race{background:#fff;border:1px solid var(--cizgi);border-radius:12px;padding:20px;margin:0 0 22px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+  .race h2{font-size:21px;margin:0 0 4px}
+  .race .meta{color:var(--soluk);font-size:14px;margin:0 0 14px}
+  .summary{list-style:none;padding:12px 14px;margin:0 0 16px;background:#f8f9fb;border:1px solid #e4e7ec;border-radius:8px}
+  .summary li{margin:5px 0;font-size:14px}
+  .summary strong{color:#111}
+  .verdict{border-left:4px solid var(--yesil);background:var(--yesil-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 12px;font-size:14px}
+  .verdict strong{color:var(--yesil)}
+  .atrview{border-left:4px solid var(--mavi);background:var(--mavi-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 12px;font-size:14px}
+  .atrview strong{color:var(--mavi)}
+  .atrview p.atr-uzman-secim{color:var(--soluk);font-size:13px;margin-top:8px}
+  .wire{border-left:4px solid var(--mor);background:var(--mor-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 16px;font-size:14px}
+  .wire strong{color:var(--mor)}
+  .verdict p,.atrview p,.wire p{margin:6px 0}
+  .verdict p:first-of-type,.atrview p:first-of-type,.wire p:first-of-type{margin-top:8px}
+  h3{font-size:16px;margin:18px 0 10px}
+  table{width:100%;border-collapse:collapse;margin-top:8px;font-size:14px}
+  th,td{padding:8px 10px;border-bottom:1px solid #e7e7e7;text-align:left;vertical-align:top}
+  th{background:#2f3337;color:#fff;font-weight:600}
+  td:nth-child(1),td:nth-child(3),td:nth-child(4){white-space:nowrap}
+  tr.popular td{color:var(--kirmizi);background:var(--kirmizi-acik);font-weight:600}
+  tr.popular td:first-child{border-left:4px solid var(--kirmizi)}
+  .hidden{display:inline-block;background:var(--turuncu-acik);color:var(--turuncu);padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .nr{color:#888;text-decoration:line-through}
+  .note{font-size:13px;color:var(--soluk);margin-top:10px}
+  .cupon{background:#fff;border:2px solid #2f3337;border-radius:12px;padding:20px;margin:0 0 22px}
+  .cupon h2{font-size:21px;margin:0 0 10px}
+  .cupon table{font-size:14px}
+  .src{font-size:12px;color:var(--soluk);margin-top:18px;text-align:center}
+  @media (max-width:720px){
+    body{padding:16px 8px 40px}
+    .race,.cupon{padding:14px}
+    table{font-size:12px}
+    th,td{padding:6px}
+  }
+  .race h2{font-size:19px;color:#222;font-weight:700;margin:0 0 6px}
+  .analiz{padding:10px 12px;background:#f7f9fb;border-left:3px solid #2f6f4f;margin:8px 0 10px}
+  .analiz p{margin:6px 0}
+  .analiz .etiket{font-weight:700;color:#2f6f4f;font-size:12.5px}
+  .analiz strong{color:#000}
+  .banko{background:#eaf5ee;border-left:4px solid #1f6b3a;padding:9px 12px;margin:0 0 12px;font-size:14px}
+  .banko strong{color:#14512b}
+  .fr{color:#1f5f99;font-weight:600;white-space:nowrap}
+  .ozet{margin:0 0 22px}
+  .ozet h2{font-size:18px;margin:0 0 8px}
+  table td:nth-child(1),table td:nth-child(4){white-space:nowrap}
+  .olbg{margin-top:16px;border-top:1px solid #e4e7ec;padding-top:12px}
+  .olbg h4{font-size:15px;margin:0 0 8px}
+  .olbg-ozet{background:#f8f9fb;border:1px solid #e4e7ec;border-radius:8px;padding:10px 12px;font-size:13px;margin:0 0 10px}
+  .olbg-at{border-top:1px dashed #e4e7ec;padding:9px 0 7px}
+  .olbg-at:first-of-type{border-top:0;padding-top:0}
+  .olbg-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:14px}
+  .olbg-head strong{color:#000}
+  .olbg-oran{font-weight:700;white-space:nowrap}
+  .olbg-yorum{font-size:13px;margin:4px 0 0}
+  .olbg-yorum strong{color:#111}
+  .olbg-bos{min-height:18px;border-bottom:1px dashed #e4e7ec;margin-top:4px}
+  .tipster-secimler{margin-top:22px;border-top:2px solid #1f6b3a;padding-top:12px;font-size:14px}
+   .tipster-secimler>h4{font-size:16px;color:#14512b;margin:0 0 8px}
+   .tipster-secimler p{margin:5px 0;line-height:1.6}
+   .tipster-secimler strong{color:#14512b}
+</style>
+<style>.dikkat{color:#ff5f6d;font-weight:700}</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Lyon la Soie — 13 Aralık 2026</h1>
+  <p class="sub">Fransa · 7 koşu · TSİ saatleriyle · Lyon la Soie kum pisti (sable fibré, sağ el) · handikap, ilk galibiyet ve şartlı koşular</p>
+  <div class="legend">
+    <div class="legend-row">Kırmızı satır = Oddschecker “Most Popular Bets” (gerçek bahis popülerliği).</div>
+    <div class="legend-row">Mavi “FR oy” = Equidia topluluğunun birincilik oyu (yalnızca ilk üç aday).</div>
+    <div class="legend-row">“Banko” = Canalturf BASE / ZEturf 1. sıra / Equidia Bases; kaynak adı belirtilir.</div>
+    <div class="legend-row">“<span class="dikkat">dikkat</span>” geçen yerler kırmızı ve kalındır; at adları “no - At İsmi” biçimindedir.</div>
+    <div class="legend-row">Oranlar Oddschecker en iyi ondalık fiyatıdır; N/R varsa tablo altında oran “—” olur.</div>
+  </div>
+  <section class="ozet">
+    <h2>Banko özeti — kim kimi öneriyor?</h2>
+    <table>
+      <thead><tr><th>Koşu</th><th>Canalturf</th><th>ZEturf</th><th>Equidia</th><th>Ortak</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>1 - ALMIRO</td><td>5 - ALLURRE</td><td>1 - ALMIRO, 10 - VINGT SEPT</td><td>1 - ALMIRO (Canalturf, Equidia)</td></tr>
+        <tr><td>2</td><td>13 - SICILIA</td><td>12 - MR RIEM</td><td>2 - MASINDHAL, 6 - MOWGLI</td><td>—</td></tr>
+        <tr><td>3</td><td>12 - CASH RULER</td><td>2 - FOLLOW YOU</td><td>2 - FOLLOW YOU, 8 - VINO</td><td>2 - FOLLOW YOU (ZEturf, Equidia)</td></tr>
+        <tr><td>4</td><td>3 - CITOYEN</td><td>10 - MARAKANA</td><td>3 - CITOYEN</td><td>3 - CITOYEN (Canalturf, Equidia)</td></tr>
+        <tr><td>5</td><td>5 - ASAKI</td><td>1 - LAETIBEY</td><td>1 - LAETIBEY, 3 - PICCOLO ANGELO</td><td>1 - LAETIBEY (ZEturf, Equidia)</td></tr>
+        <tr><td>6</td><td>2 - CAPITAINE CHARLIE</td><td>7 - L'APPARITION</td><td>7 - L'APPARITION, 2 - CAPITAINE CHARLIE</td><td>2 ve 7 (üç kaynak)</td></tr>
+        <tr><td>7</td><td>5 - VICTOR VITAE</td><td>3 - KOMET CHOP</td><td>5 - VICTOR VITAE, 3 - KOMET CHOP</td><td>5 ve 3 (üç kaynak)</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>1. Koşu — 18:07</h2>
+    <p class="meta">2150 m · Handikap (1. bölüm, Classe 3) · 4 yaş ve üstü · Réf. +23,5 · 11 at</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>Lyon La Soie'nin sentetik kum pistindeki 2150 metrelik Prix de la Tour de Salvagny'de, son çıkışıyla <span class="dikkat">dikkat</span> çeken <strong>1 - ALMIRO</strong>, bu tür handikaplarda gösterdiği ölçülebilir istikrar ve bu seviyedeki kanıtlanmış rekabetçiliği sayesinde sağlam bir temel oluşturuyor. İstikrarlı şanslar bölümünde <strong>4 - ARTURO</strong>, son iki galibiyetle desteklenen güncel formunu teyit ediyor; <strong>5 - ALLURRE</strong> bu tür bir zeminde 33,5 değerinde güvence sunuyor ve <strong>9 - BLUFF</strong>, arka arkaya gelen birkaç iyi derecenin ardından 50 kilo taşıyarak tablonun altındaki elverişli konumundan yararlanıyor. Sürpriz adayları tarafında <strong>6 - SWISS MONEY</strong> sentetik kumda az önce ikna edici bir ikincilik aldı, <strong>2 - HUNGRY HEART</strong> en son startında kazandı ve <strong>7 - DENIA</strong>, koşu seçici geçerse kombinasyonun sonunda araya girebilmek için gereken tecrübeye sahip.</p>
+      <p>Form basamağı tırmanışta olan tecrübeli <strong>5 - ALLURRE</strong>'un bu handikapta oynayacak güzel bir kâğıdı var. İstikrarlı <strong>1 - ALMIRO</strong> ve <strong>9 - BLUFF</strong>, Maxime Cesandri'nin atına karşı muhalefeti yönetecek. Şu an tam formunda olan <strong>4 - ARTURO</strong>, en iyi haline dönmüş <strong>2 - HUNGRY HEART</strong> ve bu tür bir kadroda vazgeçilmez olan <strong>6 - SWISS MONEY</strong> de rağbet görecek. Yakın zamanda bu pistte kazandığı için ağırlık cezası almasına rağmen <strong>10 - VINGT SEPT</strong> potansiyel bir bozguncu.</p>
+      <p><strong>1 - ALMIRO</strong> artık elverişli bir değere çekilmiş durumda ve Lyon parkurundan hoşlanması bekleniyor; yeniden kazanmaya başlayabilir. 1 Aralık'ta klasik mesafede çok rahat kazanan <strong>10 - VINGT SEPT</strong>, muhtemelen bununla yetinmeyecek. Ekonomik bir yarış seyriyle <strong>5 - ALLURRE</strong> kesinlikle yeniden adından söz ettirebilir. Artık daha yüklü olan tecrübeli <strong>4 - ARTURO</strong> ise podyum için hâlâ çok rekabetçi.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf ve Equidia — <strong>1 - ALMIRO</strong> (Equidia ayrıca <strong>10 - VINGT SEPT</strong>).</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>ALMIRO</td><td>GRANDIN MAR.</td><td>5</td><td class="fr">45%</td></tr>
+        <tr><td>2</td><td>HUNGRY HEART</td><td>LABATE BRY.</td><td>10</td><td class="fr"></td></tr>
+        <tr><td>3</td><td>HAPPY VALENTINE</td><td>MOLINS MME AMB.</td><td>9,5</td><td class="fr"></td></tr>
+        <tr><td>4</td><td>ARTURO</td><td>ORANI ANT.</td><td>6,5</td><td class="fr">18%</td></tr>
+        <tr><td>5</td><td>ALLURRE</td><td>PROVOST D.</td><td>6,5</td><td class="fr"></td></tr>
+        <tr><td>6</td><td>SWISS MONEY</td><td>LEFEBVRE F.</td><td>7,5</td><td class="fr"></td></tr>
+        <tr><td>7</td><td>DENIA</td><td>TRULLIER T.</td><td>15</td><td class="fr"></td></tr>
+        <tr><td>8</td><td>SEA THE MAN</td><td>CARBONI CON.</td><td>26</td><td class="fr"></td></tr>
+        <tr><td>9</td><td>BLUFF</td><td>DUQUESNOY MME AXE.</td><td>9</td><td class="fr">16%</td></tr>
+        <tr><td>10</td><td>VINGT SEPT</td><td>CLAUDIC J.</td><td>6</td><td class="fr"></td></tr>
+        <tr><td>11</td><td>LIO DE LA PLATA</td><td>CRASTUS A.</td><td>12</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>2. Koşu — 18:42</h2>
+    <p class="meta">2150 m · Handikap (2. bölüm, Classe 4) · 4 yaş ve üstü · Réf. +33,5 · 14 at</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>Bu Classe 4 handikap, Lyon-La Soie'nin sentetik kum pistindeki 2150 metre üzerinde 4 yaş ve üstü on dört atı bir araya getiriyor. Seçimimizin başında, önceki çıkışlarına göre kiloda 4,5 kg'lık elverişli bir indirimden yararlanan ve bu seviyede son olarak beşincilik ve üçüncülük alan <strong>13 - SICILIA</strong>'yı tutuyoruz. İstikrarlı şanslar bölümünde <strong>1 - PEARL SPIRIT</strong>, ilk üçte yüzde ellinin üzerinde bir başarı oranıyla büyük bir düzenlilik sergiliyor; gerçi 60 kilo ile dönüş yapıyor. <strong>7 - ELKABIER</strong> korkuluk boyunca 1. kulvarı alıyor ve yakın zamanda iki ikinciliğin ardından 2,5 kg'lık kilo indiriminden yararlanıyor. <strong>4 - MONTAIGNE</strong> ise üç aylık aradan sonra dönse de bu kategoride sağlam performanslara sahip. Analizi sürpriz adaylarıyla tamamlayacak olursak, <strong>2 - MASINDHAL</strong> altı gün önce bu parkurda üçüncü olmuş ve son beş koşusunda üç podyumu var. <strong>3 - KAPETANIOS</strong>, daha önce kazandığı parkurda sağlam bir tecrübeye sahip; aynı şekilde bu sentetik kum pistte kazanan <strong>6 - MOWGLI</strong> de öyle. Son olarak, 11 yaşındaki tecrübeli <strong>10 - GOOD QUESTION</strong> bu sezon iki kez kazandı, 4. kulvardan start alacak ve kombinasyonun sonunda bir yer kapma ihtimalini koruyor.</p>
+      <p><strong>12 - MR RIEM</strong>: bütün ışıklar yeşil! En iyi halinde ve gününe yakın olan bu at, çok spekülatif Z5'e destek olan bu handikabın sonunda seçkin bir performans imza atmaya hazır. Ona karşı öncelikle belirgin form artışındaki <strong>2 - MASINDHAL</strong> ile genel olarak takdire şayan bir istikrar sergileyen <strong>13 - SICILIA</strong>'yı çıkaracağız. Bu rekabet seviyesinde kendini kanıtlamış <strong>1 - PEARL SPIRIT</strong>, bu sentetik kum pisti seven <strong>6 - MOWGLI</strong> ve tablonun altında çok iyi yerleştirilmiş <strong>14 - BLEKOU</strong> ikinci sırada gelecek. Dönüşünde mantıken ilerleme kaydetmesi beklenen <strong>5 - BARSSIO</strong> ile mutlaka yeniden değerlendirilmesi gereken <strong>9 - FETE JOYEUSE</strong> ise sürpriz sevenleri cezbedecek.</p>
+      <p><strong>2 - MASINDHAL</strong>'in istikrarı ödüllendirilmeyi hak ediyor. Startta iyi yerleşmiş; belki de nihayet onun günü. 17 Kasım'da daha güçlü bir kadroda son anda yenilen <strong>6 - MOWGLI</strong>, saldırılara direnmeye çalışacak. Sevdiği bir piste dönen <strong>5 - BARSSIO</strong> bir <span class="dikkat">dikkat</span> notunu hak ediyor. <strong>12 - MR RIEM</strong> tablonun altında işini bilerek öne çıkabilecek durumda.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Kaynaklar ayrışıyor — Canalturf <strong>13 - SICILIA</strong>, ZEturf <strong>12 - MR RIEM</strong>, Equidia <strong>2 - MASINDHAL</strong> ve <strong>6 - MOWGLI</strong>.</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>PEARL SPIRIT</td><td>ORANI ANT.</td><td>9,5</td><td class="fr">16%</td></tr>
+        <tr><td>2</td><td>MASINDHAL</td><td>BESNIER H.</td><td>4</td><td class="fr">47%</td></tr>
+        <tr><td>3</td><td>KAPETANIOS</td><td>BRUNELLI MLLE M.</td><td>15</td><td class="fr"></td></tr>
+        <tr><td>4</td><td>MONTAIGNE</td><td>TRULLIER T.</td><td>26</td><td class="fr"></td></tr>
+        <tr><td>5</td><td>BARSSIO</td><td>MADAMET A.</td><td>9</td><td class="fr"></td></tr>
+        <tr><td>6</td><td>MOWGLI</td><td>FLANDRIN B.</td><td>8,5</td><td class="fr"></td></tr>
+        <tr><td>7</td><td>ELKABIER</td><td>MOLINS MME AMB.</td><td>13</td><td class="fr"></td></tr>
+        <tr><td>8</td><td>IRELIA</td><td>CARBONI CON.</td><td>34</td><td class="fr"></td></tr>
+        <tr><td>9</td><td>FETE JOYEUSE</td><td>GRANDIN MAR.</td><td>15</td><td class="fr"></td></tr>
+        <tr><td>10</td><td>GOOD QUESTION</td><td>SANTIAGO MLLE D.</td><td>17</td><td class="fr"></td></tr>
+        <tr><td>11</td><td>MAJESTIC HILL</td><td>FAVRIAUX MAL.</td><td>11</td><td class="fr"></td></tr>
+        <tr><td>12</td><td>MR RIEM</td><td>CRASTUS A.</td><td>5</td><td class="fr">19%</td></tr>
+        <tr><td>13</td><td>SICILIA</td><td>LEMAITRE A.</td><td>9</td><td class="fr"></td></tr>
+        <tr><td>14</td><td>BLEKOU</td><td>PROVOST D.</td><td>13</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>3. Koşu — 19:17</h2>
+    <p class="meta">2150 m · Handikap (3. bölüm, Classe 4) · 4 yaş ve üstü · Réf. +38,5 · 13 at</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>Bu Prix de Champagne-au-Mont-d'Or, Lyon La Soie hipodromunun sentetik kum pistindeki 2150 metre üzerinde on üç düz koşucuyu bir araya getiriyor. Son derece açık bu koşuda 53,5 kilo ile tablonun altında yer alan <strong>12 - CASH RULER</strong>, avantajlı ağırlık durumu ve bu rekabet seviyesindeki tecrübesi sayesinde spekülatif bir temel oluşturuyor. İstikrarlı şanslar arasında <strong>7 - PROXIMA CENTAURI</strong>, benzer bir mesafede aldığı üçüncülükle geliyor ve son formunu teyit ediyor; sentetik zeminlerde tecrübeli <strong>6 - ESKANDANI</strong> ile bu özel parkurda öne çıktıktan sonra Aurélien Lemaitre ile birleşen <strong>10 - LISA</strong> da öyle. Sürpriz adayları tarafında <strong>11 - KISS QUEEN</strong>, son dönemdeki birçok derecesiyle kanıtlanmış bir düzenlilik sergiliyor ve <span class="dikkat">dikkat</span> uyandırıyor; az önce cesaret verici bir dördüncülük kapan <strong>2 - FOLLOW YOU</strong> ve sentetik kumda bir galibiyeti bulunan <strong>1 - LOVELY TESS</strong> de öyle.</p>
+      <p>Belirgin form artışındaki faydalı <strong>2 - FOLLOW YOU</strong> bu handikapta rekabetçi görünüyor. Ancak en iyi haline dönmüş ve ek takviyesi yapılmış <strong>9 - BERINGIA</strong>, Christophe Martinon'un öğrencisine güzel bir karşılık vermeli; bu tür bir kadroda vazgeçilmez olan <strong>8 - VINO</strong> ile birlikte. Yükselişteki <strong>10 - LISA</strong>, hayal kırıklığı yaratsa da artık çok elverişli ağırlık koşulları bulan <strong>6 - ESKANDANI</strong> ve iyi durumdaki binicisinin kilo indiriminden yararlanan <strong>1 - LOVELY TESS</strong>, kombinasyon oyunlarınız için olasılıklar oluşturuyor. İlerleme kaydeden <strong>7 - PROXIMA CENTAURI</strong> ile yeniden değerlendirilmesi gereken <strong>11 - KISS QUEEN</strong> ise heyecan arayanları cezbedecek.</p>
+      <p>Yiğit <strong>2 - FOLLOW YOU</strong>, pek de ideal olmayan bir seyire rağmen bu parkurda az önce güzel bir performans ortaya koydu; düzlükte onu yerinden etmek zor olacak. Son iki startı biraz hayal kırıklığı yaratsa da <strong>8 - VINO</strong> böyle bir kadroda birincil şansını koruyor. Formuna kavuşan <strong>7 - PROXIMA CENTAURI</strong>'nin destekçileri olacak. <strong>9 - BERINGIA</strong> mesafenin uzamasından avantaj sağlamalı; ek takviyesini haklı çıkarabilir.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> ZEturf ve Equidia — <strong>2 - FOLLOW YOU</strong> (Equidia ayrıca <strong>8 - VINO</strong>).</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>LOVELY TESS</td><td>MOLINS MME AMB.</td><td>9</td><td class="fr">9%</td></tr>
+        <tr><td>2</td><td>FOLLOW YOU</td><td>WALDHAUSER MLLE M.</td><td>6</td><td class="fr">36%</td></tr>
+        <tr><td>3</td><td>JAMAL</td><td>MADAMET A.</td><td>10</td><td class="fr"></td></tr>
+        <tr><td>4</td><td>KARMINA BELLA</td><td>CARBONI CON.</td><td>23</td><td class="fr"></td></tr>
+        <tr><td>5</td><td>RIDWAAN</td><td>GRANDIN MAR.</td><td>12</td><td class="fr"></td></tr>
+        <tr><td>6</td><td>ESKANDANI</td><td>PROVOST D.</td><td>10</td><td class="fr"></td></tr>
+        <tr><td>7</td><td>PROXIMA CENTAURI</td><td>BERGERON X.</td><td>8</td><td class="fr"></td></tr>
+        <tr><td>8</td><td>VINO</td><td>VELON MLLE M.</td><td>5,5</td><td class="fr">36%</td></tr>
+        <tr><td>9</td><td>BERINGIA</td><td>SANTIAGO MLLE D.</td><td>7</td><td class="fr"></td></tr>
+        <tr><td>10</td><td>LISA</td><td>LEMAITRE A.</td><td>8,5</td><td class="fr"></td></tr>
+        <tr><td>11</td><td>KISS QUEEN</td><td>ORANI ANT.</td><td>9,5</td><td class="fr"></td></tr>
+        <tr><td>12</td><td>CASH RULER</td><td>CLAUDIC J.</td><td>21</td><td class="fr"></td></tr>
+        <tr><td>13</td><td>MIEUX QUE PAPA</td><td>CRASTUS A.</td><td>17</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>4. Koşu — 19:52</h2>
+    <p class="meta">2400 m · İlk galibiyet koşusu · 3 yaş · 11 kayıtlı (4 ve 7 çekildi), 9 at</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>Lyon-La Soie'nin sentetik kum pistindeki 2400 metre üzerinde koşulan Prix Henri Sabathe'de <strong>3 - CITOYEN</strong>, ilk galibiyet kategorisindeki istikrarı göz önüne alındığında sağlam bir temel oluşturuyor; bu istikrar son altı çıkışında dört üçüncülükle ve 3 numaralı kulvardaki elverişli yerleşimle somutlaşıyor. Şunu da ekleyelim: bu hiç de üst düzey bir kadro değil. İstikrarlı şanslar bölümünde <strong>10 - MARAKANA</strong> bu parkurda son olarak üçüncülükle geliyor ve 2. kulvardan start alacak; bu seviyede birçok derecesi bulunan, bunların arasında yakın bir dördüncülük olan <strong>8 - OTONIA</strong> ile az önce gözlüklü halde 4. olan <strong>9 - BUTTERFLY NEBULA</strong> ise somut güvenceler sunuyor. Sürpriz adayları tarafında bu pistte cesaret verici bir dördüncülükle gelen <strong>5 - STARLIGHT EVIDENCE</strong>, üçüncü denemesinde korkuluk boyunca 1. koridorda ideal biçimde konumlanan <strong>6 - HELL S THREAT</strong> ve startta hiç koşmamış olup hemen ilerleme gösterebilecek <strong>11 - LITTLE BOB STORY</strong> ile <span class="dikkat">dikkatli</span> olmak gerek.</p>
+      <p>Doğru yolda olan, ek takviyesi yapılmış ve binicisinin kilo indiriminden yararlanan <strong>10 - MARAKANA</strong> bu ilk galibiyet koşusunda tercihimiz olacak. Ancak Gérald Geisler'in atı için iş baştan kazanılmış değil; zira istikrarlı <strong>3 - CITOYEN</strong> ile tecrübeli <strong>8 - OTONIA</strong>'nın varlığı karşısında. Gelişime açık <strong>5 - STARLIGHT EVIDENCE</strong> ile <strong>1 - NUITS DE COUGNY</strong> biraz geriden gelecek.</p>
+      <p><strong>3 - CITOYEN</strong>'in adaylığına karşı çıkmak zor; Mathieu Pitart'ın antrenmanındaki ilk startlarında pek şanslı değildi ve gücüne uygun bir rakip topluluğuyla karşılaşıyor. Arkasında durum daha karışık. <strong>8 - OTONIA</strong> kumdaki ilk startında bir handikapta kötü bir izlenim bırakmadı. Ek takviyesi yapılan <strong>10 - MARAKANA</strong> kesinlikle dereceler için mücadele edebilecek.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf ve Equidia — <strong>3 - CITOYEN</strong> (ZEturf <strong>10 - MARAKANA</strong>).</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>NUITS DE COUGNY</td><td>SANTIAGO MLLE D.</td><td>21</td><td class="fr">3%</td></tr>
+        <tr><td>2</td><td>NUTALL</td><td>CLAUDIC J.</td><td>17</td><td class="fr"></td></tr>
+        <tr><td>3</td><td>CITOYEN</td><td>ORANI ANT.</td><td>2,2</td><td class="fr">86%</td></tr>
+        <tr><td>5</td><td>STARLIGHT EVIDENCE</td><td>GIREL ANT.</td><td>23</td><td class="fr"></td></tr>
+        <tr><td>6</td><td>HELL S THREAT</td><td>COLLET-VIDAL MLLE C.</td><td>15</td><td class="fr"></td></tr>
+        <tr><td>8</td><td>OTONIA</td><td>LABATE BRY.</td><td>5,5</td><td class="fr">8%</td></tr>
+        <tr><td>9</td><td>BUTTERFLY NEBULA</td><td>BERGERON X.</td><td>19</td><td class="fr"></td></tr>
+        <tr><td>10</td><td>MARAKANA</td><td>MOLINS MME AMB.</td><td>4,5</td><td class="fr"></td></tr>
+        <tr><td>11</td><td>LITTLE BOB STORY</td><td>PROVOST D.</td><td>11</td><td class="fr"></td></tr>
+        <tr><td>4</td><td class="nr">PRAIRIE LION</td><td>—</td><td>—</td><td class="fr"></td></tr>
+        <tr><td>7</td><td class="nr">SEKT ON ICE</td><td>—</td><td>—</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>5. Koşu — 20:27</h2>
+    <p class="meta">1800 m · İlk galibiyet koşusu (satın alınabilir hariç) · 2 yaş, erkek ve iğdiş · 7 at</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>Lyon-La Soie'nin sentetik kum pistindeki 1800 metre üzerinde koşulan bu Prix du Haras de Chalamont'ta <strong>5 - ASAKI</strong> sağlam bir temel gibi görünüyor; bu mesafedeki ilk startlarının ardından mantıklı bir gelişim payına sahip. Ona karşı, Pornichet'te az önce dördüncü olan ve bu seviyede kendini daha önce de göstermiş <strong>2 - HEILIGENSTEIN</strong> ile bu sezon birçok derece alan ve parkuru bilen <strong>1 - LAETIBEY</strong>, birinci sınıf iki istikrarlı şansı temsil ediyor. Son olarak <strong>3 - PICCOLO ANGELO</strong>, bir handikapta kaçan bir denemenin ardından ilk galibiyet koşularına dönen ve bu rekabet seviyesinde iki ikinciliği bulunan, bir yer için çekici bir sürpriz adayı oluşturuyor.</p>
+      <p>Dönüşünde ilerleme göstermesi muhtemel tecrübeli <strong>1 - LAETIBEY</strong> bu ilk galibiyet koşusunda geniş bir itibarı hak ediyor. Ancak Mathieu Pitart'ın himayesindeki at, öncelikle doğru yolda olan ve kumda rahat eden <strong>2 - HEILIGENSTEIN</strong> ile yarış hayatına başladığından bu yana yeteneklerini ortaya koyan <strong>3 - PICCOLO ANGELO</strong>'nun adaylıklarından çekinmek zorunda. Gelişime açık <strong>4 - ROCKET LEAGUE</strong> ile <strong>5 - ASAKI</strong> ise bitişte işleri karıştırmaya çalışacak.</p>
+      <p>En iyi referanslara sahip <strong>1 - LAETIBEY</strong> ile <strong>3 - PICCOLO ANGELO</strong> arasında bir düello şekillenecek gibi görünüyor; yarış seyri farkı yaratabilir. Yine de, ilk adımlarında sessiz kalan ama kumdaki ilk startında başka bir şey gösterebilecek <strong>5 - ASAKI</strong>'yi izlemek gerekecek. <strong>2 - HEILIGENSTEIN</strong> formda, ancak çok sık aralıkla koşuyor.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> ZEturf ve Equidia — <strong>1 - LAETIBEY</strong> (Equidia ayrıca <strong>3 - PICCOLO ANGELO</strong>; Canalturf <strong>5 - ASAKI</strong>).</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>LAETIBEY</td><td>GRANDIN MAR.</td><td>3,5</td><td class="fr">67%</td></tr>
+        <tr><td>2</td><td>HEILIGENSTEIN</td><td>LEFEBVRE F.</td><td>5,5</td><td class="fr">12%</td></tr>
+        <tr><td>3</td><td>PICCOLO ANGELO</td><td>TRULLIER T.</td><td>4</td><td class="fr">12%</td></tr>
+        <tr><td>4</td><td>ROCKET LEAGUE</td><td>ORANI ANT.</td><td>9,5</td><td class="fr"></td></tr>
+        <tr><td>5</td><td>ASAKI</td><td>LEMAITRE A.</td><td>3,75</td><td class="fr"></td></tr>
+        <tr><td>6</td><td>OTONA BLUE</td><td>FLANDRIN B.</td><td>26</td><td class="fr"></td></tr>
+        <tr><td>7</td><td>SOL INDIGES</td><td>SANTIAGO MLLE D.</td><td>15</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>6. Koşu — 21:02</h2>
+    <p class="meta">1800 m · İlk galibiyet koşusu (satın alınabilir hariç) · 2 yaş, dişi · 8 at</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>Lyon La Soie hipodromundaki bu Prix du Haras de Tire-Gerbe'de seçimimizin temeline yerleştirilen <strong>2 - CAPITAINE CHARLIE</strong>, bu parkurda aldığı yakın tarihli ikinciliğine dayanıyor ve mesafeye olduğu kadar sentetik kuma da yatkınlığı konusunda ciddi güvenceler veriyor. İstikrarlı şanslar bölümünde <strong>3 - MISS MOSS</strong>, ilk startında beşincilikle somutlaşan yetenekler gösterdi ve iyi bir kulvar numarasıyla start alıyor; tanınmış bir antrenmanın yönetiminde hiç koşmamış olan ve kilo indirimiyle Marie Velon'la birleşen <strong>7 - L'APPARITION</strong> ise haklı bir <span class="dikkat">dikkat</span> uyandırıyor. Sürpriz adayları tarafında <strong>5 - PEARL OF LIPS</strong> önceki bir tecrübeye ve 1800 metre mesafesinde ilerleme payına dayanıyor; <strong>6 - MALU</strong> ise her zamanki jokeyinin katkısıyla ilk startını düzeltebilecek çekici bir sürpriz adayı gibi görünüyor.</p>
+      <p>İyi yetiştirilmiş ve ek takviyesi yapılmış <strong>7 - L'APPARITION</strong> bu ilk galibiyet koşusunda kesinlikle birçok destek toplayacak. Gelişime açık <strong>3 - MISS MOSS</strong> ile <strong>2 - CAPITAINE CHARLIE</strong>, Francis-Henri Graffard'ın atının en küçük zaafını kollayacak. Tecrübeli <strong>1 - LIZA CHOPE</strong> ile hiç koşmamış <strong>8 - DISTINCTION</strong> ise daha çok bir derece hedefleyecek.</p>
+      <p>Bu toplantıda Francis-Henri Graffard'ın tek koşucusu ve ek takviyesi yapılmış olan <strong>7 - L'APPARITION</strong>, ilk startında birçok desteği toplaması beklenen isim. <strong>2 - CAPITAINE CHARLIE</strong> bu pistte daha önce iyi koşmuş olma avantajına sahip. <strong>3 - MISS MOSS</strong> mesafenin uzamasından kesinlikle hoşlanacak. İyi yetiştirilmiş <strong>5 - PEARL OF LIPS</strong> Parilly'de kötü bir izlenim bırakmadı; zemin değişimi parlamasına imkân verebilir.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf, ZEturf ve Equidia — <strong>2 - CAPITAINE CHARLIE</strong> ve <strong>7 - L'APPARITION</strong>.</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>LIZA CHOPE</td><td>CLAUDIC J.</td><td>12</td><td class="fr"></td></tr>
+        <tr><td>2</td><td>CAPITAINE CHARLIE</td><td>FAVRIAUX MAL.</td><td>4</td><td class="fr">15%</td></tr>
+        <tr><td>3</td><td>MISS MOSS</td><td>ORANI ANT.</td><td>5,5</td><td class="fr">20%</td></tr>
+        <tr><td>4</td><td>MATINERA</td><td>TRULLIER T.</td><td>21</td><td class="fr"></td></tr>
+        <tr><td>5</td><td>PEARL OF LIPS</td><td>LEMAITRE A.</td><td>5,5</td><td class="fr"></td></tr>
+        <tr><td>6</td><td>MALU</td><td>MADAMET A.</td><td>7</td><td class="fr"></td></tr>
+        <tr><td>7</td><td>L'APPARITION</td><td>VELON MLLE M.</td><td>4,5</td><td class="fr">63%</td></tr>
+        <tr><td>8</td><td>DISTINCTION</td><td>GRANDIN MAR.</td><td>15</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>7. Koşu — 21:34</h2>
+    <p class="meta">1800 m · Şartlı koşu (Classe 3) · 3 yaş · 6 at</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>Lyon-La Soie'nin sentetik kum pistindeki 1800 metre üzerinde koşulan Prix Chambotte, <strong>5 - VICTOR VITAE</strong>'nin sağlam bir temel olarak öne çıktığı bir şartlı koşu. Jérôme Reynier'in antrenmanındaki ve Antonio Orani ile birleşen bu 3 yaşındaki iğdiş, 56 kiloluk avantajlı ağırlığıyla koşuyor ve 63.000 avronun üzerindeki kazancıyla kadronun en yüksek teorik değerini taşıyor; antrenörü ondan ilerleme beklediğini saklamıyor. İstikrarlı şanslar arasında <strong>3 - KOMET CHOP</strong> bu seviyede yakın zamanda bir galibiyet aldı ve bu koşuya Anthony Crastus'un biniciliğiyle çıkıyor; <strong>1 - KILLWINING</strong> ise ağır bir yük taşıma dezavantajına rağmen bu mesafede üst üste iki galibiyet alıyor. Tablonun altında <strong>6 - MON PAULIN</strong>, 56 kiloyla, sağ korda koşulan parkurlardaki kanıtlanmış tecrübesinden yararlanarak iyi bir oranla bir yer kapmaya çalışacak ve izlenmesi gereken bir sürpriz adayı oluşturuyor.</p>
+      <p>Belirgin form artışındaki <strong>3 - KOMET CHOP</strong> bu Classe 3'te üst üste ikinci galibiyetini alabilecek durumda. Kevin Tavares'in öğrencisine karşı muhalefetin, prensipte, yaz sonundan bu yana istikrarlı biçimde ilerleyen <strong>1 - KILLWINING</strong> ile bu tür bir kadroda vazgeçilmez olan ve dönüşü kendisine kesinlikle çok yararlı olan <strong>5 - VICTOR VITAE</strong> tarafından yönetilmesi bekleniyor. En iyi halinde <strong>4 - VERY PRETTY</strong> seçimimizi tamamlayacak.</p>
+      <p>Az koşucu, ama zafer için açık bir koşu. Dönüşünde mantıken formsuz olan <strong>5 - VICTOR VITAE</strong> bu güzel angajmandan yararlanabilir. <strong>3 - KOMET CHOP</strong>, satın alınabilir at koşusunda çok rahat bir galibiyetin ardından geliyor ve böyle bir Classe 3'ü hak ediyor. <strong>4 - VERY PRETTY</strong> formda. <strong>2 - AMERICAN STORM</strong>, ikinci denemesinde mesafeyi muhtemelen fazla uzun buldu.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf, ZEturf ve Equidia — <strong>5 - VICTOR VITAE</strong> ve <strong>3 - KOMET CHOP</strong>.</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>KILLWINING</td><td>LABATE BRY.</td><td>6</td><td class="fr">16%</td></tr>
+        <tr><td>2</td><td>AMERICAN STORM</td><td>BRUNELLI MLLE M.</td><td>8</td><td class="fr"></td></tr>
+        <tr><td>3</td><td>KOMET CHOP</td><td>CRASTUS A.</td><td>3,5</td><td class="fr">14%</td></tr>
+        <tr><td>4</td><td>VERY PRETTY</td><td>GRANDIN MAR.</td><td>5,5</td><td class="fr"></td></tr>
+        <tr><td>5</td><td>VICTOR VITAE</td><td>ORANI ANT.</td><td>4,33</td><td class="fr">50%</td></tr>
+        <tr><td>6</td><td>MON PAULIN</td><td>TRULLIER T.</td><td>6</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <p class="src">Kaynak: Canalturf (partants, pronostik ve ZEturf pronostiği), Equidia (analiz ve topluluk oyları), Oddschecker (en iyi oranlar). Saatler TSİ'dir; at adları kaynak dilde bırakılmıştır.</p>
+</div>
+</body>
+</html>
