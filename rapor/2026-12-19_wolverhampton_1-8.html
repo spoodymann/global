@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+
+<style data-sp-gate>
+html.sp-locked body > *:not(#sp-gate){display:none!important}
+#sp-gate{position:fixed;inset:0;z-index:2147483647;background:var(--color-ink);display:flex;align-items:center;justify-content:center;padding:20px;color:var(--color-paper);font-family:var(--font-body)}
+.sp-kart{background:var(--color-sheet);border-top:var(--rule-bar) solid var(--color-accent);max-width:420px;width:100%;padding:var(--space-xl);color:var(--color-ink)}
+.sp-kart h1{margin:0 0 var(--space-xs);font-family:var(--font-display);font-size:var(--text-2xl);font-weight:600;letter-spacing:-0.02em;line-height:1}
+.sp-kart h1 span{color:var(--color-muted)}
+.sp-kart p{color:var(--color-muted);font-size:var(--text-sm);margin:0 0 var(--space-md)}
+.sp-kart input{width:100%;box-sizing:border-box;min-height:48px;padding:0 var(--space-md);border:var(--rule-hair) solid var(--color-muted);border-radius:0;background:var(--color-paper);color:var(--color-ink);font:400 var(--text-md)/1.4 var(--font-body)}
+.sp-kart button{margin-top:var(--space-sm);width:100%;min-height:48px;border:var(--rule-hair) solid var(--color-accent);border-radius:2px;background:var(--color-accent);color:var(--color-accent-ink);font:500 var(--text-md)/1 var(--font-display);cursor:pointer}
+.sp-kart button:hover{background:var(--color-accent-2)}
+#sp-hata{color:var(--color-error);height:16px;margin:var(--space-xs) 0 0!important;font-size:var(--text-sm)!important}
+</style>
+<script>
+(function(){
+  var TUZ='spoodyman-global-2026', OZET='6fe2b7e9b97b78674567d9f3f2bd0b3c0a7035515feffd36903261b03e6b5fcf', COOKIE='spoody_global';
+  var PATH = location.pathname.indexOf('/global/') === 0 ? '/global/' : '/';
+  function ozet(s){
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(TUZ + s))
+      .then(function(b){
+        return Array.prototype.map.call(new Uint8Array(b), function(x){
+          return ('0' + x.toString(16)).slice(-2);
+        }).join('');
+      });
+  }
+  function girisli(){
+    return document.cookie.split('; ').some(function(c){ return c === COOKIE + '=' + OZET; });
+  }
+  function ga(){
+    if(window.__sp_ga) return;
+    window.__sp_ga = 1;
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', 'G-N0CWBQ8K4X');
+    var s = document.createElement('script');
+    s.async = 1;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-N0CWBQ8K4X';
+    document.head.appendChild(s);
+  }
+  function ac(){
+    document.documentElement.classList.remove('sp-locked');
+    var g = document.getElementById('sp-gate');
+    if(g) g.remove();
+    ga();
+  }
+  if(girisli()){ ac(); return; }
+  document.documentElement.classList.add('sp-locked');
+  document.addEventListener('DOMContentLoaded', function(){
+    if(document.getElementById('sp-gate')) return;
+    var d = document.createElement('div');
+    d.id = 'sp-gate';
+    d.innerHTML = '<div class="sp-kart"><h1>SPOODYMAN <span>GLOBAL</span></h1>' +
+      '<p>Raporları görüntülemek için şifre girin.</p>' +
+      '<form id="sp-form"><input id="sp-sifre" type="password" autocomplete="current-password" placeholder="Şifre" required>' +
+      '<button type="submit">Giriş</button></form><p id="sp-hata"></p></div>';
+    document.body.appendChild(d);
+    document.getElementById('sp-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      ozet(document.getElementById('sp-sifre').value).then(function(h){
+        if(h === OZET){
+          document.cookie = COOKIE + '=' + OZET + '; path=' + PATH + '; max-age=315360000; SameSite=Lax; Secure';
+          ac();
+        } else {
+          document.getElementById('sp-hata').textContent = 'Şifre hatalı.';
+        }
+      });
+    });
+  });
+})();
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wolverhampton 1-8. Koşular — 19.12.2026</title>
+<style>
+  :root{
+    --kirmizi:#b00020; --kirmizi-acik:#fdecec;
+    --turuncu:#8a5a00; --turuncu-acik:#fff3cd;
+    --yesil:#1f6b3a; --yesil-acik:#eaf5ee;
+    --mavi:#1f5f99; --mavi-acik:#eef5fb;
+    --mor:#5b2d8e; --mor-acik:#f3ecfa;
+    --cizgi:#ddd; --metin:#222; --soluk:#666;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:28px 16px 60px;background:#f4f5f7;color:var(--metin);font-family:"Segoe UI",Arial,sans-serif;line-height:1.5}
+  .wrap{max-width:1120px;margin:0 auto}
+  h1{font-size:26px;margin:0 0 6px}
+  .sub{color:var(--soluk);margin:0 0 18px}
+  .legend{background:#fff;border:1px solid var(--cizgi);border-radius:10px;padding:12px 14px;margin-bottom:18px;font-size:14px}
+  .legend-row{display:flex;align-items:center;gap:8px;margin:4px 0}
+  .legend-red{display:inline-block;width:18px;height:18px;background:var(--kirmizi-acik);border-left:4px solid var(--kirmizi)}
+  .legend-hidden{display:inline-block;background:var(--turuncu-acik);color:var(--turuncu);padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .race{background:#fff;border:1px solid var(--cizgi);border-radius:12px;padding:20px;margin:0 0 22px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+  .race h2{font-size:21px;margin:0 0 4px}
+  .race .meta{color:var(--soluk);font-size:14px;margin:0 0 14px}
+  .summary{list-style:none;padding:12px 14px;margin:0 0 16px;background:#f8f9fb;border:1px solid #e4e7ec;border-radius:8px}
+  .summary li{margin:5px 0;font-size:14px}
+  .summary strong{color:#111}
+  .verdict{border-left:4px solid var(--yesil);background:var(--yesil-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 12px;font-size:14px}
+  .verdict strong{color:var(--yesil)}
+  .atrview{border-left:4px solid var(--mavi);background:var(--mavi-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 12px;font-size:14px}
+  .atrview strong{color:var(--mavi)}
+  .atrview p.atr-uzman-secim{color:var(--soluk);font-size:13px;margin-top:8px}
+  .wire{border-left:4px solid var(--mor);background:var(--mor-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 16px;font-size:14px}
+  .wire strong{color:var(--mor)}
+  .verdict p,.atrview p,.wire p{margin:6px 0}
+  .verdict p:first-of-type,.atrview p:first-of-type,.wire p:first-of-type{margin-top:8px}
+  h3{font-size:16px;margin:18px 0 10px}
+  table{width:100%;border-collapse:collapse;margin-top:8px;font-size:14px}
+  th,td{padding:8px 10px;border-bottom:1px solid #e7e7e7;text-align:left;vertical-align:top}
+  th{background:#2f3337;color:#fff;font-weight:600}
+  td:nth-child(1),td:nth-child(3),td:nth-child(4){white-space:nowrap}
+  tr.popular td{color:var(--kirmizi);background:var(--kirmizi-acik);font-weight:600}
+  tr.popular td:first-child{border-left:4px solid var(--kirmizi)}
+  .hidden{display:inline-block;background:var(--turuncu-acik);color:var(--turuncu);padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .nr{color:#888;text-decoration:line-through}
+  .note{font-size:13px;color:var(--soluk);margin-top:10px}
+  .cupon{background:#fff;border:2px solid #2f3337;border-radius:12px;padding:20px;margin:0 0 22px}
+  .cupon h2{font-size:21px;margin:0 0 10px}
+  .cupon table{font-size:14px}
+  .src{font-size:12px;color:var(--soluk);margin-top:18px;text-align:center}
+  @media (max-width:720px){
+    body{padding:16px 8px 40px}
+    .race,.cupon{padding:14px}
+    table{font-size:12px}
+    th,td{padding:6px}
+  }
+  .olbg{margin-top:16px;border-top:1px solid #e4e7ec;padding-top:12px}
+  .olbg h4{font-size:15px;margin:0 0 8px}
+  .olbg-ozet{background:#f8f9fb;border:1px solid #e4e7ec;border-radius:8px;padding:10px 12px;font-size:13px;margin:0 0 10px}
+  .olbg-at{border-top:1px dashed #e4e7ec;padding:9px 0 7px}
+  .olbg-at:first-of-type{border-top:0;padding-top:0}
+  .olbg-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:14px}
+  .olbg-head strong{color:#000}
+  .olbg-oran{font-weight:700;white-space:nowrap}
+  .olbg-yorum{font-size:13px;margin:4px 0 0}
+  .olbg-yorum strong{color:#111}
+  .olbg-bos{min-height:18px;border-bottom:1px dashed #e4e7ec;margin-top:4px}
+</style>
+<style>.dikkat{color:#ff5f6d;font-weight:700}</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Wolverhampton 1-8. Koşular — 19.12.2026</h1>
+  <p class="sub">Wolverhampton · Tapeta sentetik pist · Zemin: <strong>Standard</strong> · Saatler TSİ (İngiltere GMT, TSİ +3). Baştaki sayılar yabancı karttaki at numarasıdır; TJK yalnızca 8 koşuluk kapsam için kullanıldı. Oranlar Oddschecker en iyi ondalık fiyatlarıdır. ATR 1-2-3 ve gerçek Expert View ATR kartından, wire konumları pacechart data-width/10 değerlerinden alındı.</p>
+
+  <div class="legend">
+    <div class="legend-row"><span class="legend-red"></span><strong>Kırmızı satır:</strong> Oddschecker “Most Popular Bets” pastasındaki gerçek atlar; 5’e tamamlama yapılmaz.</div>
+    <div class="legend-row"><span class="legend-hidden">GİZLENEN</span><strong>Gizlenen at:</strong> gerçek pasta dışında kalan, ancak oranı sıkışık atlar için kaynakta ayrıca doğrulanmış bir etiket yoksa yazılmaz.</div>
+    <div class="legend-row"><strong>ATR 1-2-3:</strong> At The Races kartındaki sıralama; hücreler yalnızca 1. / 2. / 3. / — biçimindedir.</div>
+    <div class="legend-row"><strong>Non-runner:</strong> ATR/Oddschecker 0 veya 9999 fiyatlı çıkan atlar tabloya alınmadı; yorum başlıklarında koşmaz işareti uygulanır.</div>
+    <div class="legend-row"><strong>Çekiliş:</strong> Wolverhampton’da mesafe ve ilk viraja girişte pozisyon önemlidir; bu genel pist bilgisidir, at bazlı kaynak iddiası değildir.</div>
+  </div>
+
+  <!-- ================= KOŞU 1 ================= -->
+  <section class="race">
+    <h2>1. Koşu — 16:39</h2>
+    <p class="meta">Sınıf 6 · AWC Finals Day - Newcastle 26th March Nursery Handikap (0-65) (6) 2yo · 1905 m · 10 at (11 kayıtlı; 1 koşmaz) · Tapeta / sentetik · Çekiliş hipotezi: Wolverhampton keskin virajlı, kısa düzlükte tempo ve pozisyon önemli; bu yorum genel pist bilgisi, at bazlı iddia değildir.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>7 - Dashing Digger</strong> Anaokuluna yeni gelen bazı ilginç oyuncular, özellikle Dashing Digger, Sir Marryat ve Pressed, ancak ARKENFORCE, 12 gün önce anaokuluna ilk çıkışında burada kazanmayı başardı ve 2,3 kg'lik bir artışa meydan okuyabilir. Storm Force Ten bu yarışta altıncı sırada iyi bir performans sergiledi ve ana tehlike olarak ortaya çıkabilir.</p>
+      <p><strong>5 - Sir Marryat</strong> Anaokuluna yeni gelen bazı ilginç oyuncular, özellikle Dashing Digger, Sir Marryat ve Pressed, ancak ARKENFORCE, 12 gün önce anaokuluna ilk çıkışında burada kazanmayı başardı ve 2,3 kg'lik bir artışa meydan okuyabilir. Storm Force Ten bu yarışta altıncı sırada iyi bir performans sergiledi ve ana tehlike olarak ortaya çıkabilir.</p>
+      <p><strong>3 - Pressured</strong> Anaokuluna yeni gelen bazı ilginç oyuncular, özellikle Dashing Digger, Sir Marryat ve Pressed, ancak ARKENFORCE, 12 gün önce anaokuluna ilk çıkışında burada kazanmayı başardı ve 2,3 kg'lik bir artışa meydan okuyabilir. Storm Force Ten bu yarışta altıncı sırada iyi bir performans sergiledi ve ana tehlike olarak ortaya çıkabilir.</p>
+      <p><strong>1 - Arkenforce</strong> Anaokuluna yeni gelen bazı ilginç oyuncular, özellikle Dashing Digger, Sir Marryat ve Pressed, ancak ARKENFORCE, 12 gün önce anaokuluna ilk çıkışında burada kazanmayı başardı ve 2,3 kg'lik bir artışa meydan okuyabilir. Storm Force Ten bu yarışta altıncı sırada iyi bir performans sergiledi ve ana tehlike olarak ortaya çıkabilir.</p>
+      <p><strong>2 - Storm Force Ten</strong> Anaokuluna yeni gelen bazı ilginç oyuncular, özellikle Dashing Digger, Sir Marryat ve Pressed, ancak ARKENFORCE, 12 gün önce anaokuluna ilk çıkışında burada kazanmayı başardı ve 2,3 kg'lik bir artışa meydan okuyabilir. Storm Force Ten bu yarışta altıncı sırada iyi bir performans sergiledi ve ana tehlike olarak ortaya çıkabilir.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum"><strong>1 - Arkenforce</strong> Geçen sefer burada 2,3 kg daha düşük bir işaretten 3/4l daha düşük bir handikapla hedeften çıkmak için iyileştirildi; AW'de 8/9f etkili; devamı gelecek, takip şansı.</p>
+      <p class="atr-uzman-yorum"><strong>4 - Wadacre Gabriel</strong> Dördüncüsü en son Newcastle'da ilk maçta 121 yenildiğinde aşağıdaki formdaydı; 6f'de yüksek sınıf baba; olası iyileştirme şu anda engelleyicidir.</p>
+      <p class="atr-uzman-yorum"><strong>3 - Pressured</strong> Aşağıdaki form, en son Epsom'da bir acemi tarafından iyice dövülmüş; en iyi parkur jokeyi; moladan dönmek; 6/7f'ye uygun olacak şekilde yetiştirilmiş; bir dava açmak zor.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>4 - Wadacre Gabriel (7/10) - öne yakın</p>
+      <p>1 - Arkenforce (5/10) - orta grup</p>
+      <p>9 - Nil Satis Supreme (5/10) - orta grup</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>1</td><td>Arkenforce</td><td>3</td><td>1.</td><td>Geegeez 4.</td></tr>
+        <tr class="popular"><td>3</td><td>Pressured</td><td>3.75</td><td>3.</td><td>Geegeez 3.</td></tr>
+        <tr class="popular"><td>5</td><td>Sir Marryat</td><td>8</td><td>—</td><td>Geegeez 2.</td></tr>
+        <tr class="popular"><td>7</td><td>Dashing Digger</td><td>9</td><td>—</td><td>Geegeez 1.</td></tr>
+        <tr><td>4</td><td>Wadacre Gabriel</td><td>11</td><td>2.</td><td></td></tr>
+        <tr><td>2</td><td>Storm Force Ten</td><td>12</td><td>—</td><td>Geegeez 5.</td></tr>
+        <tr><td>6</td><td>Miss Faithfull</td><td>26</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>11</td><td>Divine Concerto</td><td>41</td><td>—</td><td></td></tr>
+        <tr><td>9</td><td>Nil Satis Supreme</td><td>51</td><td>—</td><td></td></tr>
+        <tr><td>10</td><td>Alice Rocks</td><td>67</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Geegeez Summary ve ATR Expert View kaynak metinlerinden çevrildi; Oddschecker en iyi ondalık fiyatı kullanıldı.</p>
+    <p class="note">Kırmızı satırlar yalnızca Oddschecker Most Popular Bets pastasının ilk gerçek dilimlerinden alındı; 1 koşmaz at tabloya alınmadı.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <p class="olbg-ozet"><strong>OLBG özeti:</strong> Kaynakta doğrulanan tipster yorumları çevrildi; yorumu olmayan at başlıkları boş bırakıldı.</p>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Arkenforce</strong><span class="olbg-oran">3</span></div>
+        <p class="olbg-yorum"><strong>luton boy 2</strong>: Geçen sefer burada ilk handikap yarışını kazanmıştı. Son yarım saatin bir kısmında yeşile döndüğünü düşünürsek iyi iş çıkardın. Bu zafer için 5 lbs yüklendi ama yine de iyi olmalı.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Pressured</strong><span class="olbg-oran">3.75</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Sir Marryat</strong><span class="olbg-oran">8</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Dashing Digger</strong><span class="olbg-oran">9</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Wadacre Gabriel</strong><span class="olbg-oran">11</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Storm Force Ten</strong><span class="olbg-oran">12</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Miss Faithfull</strong><span class="olbg-oran">26</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>11 - Divine Concerto</strong><span class="olbg-oran">41</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - Nil Satis Supreme</strong><span class="olbg-oran">51</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - Alice Rocks</strong><span class="olbg-oran">67</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 2 ================= -->
+  <section class="race">
+    <h2>2. Koşu — 17:09</h2>
+    <p class="meta">Sınıf 3 · AWC Season 14 Has Begun EBF İlk galibiyet Fillies' Stakes (GBB/GBBPlus Race) (3) 2yo · 1905 m · 9 at (9 kayıtlı; 0 koşmaz) · Tapeta / sentetik · Çekiliş hipotezi: Wolverhampton keskin virajlı, kısa düzlükte tempo ve pozisyon önemli; bu yorum genel pist bilgisi, at bazlı iddia değildir.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>3 - Diablesa</strong> Diablesa deneyimli olanların tercihi gibi görünüyor ama gösteride bazı iyi yetiştirilmiş sosyeteye tanıtılanlar da var, özellikle Godolphin çifti Enchanted Lily ve SPRING OF ZUBAYDA. Billy Loughnane ilk grupta yer alıyor ancak diğerlerinin yanı sıra Derby galibi Masar'ın üvey kız kardeşi olan seçim, soyağacı tercihini sınırlıyor.</p>
+      <p><strong>4 - Enchanted Lily</strong> Diablesa deneyimli olanların tercihi gibi görünüyor ama gösteride bazı iyi yetiştirilmiş sosyeteye tanıtılanlar da var, özellikle Godolphin çifti Enchanted Lily ve SPRING OF ZUBAYDA. Billy Loughnane ilk grupta yer alıyor ancak diğerlerinin yanı sıra Derby galibi Masar'ın üvey kız kardeşi olan seçim, soyağacı tercihini sınırlıyor.</p>
+      <p><strong>7 - Spring Of Zubayda</strong> Diablesa deneyimli olanların tercihi gibi görünüyor ama gösteride bazı iyi yetiştirilmiş sosyeteye tanıtılanlar da var, özellikle Godolphin çifti Enchanted Lily ve SPRING OF ZUBAYDA. Billy Loughnane ilk grupta yer alıyor ancak diğerlerinin yanı sıra Derby galibi Masar'ın üvey kız kardeşi olan seçim, soyağacı tercihini sınırlıyor.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum"><strong>4 - Enchanted Lily</strong> Yard bunu geçen yıl kazandı; 19 Mart; Deniz Yıldızları kısrak; Eski Farsça'nın üvey kız kardeşi, saat 12'de birinci sınıf; baraj 9f'de ılımlı; en iyi parkur jokeyi; En iyi bağlantılar için çıkışta her şans.</p>
+      <p class="atr-uzman-yorum"><strong>7 - Spring Of Zubayda</strong> Yard bunu geçen yıl kazandı; 21 Nisan; Dubai kısrağı; Masar'ın üvey kız kardeşi, saat 12f'de birinci sınıf; 10f'de birinci sınıf baraj; En iyi antrenör aynı zamanda Enchanted Lily'yi de yönetiyor.</p>
+      <p class="atr-uzman-yorum"><strong>5 - Fredegund</strong> İlk çıkışta Southwell'de bir aceminin 8l yenilmesi gerekiyordu; orta mesafeler için yetiştirilmiş; Üst bahçede pek çok gelişme olması muhtemel.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>9 - You're Sensational (6/10) - orta grup</p>
+      <p>3 - Diablesa (5/10) - orta grup</p>
+      <p>5 - Fredegund (5/10) - orta grup</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>4</td><td>Enchanted Lily</td><td>1.91</td><td>1.</td><td>Geegeez 2.</td></tr>
+        <tr><td>3</td><td>Diablesa</td><td>7</td><td>—</td><td>Geegeez 1.</td></tr>
+        <tr class="popular"><td>7</td><td>Spring Of Zubayda</td><td>8</td><td>2.</td><td>Geegeez 3.</td></tr>
+        <tr><td>1</td><td>Alizette</td><td>9.5</td><td>—</td><td></td></tr>
+        <tr><td>2</td><td>Dancing In Shadows</td><td>13</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>5</td><td>Fredegund</td><td>15</td><td>3.</td><td></td></tr>
+        <tr class="popular"><td>6</td><td>Mimas</td><td>21</td><td>—</td><td></td></tr>
+        <tr><td>8</td><td>Stringalong</td><td>34</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>9</td><td>You're Sensational</td><td>34</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Geegeez Summary ve ATR Expert View kaynak metinlerinden çevrildi; Oddschecker en iyi ondalık fiyatı kullanıldı.</p>
+    <p class="note">Kırmızı satırlar yalnızca Oddschecker Most Popular Bets pastasının ilk gerçek dilimlerinden alındı; 0 koşmaz at tabloya alınmadı.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <p class="olbg-ozet"><strong>OLBG özeti:</strong> Kaynakta doğrulanan tipster yorumları çevrildi; yorumu olmayan at başlıkları boş bırakıldı.</p>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Enchanted Lily</strong><span class="olbg-oran">1.91</span></div>
+        <p class="olbg-yorum"><strong>Hawkeye</strong>: Enchanted Lily, Charlie Appleby ve Godolphin adına Wolverhampton'da, Sea The Stars'ın zengin yetiştirilmiş kısrağı Billy Loughnane yönetiminde ilk kez sahneye çıkacak ve yarın şans eseri adam kayırmayı haklı çıkarması bekleniyor. NAP bahsim</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Diablesa</strong><span class="olbg-oran">7</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Spring Of Zubayda</strong><span class="olbg-oran">8</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Alizette</strong><span class="olbg-oran">9.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Dancing In Shadows</strong><span class="olbg-oran">13</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Fredegund</strong><span class="olbg-oran">15</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Mimas</strong><span class="olbg-oran">21</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Stringalong</strong><span class="olbg-oran">34</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - You're Sensational</strong><span class="olbg-oran">34</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 3 ================= -->
+  <section class="race">
+    <h2>3. Koşu — 17:47</h2>
+    <p class="meta">Sınıf 4 · Midnite: Built For 2026 Not 2006 Handikap (0-80) (4) 3yo+ · 1240 m · 8 at (8 kayıtlı; 0 koşmaz) · Tapeta / sentetik · Çekiliş hipotezi: Wolverhampton keskin virajlı, kısa düzlükte tempo ve pozisyon önemli; bu yorum genel pist bilgisi, at bazlı iddia değildir.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>4 - Zoulu Chief</strong> Zoulu Chief, kısa bir aradan sonra AW'de yeniden canlanmaya başlarsa tehlikeli olabilir, ancak burada bariz olan METHGAL (şekerleme). Bu 4 yaşındaki çocuk, Dylan Cunha'ya katıldığından beri mükemmel bir büyüye sahip oldu ve son kez Newcastle'a daha fazlasını sunabilecek biri tarzında ayrıldı. Geriye kalanların en iyisi, geçen sefer oyalama taktiklerine kızmış gibi görünen Alacakaranlık Eğlencesi olabilir ve bundan önceki dördüncü bu pist ve mesafe'si sağlam bir formdur.</p>
+      <p><strong>3 - Methgal</strong> Zoulu Chief, kısa bir aradan sonra AW'de yeniden canlanmaya başlarsa tehlikeli olabilir, ancak burada bariz olan METHGAL (şekerleme). Bu 4 yaşındaki çocuk, Dylan Cunha'ya katıldığından beri mükemmel bir büyüye sahip oldu ve son kez Newcastle'a daha fazlasını sunabilecek biri tarzında ayrıldı. Geriye kalanların en iyisi, geçen sefer oyalama taktiklerine kızmış gibi görünen Alacakaranlık Eğlencesi olabilir ve bundan önceki dördüncü bu pist ve mesafe'si sağlam bir formdur.</p>
+      <p><strong>6 - Twilight Fun</strong> Zoulu Chief, kısa bir aradan sonra AW'de yeniden canlanmaya başlarsa tehlikeli olabilir, ancak burada bariz olan METHGAL (şekerleme). Bu 4 yaşındaki çocuk, Dylan Cunha'ya katıldığından beri mükemmel bir büyüye sahip oldu ve son kez Newcastle'a daha fazlasını sunabilecek biri tarzında ayrıldı. Geriye kalanların en iyisi, geçen sefer oyalama taktiklerine kızmış gibi görünen Alacakaranlık Eğlencesi olabilir ve bundan önceki dördüncü bu pist ve mesafe'si sağlam bir formdur.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum"><strong>1 - Night Storm</strong> En iyinin biraz altında, geçen sefer Southwell'de handikapta 6f'ye 7l yenildi; formda antrenör; kısa bir mola; etkili 5f, AW'de etkili, ancak çim sahada henüz form göstermiyor; 6f'ye kadar geri döndüğünü kanıtlamak için biraz.</p>
+      <p class="atr-uzman-yorum"><strong>3 - Methgal</strong> En iyiye dönelim, geçen sefer Newcastle'da 3,2 kg daha düşük bir puanın 1,4 kg altında bir handikapla elde bol miktarda gol atıldı; yapmaktan hoşlanıyor; etkili 6/7f, iyinin ve AW'nin her iki tarafında da etkilidir; ağırlıklara geri dönün, bir kez daha şans.</p>
+      <p class="atr-uzman-yorum"><strong>2 - Moving Force</strong> Formunu korudu, son dönemde Southwell'deki bir satıcıda 3. sınıfta geç kazanımlar 1/2l üçüncü oldu; ilk kez yanak parçaları; en iyi parkur jokeyi; etkili 5/6f, sağlam bir yüzeye etki eder; dengesiz ama bir handikap durumunda yetenekli.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>3 - Methgal (8/10) - öne yakın</p>
+      <p>6 - Twilight Fun (8/10) - öne yakın</p>
+      <p>4 - Zoulu Chief (7/10) - öne yakın</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>3</td><td>Methgal</td><td>4</td><td>2.</td><td>Geegeez 2.</td></tr>
+        <tr class="popular"><td>4</td><td>Zoulu Chief</td><td>4.35</td><td>—</td><td>Geegeez 1.</td></tr>
+        <tr class="popular"><td>1</td><td>Night Storm</td><td>5.5</td><td>1.</td><td></td></tr>
+        <tr class="popular"><td>2</td><td>Moving Force</td><td>6.5</td><td>3.</td><td></td></tr>
+        <tr class="popular"><td>6</td><td>Twilight Fun</td><td>9</td><td>—</td><td>Geegeez 3.</td></tr>
+        <tr><td>7</td><td>Ay Up Duck</td><td>10</td><td>—</td><td></td></tr>
+        <tr><td>8</td><td>Logi Bear</td><td>23</td><td>—</td><td></td></tr>
+        <tr><td>5</td><td>Betsen</td><td>29</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Geegeez Summary ve ATR Expert View kaynak metinlerinden çevrildi; Oddschecker en iyi ondalık fiyatı kullanıldı.</p>
+    <p class="note">Kırmızı satırlar yalnızca Oddschecker Most Popular Bets pastasının ilk gerçek dilimlerinden alındı; 0 koşmaz at tabloya alınmadı.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <p class="olbg-ozet"><strong>OLBG özeti:</strong> Kaynakta doğrulanan tipster yorumları çevrildi; yorumu olmayan at başlıkları boş bırakıldı.</p>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Methgal</strong><span class="olbg-oran">4</span></div>
+        <p class="olbg-yorum"><strong>ToofanExpress</strong>: Methgal son 10 startının her birinde yer aldı ve sonuncusu bunların en iyisiydi. Newcastle'da kullanışlıydı, 2. sayıyla çıktı ve kolay bir galibiyet elde ederek son 3 koşusunda en yüksek saat rakamını elde etti. 9'dan 3 galibiyet ve her seferinde sıralama ile altı 200 metre onun yolculuğudur. Wolverhampton'un da korkusu yok: 2 ziyaret, 2 saniye, bir boy yenildi ve ardından bir boydan az. Geçen sefer onu yenen Kieran Shoemark yarışa devam ediyor. 3,2 kg'lik bir artış ve Sınıf 4'e sıçrama önemli ve daha önce her iki seviyede de kazanamadı.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Zoulu Chief</strong><span class="olbg-oran">4.35</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Night Storm</strong><span class="olbg-oran">5.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Moving Force</strong><span class="olbg-oran">6.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Twilight Fun</strong><span class="olbg-oran">9</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Ay Up Duck</strong><span class="olbg-oran">10</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Logi Bear</strong><span class="olbg-oran">23</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Betsen</strong><span class="olbg-oran">29</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 4 ================= -->
+  <section class="race">
+    <h2>4. Koşu — 18:19</h2>
+    <p class="meta">Sınıf 5 · Midnite, A Next Generation Betting App Handikap (0-75) (5) 3yo+ · 1020 m · 8 at (9 kayıtlı; 1 koşmaz) · Tapeta / sentetik · Çekiliş hipotezi: Wolverhampton keskin virajlı, kısa düzlükte tempo ve pozisyon önemli; bu yorum genel pist bilgisi, at bazlı iddia değildir.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>2 - South Shore</strong> South Shore bir kez daha aksiyonun tam ortasında olmalı ama bu EL BUFALO için sınıfta bir düşüş ve kendisi dördüncü bir bu pist ve mesafe başarısı kaydedebilir.</p>
+      <p><strong>3 - El Bufalo</strong> South Shore bir kez daha aksiyonun tam ortasında olmalı ama bu EL BUFALO için sınıfta bir düşüş ve kendisi dördüncü bir bu pist ve mesafe başarısı kaydedebilir.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum"><strong>2 - South Shore</strong> Geçen sefer Southwell'de 0,5 kg daha düşük bir puanla 0,9 kg geride kaldığı için iyi düşünülmüş; etkili 5/6f, sağlam bir yüzeye etki eder; son kazanma noktasının 1,8 kg üzerinde kalıyor ancak bir şansı var.</p>
+      <p class="atr-uzman-yorum"><strong>8 - Sheik Yerbouti</strong> En iyiye koştum, geçen sefer Lingfield'de 3,2 kg daha düşük bir puandan 2l farkla handikap elde ederek gol attı; etkili 5f, AW'ye etki eder; çok daha yüksek bir puan ama iyi durumda.</p>
+      <p class="atr-uzman-yorum"><strong>5 - Sam's Hope</strong> Sağ yönde geri adım, geçen sefer Southwell'de 0,5 kg daha yüksek bir işaretin 3 1/2l gerisinde kaldı; etkili 5/6f, sağlam bir yüzeye etki eder; en son sürüme geçme şansı.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>2 - South Shore (7/10) - öne yakın</p>
+      <p>4 - Alondra (7/10) - öne yakın</p>
+      <p>8 - Sheik Yerbouti (7/10) - öne yakın</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>2</td><td>South Shore</td><td>2.75</td><td>1.</td><td>Geegeez 1.</td></tr>
+        <tr class="popular"><td>3</td><td>El Bufalo</td><td>4</td><td>—</td><td>Geegeez 2.</td></tr>
+        <tr><td>5</td><td>Sam's Hope</td><td>8.5</td><td>3.</td><td></td></tr>
+        <tr class="popular"><td>1</td><td>Jax Edge</td><td>9</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>4</td><td>Alondra</td><td>9.5</td><td>—</td><td></td></tr>
+        <tr><td>8</td><td>Sheik Yerbouti</td><td>10</td><td>2.</td><td></td></tr>
+        <tr class="popular"><td>7</td><td>Prince Of Pillo</td><td>19</td><td>—</td><td></td></tr>
+        <tr><td>9</td><td>Beauzon</td><td>34</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Geegeez Summary ve ATR Expert View kaynak metinlerinden çevrildi; Oddschecker en iyi ondalık fiyatı kullanıldı.</p>
+    <p class="note">Kırmızı satırlar yalnızca Oddschecker Most Popular Bets pastasının ilk gerçek dilimlerinden alındı; 1 koşmaz at tabloya alınmadı.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <p class="olbg-ozet"><strong>OLBG özeti:</strong> Kaynakta doğrulanan tipster yorumları çevrildi; yorumu olmayan at başlıkları boş bırakıldı.</p>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - South Shore</strong><span class="olbg-oran">2.75</span></div>
+        <p class="olbg-yorum"><strong>EspadaGames</strong>: South Shore'un mevcut fiyatı olan 2,88 sadece değeri temsil ediyor, şimdiden çeyrek puanlık bir mesafe kat etti ve yarış zamanına daha da yaklaşabilir.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - El Bufalo</strong><span class="olbg-oran">4</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Sam's Hope</strong><span class="olbg-oran">8.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Jax Edge</strong><span class="olbg-oran">9</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Alondra</strong><span class="olbg-oran">9.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Sheik Yerbouti</strong><span class="olbg-oran">10</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Prince Of Pillo</strong><span class="olbg-oran">19</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - Beauzon</strong><span class="olbg-oran">34</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 5 ================= -->
+  <section class="race">
+    <h2>5. Koşu — 18:55</h2>
+    <p class="meta">Sınıf 2 · Midnite Built Different Handikap (0-105) (2) 3yo+ · 1020 m · 8 at (8 kayıtlı; 0 koşmaz) · Tapeta / sentetik · Çekiliş hipotezi: Wolverhampton keskin virajlı, kısa düzlükte tempo ve pozisyon önemli; bu yorum genel pist bilgisi, at bazlı iddia değildir.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>2 - Sandal's Song</strong> Bazı ciddi hızlı sprinterler büyük bir handikapla sahneye çıkıyor. En son Royal Ascot'ta Bacio'yu kovalarken görülen Sandal'ın Şarkısı, sahadaki en ilginç koşucu ama Karl Burke adına ilk koşusunda altı aylık bir yoklukla uğraşması gerekiyor. İlk çatışmalar belirleyici olabilir ancak olası çılgın tempoyu takip etmek gidilecek yol olabilir ve geçen ay burada mazeretleri olan ATOMIC FORCE, Tan Rapido'ya marjinal olarak tercih ediliyor.</p>
+      <p><strong>5 - Atomic Force</strong> Bazı ciddi hızlı sprinterler büyük bir handikapla sahneye çıkıyor. En son Royal Ascot'ta Bacio'yu kovalarken görülen Sandal'ın Şarkısı, sahadaki en ilginç koşucu ama Karl Burke adına ilk koşusunda altı aylık bir yoklukla uğraşması gerekiyor. İlk çatışmalar belirleyici olabilir ancak olası çılgın tempoyu takip etmek gidilecek yol olabilir ve geçen ay burada mazeretleri olan ATOMIC FORCE, Tan Rapido'ya marjinal olarak tercih ediliyor.</p>
+      <p><strong>7 - Tan Rapido</strong> Bazı ciddi hızlı sprinterler büyük bir handikapla sahneye çıkıyor. En son Royal Ascot'ta Bacio'yu kovalarken görülen Sandal'ın Şarkısı, sahadaki en ilginç koşucu ama Karl Burke adına ilk koşusunda altı aylık bir yoklukla uğraşması gerekiyor. İlk çatışmalar belirleyici olabilir ancak olası çılgın tempoyu takip etmek gidilecek yol olabilir ve geçen ay burada mazeretleri olan ATOMIC FORCE, Tan Rapido'ya marjinal olarak tercih ediliyor.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum"><strong>2 - Sandal's Song</strong> Geçen sefer Ascot'ta 0,5 kg daha düşük bir puanla 1,8 kg geride kalmayı başarmıştı; formda antrenör; ses yüzeyinde etkili 5f; eski ABD'li, üst bahçeye katılmış, önde gelen iddialar.</p>
+      <p class="atr-uzman-yorum"><strong>1 - Partisan Hero</strong> Southwell'in son koşusunda Golden Rose Stakes'te (Listede) 2. sırada yer aldı; en iyi parkur jokeyi; yapmaktan hoşlanıyor; 8f kalır, en iyi 5/6f, iyiden yumuşaka ve iyiden serte etki eder; en son sürüme göre inşa edilirse iyi bir şans.</p>
+      <p class="atr-uzman-yorum"><strong>7 - Tan Rapido</strong> Biraz istekli ama geçen sefer Chelmsford'da 0,9 kg daha düşük bir puanla 1/2l farkla en iyi handikapı elde etmeye geri döndü; etkili 5/6f, yumuşak, iyi ve AW'ye etki eder; adil bir işarette kalıyor, yine şans.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>6 - Tatterstall (10/10) - önde giden</p>
+      <p>3 - Clearpoint (9/10) - önde giden</p>
+      <p>1 - Partisan Hero (8/10) - öne yakın</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>1</td><td>Partisan Hero</td><td>3.25</td><td>2.</td><td></td></tr>
+        <tr class="popular"><td>2</td><td>Sandal's Song</td><td>4</td><td>1.</td><td>Geegeez 1.</td></tr>
+        <tr class="popular"><td>7</td><td>Tan Rapido</td><td>7</td><td>3.</td><td>Geegeez 3.</td></tr>
+        <tr><td>5</td><td>Atomic Force</td><td>9</td><td>—</td><td>Geegeez 2.</td></tr>
+        <tr class="popular"><td>3</td><td>Clearpoint</td><td>11</td><td>—</td><td></td></tr>
+        <tr><td>4</td><td>Law Of Average</td><td>13</td><td>—</td><td></td></tr>
+        <tr><td>6</td><td>Tatterstall</td><td>13</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>8</td><td>Forager</td><td>23</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Geegeez Summary ve ATR Expert View kaynak metinlerinden çevrildi; Oddschecker en iyi ondalık fiyatı kullanıldı.</p>
+    <p class="note">Kırmızı satırlar yalnızca Oddschecker Most Popular Bets pastasının ilk gerçek dilimlerinden alındı; 0 koşmaz at tabloya alınmadı.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <p class="olbg-ozet"><strong>OLBG özeti:</strong> Kaynakta doğrulanan tipster yorumları çevrildi; yorumu olmayan at başlıkları boş bırakıldı.</p>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Partisan Hero</strong><span class="olbg-oran">3.25</span></div>
+        <p class="olbg-yorum"><strong>ToofanExpress</strong>: Partizan Hero, Gruptan ve Listelenen şirketten bir engel nedeniyle ayrılır. Geçen sefer Southwell'deki Listelenen yarışta 8 üzerinden 3'üncü oldu, 1,5 boy farkla yenildi ve Temmuz ayında Curragh'da düzenlenen Sapphire Stakes yarışında 2'nci oldu ve boy uzunluğunun dörtte üçünü yendi. AW'de 5 startın hepsinde yer aldı ve 1 galibiyet elde etti. Mayıs ayındaki York handikap galibiyeti 5f'nin üzerine çıktı ve baştan sona önde gitti. Billy Loughnane yarışıyor ve son 30 günde 132 sürüşten 42 kazananı var. Kazandığı en yüksek handikap işaretinden 11 lb daha fazlasını taşımak büyük bir istek.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Sandal's Song</strong><span class="olbg-oran">4</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Tan Rapido</strong><span class="olbg-oran">7</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Atomic Force</strong><span class="olbg-oran">9</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Clearpoint</strong><span class="olbg-oran">11</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Law Of Average</strong><span class="olbg-oran">13</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Tatterstall</strong><span class="olbg-oran">13</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Forager</strong><span class="olbg-oran">23</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 6 ================= -->
+  <section class="race">
+    <h2>6. Koşu — 19:30</h2>
+    <p class="meta">Sınıf 4 · AW Trials Day - Lingfield 2nd January Handikap (0-85) (4) 3yo+ · 1480 m · 8 at (8 kayıtlı; 0 koşmaz) · Tapeta / sentetik · Çekiliş hipotezi: Wolverhampton keskin virajlı, kısa düzlükte tempo ve pozisyon önemli; bu yorum genel pist bilgisi, at bazlı iddia değildir.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>8 - Sergeant Pep</strong> Açık bir yarışta öneri, geçen sefer burada daha büyük bir alanda dış duraktan öne geçmek için geçen ÇAVUŞ PEP'tir ve en geniş iskeleden tekrar öne geçebilirse biraz geri çekilmeyi gerektirebilir. Ghisa (ikinci seçenek) ve Drifts Away bariz tehditleri derecelendirirken, Warm Spell yakın zamanda seçimin 1,5l gerisinde kaldığında aradan sağlam bir dönüş yaptı ve Billy Loughnane'in 3,2 kg'lik bir çırağı devralmasıyla <span class="dikkat">dikkat</span> çekti.</p>
+      <p><strong>5 - Ghisa</strong> Açık bir yarışta öneri, geçen sefer burada daha büyük bir alanda dış duraktan öne geçmek için geçen ÇAVUŞ PEP'tir ve en geniş iskeleden tekrar öne geçebilirse biraz geri çekilmeyi gerektirebilir. Ghisa (ikinci seçenek) ve Drifts Away bariz tehditleri derecelendirirken, Warm Spell yakın zamanda seçimin 1,5l gerisinde kaldığında aradan sağlam bir dönüş yaptı ve Billy Loughnane'in 3,2 kg'lik bir çırağı devralmasıyla <span class="dikkat">dikkat</span> çekti.</p>
+      <p><strong>6 - Drifts Away</strong> Açık bir yarışta öneri, geçen sefer burada daha büyük bir alanda dış duraktan öne geçmek için geçen ÇAVUŞ PEP'tir ve en geniş iskeleden tekrar öne geçebilirse biraz geri çekilmeyi gerektirebilir. Ghisa (ikinci seçenek) ve Drifts Away bariz tehditleri derecelendirirken, Warm Spell yakın zamanda seçimin 1,5l gerisinde kaldığında aradan sağlam bir dönüş yaptı ve Billy Loughnane'in 3,2 kg'lik bir çırağı devralmasıyla <span class="dikkat">dikkat</span> çekti.</p>
+      <p><strong>7 - Warm Spell</strong> Açık bir yarışta öneri, geçen sefer burada daha büyük bir alanda dış duraktan öne geçmek için geçen ÇAVUŞ PEP'tir ve en geniş iskeleden tekrar öne geçebilirse biraz geri çekilmeyi gerektirebilir. Ghisa (ikinci seçenek) ve Drifts Away bariz tehditleri derecelendirirken, Warm Spell yakın zamanda seçimin 1,5l gerisinde kaldığında aradan sağlam bir dönüş yaptı ve Billy Loughnane'in 3,2 kg'lik bir çırağı devralmasıyla <span class="dikkat">dikkat</span> çekti.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum"><strong>5 - Ghisa</strong> Biraz istekliydi, geçen sefer burada 1,4 kg daha düşük bir işaretten boynuyla bir handikap oluşturmak için koştu; etkili 6/7f, ağır, iyi ve AW'ye etki eder; Mükemmel formda, hâlâ rekabetçi durumda, iyi çalışmalı.</p>
+      <p class="atr-uzman-yorum"><strong>6 - Drifts Away</strong> Geçen sefer burada 0,9 kg daha düşük bir işaretten 7f'ye kadar mağlup olmak için koştu; etkili 7/8f, iyinin ve AW'nin her iki tarafında da etki eder; bu bu pist ve mesafe'nin üzerinden tekrar geçebilirim.</p>
+      <p class="atr-uzman-yorum"><strong>4 - Lexington Jet</strong> Geçen sefer Chelmsford'da 1,8 kg daha düşük bir puanın 0,9 kg altında bir handikapla en iyi inişe geri dönelim; yapmaktan hoşlanıyor; etkili 7/8f, 10f almaz, iyi ve AW üzerinde etkili olur; yükselişe rağmen hala makul bir seviyede.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>8 - Sergeant Pep (10/10) - önde giden</p>
+      <p>6 - Drifts Away (9/10) - önde giden</p>
+      <p>4 - Lexington Jet (8/10) - öne yakın</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>1</td><td>Khaleejy</td><td>3.75</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>6</td><td>Drifts Away</td><td>4.33</td><td>2.</td><td>Geegeez 3.</td></tr>
+        <tr class="popular"><td>5</td><td>Ghisa</td><td>6.5</td><td>1.</td><td>Geegeez 2.</td></tr>
+        <tr class="popular"><td>7</td><td>Warm Spell</td><td>8</td><td>—</td><td>Geegeez 4.</td></tr>
+        <tr><td>2</td><td>Rogue Messiah</td><td>9.5</td><td>—</td><td></td></tr>
+        <tr><td>4</td><td>Lexington Jet</td><td>11</td><td>3.</td><td></td></tr>
+        <tr class="popular"><td>8</td><td>Sergeant Pep</td><td>11</td><td>—</td><td>Geegeez 1.</td></tr>
+        <tr><td>3</td><td>Dapper Guest</td><td>41</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Geegeez Summary ve ATR Expert View kaynak metinlerinden çevrildi; Oddschecker en iyi ondalık fiyatı kullanıldı.</p>
+    <p class="note">Kırmızı satırlar yalnızca Oddschecker Most Popular Bets pastasının ilk gerçek dilimlerinden alındı; 0 koşmaz at tabloya alınmadı.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <p class="olbg-ozet"><strong>OLBG özeti:</strong> Kaynakta doğrulanan tipster yorumları çevrildi; yorumu olmayan at başlıkları boş bırakıldı.</p>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Khaleejy</strong><span class="olbg-oran">3.75</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Drifts Away</strong><span class="olbg-oran">4.33</span></div>
+        <p class="olbg-yorum"><strong>BirdieEagle</strong>: Her türlü hava koşuluna uygun zeminde oldukça yetenekli bir at ve bugün başka bir kazanma fırsatı yakalayacak gibi görünüyor</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Ghisa</strong><span class="olbg-oran">6.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Warm Spell</strong><span class="olbg-oran">8</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Rogue Messiah</strong><span class="olbg-oran">9.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Lexington Jet</strong><span class="olbg-oran">11</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Sergeant Pep</strong><span class="olbg-oran">11</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Dapper Guest</strong><span class="olbg-oran">41</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 7 ================= -->
+  <section class="race">
+    <h2>7. Koşu — 20:00</h2>
+    <p class="meta">Sınıf 6 · Make The Move To Midnite Handikap (0-60) (6) 3yo+ · 1905 m · 12 at (13 kayıtlı; 0 koşmaz) · Tapeta / sentetik · Çekiliş hipotezi: Wolverhampton keskin virajlı, kısa düzlükte tempo ve pozisyon önemli; bu yorum genel pist bilgisi, at bazlı iddia değildir.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>12 - Magic Runner</strong> BLUE HILL'in Pazartesi günü Lingfield'de hızla uzaklaşan birini yakalama şekli, onun 2,7 kg'lik bir cezayla başa çıkabileceğini gösteriyor. Magic Runner (ikinci seçenek) ve Sheilas Well, son günlerde iyi saniyelerin ardından saygı görüyor. Perfect Judgment, Hugo Palmer'la çıktığı ilk yarışta güçlü bir favori olmasına rağmen ateş etmeyi başaramadı ancak İrlandalı formuna bakıldığında bu seviyede tehlikeli olabilecek bir oyuncu olmaya devam ediyor.</p>
+      <p><strong>9 - Perfect Judgement</strong> BLUE HILL'in Pazartesi günü Lingfield'de hızla uzaklaşan birini yakalama şekli, onun 2,7 kg'lik bir cezayla başa çıkabileceğini gösteriyor. Magic Runner (ikinci seçenek) ve Sheilas Well, son günlerde iyi saniyelerin ardından saygı görüyor. Perfect Judgment, Hugo Palmer'la çıktığı ilk yarışta güçlü bir favori olmasına rağmen ateş etmeyi başaramadı ancak İrlandalı formuna bakıldığında bu seviyede tehlikeli olabilecek bir oyuncu olmaya devam ediyor.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum"><strong>9 - Perfect Judgement</strong> Geçen sefer Newcastle'da handikapta 6 1/4l mağlup olan formun oldukça altındaydı; etkili 7-9f, iyiye göre hareket eder, sağlama iyi ve AW; gevşeme işaret ediyor ancak toparlanması gerekiyor.</p>
+      <p class="atr-uzman-yorum"><strong>5 - Manton Road</strong> En iyiye dönelim, geçen sefer Lingfield'de 0,9 kg daha düşük bir puanla kısa bir farkla handikap yapan iyi bir tavır; etkili 7-9f, en iyisi AW'de; küçük bir yükselişin ardından tekrar iyiye gidin.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>3 - Silent Affair (9/10) - önde giden</p>
+      <p>6 - Aurelune (8/10) - öne yakın</p>
+      <p>4 - Sixfiveseven (7/10) - öne yakın</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>9</td><td>Perfect Judgement</td><td>6</td><td>2.</td><td>Geegeez 2.</td></tr>
+        <tr class="popular"><td>11</td><td>Shielas Well</td><td>8</td><td>—</td><td></td></tr>
+        <tr><td>7</td><td>Typeface</td><td>8.5</td><td>—</td><td></td></tr>
+        <tr><td>8</td><td>New Bay Star</td><td>9</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>5</td><td>Manton Road</td><td>10</td><td>3.</td><td></td></tr>
+        <tr class="popular"><td>12</td><td>Magic Runner</td><td>10</td><td>—</td><td>Geegeez 1.</td></tr>
+        <tr><td>2</td><td>Beauty Generation</td><td>17</td><td>—</td><td></td></tr>
+        <tr><td>3</td><td>Silent Affair</td><td>17</td><td>—</td><td></td></tr>
+        <tr><td>6</td><td>Aurelune</td><td>17</td><td>—</td><td></td></tr>
+        <tr><td>13</td><td>Charencey</td><td>31</td><td>—</td><td></td></tr>
+        <tr><td>10</td><td>Sunshine And Roses</td><td>34</td><td>—</td><td></td></tr>
+        <tr><td>4</td><td>Sixfiveseven</td><td>41</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Geegeez Summary ve ATR Expert View kaynak metinlerinden çevrildi; Oddschecker en iyi ondalık fiyatı kullanıldı.</p>
+    <p class="note">Kırmızı satırlar yalnızca Oddschecker Most Popular Bets pastasının ilk gerçek dilimlerinden alındı; 0 koşmaz at tabloya alınmadı.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <p class="olbg-ozet"><strong>OLBG özeti:</strong> Kaynakta doğrulanan tipster yorumları çevrildi; yorumu olmayan at başlıkları boş bırakıldı.</p>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - Perfect Judgement</strong><span class="olbg-oran">6</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>11 - Shielas Well</strong><span class="olbg-oran">8</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Typeface</strong><span class="olbg-oran">8.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - New Bay Star</strong><span class="olbg-oran">9</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Manton Road</strong><span class="olbg-oran">10</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>12 - Magic Runner</strong><span class="olbg-oran">10</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Beauty Generation</strong><span class="olbg-oran">17</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Silent Affair</strong><span class="olbg-oran">17</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Aurelune</strong><span class="olbg-oran">17</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>13 - Charencey</strong><span class="olbg-oran">31</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - Sunshine And Roses</strong><span class="olbg-oran">34</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Sixfiveseven</strong><span class="olbg-oran">41</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 8 ================= -->
+  <section class="race">
+    <h2>8. Koşu — 20:30</h2>
+    <p class="meta">Sınıf 6 · Arc £1M Bonus Handikap (Div I) (0-52) (6) 3yo+ · 1480 m · 10 at (10 kayıtlı; 0 koşmaz) · Tapeta / sentetik · Çekiliş hipotezi: Wolverhampton keskin virajlı, kısa düzlükte tempo ve pozisyon önemli; bu yorum genel pist bilgisi, at bazlı iddia değildir.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>4 - Aspire To Glory</strong> Çift kurs kazananı ASPIRE TO GLORY, saygın bir bu pist ve mesafe dördüncüsünün ardından gelir ve sağlam bir seçenektir. Joud biraz daha tahmin gerektiriyor ancak eylül ayında burada şanssızdı ve formu tekrarlayamadığı için artık şapka taktı. Kısa liste Northern Tempest, Ballsgrove Boy ve Power Cut tarafından tamamlandı.</p>
+      <p><strong>2 - Joud</strong> Çift kurs kazananı ASPIRE TO GLORY, saygın bir bu pist ve mesafe dördüncüsünün ardından gelir ve sağlam bir seçenektir. Joud biraz daha tahmin gerektiriyor ancak eylül ayında burada şanssızdı ve formu tekrarlayamadığı için artık şapka taktı. Kısa liste Northern Tempest, Ballsgrove Boy ve Power Cut tarafından tamamlandı.</p>
+      <p><strong>5 - Northern Tempest</strong> Çift kurs kazananı ASPIRE TO GLORY, saygın bir bu pist ve mesafe dördüncüsünün ardından gelir ve sağlam bir seçenektir. Joud biraz daha tahmin gerektiriyor ancak eylül ayında burada şanssızdı ve formu tekrarlayamadığı için artık şapka taktı. Kısa liste Northern Tempest, Ballsgrove Boy ve Power Cut tarafından tamamlandı.</p>
+      <p><strong>1 - Ballsgrove Boy</strong> Çift kurs kazananı ASPIRE TO GLORY, saygın bir bu pist ve mesafe dördüncüsünün ardından gelir ve sağlam bir seçenektir. Joud biraz daha tahmin gerektiriyor ancak eylül ayında burada şanssızdı ve formu tekrarlayamadığı için artık şapka taktı. Kısa liste Northern Tempest, Ballsgrove Boy ve Power Cut tarafından tamamlandı.</p>
+      <p><strong>9 - Power Cut</strong> Çift kurs kazananı ASPIRE TO GLORY, saygın bir bu pist ve mesafe dördüncüsünün ardından gelir ve sağlam bir seçenektir. Joud biraz daha tahmin gerektiriyor ancak eylül ayında burada şanssızdı ve formu tekrarlayamadığı için artık şapka taktı. Kısa liste Northern Tempest, Ballsgrove Boy ve Power Cut tarafından tamamlandı.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum"><strong>3 - Mister Moet</strong> Geçen sefer 53'te 3l geride, burada 1,4 kg daha düşük beşinci yenilgiyi elde etmek için koştum; etkili 5/6f, ses yüzeyine ve AW'ye etki eder; bu konuda yine saygı duyuldu, şans.</p>
+      <p class="atr-uzman-yorum"><strong>4 - Aspire To Glory</strong> Geçen sefer 50'de 1 1/4l yenilerek dördüncü sıraya geri dönüldü, burada 0,5 kg daha düşük; kısa bir mola; 7f'ye uygundur, sağlam bir yüzeye etki eder; oldukça ağırlıklı olmaya devam ediyor, ancak yerleşmesi gerekiyor.</p>
+      <p class="atr-uzman-yorum"><strong>2 - Joud</strong> En son Newcastle'da bir handikapta sahanın aşağısında çok az şey bulundu; ilk kez yanak parçaları; 6/7f etkili, AW'ye etki eder; bu sefer daha çok ihtiyaç var.</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>5 - Northern Tempest (7/10) - öne yakın</p>
+      <p>9 - Power Cut (7/10) - öne yakın</p>
+      <p>10 - Byerley Lady (7/10) - öne yakın</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>4</td><td>Aspire To Glory</td><td>4</td><td>2.</td><td>Geegeez 1.</td></tr>
+        <tr class="popular"><td>5</td><td>Northern Tempest</td><td>4</td><td>—</td><td>Geegeez 3.</td></tr>
+        <tr class="popular"><td>7</td><td>Forever Twenty</td><td>7</td><td>—</td><td></td></tr>
+        <tr class="popular"><td>6</td><td>Mickey Mongoose</td><td>8.5</td><td>—</td><td></td></tr>
+        <tr><td>2</td><td>Joud</td><td>10</td><td>3.</td><td>Geegeez 2.</td></tr>
+        <tr class="popular"><td>3</td><td>Mister Moet</td><td>12</td><td>1.</td><td></td></tr>
+        <tr><td>1</td><td>Ballsgrove Boy</td><td>13</td><td>—</td><td>Geegeez 4.</td></tr>
+        <tr><td>9</td><td>Power Cut</td><td>15</td><td>—</td><td>Geegeez 5.</td></tr>
+        <tr><td>10</td><td>Byerley Lady</td><td>26</td><td>—</td><td></td></tr>
+        <tr><td>8</td><td>Baggie Boy</td><td>67</td><td>—</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Geegeez Summary ve ATR Expert View kaynak metinlerinden çevrildi; Oddschecker en iyi ondalık fiyatı kullanıldı.</p>
+    <p class="note">Kırmızı satırlar yalnızca Oddschecker Most Popular Bets pastasının ilk gerçek dilimlerinden alındı; 0 koşmaz at tabloya alınmadı.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <p class="olbg-ozet"><strong>OLBG özeti:</strong> Kaynakta doğrulanan tipster yorumları çevrildi; yorumu olmayan at başlıkları boş bırakıldı.</p>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Aspire To Glory</strong><span class="olbg-oran">4</span></div>
+        <p class="olbg-yorum"><strong>ToofanExpress</strong>: 7f onun yolculuğu. Aspire To Glory uzaktan yaptığı 22 yarıştan 6'sını kazandı ve Eylül ayında bu pist ve mesafe'nin tamamında 47 puan alarak kolaylıkla puan almayı başardı. Bugün 49 puanla, Ağustos 2025'te Chelmsford'da kazandığı 55 puanın oldukça altında kaldı. En son başlangıcında burada 1f'nin üzerinde öne geçti ve 4. sırada sadece 1.25 farkla geride kaldı. Marco Ghiani o gün yarışa katıldı ve son 30 günde 87 sürüşten 16 kazananla tekrar yarışa döndü. Ona karşı 53 gün izinli olan oyuncu, Wolverhampton'da çıktığı 10 maçın sadece 2'sini kazanabildi, diğer 8'inde ise sırayı kaçırdı.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Northern Tempest</strong><span class="olbg-oran">4</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Forever Twenty</strong><span class="olbg-oran">7</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Mickey Mongoose</strong><span class="olbg-oran">8.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Joud</strong><span class="olbg-oran">10</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Mister Moet</strong><span class="olbg-oran">12</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Ballsgrove Boy</strong><span class="olbg-oran">13</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - Power Cut</strong><span class="olbg-oran">15</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - Byerley Lady</strong><span class="olbg-oran">26</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Baggie Boy</strong><span class="olbg-oran">67</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <p class="src">Kaynaklar: Geegeez Summary (468407–468414); At The Races kartı, 1-2-3, Expert View ve pacechart; Oddschecker yarış sayfaları ve Most Popular Bets; OLBG doğrudan UK/Wolverhampton event_id sayfaları. TJK yalnızca kart kapsamı ve TSİ saatleri için kullanıldı. Bu sayfa yalnızca analiz amaçlıdır.</p>
+</div>
+</body>
+</html>
