@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+
+<style data-sp-gate>
+html.sp-locked body > *:not(#sp-gate){display:none!important}
+#sp-gate{position:fixed;inset:0;z-index:2147483647;background:var(--color-ink);display:flex;align-items:center;justify-content:center;padding:20px;color:var(--color-paper);font-family:var(--font-body)}
+.sp-kart{background:var(--color-sheet);border-top:var(--rule-bar) solid var(--color-accent);max-width:420px;width:100%;padding:var(--space-xl);color:var(--color-ink)}
+.sp-kart h1{margin:0 0 var(--space-xs);font-family:var(--font-display);font-size:var(--text-2xl);font-weight:600;letter-spacing:-0.02em;line-height:1}
+.sp-kart h1 span{color:var(--color-muted)}
+.sp-kart p{color:var(--color-muted);font-size:var(--text-sm);margin:0 0 var(--space-md)}
+.sp-kart input{width:100%;box-sizing:border-box;min-height:48px;padding:0 var(--space-md);border:var(--rule-hair) solid var(--color-muted);border-radius:0;background:var(--color-paper);color:var(--color-ink);font:400 var(--text-md)/1.4 var(--font-body)}
+.sp-kart button{margin-top:var(--space-sm);width:100%;min-height:48px;border:var(--rule-hair) solid var(--color-accent);border-radius:2px;background:var(--color-accent);color:var(--color-accent-ink);font:500 var(--text-md)/1 var(--font-display);cursor:pointer}
+.sp-kart button:hover{background:var(--color-accent-2)}
+#sp-hata{color:var(--color-error);height:16px;margin:var(--space-xs) 0 0!important;font-size:var(--text-sm)!important}
+</style>
+<script>
+(function(){
+  var TUZ='spoodyman-global-2026', OZET='6fe2b7e9b97b78674567d9f3f2bd0b3c0a7035515feffd36903261b03e6b5fcf', COOKIE='spoody_global';
+  var PATH = location.pathname.indexOf('/global/') === 0 ? '/global/' : '/';
+  function ozet(s){
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(TUZ + s))
+      .then(function(b){
+        return Array.prototype.map.call(new Uint8Array(b), function(x){
+          return ('0' + x.toString(16)).slice(-2);
+        }).join('');
+      });
+  }
+  function girisli(){
+    return document.cookie.split('; ').some(function(c){ return c === COOKIE + '=' + OZET; });
+  }
+  function ga(){
+    if(window.__sp_ga) return;
+    window.__sp_ga = 1;
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', 'G-N0CWBQ8K4X');
+    var s = document.createElement('script');
+    s.async = 1;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-N0CWBQ8K4X';
+    document.head.appendChild(s);
+  }
+  function ac(){
+    document.documentElement.classList.remove('sp-locked');
+    var g = document.getElementById('sp-gate');
+    if(g) g.remove();
+    ga();
+  }
+  if(girisli()){ ac(); return; }
+  document.documentElement.classList.add('sp-locked');
+  document.addEventListener('DOMContentLoaded', function(){
+    if(document.getElementById('sp-gate')) return;
+    var d = document.createElement('div');
+    d.id = 'sp-gate';
+    d.innerHTML = '<div class="sp-kart"><h1>SPOODYMAN <span>GLOBAL</span></h1>' +
+      '<p>Raporları görüntülemek için şifre girin.</p>' +
+      '<form id="sp-form"><input id="sp-sifre" type="password" autocomplete="current-password" placeholder="Şifre" required>' +
+      '<button type="submit">Giriş</button></form><p id="sp-hata"></p></div>';
+    document.body.appendChild(d);
+    document.getElementById('sp-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      ozet(document.getElementById('sp-sifre').value).then(function(h){
+        if(h === OZET){
+          document.cookie = COOKIE + '=' + OZET + '; path=' + PATH + '; max-age=315360000; SameSite=Lax; Secure';
+          ac();
+        } else {
+          document.getElementById('sp-hata').textContent = 'Şifre hatalı.';
+        }
+      });
+    });
+  });
+})();
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>20 Aralık 2026 — Pont De Vivaux Fransa Yarış Raporu</title>
+<style>
+  :root{
+    --kirmizi:#b00020; --kirmizi-acik:#fdecec;
+    --turuncu:#8a5a00; --turuncu-acik:#fff3cd;
+    --yesil:#1f6b3a; --yesil-acik:#eaf5ee;
+    --mavi:#1f5f99; --mavi-acik:#eef5fb;
+    --mor:#5b2d8e; --mor-acik:#f3ecfa;
+    --cizgi:#ddd; --metin:#222; --soluk:#666;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:28px 16px 60px;background:#f4f5f7;color:var(--metin);font-family:"Segoe UI",Arial,sans-serif;line-height:1.5}
+  .wrap{max-width:1120px;margin:0 auto}
+  h1{font-size:26px;margin:0 0 6px}
+  .sub{color:var(--soluk);margin:0 0 18px}
+  .legend{background:#fff;border:1px solid var(--cizgi);border-radius:10px;padding:12px 14px;margin-bottom:18px;font-size:14px}
+  .legend-row{display:flex;align-items:center;gap:8px;margin:4px 0}
+  .legend-red{display:inline-block;width:18px;height:18px;background:var(--kirmizi-acik);border-left:4px solid var(--kirmizi)}
+  .legend-hidden{display:inline-block;background:var(--turuncu-acik);color:var(--turuncu);padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .race{background:#fff;border:1px solid var(--cizgi);border-radius:12px;padding:20px;margin:0 0 22px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+  .race h2{font-size:21px;margin:0 0 4px}
+  .race .meta{color:var(--soluk);font-size:14px;margin:0 0 14px}
+  .summary{list-style:none;padding:12px 14px;margin:0 0 16px;background:#f8f9fb;border:1px solid #e4e7ec;border-radius:8px}
+  .summary li{margin:5px 0;font-size:14px}
+  .summary strong{color:#111}
+  .verdict{border-left:4px solid var(--yesil);background:var(--yesil-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 12px;font-size:14px}
+  .verdict strong{color:var(--yesil)}
+  .atrview{border-left:4px solid var(--mavi);background:var(--mavi-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 12px;font-size:14px}
+  .atrview strong{color:var(--mavi)}
+  .atrview p.atr-uzman-secim{color:var(--soluk);font-size:13px;margin-top:8px}
+  .wire{border-left:4px solid var(--mor);background:var(--mor-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 16px;font-size:14px}
+  .wire strong{color:var(--mor)}
+  .verdict p,.atrview p,.wire p{margin:6px 0}
+  .verdict p:first-of-type,.atrview p:first-of-type,.wire p:first-of-type{margin-top:8px}
+  h3{font-size:16px;margin:18px 0 10px}
+  table{width:100%;border-collapse:collapse;margin-top:8px;font-size:14px}
+  th,td{padding:8px 10px;border-bottom:1px solid #e7e7e7;text-align:left;vertical-align:top}
+  th{background:#2f3337;color:#fff;font-weight:600}
+  td:nth-child(1),td:nth-child(3),td:nth-child(4){white-space:nowrap}
+  tr.popular td{color:var(--kirmizi);background:var(--kirmizi-acik);font-weight:600}
+  tr.popular td:first-child{border-left:4px solid var(--kirmizi)}
+  .hidden{display:inline-block;background:var(--turuncu-acik);color:var(--turuncu);padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .nr{color:#888;text-decoration:line-through}
+  .note{font-size:13px;color:var(--soluk);margin-top:10px}
+  .cupon{background:#fff;border:2px solid #2f3337;border-radius:12px;padding:20px;margin:0 0 22px}
+  .cupon h2{font-size:21px;margin:0 0 10px}
+  .cupon table{font-size:14px}
+  .src{font-size:12px;color:var(--soluk);margin-top:18px;text-align:center}
+  @media (max-width:720px){
+    body{padding:16px 8px 40px}
+    .race,.cupon{padding:14px}
+    table{font-size:12px}
+    th,td{padding:6px}
+  }
+  .race h2{font-size:19px;color:#222;font-weight:700;margin:0 0 6px}
+  .analiz{padding:10px 12px;background:#f7f9fb;border-left:3px solid #2f6f4f;margin:8px 0 10px}
+  .analiz p{margin:6px 0}
+  .analiz .etiket{font-weight:700;color:#2f6f4f;font-size:12.5px}
+  .analiz strong{color:#000}
+  .banko{background:#eaf5ee;border-left:4px solid #1f6b3a;padding:9px 12px;margin:0 0 12px;font-size:14px}
+  .banko strong{color:#14512b}
+  .fr{color:#1f5f99;font-weight:600;white-space:nowrap}
+  .ozet{margin:0 0 22px}
+  .ozet h2{font-size:18px;margin:0 0 8px}
+  table td:nth-child(1),table td:nth-child(4){white-space:nowrap}
+  .olbg{margin-top:16px;border-top:1px solid #e4e7ec;padding-top:12px}
+  .olbg h4{font-size:15px;margin:0 0 8px}
+  .olbg-ozet{background:#f8f9fb;border:1px solid #e4e7ec;border-radius:8px;padding:10px 12px;font-size:13px;margin:0 0 10px}
+  .olbg-at{border-top:1px dashed #e4e7ec;padding:9px 0 7px}
+  .olbg-at:first-of-type{border-top:0;padding-top:0}
+  .olbg-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:14px}
+  .olbg-head strong{color:#000}
+  .olbg-oran{font-weight:700;white-space:nowrap}
+  .olbg-yorum{font-size:13px;margin:4px 0 0}
+  .olbg-yorum strong{color:#111}
+  .olbg-bos{min-height:18px;border-bottom:1px dashed #e4e7ec;margin-top:4px}
+  .tipster-secimler{margin-top:22px;border-top:2px solid #1f6b3a;padding-top:12px;font-size:14px}
+   .tipster-secimler>h4{font-size:16px;color:#14512b;margin:0 0 8px}
+   .tipster-secimler p{margin:5px 0;line-height:1.6}
+   .tipster-secimler strong{color:#14512b}
+</style>
+<style>.dikkat{color:#ff5f6d;font-weight:700}</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>20 Aralık 2026 — Pont De Vivaux Fransa Yarış Raporu</h1>
+  <p class="sub">Pont De Vivaux · 8 koşu · Saatler TSI · Yerel kaynak yorumları, banko ve oran tablosu</p>
+  <div class="legend">
+    <div class="legend-row">Kırmızı satır = Oddschecker Most Popular Bets pastasındaki gerçek bahis popülerliği.</div>
+    <div class="legend-row">Mavi FR oy = Equidia topluluğunun 1. sıra oyu; yalnızca ilk üç aday gösterilir.</div>
+    <div class="legend-row">Oran = Oddschecker en iyi ondalık fiyatı (data-best-dig).</div>
+    <div class="legend-row">N/R atlar Canalturf NP ve ParisTurf program notuyla tablonun altında tutulur.</div>
+    <div class="legend-row">Jokey ve at numarası yabancı Canalturf partants kartından alınmıştır.</div>
+  </div>
+  <section class="ozet">
+    <h2>Banko özeti — kim kimi öneriyor?</h2>
+    <table>
+      <thead><tr><th>Koşu</th><th>Canalturf</th><th>ZEturf</th><th>Equidia</th><th>Ortak</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>7 -  ve 13 - MOKKA LATTE</td><td>7 -  ve 9 - AMERICANO ve 2 - KERNO QUATZ</td><td>7 -  ve 13 - MOKKA LATTE</td><td>yok</td></tr>
+        <tr><td>2</td><td>1 - MANDOKI ve 9 - SEKKU</td><td>1 - MANDOKI ve 9 - SEKKU ve 14 - ROSISSIM</td><td>1 - MANDOKI ve 9 - SEKKU</td><td>1 - MANDOKI ve 9 - SEKKU</td></tr>
+        <tr><td>3</td><td>9 - STUNNING HERO ve 1 - HE TOUCHED ME</td><td>9 - STUNNING HERO ve 1 - HE TOUCHED ME ve 4 - THE DOCTOR</td><td>9 - STUNNING HERO ve 1 - HE TOUCHED ME</td><td>9 - STUNNING HERO ve 1 - HE TOUCHED ME</td></tr>
+        <tr><td>4</td><td>2 - THE MAGPIE ve 1 - HUGO CABRET</td><td>2 - THE MAGPIE ve 1 - HUGO CABRET ve 3 - JOYPHORIA</td><td>2 - THE MAGPIE ve 1 - HUGO CABRET</td><td>2 - THE MAGPIE ve 1 - HUGO CABRET</td></tr>
+        <tr><td>5</td><td>2 - KANEWKO ve 3 - LOULE</td><td>2 - KANEWKO ve 3 - LOULE ve 5 - PARDO BAY</td><td>2 - KANEWKO ve 3 - LOULE</td><td>2 - KANEWKO ve 3 - LOULE</td></tr>
+        <tr><td>6</td><td>5 - READY TO GO ve 8 - ALYAQUT</td><td>5 - READY TO GO ve 8 - ALYAQUT ve 1 - AGOUREIL</td><td>5 - READY TO GO ve 8 - ALYAQUT</td><td>5 - READY TO GO ve 8 - ALYAQUT</td></tr>
+        <tr><td>7</td><td>2 - ALTOSTRATUS ve 1 - MORPHEWAN</td><td>2 - ALTOSTRATUS ve 1 - MORPHEWAN ve 3 - SENORITO</td><td>2 - ALTOSTRATUS ve 1 - MORPHEWAN</td><td>2 - ALTOSTRATUS ve 1 - MORPHEWAN</td></tr>
+        <tr><td>8</td><td>4 - ATARA ve 7 - MAX WIN</td><td>4 - ATARA ve 7 - MAX WIN ve 3 - TROPHY WINNER</td><td>4 - ATARA ve 7 - MAX WIN</td><td>4 - ATARA ve 7 - MAX WIN</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>1. Koşu — 18:07 (TSI)</h2>
+    <p class="meta">HANDIKAP BÖLÜNMÜŞ - SINIF 4 · 2000 m · PSF · 14 at · 1. koşu yerel saat: 18:07</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>9 EKTORIA için son parkurda ikinci olarak güçlü bir dayanak oluşturuyor. 13 MOKKA LATTE iyi bir karşılık vermeli; 2 KERNO QUATZ da podyum için şanslı.</p>
+      <p>1 MANDega ve 9 AMERICANO bu seviyede düzenli performanslarıyla öne çıkıyor. 5 ROCQUEMONT ve 8 SILGREYPIT geniş değerlendirmede tutulmalı.</p>
+      <p>7 EKTORIA ana tercih; 13 MOKKA LATTE ve 2 KERNO QUATZ başlıca rakipler.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf bankosu: 7 -  ve <strong>13 - MOKKA LATTE</strong>; ZEturf ilk sırası: 7 -  ve <strong>9 - AMERICANO</strong> ve <strong>2 - KERNO QUATZ</strong>; Equidia bankosu: 7 -  ve <strong>13 - MOKKA LATTE</strong>.</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>9</td><td>AMERICANO</td><td>BESNIER H. R.FRADET (S)</td><td>11</td><td class="fr">12%</td></tr>
+        <tr class="popular"><td>9</td><td>AMERICANO</td><td>BESNIER H. R.FRADET (S)</td><td>11</td><td class="fr">12%</td></tr>
+        <tr class="popular"><td>1</td><td>MANDEGA</td><td>VERON F. JC.SARAIS</td><td>5.5</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>8</td><td>SILGREYPIT</td><td>LABATE BRY. R.CHOTARD</td><td>11</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>13</td><td>MOKKA LATTE</td><td>GRANDIN MAR. R.FRADET (S)</td><td>17</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>14</td><td>WICKBURY</td><td>TRULLIER T. MME E.CURY</td><td>21</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>11</td><td>DIRE LA VERITE</td><td>HAMELIN A. C.TOLAINI</td><td>15</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>5</td><td>ROCQUEMONT</td><td>BRUNELLI MLLE M. MME M.SCANDELLA-LACAILLE</td><td>10</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>2</td><td>KERNO QUATZ</td><td>VELON MLLE M. MME M.SCANDELLA-LACAILLE</td><td>6</td><td class="fr">9%</td></tr>
+        <tr class="popular"><td>3</td><td>WELCOME CHARLY</td><td>WENDEL M. C.TOLAINI</td><td>9</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>4</td><td>NOVA KEN</td><td>ORANI ANT. MME M.SCANDELLA-LACAILLE</td><td>9.5</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>12</td><td>PEARL SPIRIT</td><td>PROVOST D. R.FRADET (S)</td><td>17</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>6</td><td>KENZAL</td><td>WALDHAUSER MLLE M. F.FORESI</td><td>11</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>10</td><td>GLAVIA</td><td>GERMAIN MLLE M. L.BOUALEM</td><td>11</td><td class="fr">—</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>2. Koşu — 18:42 (TSI)</h2>
+    <p class="meta">HANDİKAP BÖLÜNMÜŞ - SINIF 4 · 2000 m · PSF · 14 at · 1. koşu yerel saat: 18:42</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>1 MANDoKI bu pistteki son üçüncülüğü ve istikrarlı formuyla sağlam bir dayanak. 9 SEKKU iç kulvar avantajıyla değerlendirilmeli.</p>
+      <p>14 ROSISSIM son yarışındaki ikinciliğiyle rövanş arıyor; 5 BOOMERANG da daha yakın bitirmeye çalışacak.</p>
+      <p>1 MANDOKI banko adayı; 9 SEKKU ve 14 ROSISSIM öncelikli rakipler.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf bankosu: <strong>1 - MANDOKI</strong> ve <strong>9 - SEKKU</strong>; ZEturf ilk sırası: <strong>1 - MANDOKI</strong> ve <strong>9 - SEKKU</strong> ve <strong>14 - ROSISSIM</strong>; Equidia bankosu: <strong>1 - MANDOKI</strong> ve <strong>9 - SEKKU</strong>.</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>1</td><td>MANDOKI</td><td>PROVOST D. J.ANDREU (S)</td><td>4.5</td><td class="fr">42%</td></tr>
+        <tr class="popular"><td>5</td><td>BOOMERANG</td><td>BESNIER H. C.ESCUDER</td><td>7.5</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>9</td><td>SEKKU</td><td>TRULLIER T. MME LL.ROHN-PELVIN</td><td>13</td><td class="fr">12%</td></tr>
+        <tr class="popular"><td>14</td><td>ROSISSIM</td><td>WALDHAUSER MLLE M. F.FORESI</td><td>41</td><td class="fr">9%</td></tr>
+        <tr class="popular"><td>2</td><td>KALIFE ALAPLACE</td><td>WENDEL M. C.TOLAINI</td><td>5.5</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>6</td><td>PUMP PUMP CITY</td><td>ORANI ANT. C.TOLAINI</td><td>9</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>8</td><td>CHARM WRENS</td><td>GRANDIN MAR. S.LABATE (S)</td><td>12</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>12</td><td>CAPABLE</td><td>GERMAIN MLLE M. MME LL.ROHN-PELVIN</td><td>17</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>4</td><td>CANDY CHERIE</td><td>LABATE BRY. S.LABATE (S)</td><td>7.5</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>7</td><td>MADOUSS</td><td>HAMELIN A. F.ZIGLIOLI</td><td>12</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>3</td><td>JOYEUSE DE ROMAY</td><td>ASTIER NIC. F.FORESI</td><td>7</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>11</td><td>GAMECHANGER</td><td>VERON F. JC.SARAIS</td><td>15</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>13</td><td>D'ORSAY</td><td>SANTIAGO MLLE D. M.PLANARD</td><td>26</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>10</td><td>PORT SANTA PONSA</td><td>BRUNELLI MLLE M. C.MOSSE</td><td>15</td><td class="fr">—</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>3. Koşu — 19:17 (TSI)</h2>
+    <p class="meta">HANDİKAP - SINIF 3 · 1500 m · PSF · 14 at · 1. koşu yerel saat: 19:17</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>9 STUNNING HERO, 1 HE TOUCHED ME karşısında aldığı sonucun ardından kilo avantajıyla rövanş arıyor. 4 THE DOCTOR da güçlü rakip.</p>
+      <p>13 BELL SONG ve 2 SALALAH düzenli performanslarıyla yer için ciddi adaylar. 6 SASKATOON ve 7 MERCI ELIE geniş kuponlarda düşünülmeli.</p>
+      <p>9 STUNNING HERO ve 1 HE TOUCHED ME ortak öne çıkanlar; 4 THE DOCTOR en ciddi üçüncü aday.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf bankosu: <strong>9 - STUNNING HERO</strong> ve <strong>1 - HE TOUCHED ME</strong>; ZEturf ilk sırası: <strong>9 - STUNNING HERO</strong> ve <strong>1 - HE TOUCHED ME</strong> ve <strong>4 - THE DOCTOR</strong>; Equidia bankosu: <strong>9 - STUNNING HERO</strong> ve <strong>1 - HE TOUCHED ME</strong>.</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>9</td><td>STUNNING HERO</td><td>VERON F. MME N.SIGAUD</td><td>17</td><td class="fr">42%</td></tr>
+        <tr class="popular"><td>1</td><td>HE TOUCHED ME</td><td>BESNIER H. N.PERRET (S)</td><td>5</td><td class="fr">12%</td></tr>
+        <tr class="popular"><td>13</td><td>BELL SONG</td><td>WALDHAUSER MLLE M. P.SIGAUD</td><td>26</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>4</td><td>THE DOCTOR</td><td>GRANDIN MAR. F.FORESI</td><td>7</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>2</td><td>SALALAH</td><td>PROVOST D. J.ANDREU (S)</td><td>5</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>6</td><td>SASKATOON</td><td>ST LARY LEROY MME S. P.COTTIER</td><td>9.5</td><td class="fr">9%</td></tr>
+        <tr class="popular"><td>7</td><td>MERCI ELIE</td><td>ORANI ANT. N.PERRET (S)</td><td>9.5</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>8</td><td>VIVE LA REINE</td><td>PACAUT MME COR. C.ESCUDER</td><td>13</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>11</td><td>SPORT COUPE</td><td>TRULLIER T. F.FORESI</td><td>21</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>10</td><td>RUMPLETEAZER</td><td>LABATE BRY. C.ESCUDER</td><td>21</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>5</td><td>MAIGRET</td><td>HAMELIN A. C.ESCUDER</td><td>7.5</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>12</td><td>NOBLE AMBER</td><td>VELON MLLE M. C.ESCUDER</td><td>21</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>14</td><td>ALICANTO</td><td>GAUDEFFROY KEV. M.PITART</td><td>34</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>3</td><td>WILD CITY</td><td>FLANDRIN B. T.RICHARD (S)</td><td>6.5</td><td class="fr">—</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>4. Koşu — 19:52 (TSI)</h2>
+    <p class="meta">HANDİKAP - 3 YAŞ · 2600 m · PSF · 9 at · 1. koşu yerel saat: 19:52</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>2 THE MAGPIE iç kulvar avantajıyla yeniden değerlendirilmelidir. 1 HUGO CABRET sınıf olarak güçlü olsa da yüksek kilo taşıyor.</p>
+      <p>5 PIKES PEAK dayanıklılığıyla öne çıkıyor; 3 JOYPHORIA uzun mesafelerdeki gelişimini sürdürüyor.</p>
+      <p>2 THE MAGPIE ve 1 HUGO CABRET banko özeti için öne çıkıyor; küçük saha nedeniyle temkin gerekli.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf bankosu: <strong>2 - THE MAGPIE</strong> ve <strong>1 - HUGO CABRET</strong>; ZEturf ilk sırası: <strong>2 - THE MAGPIE</strong> ve <strong>1 - HUGO CABRET</strong> ve <strong>3 - JOYPHORIA</strong>; Equidia bankosu: <strong>2 - THE MAGPIE</strong> ve <strong>1 - HUGO CABRET</strong>.</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>HUGO CABRET</td><td>ST LARY LEROY MME S. P.COTTIER</td><td>4.33</td><td class="fr">12%</td></tr>
+        <tr><td>2</td><td>THE MAGPIE</td><td>ORANI ANT. J.REYNIER (S)</td><td>4.33</td><td class="fr">42%</td></tr>
+        <tr><td>4</td><td>RED SCOTCH</td><td>PACAUT MME COR. P.MONFORT (S)</td><td>6</td><td class="fr">—</td></tr>
+        <tr><td>3</td><td>JOYPHORIA</td><td>BESNIER H. P.COTTIER</td><td>5.5</td><td class="fr">9%</td></tr>
+        <tr><td>5</td><td>PIKES PEAK</td><td>TRULLIER T. N.PERRET (S)</td><td>7</td><td class="fr">—</td></tr>
+        <tr><td>9</td><td>NUEVO QUARTZ</td><td>VELON MLLE M. MME M.SCANDELLA-LACAILLE</td><td>26</td><td class="fr">—</td></tr>
+        <tr><td>7</td><td>BELLA CRACK</td><td>WALDHAUSER MLLE M. C.ESCUDER</td><td>10</td><td class="fr">—</td></tr>
+        <tr><td>6</td><td>MISTER SOCKS</td><td>PROVOST D. L.BERNHARDT</td><td>10</td><td class="fr">—</td></tr>
+        <tr><td>8</td><td>BEL ORIFLAMME</td><td>WERLE A. CH.GOURDAIN (S)</td><td>17</td><td class="fr">—</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>5. Koşu — 20:27 (TSI)</h2>
+    <p class="meta">ŞARTLI KOŞU - İLK GALİBİYET KOŞUSU · 1500 m · PSF · 8 at · 1. koşu yerel saat: 20:27</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>2 KANEWKO bu grubun en yüksek değerli atı ve ilk galibiyeti için uygun bir fırsat buluyor. 3 LOULE ilk yarışındaki üçüncülükle önemli bir rakip.</p>
+      <p>5 PARDO BAY düzenli çizgisiyle en tehlikeli rakip; 1 ROMANCIER NOCTURNE yeni çevresine iyi uyum sağladı.</p>
+      <p>2 KANEWKO ve 3 LOULE ortak öncelik; 5 PARDO BAY üçüncü aday.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf bankosu: <strong>2 - KANEWKO</strong> ve <strong>3 - LOULE</strong>; ZEturf ilk sırası: <strong>2 - KANEWKO</strong> ve <strong>3 - LOULE</strong> ve <strong>5 - PARDO BAY</strong>; Equidia bankosu: <strong>2 - KANEWKO</strong> ve <strong>3 - LOULE</strong>.</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>2</td><td>KANEWKO</td><td>BESNIER H. C.ESCUDER</td><td>4.33</td><td class="fr">42%</td></tr>
+        <tr><td>5</td><td>PARDO BAY</td><td>GRANDIN MAR. N.PERRET (S)</td><td>6.5</td><td class="fr">12%</td></tr>
+        <tr><td>3</td><td>LOULE</td><td>LABATE BRY. S.LABATE (S)</td><td>4.33</td><td class="fr">9%</td></tr>
+        <tr><td>1</td><td>ROMANCIER NOCTURNE</td><td>WALDHAUSER MLLE M. E.BERNHARDT</td><td>3.5</td><td class="fr">—</td></tr>
+        <tr><td>4</td><td>LANDMAN</td><td>HAMELIN A. C.ESCUDER</td><td>6.5</td><td class="fr">—</td></tr>
+        <tr><td>8</td><td>NATURALISTE</td><td>ORANI ANT. F.FORESI</td><td>26</td><td class="fr">—</td></tr>
+        <tr><td>6</td><td>BOY DOCTOBRE</td><td>VERON F. P.SIGAUD</td><td>13</td><td class="fr">—</td></tr>
+        <tr><td>7</td><td>CHAKILYAH</td><td>GERMAIN MLLE M. F.BOUALEM</td><td>15</td><td class="fr">—</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>6. Koşu — 21:02 (TSI)</h2>
+    <p class="meta">SINIF 4 - SATILIK KOŞU · 2600 m · PSF · 8 at · 1. koşu yerel saat: 21:02</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>5 READY TO GO Toulouse galibiyetinin ardından formda ve uzun mesafeye uygun. 8 ALYAQUT eklenmesiyle farklı bir profil sunuyor.</p>
+      <p>1 AGOUREIL son yarışında genişte kaldı; 4 SUN SONG bu mesafelerde yeni bir sayfa açabilir.</p>
+      <p>5 READY TO GO ve 8 ALYAQUT ortak banko kaynakları; 1 AGOUREIL üçüncü sırada.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf bankosu: <strong>5 - READY TO GO</strong> ve <strong>8 - ALYAQUT</strong>; ZEturf ilk sırası: <strong>5 - READY TO GO</strong> ve <strong>8 - ALYAQUT</strong> ve <strong>1 - AGOUREIL</strong>; Equidia bankosu: <strong>5 - READY TO GO</strong> ve <strong>8 - ALYAQUT</strong>.</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>2</td><td>SOUPIR</td><td>BESNIER H. R.FRADET (S)</td><td>4.33</td><td class="fr">—</td></tr>
+        <tr><td>5</td><td>READY TO GO</td><td>SANTIAGO MLLE D. MME S.GAVILAN</td><td>7</td><td class="fr">42%</td></tr>
+        <tr><td>1</td><td>AGOUREIL</td><td>TRULLIER T. MME E.CURY</td><td>4</td><td class="fr">—</td></tr>
+        <tr><td>4</td><td>SUN SONG</td><td>ORANI ANT. N.PERRET (S)</td><td>7</td><td class="fr">12%</td></tr>
+        <tr><td>8</td><td>ALYAQUT</td><td>PROVOST D. Y.BONNEFOY (S)</td><td>13</td><td class="fr">—</td></tr>
+        <tr><td>3</td><td>BLANCHE SACREE</td><td>WALDHAUSER MLLE M. F.DINEUR</td><td>6.5</td><td class="fr">9%</td></tr>
+        <tr><td>6</td><td>LAGOONE CHOPE</td><td>ASTIER NIC. F.FORESI</td><td>8</td><td class="fr">—</td></tr>
+        <tr><td>7</td><td>AL HABISSET</td><td>GERMAIN MLLE M. F.BOUALEM</td><td>10</td><td class="fr">—</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>7. Koşu — 21:34 (TSI)</h2>
+    <p class="meta">ŞARTLI KOŞU - SINIF 2 · 2000 m · PSF · 8 at · 1. koşu yerel saat: 21:34</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>2 ALTOSTRATUS Lyon’daki gergin yarışını geride bırakırsa bu sentetik pistte yeniden kazanabilir. 1 MORPHEWAN en ciddi rakip.</p>
+      <p>3 SENORITO art arda galibiyetlerle formda; 4 GO LOVE da son zaferinin ardından <span class="dikkat">dikkate</span> alınmalı.</p>
+      <p>2 ALTOSTRATUS ve 1 MORPHEWAN önde; 3 SENORITO formuyla baskı kuruyor.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf bankosu: <strong>2 - ALTOSTRATUS</strong> ve <strong>1 - MORPHEWAN</strong>; ZEturf ilk sırası: <strong>2 - ALTOSTRATUS</strong> ve <strong>1 - MORPHEWAN</strong> ve <strong>3 - SENORITO</strong>; Equidia bankosu: <strong>2 - ALTOSTRATUS</strong> ve <strong>1 - MORPHEWAN</strong>.</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>2</td><td>ALTOSTRATUS</td><td>ORANI ANT. J.REYNIER (S)</td><td>4</td><td class="fr">42%</td></tr>
+        <tr class="popular"><td>1</td><td>MORPHEWAN</td><td>BESNIER H. P.COTTIER</td><td>3</td><td class="fr">12%</td></tr>
+        <tr class="popular"><td>3</td><td>SENORITO</td><td>TRULLIER T. N.PERRET (S)</td><td>5</td><td class="fr">9%</td></tr>
+        <tr class="popular"><td>4</td><td>GO LOVE</td><td>GRANDIN MAR. N.PERRET (S)</td><td>7</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>7</td><td>NOVA HOPE</td><td>VERON F. F.FORESI</td><td>21</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>8</td><td>BREIZH MOON</td><td>SANTIAGO MLLE D. F.FORESI</td><td>23</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>5</td><td>HUNGRY HEART</td><td>LABATE BRY. S.LABATE (S)</td><td>11</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>6</td><td>BACK TO BLACK</td><td>HAMELIN A. C.ESCUDER</td><td>12</td><td class="fr">—</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>8. Koşu — 22:06 (TSI)</h2>
+    <p class="meta">HANDİKAP - 2 YAŞ · 2000 m · PSF · 8 at · 1. koşu yerel saat: 22:06</p>
+    <div class="analiz">
+      <p class="etiket">Yerel analistler</p>
+      <p>4 ATARA son iki yarışındaki iyi finişleri ve Hugo Besnier tercihiyle ilk galibiyetine yakın. 7 MAX WIN rövanş için başlıca rakip.</p>
+      <p>3 TROPHY WINNER bu ilk handikapında uygun değerde görünüyor; 5 GOODMONT güçlü bir ekolden geliyor.</p>
+      <p>4 ATARA ve 7 MAX WIN ortak öncelik; 3 TROPHY WINNER üçüncü aday.</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf bankosu: <strong>4 - ATARA</strong> ve <strong>7 - MAX WIN</strong>; ZEturf ilk sırası: <strong>4 - ATARA</strong> ve <strong>7 - MAX WIN</strong> ve <strong>3 - TROPHY WINNER</strong>; Equidia bankosu: <strong>4 - ATARA</strong> ve <strong>7 - MAX WIN</strong>.</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>4</td><td>ATARA</td><td>BESNIER H. N.PERRET (S)</td><td>6.5</td><td class="fr">42%</td></tr>
+        <tr class="popular"><td>7</td><td>MAX WIN</td><td>TRULLIER T. C.ESCUDER</td><td>10</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>2</td><td>SEA JOLIE</td><td>ORANI ANT. R.FRADET (S)</td><td>5.5</td><td class="fr">12%</td></tr>
+        <tr class="popular"><td>6</td><td>DULCINA CHOP</td><td>WERLE A. CH.GOURDAIN (S)</td><td>8.5</td><td class="fr">9%</td></tr>
+        <tr class="popular"><td>3</td><td>TROPHY WINNER</td><td>GRANDIN MAR. C.ESCUDER</td><td>6.5</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>5</td><td>GOODMONT</td><td>VERON F. R.CHOTARD</td><td>7</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>1</td><td>CANNCITY</td><td>SANTIAGO MLLE D. MME S.GAVILAN</td><td>3</td><td class="fr">—</td></tr>
+        <tr class="popular"><td>8</td><td>MARIBELLA</td><td>WALDHAUSER MLLE M. C.ESCUDER</td><td>19</td><td class="fr">—</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <p class="src">Canalturf, Equidia (Notre avis, Bases, Les tendances), Oddschecker data-best-dig/Most Popular Bets ve ParisTurf; erişim 20.12.2026 T-90 turu.</p>
+</div>
+</body>
+</html>
