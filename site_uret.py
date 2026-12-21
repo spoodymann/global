@@ -109,6 +109,7 @@ AYLAR = {
 
 # slug öneki -> (ülke, pist adı, sıralama, rapor türü)
 PISTLER = [
+    ("degisen-antrenor-jokey-tercihi", "TÜRKİYE", "Değişen Antrenör ve Jokey Tercihi", -1, "sinyal"),
     ("chelmsford", "İNGİLTERE", "Chelmsford City", 0, "uk"),
     ("southwell", "İNGİLTERE", "Southwell", 0, "uk"),
     ("newcastle", "İNGİLTERE", "Newcastle", 0, "uk"),
@@ -132,10 +133,11 @@ ACIKLAMA = {
     "uk": "Geegeez özeti, ATR Expert View ve 1-2-3, ATR pacechart wire adayı, Oddschecker oranları ve OLBG at yorumları.",
     "abd": "Enstantane kart: M/L ve canlı oranlar, E hız figürleri, Beyer son 3, DRF seçim/yorum, sınıf ve claim/purse hareketi.",
     "fr": "Canalturf / ZEturf / Equidia yorumları, banko ve Oddschecker oran tablosu.",
+    "sinyal": "Türkiye programı için değişen antrenör ve başarılı jokey tercihi sinyalleri; jokeylerin toplam ve 14/30/90 günlük galibiyet sayıları.",
 }
 
-ULKE_SIRASI = {"İNGİLTERE": 0, "ABD": 1, "KANADA": 2, "FRANSA": 3}
-ULKE_ADI = {"İNGİLTERE": "İngiltere", "ABD": "ABD", "KANADA": "Kanada", "FRANSA": "Fransa", "DİĞER": "Diğer"}
+ULKE_SIRASI = {"TÜRKİYE": -1, "İNGİLTERE": 0, "ABD": 1, "KANADA": 2, "FRANSA": 3}
+ULKE_ADI = {"TÜRKİYE": "Türkiye", "İNGİLTERE": "İngiltere", "ABD": "ABD", "KANADA": "Kanada", "FRANSA": "Fransa", "DİĞER": "Diğer"}
 
 
 def pist_bilgisi(slug: str):
@@ -368,6 +370,7 @@ def rapor_sayfasi(raporlar: list[dict]) -> str:
           <button data-ulke="ABD">ABD</button>
           <button data-ulke="KANADA">Kanada</button>
           <button data-ulke="FRANSA">Fransa</button>
+          <button data-ulke="TÜRKİYE">Türkiye</button>
         </div>
         <div class="cards-grid">
 {kartlar}
