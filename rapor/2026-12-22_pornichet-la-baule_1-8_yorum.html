@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+
+<style data-sp-gate>
+html.sp-locked body > *:not(#sp-gate){display:none!important}
+#sp-gate{position:fixed;inset:0;z-index:2147483647;background:var(--color-ink);display:flex;align-items:center;justify-content:center;padding:20px;color:var(--color-paper);font-family:var(--font-body)}
+.sp-kart{background:var(--color-sheet);border-top:var(--rule-bar) solid var(--color-accent);max-width:420px;width:100%;padding:var(--space-xl);color:var(--color-ink)}
+.sp-kart h1{margin:0 0 var(--space-xs);font-family:var(--font-display);font-size:var(--text-2xl);font-weight:600;letter-spacing:-0.02em;line-height:1}
+.sp-kart h1 span{color:var(--color-muted)}
+.sp-kart p{color:var(--color-muted);font-size:var(--text-sm);margin:0 0 var(--space-md)}
+.sp-kart input{width:100%;box-sizing:border-box;min-height:48px;padding:0 var(--space-md);border:var(--rule-hair) solid var(--color-muted);border-radius:0;background:var(--color-paper);color:var(--color-ink);font:400 var(--text-md)/1.4 var(--font-body)}
+.sp-kart button{margin-top:var(--space-sm);width:100%;min-height:48px;border:var(--rule-hair) solid var(--color-accent);border-radius:2px;background:var(--color-accent);color:var(--color-accent-ink);font:500 var(--text-md)/1 var(--font-display);cursor:pointer}
+.sp-kart button:hover{background:var(--color-accent-2)}
+#sp-hata{color:var(--color-error);height:16px;margin:var(--space-xs) 0 0!important;font-size:var(--text-sm)!important}
+</style>
+<script>
+(function(){
+  var TUZ='spoodyman-global-2026', OZET='6fe2b7e9b97b78674567d9f3f2bd0b3c0a7035515feffd36903261b03e6b5fcf', COOKIE='spoody_global';
+  var PATH = location.pathname.indexOf('/global/') === 0 ? '/global/' : '/';
+  function ozet(s){
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(TUZ + s))
+      .then(function(b){
+        return Array.prototype.map.call(new Uint8Array(b), function(x){
+          return ('0' + x.toString(16)).slice(-2);
+        }).join('');
+      });
+  }
+  function girisli(){
+    return document.cookie.split('; ').some(function(c){ return c === COOKIE + '=' + OZET; });
+  }
+  function ga(){
+    if(window.__sp_ga) return;
+    window.__sp_ga = 1;
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', 'G-N0CWBQ8K4X');
+    var s = document.createElement('script');
+    s.async = 1;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-N0CWBQ8K4X';
+    document.head.appendChild(s);
+  }
+  function ac(){
+    document.documentElement.classList.remove('sp-locked');
+    var g = document.getElementById('sp-gate');
+    if(g) g.remove();
+    ga();
+  }
+  if(girisli()){ ac(); return; }
+  document.documentElement.classList.add('sp-locked');
+  document.addEventListener('DOMContentLoaded', function(){
+    if(document.getElementById('sp-gate')) return;
+    var d = document.createElement('div');
+    d.id = 'sp-gate';
+    d.innerHTML = '<div class="sp-kart"><h1>SPOODYMAN <span>GLOBAL</span></h1>' +
+      '<p>Raporları görüntülemek için şifre girin.</p>' +
+      '<form id="sp-form"><input id="sp-sifre" type="password" autocomplete="current-password" placeholder="Şifre" required>' +
+      '<button type="submit">Giriş</button></form><p id="sp-hata"></p></div>';
+    document.body.appendChild(d);
+    document.getElementById('sp-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      ozet(document.getElementById('sp-sifre').value).then(function(h){
+        if(h === OZET){
+          document.cookie = COOKIE + '=' + OZET + '; path=' + PATH + '; max-age=315360000; SameSite=Lax; Secure';
+          ac();
+        } else {
+          document.getElementById('sp-hata').textContent = 'Şifre hatalı.';
+        }
+      });
+    });
+  });
+})();
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>22 Aralık 2026 Pornichet-La Baule — 1-8. Koşu</title>
+<style>
+  :root{
+    --kirmizi:#b00020; --kirmizi-acik:#fdecec;
+    --turuncu:#8a5a00; --turuncu-acik:#fff3cd;
+    --yesil:#1f6b3a; --yesil-acik:#eaf5ee;
+    --mavi:#1f5f99; --mavi-acik:#eef5fb;
+    --mor:#5b2d8e; --mor-acik:#f3ecfa;
+    --cizgi:#ddd; --metin:#222; --soluk:#666;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:28px 16px 60px;background:#f4f5f7;color:var(--metin);font-family:"Segoe UI",Arial,sans-serif;line-height:1.5}
+  .wrap{max-width:1120px;margin:0 auto}
+  h1{font-size:26px;margin:0 0 6px}
+  .sub{color:var(--soluk);margin:0 0 18px}
+  .legend{background:#fff;border:1px solid var(--cizgi);border-radius:10px;padding:12px 14px;margin-bottom:18px;font-size:14px}
+  .legend-row{display:flex;align-items:center;gap:8px;margin:4px 0}
+  .legend-red{display:inline-block;width:18px;height:18px;background:var(--kirmizi-acik);border-left:4px solid var(--kirmizi)}
+  .legend-hidden{display:inline-block;background:var(--turuncu-acik);color:var(--turuncu);padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .race{background:#fff;border:1px solid var(--cizgi);border-radius:12px;padding:20px;margin:0 0 22px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+  .race h2{font-size:21px;margin:0 0 4px}
+  .race .meta{color:var(--soluk);font-size:14px;margin:0 0 14px}
+  .summary{list-style:none;padding:12px 14px;margin:0 0 16px;background:#f8f9fb;border:1px solid #e4e7ec;border-radius:8px}
+  .summary li{margin:5px 0;font-size:14px}
+  .summary strong{color:#111}
+  .verdict{border-left:4px solid var(--yesil);background:var(--yesil-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 12px;font-size:14px}
+  .verdict strong{color:var(--yesil)}
+  .atrview{border-left:4px solid var(--mavi);background:var(--mavi-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 12px;font-size:14px}
+  .atrview strong{color:var(--mavi)}
+  .atrview p.atr-uzman-secim{color:var(--soluk);font-size:13px;margin-top:8px}
+  .wire{border-left:4px solid var(--mor);background:var(--mor-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 16px;font-size:14px}
+  .wire strong{color:var(--mor)}
+  .verdict p,.atrview p,.wire p{margin:6px 0}
+  .verdict p:first-of-type,.atrview p:first-of-type,.wire p:first-of-type{margin-top:8px}
+  h3{font-size:16px;margin:18px 0 10px}
+  table{width:100%;border-collapse:collapse;margin-top:8px;font-size:14px}
+  th,td{padding:8px 10px;border-bottom:1px solid #e7e7e7;text-align:left;vertical-align:top}
+  th{background:#2f3337;color:#fff;font-weight:600}
+  td:nth-child(1),td:nth-child(3),td:nth-child(4){white-space:nowrap}
+  tr.popular td{color:var(--kirmizi);background:var(--kirmizi-acik);font-weight:600}
+  tr.popular td:first-child{border-left:4px solid var(--kirmizi)}
+  .hidden{display:inline-block;background:var(--turuncu-acik);color:var(--turuncu);padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .nr{color:#888;text-decoration:line-through}
+  .note{font-size:13px;color:var(--soluk);margin-top:10px}
+  .cupon{background:#fff;border:2px solid #2f3337;border-radius:12px;padding:20px;margin:0 0 22px}
+  .cupon h2{font-size:21px;margin:0 0 10px}
+  .cupon table{font-size:14px}
+  .src{font-size:12px;color:var(--soluk);margin-top:18px;text-align:center}
+  @media (max-width:720px){
+    body{padding:16px 8px 40px}
+    .race,.cupon{padding:14px}
+    table{font-size:12px}
+    th,td{padding:6px}
+  }
+  .race h2{font-size:19px;color:#222;font-weight:700;margin:0 0 6px}
+  .analiz{padding:10px 12px;background:#f7f9fb;border-left:3px solid #2f6f4f;margin:8px 0 10px}
+  .analiz p{margin:6px 0}
+  .analiz .etiket{font-weight:700;color:#2f6f4f;font-size:12.5px}
+  .analiz .kaynak-adi{font-weight:700;color:#2f6f4f}
+  .analiz strong{color:#000}
+  .banko{background:#eaf5ee;border-left:4px solid #1f6b3a;padding:9px 12px;margin:0 0 12px;font-size:14px}
+  .banko strong{color:#14512b}
+  .fr{color:#1f5f99;font-weight:600;white-space:nowrap}
+  .ozet{margin:0 0 22px}
+  .ozet h2{font-size:18px;margin:0 0 8px}
+  table td:nth-child(1),table td:nth-child(4){white-space:nowrap}
+  .olbg{margin-top:16px;border-top:1px solid #e4e7ec;padding-top:12px}
+  .olbg h4{font-size:15px;margin:0 0 8px}
+  .olbg-ozet{background:#f8f9fb;border:1px solid #e4e7ec;border-radius:8px;padding:10px 12px;font-size:13px;margin:0 0 10px}
+  .olbg-at{border-top:1px dashed #e4e7ec;padding:9px 0 7px}
+  .olbg-at:first-of-type{border-top:0;padding-top:0}
+  .olbg-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:14px}
+  .olbg-head strong{color:#000}
+  .olbg-oran{font-weight:700;white-space:nowrap}
+  .olbg-yorum{font-size:13px;margin:4px 0 0}
+  .olbg-yorum strong{color:#111}
+  .olbg-bos{min-height:18px;border-bottom:1px dashed #e4e7ec;margin-top:4px}
+  .tipster-secimler{margin-top:22px;border-top:2px solid #1f6b3a;padding-top:12px;font-size:14px}
+   .tipster-secimler>h4{font-size:16px;color:#14512b;margin:0 0 8px}
+   .tipster-secimler p{margin:5px 0;line-height:1.6}
+   .tipster-secimler strong{color:#14512b}
+</style>
+<style>.dikkat{color:#ff5f6d;font-weight:700}</style>
+<style>.kosmaz{color:#ff5f6d;font-weight:700}</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>22 Aralık 2026 Pornichet-La Baule — 1-8. Koşu</h1>
+  <p class="sub">Fransa · Pornichet-La Baule · 8 koşu · Saatler TSİ · Canalturf + ZEturf + Equidia yorumları + banko + Oddschecker oranları + Equidia FR oy</p>
+  <div class="legend">
+    <div class="legend-row"><span class="legend-red"></span><strong>Kırmızı satır:</strong> Oddschecker “Most Popular Bets” pastasındaki doğrulanmış gerçek dilimler; eşit dip dilimleri ve pasta yoksa kırmızı yok.</div>
+    <div class="legend-row"><strong>FR oy:</strong> Equidia topluluğunun 1. sıra oyu; yalnızca ilk üç aday ve mavi gösterim.</div>
+    <div class="legend-row"><strong>Banko:</strong> Canalturf BASE / ZEturf 1. sıra / Equidia “Bases”; ortak yalnızca üç kaynağın gerçek kesişimidir.</div>
+    <div class="legend-row"><strong>N/R:</strong> Canalturf “NP” ve ParisTurf program notu ile doğrulanır; tabloda en altta, oran “—”.</div>
+    <div class="legend-row"><strong>Oran ve saat:</strong> Oranlar Oddschecker en iyi ondalık fiyat, saatler TSI; jokey indirimi kilogram olarak okunur.</div>
+  </div>
+  <section class="ozet">
+    <h2>Banko özeti — kim kimi öneriyor?</h2>
+    <table>
+      <thead><tr><th>Koşu</th><th>Canalturf</th><th>ZEturf</th><th>Equidia</th><th>Ortak</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>9</td><td>9</td><td>9, 5</td><td>9</td></tr>
+        <tr><td>2</td><td>6</td><td>7</td><td>11</td><td>yok</td></tr>
+        <tr><td>3</td><td>2</td><td>2</td><td>2, 7</td><td>2</td></tr>
+        <tr><td>4</td><td>6</td><td>6</td><td>6, 1</td><td>6</td></tr>
+        <tr><td>5</td><td>1</td><td>5</td><td>14, 5</td><td>yok</td></tr>
+        <tr><td>6</td><td>1</td><td>1</td><td>4, 1</td><td>1</td></tr>
+        <tr><td>7</td><td>8</td><td>1</td><td>1</td><td>yok</td></tr>
+        <tr><td>8</td><td>5</td><td>1</td><td>5, 6</td><td>yok</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>1. Koşu — 18:32</h2>
+    <p class="meta">Pornichet-La Baule · Düz (PSF, sentetik kum) · 3100 m · Sola dönüş · 14 at</p>
+    <div class="analiz">
+      <p class="kaynak-yorum"><span class="kaynak-adi">Canalturf:</span> <strong>9 - CARAMEL</strong> (9), Pornichet'in elyaf kumunun 3.100 metrelik tutma parkurunda, Mans'ta 3.200 metrede 3. sırada yer almasıyla ortaya çıkan, ilk kategorideki son zamanlardaki tutarlılığı sayesinde kendisini sağlam bir temel olarak öne sürüyor. P.s.f.'de gerçekleşse bile. ilk defa meşru bir favori. Her zamanki şanslar arasında, <strong>14 - LIGHT MUST ON</strong> (14) yarışmaya ilk kez çıkmak için 54,5 kg'lık avantajlı bir ağırlıktan yararlanıyor, <strong>6 - UMMAGUMMA</strong> (6) bu sezon uzaktan kaydedilen 2. sıraya güveniyor ve <strong>5 - IRADA DES BAMBOUS</strong> (5) tek denemesinde elde ettiği 4. sıranın ardından dibe doğru belli bir yeteneğini teyit ediyor. Dışarıdan gelenler arasında <strong>1 - NUTALL</strong> (1) yakın zamanda onursal bir ikincilikle bu yarışa yaklaşıyor ve 58 kg'lık ağırlığına rağmen gerçeklere dayanan argümanlarını sürdürüyor. 4. durakta 54,5 kg'ın altındaki konumuyla avantajlı olan <strong>12 - MELODINE</strong> (12) ve 1. duraktan başlayacak olan <strong>11 - WHAT A LOVE</strong> (11), tıpkı stantlarda dış pozisyonuna rağmen ilk çıkışını yapan <strong>10 - MILAAN LISES</strong> (10) gibi ilk adımları için takip etmeye adaylar.</p>
+      <p class="kaynak-yorum">TABAN 9 <strong>9 - CARAMEL</strong> DÜZENLİ ORANLAR 14 <strong>14 - LIGHT MUST ON</strong> 6 <strong>6 - UMMAGUMMA</strong> 5 <strong>5 - IRADA DES BAMBOUS</strong> DIŞARIDAKİLER 1 <strong>1 - NUTALL</strong> 12 <strong>12 - MELODINE</strong> 11 <strong>11 - WHAT A LOVE</strong> 10 <strong>10 - MILAAN LISES</strong></p>
+      <p class="kaynak-yorum"><span class="kaynak-adi">ZEturf:</span> Kaynak metni Canalturf ZEturf bölümünden alındı; çeviri metni ayrıştırılamadı.</p>
+      <p class="kaynak-yorum"><span class="kaynak-adi">Equidia:</span> “Fabre” <strong>9 - CARAMEL</strong> (9) bu sonbaharda değerini kanıtladı. Kumdaki ilk performansı için tribünlere iyi bir şekilde yerleştirilmiş olduğundan, mantıklı bir favori. İlk adımlarında pek şanslı olmayan <strong>5 - IRADA DES BAMBOUS</strong> (5) ilgiyle incelenecek. Zorlu bir eğitime ihtiyaç duyan yeni başlayan <strong>14 - LIGHT MUST ON</strong>'ye (14) <span class="dikkat">dikkat</span> edin. <strong>1 - NUTALL</strong> (1) kumda genç kariyerinin en iyi performansını elde etti. Canlı Quinté+ Pronos Haberleri P P P P P P P Equidia Bölgeleri</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf: 9 · ZEturf: 9 · Equidia: 9, 5</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>9</td><td>CARAMEL</td><td>MOLINS MME AMB.</td><td>1.62</td><td class="fr">%88</td></tr>
+        <tr><td>1</td><td>NUTALL</td><td>MADAMET A.</td><td>5.5</td><td class="fr">%2</td></tr>
+        <tr><td>5</td><td>IRADA DES BAMBOUS</td><td>REMOUE PIE.</td><td>11</td><td class="fr">%5</td></tr>
+        <tr><td>14</td><td>LIGHT MUST ON</td><td>LEBOUC HUG.</td><td>11</td><td class="fr"></td></tr>
+        <tr><td>8</td><td>MELANIA</td><td>GROSBOIS CHR.</td><td>15</td><td class="fr"></td></tr>
+        <tr><td>4</td><td>MASTER EMERY</td><td>ROUSSEL LEO</td><td>21</td><td class="fr"></td></tr>
+        <tr><td>12</td><td>MELODINE</td><td>CLAUDIC J.</td><td>21</td><td class="fr"></td></tr>
+        <tr><td>3</td><td>BLACK WHITE EMERY</td><td>BOISSEAU L.</td><td>23</td><td class="fr"></td></tr>
+        <tr><td>6</td><td>UMMAGUMMA</td><td>JUST S.</td><td>23</td><td class="fr"></td></tr>
+        <tr><td>11</td><td>WHAT A LOVE</td><td>PLOMMEE LÃĐO.</td><td>26</td><td class="fr"></td></tr>
+        <tr><td>2</td><td>NELSON DU MESTIVEL</td><td>SUBIAS A.</td><td>41</td><td class="fr"></td></tr>
+        <tr><td>10</td><td>MILAAN LISES</td><td>BARON AXE.</td><td>41</td><td class="fr"></td></tr>
+        <tr><td>7</td><td>NEIGE DE JED</td><td>MARQUETTE MAX.</td><td>51</td><td class="fr"></td></tr>
+        <tr><td>13</td><td>NOBLESSE REBEL</td><td>ROUSSET Y.</td><td>51</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>2. Koşu — 19:07</h2>
+    <p class="meta">Pornichet-La Baule · Düz (PSF, sentetik kum) · 1700 m · Sola dönüş · 14 at</p>
+    <div class="analiz">
+      <p class="kaynak-yorum"><span class="kaynak-adi">Canalturf:</span> Pornichet'in 1.700 metrelik elyaf kumunda yarışılan bu Noel Ödülü için sağlam bir temel oluşturan <strong>6 - LAGOA SANTA</strong> (6), bu yüzeye yakın zamanda katılması ve elverişli duraklaması sayesinde ciddi garantiler sunuyor. Son sonuçlarında sürekli bir düzenlilik sergileyen <strong>7 - ATLANTA</strong> (7) ve 60 kiloluk yüke rağmen bu yarış pistinde halat 1 ile son dördüncü olan <strong>1 - SANPEDRO</strong> (1) ile birlikte seçimimizin temeli olarak bunu koruyoruz. Deneyimli <strong>3 - ZAAHIR</strong> (3), kendi adına, on zaferlik bir performans geçmişine ve bu aday grubunu yerler için tamamlamak için parkurda tanınmış bir yeteneğe güveniyor. Ancak etkinlik, bu pistte yakın zamanda elde ettiği üçüncü sıranın da gösterdiği gibi net bir ilerleme kaydeden <strong>11 - RECOLEROS</strong> (11) ve yarışı yeni bitiren <strong>5 - LADY PINK</strong> (5) gibi çekici yabancıların varlığıyla açık kalıyor (5). 1.400 metrede dördüncü sırada yer alıyor. Son olarak, bu tarz testlerde rekabet gücünü gösteren <strong>13 - BLACK MAGIC WOMAN</strong>'ye (13) ve ayrıca, stantlardaki dış numarası nedeniyle engellenmiş olmasına rağmen porniçetin kursunda sağlam bir deneyime sahip olmasına rağmen <strong>9 - MADRAS</strong>'ye (9) karşı belirli bir güvensizlik gerekiyor.</p>
+      <p class="kaynak-yorum">TEMEL 6 <strong>6 - LAGOA SANTA</strong> DÜZENLİ ORANLAR 3 <strong>3 - ZAAHIR</strong> 1 <strong>1 - SANPEDRO</strong> 7 <strong>7 - ATLANTA</strong> DIŞARIDAKİLER 5 <strong>5 - LADY PINK</strong> 9 <strong>9 - MADRAS</strong> 13 <strong>13 - BLACK MAGIC WOMAN</strong> 11 <strong>11 - RECOLEROS</strong></p>
+      <p class="kaynak-yorum"><span class="kaynak-adi">ZEturf:</span> Kaynak metni Canalturf ZEturf bölümünden alındı; çeviri metni ayrıştırılamadı.</p>
+      <p class="kaynak-yorum"><span class="kaynak-adi">Equidia:</span> <strong>11 - RECOLEROS</strong> (11) uzun mesafelerde gayet iyi koşuyor ve kondisyon antrenmanlarına bağlı. Bu, bu açık etkinlikteki utangaç favorimiz olacak. Bu kısa mesafede kesinlikle daha iyi olacak olan <strong>1 - SANPEDRO</strong>'ye (1) hâlâ hakim olmak zorunda kalacak. <strong>13 - BLACK MAGIC WOMAN</strong>'nin son sürümleri (13) çizelgelerin gösterdiğinden daha iyi. <strong>7 - ATLANTA</strong>'nin (7) şekli güvenlidir ancak kumla ilgili güncel referanslardan yoksundur. Canlı Quinté+ Pronos Haberleri P P P P P P P Equidia Bölgeleri</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf: 6 · ZEturf: 7 · Equidia: 11</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>7</td><td>ATLANTA</td><td>MADAMET A.</td><td>4.33</td><td class="fr">%42</td></tr>
+        <tr><td>1</td><td>SANPEDRO</td><td>CLAUDIC J.</td><td>5.5</td><td class="fr">%11</td></tr>
+        <tr><td>6</td><td>LAGOA SANTA</td><td>ROUSSEL LEO</td><td>6</td><td class="fr"></td></tr>
+        <tr><td>11</td><td>RECOLEROS</td><td>BARILLE Y.</td><td>6</td><td class="fr">%37</td></tr>
+        <tr><td>5</td><td>LADY PINK</td><td>BARON AXE.</td><td>7</td><td class="fr"></td></tr>
+        <tr><td>3</td><td>ZAAHIR</td><td>JOURNIAC H.</td><td>8</td><td class="fr"></td></tr>
+        <tr><td>13</td><td>BLACK MAGIC WOMAN</td><td>JUSTUM M.</td><td>11</td><td class="fr"></td></tr>
+        <tr><td>8</td><td>BAHIA WARANA</td><td>ROUSSET Y.</td><td>15</td><td class="fr"></td></tr>
+        <tr><td>9</td><td>MADRAS</td><td>GROSBOIS CHR.</td><td>19</td><td class="fr"></td></tr>
+        <tr><td>4</td><td>QUI EVIDAMENT QUI</td><td>LACROIX MME JUL.</td><td>21</td><td class="fr"></td></tr>
+        <tr><td>14</td><td>KARAWAN</td><td>BOISSEAU L.</td><td>23</td><td class="fr"></td></tr>
+        <tr><td>2</td><td>LEGENDE D OSVIN</td><td>LEVESQUE WAR.</td><td>34</td><td class="fr"></td></tr>
+        <tr><td>12</td><td>THESIGER</td><td>JUST S.</td><td>34</td><td class="fr"></td></tr>
+        <tr><td>10</td><td>BOKRA FIL MISHMISH</td><td>BERNARD A.</td><td>41</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>3. Koşu — 19:42</h2>
+    <p class="meta">Pornichet-La Baule · Düz (PSF, sentetik kum) · 1700 m · Sola dönüş · 14 at</p>
+    <div class="analiz">
+      <p class="kaynak-yorum"><span class="kaynak-adi">Canalturf:</span> <strong>2 - DARIYANGEL</strong> (2), 22 Aralık 2026 Salı günü Pornichet'teki 1.700 metrelik elyaf kumunda düzenlenen Prix Le Dauphin'de (Prix de l'Hiver), bu parkurda arka arkaya iki ikincilik kaydettikten sonra sağlam bir temel oluşturuyor. Ona karşı koymak için, <strong>7 - ALPHA SPIRIT</strong> (7) ve <strong>3 - GOLDEN RIVER</strong> (3) düzenli şansları temsil ediyor ve her ikisi de 27 Kasım'daki referans etkinliği sırasında favorimizin hemen ardından bitirdi. Kendi adına, kanatlarla donatılmış ve aşağı doğru revize edilmiş bir değere sahip <strong>11 - YASHAN FAL</strong> (11), bu Sınıf 4 bölünmüş handikapta ödül almak için yeterli garantiye sahip. Yabancılar kategorisinde <strong>9 - HARMATTAN</strong> (9) bu yüzeyde şampiyonluklara sahip ve kombinasyon sonunda ikinci olma ihtimalini koruyor. Geçen ay üçüncü sırayı alan kısrak <strong>8 - KATHALINA</strong> (8), yer oyununa katılmak için tartışmalarını sürdürüyor. Son olarak, usta <strong>13 - PERFECTO</strong> (13), iyi oranlarda potansiyel bir oyunbozan olarak görünmek için bir numaralı duraktan ve masanın avantajlı alt kısmından yararlanıyor.</p>
+      <p class="kaynak-yorum">TEMEL 2 <strong>2 - DARIYANGEL</strong> DÜZENLİ ORANLAR 11 <strong>11 - YASHAN FAL</strong> 7 <strong>7 - ALPHA SPIRIT</strong> 3 <strong>3 - GOLDEN RIVER</strong> DIŞARIDAKİLER 9 <strong>9 - HARMATTAN</strong> 8 <strong>8 - KATHALINA</strong> 13 <strong>13 - PERFECTO</strong></p>
+      <p class="kaynak-yorum"><span class="kaynak-adi">ZEturf:</span> Kaynak metni Canalturf ZEturf bölümünden alındı; çeviri metni ayrıştırılamadı.</p>
+      <p class="kaynak-yorum"><span class="kaynak-adi">Equidia:</span> Parkur sonunda iki kez mağlup olan <strong>2 - DARIYANGEL</strong> (2), başarıya dönmeyi hak ediyor. Eğer <strong>7 - ALPHA SPIRIT</strong> (7) fazla çabalamadan komutayı ele alabiliyorsa çok ileri gitmeli. Kilit yarışta dördüncü olan <strong>3 - GOLDEN RIVER</strong>'nin (3) hala çok iyi bir sıralama için mücadele etmesi gerekiyor. <strong>10 - TOOGOODTOBEROOD</strong> (10) şu anda durdurulamaz bir jokeyle eşleşecek. Canlı Quinté+ Pronos Haberleri P P P P P P P Equidia Bölgeleri</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf: 2 · ZEturf: 2 · Equidia: 2, 7</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>2</td><td>DARIYANGEL</td><td>PLOMMEE LÃĐO.</td><td>3.25</td><td class="fr">%77</td></tr>
+        <tr><td>7</td><td>ALPHA SPIRIT</td><td>ROUSSET Y.</td><td>5.5</td><td class="fr">%15</td></tr>
+        <tr><td>3</td><td>GOLDEN RIVER</td><td>D' ANDIGNE O.</td><td>6</td><td class="fr"></td></tr>
+        <tr><td>9</td><td>HARMATTAN</td><td>GROSBOIS CHR.</td><td>8</td><td class="fr"></td></tr>
+        <tr><td>10</td><td>TOOGOODTOBEROOD</td><td>CLAUDIC J.</td><td>10</td><td class="fr"></td></tr>
+        <tr><td>12</td><td>MISTER BRYAN</td><td>POGGIONOVO MME LAU.</td><td>13</td><td class="fr"></td></tr>
+        <tr><td>1</td><td>BLACK STORM</td><td>ROUSSEL LEO</td><td>15</td><td class="fr"></td></tr>
+        <tr><td>5</td><td>TOOCOOLFORSCHOOL</td><td>JUSTUM M.</td><td>15</td><td class="fr">%3</td></tr>
+        <tr><td>11</td><td>YASHAN FAL</td><td>LEBOUC HUG.</td><td>15</td><td class="fr"></td></tr>
+        <tr><td>4</td><td>PENNYGRAPHIE</td><td>REMOUE PIE.</td><td>19</td><td class="fr"></td></tr>
+        <tr><td>14</td><td>STEPASIDE BELL</td><td>LACROIX MME JUL.</td><td>19</td><td class="fr"></td></tr>
+        <tr><td>8</td><td>KATHALINA</td><td>POIRIER MME C.</td><td>21</td><td class="fr"></td></tr>
+        <tr><td>13</td><td>PERFECTO</td><td>JUTEAU R.</td><td>21</td><td class="fr"></td></tr>
+        <tr><td>6</td><td>MEARAS STYLE</td><td>PIHERY MME ALE.</td><td>23</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>4. Koşu — 20:20</h2>
+    <p class="meta">Pornichet-La Baule · Düz (PSF, sentetik kum) · 1700 m · Sola dönüş · 14 at</p>
+    <div class="analiz">
+      <p class="kaynak-yorum"><span class="kaynak-adi">Canalturf:</span> Lifli kum üzerinde 1.700 metrelik parkurda yarışılan Prix Sociûˋtûˋ Wewrap Pornichet'te (Toplantı 4, Yarış 4), <strong>6 - NIPPE DE STAR</strong> (6), bu profilde bir zafer ve ikincilik ile somutlaştırdığı son performanslarına güvenerek sağlam bir temel oluşturuyor. Rakip olarak, normal şanslar kategorisinde, bu seviyedeki yarışmayı kazanan ve bu sezon birçok sıranın sahibi olan <strong>3 - QUIET SEA</strong> (3), 67 kg yüke rağmen beşinci sırayı alarak formunu yeniden canlandıran <strong>1 - GRECIAN STAR</strong> (1) ve handikaplarda art arda iki beşinci sırada sabit kalan <strong>4 - MY QUEEN</strong> (4) yer alıyor. Dışarıdan gelenler tarafında, daha büyük bir mesafeden son üçüncü olan ve kilo alımından yararlanan <strong>2 - CICCIO BOY</strong> (2), dördüncü sırada kalan ve 3. kulvardan başlayan <strong>8 - MARSIHO</strong> (8), son birkaç ayda bu rotanın kazananı <strong>9 - POMME SURETTE</strong> (9) ve bir ödülü hedeflemek için ağırlık ölçeğinde iyi bir konuma sahip olan <strong>10 - MISS DAVIER</strong> (10) ile <span class="dikkat">dikkatli</span> olunması gerekiyor.</p>
+      <p class="kaynak-yorum">TEMEL 6 <strong>6 - NIPPE DE STAR</strong> DÜZENLİ ORANLAR 3 <strong>3 - QUIET SEA</strong> 1 <strong>1 - GRECIAN STAR</strong> 4 <strong>4 - MY QUEEN</strong> DIŞARIDAKİLER 10 <strong>10 - MISS DAVIER</strong> 2 <strong>2 - CICCIO BOY</strong> 9 <strong>9 - POMME SURETTE</strong> 8 <strong>8 - MARSIHO</strong></p>
+      <p class="kaynak-yorum"><span class="kaynak-adi">ZEturf:</span> Kaynak metni Canalturf ZEturf bölümünden alındı; çeviri metni ayrıştırılamadı.</p>
+      <p class="kaynak-yorum"><span class="kaynak-adi">Equidia:</span> Yakın zamanda Maximilien Justum'un kutularına ulaşan <strong>8 - MARSIHO</strong> (8), bu kategorideki tek başarısına benzer bir dezavantaja sahip. Harika bir formda olan <strong>6 - NIPPE DE STAR</strong> (6) iyi serisine devam etmeli. Düzlüğün başlangıcında çok uzakta değilse <strong>5 - GREAT ART</strong> (5) sprintte herkesin aynı fikirde olmasını sağlayabilir. <strong>4 - MY QUEEN</strong> (4) gününe yakın görünüyor. <strong>3 - QUIET SEA</strong> (3) daha az marja sahip ancak yerler için rekabetçi olmaya devam ediyor. Koşucu Tahminleri Haberleri 20 saat önce yayınlandı Super Pick5 için 22 Aralık Salı günü Pornichet'te oyun tavsiyesi Canlı Quinté+ Tahminleri Haberleri P P P P P P P Equidia Bölgeleri</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf: 6 · ZEturf: 6 · Equidia: 6, 1</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>3</td><td>QUIET SEA</td><td>MOLINS MME AMB.</td><td>5</td><td class="fr"></td></tr>
+        <tr><td>6</td><td>NIPPE DE STAR</td><td>DENUAULT MME LEA</td><td>5</td><td class="fr">%49</td></tr>
+        <tr><td>11</td><td>KIEVSKY</td><td>MADAMET A.</td><td>6</td><td class="fr">%16</td></tr>
+        <tr><td>2</td><td>CICCIO BOY</td><td>LACROIX MME JUL.</td><td>7.5</td><td class="fr"></td></tr>
+        <tr><td>5</td><td>GREAT ART</td><td>LEBOUC HUG.</td><td>7.5</td><td class="fr"></td></tr>
+        <tr><td>8</td><td>MARSIHO</td><td>JUSTUM M.</td><td>11</td><td class="fr">%16</td></tr>
+        <tr><td>4</td><td>MY QUEEN</td><td>LEVESQUE WAR.</td><td>12</td><td class="fr"></td></tr>
+        <tr><td>9</td><td>POMME SURETTE</td><td>ROUSSEL LEO</td><td>13</td><td class="fr"></td></tr>
+        <tr><td>1</td><td>GRECIAN STAR</td><td>BREBION TIM.</td><td>19</td><td class="fr"></td></tr>
+        <tr><td>7</td><td>MYBOYFRIEND</td><td>GROSBOIS CHR.</td><td>19</td><td class="fr"></td></tr>
+        <tr><td>13</td><td>LE CHAT BOTTE</td><td>COLLET-VIDAL MLLE C.</td><td>19</td><td class="fr"></td></tr>
+        <tr><td>14</td><td>NIGHT ACTION</td><td>JUTEAU R.</td><td>21</td><td class="fr"></td></tr>
+        <tr><td>10</td><td>MISS DAVIER</td><td>BARON AXE.</td><td>23</td><td class="fr"></td></tr>
+        <tr><td>12</td><td>LAKES DANCER</td><td>JOURNIAC H.</td><td>26</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>5. Koşu — 20:55</h2>
+    <p class="meta">Pornichet-La Baule · Düz (PSF, sentetik kum) · 1700 m · Sola dönüş · 14 at</p>
+    <div class="analiz">
+      <p class="kaynak-yorum"><span class="kaynak-adi">Canalturf:</span> Pornichet'in 1.700 metrelik fiber kum pistinde yarıştığı bu Prix de la Caléche du Père Noël'de <strong>1 - LOVE ADDICT</strong> (1), bu seviyedeki yirmi dört performansta üç galibiyet ve on beş sıra elde etme deneyimi göz önüne alındığında, son performansları bazı şüpheler bıraksa da bizim utangaç favorimiz olacak. Düzenli şanslar açısından, <strong>5 - MIDNIGHT MAGIC</strong> (5) tutarlılık gösterir ve duraklarda 4 numaranın avantajıyla başlar, tıpkı Avustralya panjurlarıyla donatılmış ve ağırlık olarak iyi yerleştirilmiş <strong>2 - GOT LOOK</strong> (2) gibi, son üçüncü ve 1. sıra avantajına sahip <strong>6 - DARYA</strong> (6) gibi. Dışarıdan gelenler arasında <strong>7 - XTREME</strong> (7)'nin adaylığı 3. kulvardan ilerleme marjıyla <span class="dikkat">dikkat</span> çekerken, <strong>11 - BAYOUQUEEN <span class="kosmaz" title="Çıkan at - koşmaz">koşmaz</span></strong> (11) ve <strong>14 - PERFECT MOON</strong> (14), favorilerin başarısız olması durumunda cazip oranlara erişmeyi hedeflemek için gerekli argümanlara sahiptir.</p>
+      <p class="kaynak-yorum">TEMEL 1 <strong>1 - LOVE ADDICT</strong> DÜZENLİ ORANLAR 2 <strong>2 - GOT LOOK</strong> 6 <strong>6 - DARYA</strong> 5 <strong>5 - MIDNIGHT MAGIC</strong> DIŞARIDAKİLER 7 <strong>7 - XTREME</strong> 11 <strong>11 - BAYOUQUEEN <span class="kosmaz" title="Çıkan at - koşmaz">koşmaz</span></strong> 14 <strong>14 - PERFECT MOON</strong></p>
+      <p class="kaynak-yorum"><span class="kaynak-adi">ZEturf:</span> Kaynak metni Canalturf ZEturf bölümünden alındı; çeviri metni ayrıştırılamadı.</p>
+      <p class="kaynak-yorum"><span class="kaynak-adi">Equidia:</span> Sadece 52 kilo taşıyarak bir sayı koyma imkanına sahip olan <strong>14 - PERFECT MOON</strong> (14) ile masanın alt kısmında bir bahis deneyelim. Ancak <strong>5 - MIDNIGHT MAGIC</strong> (5) daha fazla garanti sunuyor ve bahisçilerin lehine başlamalıdır. İlk kez Avustralya at gözlüğü takan <strong>2 - GOT LOOK</strong> (2) anılmayı hak ediyor. <strong>1 - LOVE ADDICT</strong> (1) hedeflerini aşağıya doğru revize ediyor. Canlı Quinté+ Pronos Haberleri P P P P P P P Equidia Bölgeleri</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf: 1 · ZEturf: 5 · Equidia: 14, 5</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>5</td><td>MIDNIGHT MAGIC</td><td>MADAMET A.</td><td>3.5</td><td class="fr">%56</td></tr>
+        <tr><td>14</td><td>PERFECT MOON</td><td>COLLET-VIDAL MLLE C.</td><td>6</td><td class="fr">%23</td></tr>
+        <tr><td>10</td><td>UNE AVENTURE</td><td>BARON AXE.</td><td>7.5</td><td class="fr">%10</td></tr>
+        <tr><td>1</td><td>LOVE ADDICT</td><td>MOLINS MME AMB.</td><td>8</td><td class="fr"></td></tr>
+        <tr><td>4</td><td>OPENSOLA FAL</td><td>PLOMMEE LĂŠO.</td><td>8</td><td class="fr"></td></tr>
+        <tr><td>2</td><td>GOT LOOK</td><td>ROUSSEL LEO</td><td>8.5</td><td class="fr"></td></tr>
+        <tr><td>6</td><td>DARYA</td><td>BREBION TIM.</td><td>9</td><td class="fr"></td></tr>
+        <tr><td>13</td><td>LAKE DREAM</td><td>JUSTUM M.</td><td>11</td><td class="fr"></td></tr>
+        <tr><td>12</td><td>BENOLY FAL</td><td>LEBOUC HUG.</td><td>15</td><td class="fr"></td></tr>
+        <tr><td>7</td><td>XTREME</td><td>REMOUE PIE.</td><td>26</td><td class="fr"></td></tr>
+        <tr><td>3</td><td>SAO HUNTER'S</td><td>POIRIER MME C.</td><td>41</td><td class="fr"></td></tr>
+        <tr><td>8</td><td>NUITS DE COUGNY</td><td>PILITTA DAV.</td><td>41</td><td class="fr"></td></tr>
+        <tr><td>9</td><td>ERA CHO</td><td>LACROIX MME JUL.</td><td>41</td><td class="fr"></td></tr>
+        <tr><td>11</td><td class="nr">BAYOUQUEEN</td><td>—</td><td>—</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>6. Koşu — 21:27</h2>
+    <p class="meta">Pornichet-La Baule · Düz (PSF, sentetik kum) · 1700 m · Sola dönüş · 10 at</p>
+    <div class="analiz">
+      <p class="kaynak-yorum"><span class="kaynak-adi">Canalturf:</span> <strong>1 - GOLDEN RUN</strong> (1), Pornichet'teki 1.700 metrelik elyaf kum parkurunda yarışılan Noel Pazarı Ödülü için, yakın zamanda aldığı ikincilik ve 59 kg'ın altında 36 handikap değeriyle kanıtlanan bu seviyedeki tutarlılığı sayesinde kendisini sağlam bir temel olarak kabul ettiriyor. Düzenli şanslara gelince, <strong>9 - KARLOVSKY</strong> (9) 52,5 kg'lık avantajlı ağırlıkla üst üste iki zafer sunarken, bu rotada üst üste iki ikincilik sahibi <strong>4 - LENDAS</strong> (4) ve ilk kez ùillères ile <strong>2 - VALIANTUS</strong> (2) kanıtlanmış garantiler sunuyor. Son olarak, dışarıdan gelenler arasında, <strong>3 - MAGIEL</strong> (3) bu sonbaharda elde ettiği katılımlarını sergilemek için 1 numaralı durak avantajıyla yola çıkarken, <strong>10 - OBSCURE</strong> (10) son iki dördüncülüğüne ve 53 kg ile masanın alt kısmındaki avantajlı konumuna güveniyor.</p>
+      <p class="kaynak-yorum"><span class="kaynak-adi">ZEturf:</span> Kaynak metni Canalturf ZEturf bölümünden alındı; çeviri metni ayrıştırılamadı.</p>
+      <p class="kaynak-yorum"><span class="kaynak-adi">Equidia:</span> <strong>4 - LENDAS</strong> (4) az önce bu parkurda notu düşmüş bir tay tarafından mağlup edildi. Handikapla çıktığı ilk maçta büyük bir etki yaratabilecek kapasitede görünüyor. Sınıf 2'de son ikinci olan <strong>1 - GOLDEN RUN</strong> (1), daha önce bu değerde bir bedene sahip olduğunu göstermişti. İlk iki denemesinde umut veren <strong>2 - VALIANTUS</strong> (2) daha sonra hayal kırıklığına uğradı. At gözlüğü onu tekrar doğru yola sokabilir. <strong>9 - KARLOVSKY</strong> (9) kategoride mutlu bir şekilde yükselebilir. Canlı Quinté+ Pronos Haberleri P P P P P P P Equidia Bölgeleri</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf: 1 · ZEturf: 1 · Equidia: 4, 1</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>GOLDEN RUN</td><td>MADAMET A.</td><td>4</td><td class="fr">%18</td></tr>
+        <tr><td>4</td><td>LENDAS</td><td>LEBOUC HUG.</td><td>4</td><td class="fr">%48</td></tr>
+        <tr><td>9</td><td>KARLOVSKY</td><td>MOLINS MME AMB.</td><td>6</td><td class="fr">%16</td></tr>
+        <tr><td>2</td><td>VALIANTUS</td><td>VERHESTRAETEN E.</td><td>9.5</td><td class="fr"></td></tr>
+        <tr><td>10</td><td>OBSCURE</td><td>GROSBOIS CHR.</td><td>10</td><td class="fr"></td></tr>
+        <tr><td>7</td><td>RUN CLEAR</td><td>MARQUETTE MAX.</td><td>11</td><td class="fr"></td></tr>
+        <tr><td>5</td><td>OZARK JAMES</td><td>JOURNIAC H.</td><td>12</td><td class="fr"></td></tr>
+        <tr><td>3</td><td>MAGIEL</td><td>BOISSEAU L.</td><td>13</td><td class="fr"></td></tr>
+        <tr><td>8</td><td>PEGSPACE FAL</td><td>PLOMMEE LĂŠO.</td><td>15</td><td class="fr"></td></tr>
+        <tr><td>11</td><td>FATHIYYA</td><td>REMOUE PIE.</td><td>17</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>7. Koşu — 21:59</h2>
+    <p class="meta">Pornichet-La Baule · Düz (PSF, sentetik kum) · 2400 m · Sola dönüş · 8 at</p>
+    <div class="analiz">
+      <p class="kaynak-yorum"><span class="kaynak-adi">Canalturf:</span> Pornichet'teki 2.400 metrelik elyaf kumu üzerindeki bu Noel Ağacı Ödülü anlaşmazlığı® için sağlam bir temel üzerinde konumlanan <strong>8 - RUSH TO WAIT</strong> (8), 53 kiloluk yük altında masanın alt kısmından avantajlı bir girişten yararlanıyor ve Avustralya panjurlarıyla donatılmış. Çok açık bir alanda utangaç favorimiz olacak! Kendi adına, <strong>1 - LE FUTUR</strong> (1) mantıksal bir düzenli şans oluşturur, lotun en yüksek handikap değerine sahip olarak kabul edilir ve Deauville'de iyi hazırlanmış bir handikaptan sonra kategoride düşer. Ayrıca normal şanslar arasından seçilen <strong>6 - ZELZANA</strong> (6), bu sezon birçok yerde hak iddia etmek için ├etkinliklerde├ gerçek bir tutarlılık gösteriyor. Çekici yabancılar kategorisinde <strong>2 - MISS HENGE</strong> (2), adına halihazırda üç zafer ve kurs düzenleme konusunda kanıtlanmış yeteneğiyle <span class="dikkat">dikkat</span> çekiyor. Bu analizi tamamlayacak olursak, <strong>4 - MUST BE CRACKERS</strong> (4), başlangıç ​​sıralamasındaki 1 numarası ve bu yıl kaydedilen iki başarısı sayesinde güvensizlik uyandırıyor ve sekiz koşucunun bu buluşmasının kombinasyonlarını renklendirmek için geçerli bir seçeneği temsil ediyor.</p>
+      <p class="kaynak-yorum">TABAN 8 <strong>8 - RUSH TO WAIT</strong> DÜZENLİ ORANLAR 1 <strong>1 - LE FUTUR</strong> 6 <strong>6 - ZELZANA</strong> DIŞARIDAKİLER 2 <strong>2 - MISS HENGE</strong> 4 <strong>4 - MUST BE CRACKERS</strong></p>
+      <p class="kaynak-yorum"><span class="kaynak-adi">ZEturf:</span> Kaynak metni Canalturf ZEturf bölümünden alındı; çeviri metni ayrıştırılamadı.</p>
+      <p class="kaynak-yorum"><span class="kaynak-adi">Equidia:</span> Grubun açık ara en başarılı rakibi olan <strong>1 - LE FUTUR</strong>'yi (1), açık referans eksikliğine rağmen bu iddialı yarışta yenmek çok zor görünüyor. <strong>8 - RUSH TO WAIT</strong> (8) at gözlüğü takarak ilerleme kaydetti ve çok ilginç ağırlık koşullarını keşfetti. <strong>5 - LAGER</strong> (5) listesini yeni açtı ve zorlu bir eğitime bağlı. <strong>2 - MISS HENGE</strong> (2) mesleğinin kendi adına konuşmasını sağlayabilir. Canlı Quinté+ Pronos Haberleri P P P P P P P Equidia Bölgeleri</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf: 8 · ZEturf: 1 · Equidia: 1</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>LE FUTUR</td><td>ROUSSEL LEO</td><td>2.5</td><td class="fr">%60</td></tr>
+        <tr><td>5</td><td>LAGER</td><td>MADAMET A.</td><td>5.5</td><td class="fr">%13</td></tr>
+        <tr><td>8</td><td>RUSH TO WAIT</td><td>BREBION TIM.</td><td>5.5</td><td class="fr">%13</td></tr>
+        <tr><td>2</td><td>MISS HENGE</td><td>LEBOUC HUG.</td><td>6.5</td><td class="fr"></td></tr>
+        <tr><td>6</td><td>ZELZANA</td><td>PLOMMEE L├®O.</td><td>9.5</td><td class="fr"></td></tr>
+        <tr><td>7</td><td>REVE DE VIE</td><td>LACROIX MME JUL.</td><td>15</td><td class="fr"></td></tr>
+        <tr><td>4</td><td>MUST BE CRACKERS</td><td>BOUVIER MME C├®L.</td><td>17</td><td class="fr"></td></tr>
+        <tr><td>3</td><td class="nr">LILYBOY</td><td>—</td><td>—</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="race">
+    <h2>8. Koşu — 22:31</h2>
+    <p class="meta">Pornichet-La Baule · Düz (PSF, sentetik kum) · 2100 m · Sola dönüş · 9 at</p>
+    <div class="analiz">
+      <p class="kaynak-yorum"><span class="kaynak-adi">Canalturf:</span> Pornichet fiber kum pistinin 2.100 metrelik parkurunda yarışan Challenge France Sire'ın finali için <strong>5 - SEE THE LIGHT</strong> (5), şüphesiz nispeten cazip oranlarda iyi performans gösterebileceğini düşünerek seçimimizin başında çekinerek seçilecek. Durak 2 ile başlangıç ​​duraklarında avantajlı bir konumdan yararlanan ve 60 kg'lık yük altında ayarlanmış bir değere sahip olan bu 6 yaşındaki iğdiş, podyumda bir yer talep etmek için yeterli düzenlilik garantisi sunuyor. <strong>6 - LINTERPRETE</strong> (6), olağan şanslar arasında, liderliği çoktan geçtiği bir rota buluyor ve bu toplantıya 59 kg altında cesaret verici bir beşincilik ivmesiyle yaklaşıyor. Bu sezon başarılı olan ve 62 kg ağırlığına rağmen bu seviyedeki rekabette onaylanan 4 yaşındaki <strong>4 - MY EDEN JAMES</strong> (4) ile mantıklı bir rakip oluşturuyor. Çekici yabancılar arasında <strong>1 - HUTTON</strong> (1), bu yıl elde ettiği üç zaferle kayda değer bir bilanço sergiliyor ve şansını "sessizliklerle" donatıyor. Son olarak, son gezilerinde kazanan ve masanın alt kısmında iyi oranlarla bir girişe tutunabilen <strong>8 - BON ESPRIT</strong>'nin (8) adaylığı konusunda belirli bir güvensizlik gerekiyor.</p>
+      <p class="kaynak-yorum">TEMEL 5 <strong>5 - SEE THE LIGHT</strong> DÜZENLİ ORANLAR 6 <strong>6 - LINTERPRETE</strong> 4 <strong>4 - MY EDEN JAMES</strong> DIŞARIDAKİLER 1 <strong>1 - HUTTON</strong> 8 <strong>8 - BON ESPRIT</strong></p>
+      <p class="kaynak-yorum"><span class="kaynak-adi">ZEturf:</span> Kaynak metni Canalturf ZEturf bölümünden alındı; çeviri metni ayrıştırılamadı.</p>
+      <p class="kaynak-yorum"><span class="kaynak-adi">Equidia:</span> <strong>5 - SEE THE LIGHT</strong> (5) bu özel rotayı keşfedecek, ancak bu, kolaylıkla bu kadar büyük bir rotanın boyutundadır. Tek başına trene binebilen <strong>6 - LINTERPRETE</strong>'nin (6) çok uzaklara gitmesi gerekiyor. <strong>1 - HUTTON</strong> (1) sezon sonuna taze bir şekilde yaklaşıyor ve akıl hocası da iyi durumda. Tamamlanan eğitim arkadaşı <strong>8 - BON ESPRIT</strong> (8) de anılmayı hak ediyor. Canlı Quinté+ Pronos Haberleri P P P P P P P Equidia Bölgeleri</p>
+    </div>
+    <p class="banko"><strong>Banko:</strong> Canalturf: 5 · ZEturf: 1 · Equidia: 5, 6</p>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Jokey</th><th>Oran</th><th>FR oy</th></tr></thead>
+      <tbody>
+        <tr><td>5</td><td>SEE THE LIGHT</td><td>LE GEAY MME LAR.</td><td>5</td><td class="fr">%47</td></tr>
+        <tr><td>6</td><td>LINTERPRETE</td><td>BOURGEAIS MLLE M.</td><td>5</td><td class="fr"></td></tr>
+        <tr><td>2</td><td>COEUR DE ROUME</td><td>PELTIER MME AST.</td><td>6</td><td class="fr">%20</td></tr>
+        <tr><td>1</td><td>HUTTON</td><td>VALAIS MME R.</td><td>6.5</td><td class="fr">%18</td></tr>
+        <tr><td>8</td><td>BON ESPRIT</td><td>THELIER-MELE MME CAM.</td><td>8.5</td><td class="fr"></td></tr>
+        <tr><td>9</td><td>GRIS DE PERLES</td><td>LOPEZ LERET MME D.</td><td>9.5</td><td class="fr"></td></tr>
+        <tr><td>4</td><td>MY EDEN JAMES</td><td>LEBAS MME MAR.</td><td>11</td><td class="fr"></td></tr>
+        <tr><td>7</td><td>CANNELLO</td><td>CHABIRON MME ILO.</td><td>12</td><td class="fr"></td></tr>
+        <tr><td>3</td><td>CAZADERO</td><td>MERCIER MLLE J.</td><td>17</td><td class="fr"></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <p class="src">Kaynaklar: Canalturf partants ve yorumları; ZEturf seçimi; Equidia koşu analizi ve FR oy; Oddschecker data-best-dig ve Most Popular Bets; ParisTurf N/R programı.</p>
+</div>
+</body>
+</html>
