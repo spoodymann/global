@@ -76,9 +76,8 @@ html.sp-locked body > *:not(#sp-gate){display:none!important}
 })();
 </script>
 
-<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Değişen Antrenör ve Jokey Tercihi — 22 Aralık 2026</title>
-<meta name="description" content="22 Aralık 2026 Adana ve Antalya yarışları için değişen antrenör ve jokey tercihi sinyalleri; jokeylerin toplam ve 14/30/90 günlük galibiyet sayıları ile atla önceki biniş sayıları.">
+<meta name="description" content="22 Aralık 2026 Adana &amp; Antalya yarışları için değişen antrenör ve jokey tercihi sinyalleri; jokeylerin toplam ve 14/30/90 günlük galibiyet sayıları ile atla önceki biniş sayıları ve sinyal puanı.">
 <link rel="stylesheet" href="../css/style.css">
 <style>
   body.rapor-sayfa {
@@ -87,11 +86,7 @@ html.sp-locked body > *:not(#sp-gate){display:none!important}
     color: var(--color-ink);
     font-family: var(--font-body);
   }
-  .rapor {
-    max-width: 1180px;
-    margin: 0 auto;
-    padding: 48px 24px 64px;
-  }
+  .rapor { max-width: 1180px; margin: 0 auto; padding: 48px 24px 64px; }
   .rapor-sheet {
     background: var(--color-sheet);
     border: 1px solid var(--color-rule);
@@ -141,17 +136,6 @@ html.sp-locked body > *:not(#sp-gate){display:none!important}
     color: var(--color-ink-2);
   }
   .rapor-not strong { font-weight: 600; color: var(--color-ink); }
-  .kural {
-    margin: 20px 0 22px;
-    padding: 12px 16px;
-    border-left: 4px solid var(--color-accent);
-    background: color-mix(in oklab, var(--color-accent) 12%, var(--color-sheet));
-    font-family: var(--font-body);
-    font-size: 0.93rem;
-    line-height: 1.55;
-    color: var(--color-ink-2);
-  }
-  .kural strong { font-weight: 600; color: var(--color-ink); }
   .table-wrap {
     margin: 18px 0 12px;
     border-top: 1px solid var(--color-rule-2);
@@ -191,6 +175,14 @@ html.sp-locked body > *:not(#sp-gate){display:none!important}
   table.signal-table tbody tr:last-child td { border-bottom: 1px solid var(--color-rule-2); }
   table.signal-table .at { font-weight: 600; color: var(--color-ink); }
   table.signal-table .kombi { font-weight: 600; color: var(--color-ink); }
+  table.signal-table .puan {
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+    color: var(--color-ink);
+  }
+  table.signal-table th:nth-child(3),
+  table.signal-table td:nth-child(3) { width: 6.5%; text-align: center; }
   table.signal-table .sayi {
     text-align: right;
     font-variant-numeric: tabular-nums;
@@ -211,6 +203,8 @@ html.sp-locked body > *:not(#sp-gate){display:none!important}
     table.signal-table { font-size: 0.63rem; }
     table.signal-table th { padding: 5px 3px; font-size: 0.57rem; }
     table.signal-table td { padding: 6px 3px; }
+    table.signal-table th:nth-child(3),
+    table.signal-table td:nth-child(3) { width: 9%; }
   }
 </style>
 </head>
@@ -224,6 +218,7 @@ html.sp-locked body > *:not(#sp-gate){display:none!important}
     <p class="rapor-not"><strong>Sinyal kuralı:</strong> Atın antrenörü değiştiğinde ve yeni antrenör, J/A kombo galibiyet oranı en az <strong>%20</strong> olan jokeyi bindirdiğinde yazılır. İlk koşuda kazanılamazsa 2. koşuda da (o koşudaki jokeyle kombo yine ≥ %20 ise) tekrarlanır; pencere toplam 2 koşudur.</p>
     <p class="rapor-not"><strong>Jokey galibiyetleri:</strong> En sağdaki dört sütun, tabloda adı geçen jokeylerin <strong>toplam</strong>, son <strong>14 gün</strong>, <strong>30 gün</strong> ve <strong>90 gün</strong> içindeki birincilik sayılarını gösterir. Toplam, veritabanındaki 01.06.2023 – 21.12.2026 sonuçlarını kapsar.</p>
     <p class="rapor-not"><strong>Jokey (parantez):</strong> Jokey adının yanındaki parantez içi sayı, o jokeyin bu ata rapor gününden önce kaç kez bindiğini gösterir.</p>
+    <p class="rapor-not"><strong>Puan:</strong> Son Hız sırası 1. = 3, 2-3 = 2, 4-5 = 1 puan; Jokey 30 gün galibiyeti 12+ = 2, 8-11 = 1 puan; J/A başlangıç sayısı 12+ = 1 puan; jokeyin bu ata 2+ binişi = 1 puan; 2. koşu sinyali = 1 puan; son yarış ilk 3 = 1 puan. Aynı koşuda satırlar puana göre yüksekten düşüğe sıralanır.</p>
 
     <div class="table-wrap">
       <table class="signal-table">
@@ -231,7 +226,9 @@ html.sp-locked body > *:not(#sp-gate){display:none!important}
           <tr>
             <th>Pist /<br>Koşu</th>
             <th>At</th>
-            <th>Sinyal</th><th>Son<br>Hız<br>(Sıra)</th>
+            <th>Puan</th>
+            <th>Sinyal</th>
+            <th>Son<br>Hız<br>(Sıra)</th>
             <th>Antrenör<br>(yeni)</th>
             <th>Jokey</th>
             <th>J/A<br>Kombinasyon</th>
@@ -242,21 +239,21 @@ html.sp-locked body > *:not(#sp-gate){display:none!important}
           </tr>
         </thead>
         <tbody>
-          <tr><td>Adana 1</td><td class="at">1-ASIL OĞUL</td><td>1. koşu (yeni antrenör)</td><td>78(2)</td><td>A.DİNÇ</td><td>K.C.ABİŞ AP (1)</td><td class="kombi">3/1 = %33,3</td><td class="sayi">7</td><td class="sayi">4</td><td class="sayi">6</td><td class="sayi">7</td></tr>
-          <tr><td>Adana 3</td><td class="at">9-MR HERMES</td><td>1. koşu (yeni antrenör)</td><td>74(9)</td><td>S.EREN</td><td>V.ABİŞ (1)</td><td class="kombi">6/2 = %33,3</td><td class="sayi">915</td><td class="sayi">10</td><td class="sayi">12</td><td class="sayi">66</td></tr>
-          <tr><td>Adana 4</td><td class="at">7-EL LEON</td><td>1. koşu (yeni antrenör)</td><td>16(15)</td><td>B.DEMİRKAPU</td><td>SERH.ÇELİK AP (0)</td><td class="kombi">1/1 = %100,0</td><td class="sayi">50</td><td class="sayi">0</td><td class="sayi">3</td><td class="sayi">13</td></tr>
-          <tr><td>Adana 6</td><td class="at">6-KENT RÜZGARI</td><td>1. koşu (yeni antrenör)</td><td>55(11)</td><td>M.ŞEFKAT</td><td>F.YARDIMCI (9)</td><td class="kombi">8/4 = %50,0</td><td class="sayi">650</td><td class="sayi">4</td><td class="sayi">12</td><td class="sayi">33</td></tr>
-          <tr><td>Adana 6</td><td class="at">10-ATAMANBEY</td><td>1. koşu (yeni antrenör)</td><td>61(8)</td><td>V.YILDIRIM</td><td>V.ABİŞ (8)</td><td class="kombi">17/4 = %23,5</td><td class="sayi">915</td><td class="sayi">10</td><td class="sayi">12</td><td class="sayi">66</td></tr>
-          <tr><td>Antalya 1</td><td class="at">9-KINALIIRMAK</td><td>1. koşu (yeni antrenör)</td><td>57(5)</td><td>ENG.ALTIN</td><td>İ.GÜREKE AP (0)</td><td class="kombi">5/1 = %20,0</td><td class="sayi">47</td><td class="sayi">0</td><td class="sayi">1</td><td class="sayi">3</td></tr>
-          <tr><td>Antalya 1</td><td class="at">11-ULUNAS</td><td>1. koşu (yeni antrenör)</td><td>71(3)</td><td>İ.ÇEÇAN</td><td>E.AKTUĞ (0)</td><td class="kombi">4/1 = %25,0</td><td class="sayi">343</td><td class="sayi">3</td><td class="sayi">8</td><td class="sayi">27</td></tr>
-          <tr><td>Antalya 2</td><td class="at">3-SHINING FORCE</td><td>1. koşu (yeni antrenör)</td><td>60(7)</td><td>O.BOZYEL</td><td>A.KURŞUN (0)</td><td class="kombi">4/1 = %25,0</td><td class="sayi">617</td><td class="sayi">8</td><td class="sayi">13</td><td class="sayi">50</td></tr>
-          <tr><td>Antalya 7</td><td class="at">7-ALCANBERK</td><td>1. koşu (yeni antrenör)</td><td>56(10)</td><td>K.KORKMAZ</td><td>E.AKTUĞ (5)</td><td class="kombi">15/3 = %20,0</td><td class="sayi">343</td><td class="sayi">3</td><td class="sayi">8</td><td class="sayi">27</td></tr>
-          <tr><td>Antalya 8</td><td class="at">12-NİLPERİ</td><td>1. koşu (yeni antrenör)</td><td>50(6)</td><td>A.KARATOPRAK</td><td>M.KAYA (2)</td><td class="kombi">12/5 = %41,7</td><td class="sayi">617</td><td class="sayi">1</td><td class="sayi">9</td><td class="sayi">27</td></tr>
+          <tr><td>Adana 1</td><td class="at">1-ASIL OĞUL</td><td class="puan">2</td><td>1. koşu (yeni antrenör)</td><td>78(2)</td><td>A.DİNÇ</td><td>K.C.ABİŞ AP (1)</td><td class="kombi">3/1 = %33,3</td><td class="sayi">7</td><td class="sayi">4</td><td class="sayi">6</td><td class="sayi">7</td></tr>
+          <tr><td>Adana 3</td><td class="at">9-MR HERMES</td><td class="puan">2</td><td>1. koşu (yeni antrenör)</td><td>74(9)</td><td>S.EREN</td><td>V.ABİŞ (1)</td><td class="kombi">6/2 = %33,3</td><td class="sayi">915</td><td class="sayi">10</td><td class="sayi">12</td><td class="sayi">66</td></tr>
+          <tr><td>Adana 4</td><td class="at">7-EL LEON</td><td class="puan">0</td><td>1. koşu (yeni antrenör)</td><td>16(15)</td><td>B.DEMİRKAPU</td><td>SERH.ÇELİK AP (0)</td><td class="kombi">1/1 = %100,0</td><td class="sayi">50</td><td class="sayi">0</td><td class="sayi">3</td><td class="sayi">13</td></tr>
+          <tr><td>Adana 6</td><td class="at">10-ATAMANBEY</td><td class="puan">4</td><td>1. koşu (yeni antrenör)</td><td>61(8)</td><td>V.YILDIRIM</td><td>V.ABİŞ (8)</td><td class="kombi">17/4 = %23,5</td><td class="sayi">915</td><td class="sayi">10</td><td class="sayi">12</td><td class="sayi">66</td></tr>
+          <tr><td>Adana 6</td><td class="at">6-KENT RÜZGARI</td><td class="puan">4</td><td>1. koşu (yeni antrenör)</td><td>55(11)</td><td>M.ŞEFKAT</td><td>F.YARDIMCI (9)</td><td class="kombi">8/4 = %50,0</td><td class="sayi">650</td><td class="sayi">4</td><td class="sayi">12</td><td class="sayi">33</td></tr>
+          <tr><td>Antalya 1</td><td class="at">11-ULUNAS</td><td class="puan">3</td><td>1. koşu (yeni antrenör)</td><td>71(3)</td><td>İ.ÇEÇAN</td><td>E.AKTUĞ (0)</td><td class="kombi">4/1 = %25,0</td><td class="sayi">343</td><td class="sayi">3</td><td class="sayi">8</td><td class="sayi">27</td></tr>
+          <tr><td>Antalya 1</td><td class="at">9-KINALIIRMAK</td><td class="puan">1</td><td>1. koşu (yeni antrenör)</td><td>57(5)</td><td>ENG.ALTIN</td><td>İ.GÜREKE AP (0)</td><td class="kombi">5/1 = %20,0</td><td class="sayi">47</td><td class="sayi">0</td><td class="sayi">1</td><td class="sayi">3</td></tr>
+          <tr><td>Antalya 2</td><td class="at">3-SHINING FORCE</td><td class="puan">2</td><td>1. koşu (yeni antrenör)</td><td>60(7)</td><td>O.BOZYEL</td><td>A.KURŞUN (0)</td><td class="kombi">4/1 = %25,0</td><td class="sayi">617</td><td class="sayi">8</td><td class="sayi">13</td><td class="sayi">50</td></tr>
+          <tr><td>Antalya 7</td><td class="at">7-ALCANBERK</td><td class="puan">3</td><td>1. koşu (yeni antrenör)</td><td>56(10)</td><td>K.KORKMAZ</td><td>E.AKTUĞ (5)</td><td class="kombi">15/3 = %20,0</td><td class="sayi">343</td><td class="sayi">3</td><td class="sayi">8</td><td class="sayi">27</td></tr>
+          <tr><td>Antalya 8</td><td class="at">12-NİLPERİ</td><td class="puan">3</td><td>1. koşu (yeni antrenör)</td><td>50(6)</td><td>A.KARATOPRAK</td><td>M.KAYA (2)</td><td class="kombi">12/5 = %41,7</td><td class="sayi">617</td><td class="sayi">1</td><td class="sayi">9</td><td class="sayi">27</td></tr>
         </tbody>
       </table>
     </div>
 
-    <p class="dipnot">Kaynak: TJK günlük programı ve Spoodyman istatistik veritabanı (sonuçlar 21.12.2026'ya kadar). Bu sayfa bilgilendirme amaçlıdır; bahis tavsiyesi değildir.</p>
+    <p class="dipnot">Kaynak: TJK günlük programı ve Spoodyman istatistik veritabanı (sonuçlar 21.12.2026 tarihine kadar). Bu sayfa bilgilendirme amaçlıdır; bahis tavsiyesi değildir.</p>
   </div>
 </div>
 </body>
