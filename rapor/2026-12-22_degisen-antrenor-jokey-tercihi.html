@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+
+<style data-sp-gate>
+html.sp-locked body > *:not(#sp-gate){display:none!important}
+#sp-gate{position:fixed;inset:0;z-index:2147483647;background:var(--color-ink);display:flex;align-items:center;justify-content:center;padding:20px;color:var(--color-paper);font-family:var(--font-body)}
+.sp-kart{background:var(--color-sheet);border-top:var(--rule-bar) solid var(--color-accent);max-width:420px;width:100%;padding:var(--space-xl);color:var(--color-ink)}
+.sp-kart h1{margin:0 0 var(--space-xs);font-family:var(--font-display);font-size:var(--text-2xl);font-weight:600;letter-spacing:-0.02em;line-height:1}
+.sp-kart h1 span{color:var(--color-muted)}
+.sp-kart p{color:var(--color-muted);font-size:var(--text-sm);margin:0 0 var(--space-md)}
+.sp-kart input{width:100%;box-sizing:border-box;min-height:48px;padding:0 var(--space-md);border:var(--rule-hair) solid var(--color-muted);border-radius:0;background:var(--color-paper);color:var(--color-ink);font:400 var(--text-md)/1.4 var(--font-body)}
+.sp-kart button{margin-top:var(--space-sm);width:100%;min-height:48px;border:var(--rule-hair) solid var(--color-accent);border-radius:2px;background:var(--color-accent);color:var(--color-accent-ink);font:500 var(--text-md)/1 var(--font-display);cursor:pointer}
+.sp-kart button:hover{background:var(--color-accent-2)}
+#sp-hata{color:var(--color-error);height:16px;margin:var(--space-xs) 0 0!important;font-size:var(--text-sm)!important}
+</style>
+<script>
+(function(){
+  var TUZ='spoodyman-global-2026', OZET='6fe2b7e9b97b78674567d9f3f2bd0b3c0a7035515feffd36903261b03e6b5fcf', COOKIE='spoody_global';
+  var PATH = location.pathname.indexOf('/global/') === 0 ? '/global/' : '/';
+  function ozet(s){
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(TUZ + s))
+      .then(function(b){
+        return Array.prototype.map.call(new Uint8Array(b), function(x){
+          return ('0' + x.toString(16)).slice(-2);
+        }).join('');
+      });
+  }
+  function girisli(){
+    return document.cookie.split('; ').some(function(c){ return c === COOKIE + '=' + OZET; });
+  }
+  function ga(){
+    if(window.__sp_ga) return;
+    window.__sp_ga = 1;
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', 'G-N0CWBQ8K4X');
+    var s = document.createElement('script');
+    s.async = 1;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-N0CWBQ8K4X';
+    document.head.appendChild(s);
+  }
+  function ac(){
+    document.documentElement.classList.remove('sp-locked');
+    var g = document.getElementById('sp-gate');
+    if(g) g.remove();
+    ga();
+  }
+  if(girisli()){ ac(); return; }
+  document.documentElement.classList.add('sp-locked');
+  document.addEventListener('DOMContentLoaded', function(){
+    if(document.getElementById('sp-gate')) return;
+    var d = document.createElement('div');
+    d.id = 'sp-gate';
+    d.innerHTML = '<div class="sp-kart"><h1>SPOODYMAN <span>GLOBAL</span></h1>' +
+      '<p>Raporları görüntülemek için şifre girin.</p>' +
+      '<form id="sp-form"><input id="sp-sifre" type="password" autocomplete="current-password" placeholder="Şifre" required>' +
+      '<button type="submit">Giriş</button></form><p id="sp-hata"></p></div>';
+    document.body.appendChild(d);
+    document.getElementById('sp-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      ozet(document.getElementById('sp-sifre').value).then(function(h){
+        if(h === OZET){
+          document.cookie = COOKIE + '=' + OZET + '; path=' + PATH + '; max-age=315360000; SameSite=Lax; Secure';
+          ac();
+        } else {
+          document.getElementById('sp-hata').textContent = 'Şifre hatalı.';
+        }
+      });
+    });
+  });
+})();
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Değişen Antrenör ve Jokey Tercihi — 22 Aralık 2026</title>
+<meta name="description" content="22 Aralık 2026 Adana ve Antalya yarışları için değişen antrenör ve jokey tercihi sinyalleri; jokeylerin toplam ve 14/30/90 günlük galibiyet sayıları ile atla önceki biniş sayıları.">
+<link rel="stylesheet" href="../css/style.css">
+<style>
+  body.rapor-sayfa {
+    margin: 0;
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+  }
+  .rapor {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 48px 24px 64px;
+  }
+  .rapor-sheet {
+    background: var(--color-sheet);
+    border: 1px solid var(--color-rule);
+    border-bottom: 1px solid var(--color-rule-2);
+    padding: 34px 34px 38px;
+  }
+  .edition {
+    margin: 0 0 10px;
+    font-family: var(--font-display);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-muted);
+  }
+  h1.rapor-baslik {
+    margin: 0 0 8px;
+    max-width: none;
+    font-family: var(--font-display);
+    font-size: clamp(1.9rem, 3vw + 1rem, 3rem);
+    font-weight: var(--display-weight);
+    letter-spacing: -0.02em;
+    line-height: 1.05;
+    color: var(--color-ink);
+    text-wrap: balance;
+  }
+  .rapor-baslik::after {
+    content: "";
+    display: block;
+    width: 64px;
+    height: 6px;
+    margin-top: 16px;
+    background: var(--color-accent);
+  }
+  .rapor-alt {
+    margin: 16px 0 0;
+    font-family: var(--font-body);
+    font-size: 1.05rem;
+    color: var(--color-muted);
+  }
+  .rapor-not {
+    margin: 18px 0 0;
+    max-width: 92ch;
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--color-ink-2);
+  }
+  .rapor-not strong { font-weight: 600; color: var(--color-ink); }
+  .kural {
+    margin: 20px 0 22px;
+    padding: 12px 16px;
+    border-left: 4px solid var(--color-accent);
+    background: color-mix(in oklab, var(--color-accent) 12%, var(--color-sheet));
+    font-family: var(--font-body);
+    font-size: 0.93rem;
+    line-height: 1.55;
+    color: var(--color-ink-2);
+  }
+  .kural strong { font-weight: 600; color: var(--color-ink); }
+  .table-wrap {
+    margin: 18px 0 12px;
+    border-top: 1px solid var(--color-rule-2);
+    overflow-x: visible;
+  }
+  table.signal-table {
+    width: 100%;
+    min-width: 0;
+    table-layout: fixed;
+    border-collapse: collapse;
+    font-family: var(--font-display);
+    font-size: clamp(0.66rem, 0.45vw + 0.56rem, 0.86rem);
+  }
+  table.signal-table th {
+    padding: 8px 6px;
+    background: var(--color-sheet);
+    border-bottom: 2px solid var(--color-ink);
+    color: var(--color-ink);
+    font-size: clamp(0.62rem, 0.4vw + 0.54rem, 0.8rem);
+    font-weight: var(--display-weight);
+    line-height: 1.2;
+    letter-spacing: 0;
+    text-align: left;
+    vertical-align: bottom;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  table.signal-table td {
+    padding: 10px 6px;
+    border-bottom: 1px solid var(--color-rule);
+    color: var(--color-ink-2);
+    line-height: 1.35;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+  }
+  table.signal-table tbody tr:nth-child(even) { background: var(--color-wash); }
+  table.signal-table tbody tr:last-child td { border-bottom: 1px solid var(--color-rule-2); }
+  table.signal-table .at { font-weight: 600; color: var(--color-ink); }
+  table.signal-table .kombi { font-weight: 600; color: var(--color-ink); }
+  table.signal-table .sayi {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+    color: var(--color-ink);
+  }
+  .dipnot {
+    margin: 18px 0 0;
+    max-width: 92ch;
+    font-family: var(--font-body);
+    font-size: 0.84rem;
+    line-height: 1.6;
+    color: var(--color-muted);
+  }
+  @media (max-width: 760px) {
+    .rapor { padding: 24px 12px 40px; }
+    .rapor-sheet { padding: 20px 14px 26px; }
+    table.signal-table { font-size: 0.63rem; }
+    table.signal-table th { padding: 5px 3px; font-size: 0.57rem; }
+    table.signal-table td { padding: 6px 3px; }
+  }
+</style>
+</head>
+<body class="rapor-sayfa">
+<div class="rapor" role="main">
+  <div class="rapor-sheet">
+    <p class="edition">Spoodyman Global · Türkiye Sinyal Raporu</p>
+    <h1 class="rapor-baslik">Değişen Antrenör ve Jokey Tercihi</h1>
+    <p class="rapor-alt">22 Aralık 2026 · Adana &amp; Antalya</p>
+
+    <p class="rapor-not"><strong>Sinyal kuralı:</strong> Atın antrenörü değiştiğinde ve yeni antrenör, J/A kombo galibiyet oranı en az <strong>%20</strong> olan jokeyi bindirdiğinde yazılır. İlk koşuda kazanılamazsa 2. koşuda da (o koşudaki jokeyle kombo yine ≥ %20 ise) tekrarlanır; pencere toplam 2 koşudur.</p>
+    <p class="rapor-not"><strong>Jokey galibiyetleri:</strong> En sağdaki dört sütun, tabloda adı geçen jokeylerin <strong>toplam</strong>, son <strong>14 gün</strong>, <strong>30 gün</strong> ve <strong>90 gün</strong> içindeki birincilik sayılarını gösterir. Toplam, veritabanındaki 01.06.2023 – 21.12.2026 sonuçlarını kapsar.</p>
+    <p class="rapor-not"><strong>Jokey (parantez):</strong> Jokey adının yanındaki parantez içi sayı, o jokeyin bu ata rapor gününden önce kaç kez bindiğini gösterir.</p>
+
+    <div class="table-wrap">
+      <table class="signal-table">
+        <thead>
+          <tr>
+            <th>Pist /<br>Koşu</th>
+            <th>At</th>
+            <th>Sinyal</th><th>Son<br>Hız<br>(Sıra)</th>
+            <th>Antrenör<br>(yeni)</th>
+            <th>Jokey</th>
+            <th>J/A<br>Kombinasyon</th>
+            <th>Jokey<br>Toplam<br>Galibiyeti</th>
+            <th>Jokey<br>14<br>Gün<br>Galibiyeti</th>
+            <th>Jokey<br>30<br>Gün<br>Galibiyeti</th>
+            <th>Jokey<br>90<br>Gün<br>Galibiyeti</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Adana 1</td><td class="at">1-ASIL OĞUL</td><td>1. koşu (yeni antrenör)</td><td>78(2)</td><td>A.DİNÇ</td><td>K.C.ABİŞ AP (1)</td><td class="kombi">3/1 = %33,3</td><td class="sayi">7</td><td class="sayi">4</td><td class="sayi">6</td><td class="sayi">7</td></tr>
+          <tr><td>Adana 3</td><td class="at">9-MR HERMES</td><td>1. koşu (yeni antrenör)</td><td>74(9)</td><td>S.EREN</td><td>V.ABİŞ (1)</td><td class="kombi">6/2 = %33,3</td><td class="sayi">915</td><td class="sayi">10</td><td class="sayi">12</td><td class="sayi">66</td></tr>
+          <tr><td>Adana 4</td><td class="at">7-EL LEON</td><td>1. koşu (yeni antrenör)</td><td>16(15)</td><td>B.DEMİRKAPU</td><td>SERH.ÇELİK AP (0)</td><td class="kombi">1/1 = %100,0</td><td class="sayi">50</td><td class="sayi">0</td><td class="sayi">3</td><td class="sayi">13</td></tr>
+          <tr><td>Adana 6</td><td class="at">6-KENT RÜZGARI</td><td>1. koşu (yeni antrenör)</td><td>55(11)</td><td>M.ŞEFKAT</td><td>F.YARDIMCI (9)</td><td class="kombi">8/4 = %50,0</td><td class="sayi">650</td><td class="sayi">4</td><td class="sayi">12</td><td class="sayi">33</td></tr>
+          <tr><td>Adana 6</td><td class="at">10-ATAMANBEY</td><td>1. koşu (yeni antrenör)</td><td>61(8)</td><td>V.YILDIRIM</td><td>V.ABİŞ (8)</td><td class="kombi">17/4 = %23,5</td><td class="sayi">915</td><td class="sayi">10</td><td class="sayi">12</td><td class="sayi">66</td></tr>
+          <tr><td>Antalya 1</td><td class="at">9-KINALIIRMAK</td><td>1. koşu (yeni antrenör)</td><td>57(5)</td><td>ENG.ALTIN</td><td>İ.GÜREKE AP (0)</td><td class="kombi">5/1 = %20,0</td><td class="sayi">47</td><td class="sayi">0</td><td class="sayi">1</td><td class="sayi">3</td></tr>
+          <tr><td>Antalya 1</td><td class="at">11-ULUNAS</td><td>1. koşu (yeni antrenör)</td><td>71(3)</td><td>İ.ÇEÇAN</td><td>E.AKTUĞ (0)</td><td class="kombi">4/1 = %25,0</td><td class="sayi">343</td><td class="sayi">3</td><td class="sayi">8</td><td class="sayi">27</td></tr>
+          <tr><td>Antalya 2</td><td class="at">3-SHINING FORCE</td><td>1. koşu (yeni antrenör)</td><td>60(7)</td><td>O.BOZYEL</td><td>A.KURŞUN (0)</td><td class="kombi">4/1 = %25,0</td><td class="sayi">617</td><td class="sayi">8</td><td class="sayi">13</td><td class="sayi">50</td></tr>
+          <tr><td>Antalya 7</td><td class="at">7-ALCANBERK</td><td>1. koşu (yeni antrenör)</td><td>56(10)</td><td>K.KORKMAZ</td><td>E.AKTUĞ (5)</td><td class="kombi">15/3 = %20,0</td><td class="sayi">343</td><td class="sayi">3</td><td class="sayi">8</td><td class="sayi">27</td></tr>
+          <tr><td>Antalya 8</td><td class="at">12-NİLPERİ</td><td>1. koşu (yeni antrenör)</td><td>50(6)</td><td>A.KARATOPRAK</td><td>M.KAYA (2)</td><td class="kombi">12/5 = %41,7</td><td class="sayi">617</td><td class="sayi">1</td><td class="sayi">9</td><td class="sayi">27</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="dipnot">Kaynak: TJK günlük programı ve Spoodyman istatistik veritabanı (sonuçlar 21.12.2026'ya kadar). Bu sayfa bilgilendirme amaçlıdır; bahis tavsiyesi değildir.</p>
+  </div>
+</div>
+</body>
+</html>
