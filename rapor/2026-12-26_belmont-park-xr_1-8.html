@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+
+<style data-sp-gate>
+html.sp-locked body > *:not(#sp-gate){display:none!important}
+#sp-gate{position:fixed;inset:0;z-index:2147483647;background:var(--color-ink);display:flex;align-items:center;justify-content:center;padding:20px;color:var(--color-paper);font-family:var(--font-body)}
+.sp-kart{background:var(--color-sheet);border-top:var(--rule-bar) solid var(--color-accent);max-width:420px;width:100%;padding:var(--space-xl);color:var(--color-ink)}
+.sp-kart h1{margin:0 0 var(--space-xs);font-family:var(--font-display);font-size:var(--text-2xl);font-weight:600;letter-spacing:-0.02em;line-height:1}
+.sp-kart h1 span{color:var(--color-muted)}
+.sp-kart p{color:var(--color-muted);font-size:var(--text-sm);margin:0 0 var(--space-md)}
+.sp-kart input{width:100%;box-sizing:border-box;min-height:48px;padding:0 var(--space-md);border:var(--rule-hair) solid var(--color-muted);border-radius:0;background:var(--color-paper);color:var(--color-ink);font:400 var(--text-md)/1.4 var(--font-body)}
+.sp-kart button{margin-top:var(--space-sm);width:100%;min-height:48px;border:var(--rule-hair) solid var(--color-accent);border-radius:2px;background:var(--color-accent);color:var(--color-accent-ink);font:500 var(--text-md)/1 var(--font-display);cursor:pointer}
+.sp-kart button:hover{background:var(--color-accent-2)}
+#sp-hata{color:var(--color-error);height:16px;margin:var(--space-xs) 0 0!important;font-size:var(--text-sm)!important}
+</style>
+<script>
+(function(){
+  var TUZ='spoodyman-global-2026', OZET='6fe2b7e9b97b78674567d9f3f2bd0b3c0a7035515feffd36903261b03e6b5fcf', COOKIE='spoody_global';
+  var PATH = location.pathname.indexOf('/global/') === 0 ? '/global/' : '/';
+  function ozet(s){
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(TUZ + s))
+      .then(function(b){
+        return Array.prototype.map.call(new Uint8Array(b), function(x){
+          return ('0' + x.toString(16)).slice(-2);
+        }).join('');
+      });
+  }
+  function girisli(){
+    return document.cookie.split('; ').some(function(c){ return c === COOKIE + '=' + OZET; });
+  }
+  function ga(){
+    if(window.__sp_ga) return;
+    window.__sp_ga = 1;
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', 'G-N0CWBQ8K4X');
+    var s = document.createElement('script');
+    s.async = 1;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-N0CWBQ8K4X';
+    document.head.appendChild(s);
+  }
+  function ac(){
+    document.documentElement.classList.remove('sp-locked');
+    var g = document.getElementById('sp-gate');
+    if(g) g.remove();
+    ga();
+  }
+  if(girisli()){ ac(); return; }
+  document.documentElement.classList.add('sp-locked');
+  document.addEventListener('DOMContentLoaded', function(){
+    if(document.getElementById('sp-gate')) return;
+    var d = document.createElement('div');
+    d.id = 'sp-gate';
+    d.innerHTML = '<div class="sp-kart"><h1>SPOODYMAN <span>GLOBAL</span></h1>' +
+      '<p>Raporları görüntülemek için şifre girin.</p>' +
+      '<form id="sp-form"><input id="sp-sifre" type="password" autocomplete="current-password" placeholder="Şifre" required>' +
+      '<button type="submit">Giriş</button></form><p id="sp-hata"></p></div>';
+    document.body.appendChild(d);
+    document.getElementById('sp-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      ozet(document.getElementById('sp-sifre').value).then(function(h){
+        if(h === OZET){
+          document.cookie = COOKIE + '=' + OZET + '; path=' + PATH + '; max-age=315360000; SameSite=Lax; Secure';
+          ac();
+        } else {
+          document.getElementById('sp-hata').textContent = 'Şifre hatalı.';
+        }
+      });
+    });
+  });
+})();
+</script>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>X Analizi · Belmont Park - 26.12.2026</title><style>
+:root{--bg:#0f1115;--card:#171a21;--line:#262b36;--tx:#e8ebf0;--dim:#9aa3b2;--acc:#6ea8fe;--warn:#f0b429;--ok:#4ade80}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 -apple-system,Segoe UI,Roboto,Arial,sans-serif;padding:26px;max-width:1600px}
+h1{font-size:24px;margin:0 0 6px}
+.meta{color:var(--dim);font-size:13px;margin:0 0 26px;border-left:3px solid var(--warn);padding-left:10px}
+section{margin-bottom:40px}
+h2{font-size:19px;border-left:4px solid var(--acc);padding-left:10px;margin:0 0 2px}
+.sub{color:var(--dim);font-size:13px;margin:0 0 14px 14px}
+.genel{background:#141821;border:1px dashed var(--line);border-radius:10px;padding:10px 14px;margin:0 0 16px;font-size:14px;color:#cfd6e2}
+article{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:13px 16px;margin-bottom:12px}
+h3{margin:0 0 8px;font-size:15.5px}
+ul{margin:0;padding-left:18px}
+li{margin:5px 0}
+strong{color:#fff}
+.tag{display:inline-block;font-size:11px;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-right:6px}
+.no-x{color:var(--warn)}
+.src{color:var(--dim);font-size:12px;margin-top:8px}
+.kart{color:var(--dim);font-size:12.5px;margin:0 0 6px}
+table + article{margin-top:16px}
+table.sonuc th{background:#16321f;color:#dfe9e2}
+table.sonuc td:nth-child(2){color:var(--ok)}
+.yorum{color:#cfd6e2;font-size:14px;border-left:3px solid var(--acc);padding-left:10px;margin:10px 0 0}
+.analizler p{margin:7px 0;padding-left:10px;border-left:2px solid var(--line)}
+.oran{color:var(--ok);font-size:12px;font-weight:700;margin-left:2px}
+.analizler p:first-child{margin-top:4px}
+.fcr{margin:18px 0;background:#f7f2df;border:3px solid #0b5d33;border-radius:14px;overflow:hidden;max-width:640px;color:#12231a}
+.fcr-head{background:linear-gradient(180deg,#13894e,#0a5a31);color:#fff;padding:12px 14px 10px;text-align:center;position:relative}
+.fcr-logo{position:absolute;left:10px;top:50%;transform:translateY(-50%);width:66px;height:46px;border-radius:50%;background:#f4ecd0;color:#0a5a31;font-size:8px;font-weight:800;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.1;padding:5px}
+.fcr-title{font-size:21px;font-weight:900;letter-spacing:.5px}
+.fcr-brand{font-size:12px;font-style:italic;color:#cfe9d8;margin-top:-2px}
+.fcr-sub{font-size:10px;letter-spacing:2px;color:#d7ecdf;margin-top:5px}
+.fcr-stats{background:#fff;padding:10px;display:flex;gap:12px;justify-content:center;align-items:center;font-size:13px;color:#0a5a31;border-bottom:2px solid #e3dcc0}
+.fcr-stats b{font-size:15px}
+.fcr-stats i{color:#c9c2a5;font-style:normal}
+.fcr-rows{padding:6px 8px}
+.fcr-row{display:grid;grid-template-columns:36px 1fr 118px 46px;gap:6px;align-items:center;padding:7px 6px;border-radius:8px;background:#fdfaf0;margin:4px 0;border:1px solid #ece5cd}
+.fcr-row:nth-child(even){background:#f5f0dd}
+.fcr-n{font-weight:900;color:#0a8a45;font-size:13px}
+.fcr-l1{display:flex;align-items:center;gap:6px;font-weight:800;font-size:13px}
+.fcr-surf{font-size:8.5px;font-weight:800;padding:1px 5px;border-radius:3px;background:#2b2b2b;color:#fff;letter-spacing:.5px}
+.fcr-surf.turf{background:#1f8f4e}
+.fcr-surf.off-turf{background:#2f7f6f}
+.fcr-l2{font-size:10px;color:#6b6552;font-weight:600}
+.fcr-win{display:flex;align-items:center;gap:6px;margin-top:2px;font-size:12px}
+.fcr-tag{background:#0f9d58;color:#fff;font-size:9px;font-weight:800;padding:1px 6px;border-radius:3px}
+.fcr-amt{color:#0f7a3d;font-weight:900}
+.fcr-at{font-size:11.5px}
+.fcr-tep{display:flex;gap:3px;justify-content:flex-end;flex-wrap:wrap}
+.fcr-c{width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10.5px;font-weight:800;border:2px solid #cfc7a9;background:#fff;color:#222}
+.fcr-c.yellow{background:#f4c20d}
+.fcr-c.green{background:#3fae5a;color:#fff}
+.fcr-c.blue{background:#2f80ed;color:#fff}
+.fcr-c.red{background:#e23b3b;color:#fff}
+.fcr-c.black{background:#1b1b1b;color:#fff}
+.fcr-c.white{background:#fff}
+.fcr-c.purple{background:#8b5cf6;color:#fff}
+.fcr-c.orange{background:#f97316;color:#fff}
+.fcr-confcell{text-align:right}
+.fcr-conf{font-size:10px;letter-spacing:0}
+.fcr-star{color:#d9d2b8}
+.fcr-star.on{color:#e8a90c}
+.fcr-foot{background:#0a5a31;color:#e8f2ea;font-size:10px;letter-spacing:1px;padding:8px 12px;text-align:center}
+u{text-decoration:underline;text-decoration-color:var(--acc);text-decoration-thickness:2px;text-underline-offset:3px;color:#fff}
+u.zor{text-decoration-color:var(--warn);color:var(--warn)}
+</style></head>
+<body>
+<h1>X Analizi · Belmont Park - 26.12.2026</h1>
+<p class="meta">Rapor yalnızca X (Twitter) paylaşımlarındaki bilgilerden üretilmiştir. TJK verisi sadece kapsam ve saat için kullanıldı; TJK tabanlı tahmin yazılmadı. Yeterli paylaşım bulunmayan koşularda tahmin üretilmemiştir.</p>
+
+<section class="ulke-bolumu" data-ulke="ABD" data-hipodrom="Belmont Park" data-tarih="26.12.2026">
+  <h2>ABD - Belmont Park (26.12.2026) | 1. Koşu: 19.10 | Hazırlık Başlangıcı: 17.10</h2>
+  <p class="sub">8 koşu · Saatler TS (UTC+3) · Kaynak: @kriptolllloji akışı (Takip Edilenler + Sana Özel)</p>
+  <p class="genel">@TheNYRA: Bugün Belmont Park&#x27;ta 5&#x27;i stake olmak üzere 11 koşuluk bir kart var; Inaugural Empire Trillium Serisi ilk kez koşuluyor.<br>@TripleDeadHeat: Programda G2 Red Smith 5. koşuda; Empire Trillium ayağı Tiz the Law 3. koşu, Bar of Gold 8. koşu (Gander 9, Saratoga Dew 10).<br>@formlinenews: 5-9. koşular arasındaki Pick 5 zorunlu ödemeli; tüm koşular Tapeta&#x27;da. Formline Red Smith&#x27;te dört, 9. koşuya kadar üç at derinliğinde.<br>@justinsampson: Belmont Park&#x27;ta hava bugün soğuk; 23 Aralık&#x27;taki yazısı Belmont ve Turfway&#x27;de derinden gelen atlarla ilgili iki grafik içeriyor.</p><p class='kart'>Kart özeti · 8 koşu · X'te yorumlu analiz bulunan: 6</p><table><thead><tr><th>Koşu</th><th>Saat</th><th>Mesafe / Pist</th><th>X'in işaret ettiği</th><th>Oran</th><th>Zorluk</th></tr></thead><tbody><tr><td class='num'>1</td><td>19.10</td><td>1700m Tapeta</td><td>-</td><td class='num'>-</td><td></td></tr><tr><td class='num'>2</td><td>19.40</td><td>1700m Tapeta</td><td>-</td><td class='num'>-</td><td></td></tr><tr><td class='num'>3</td><td>20.10</td><td>1200m Tapeta</td><td>#6 ODENKIRK</td><td class='num'>6/5</td><td>⚠ Zor / denk</td></tr><tr><td class='num'>4</td><td>20.39</td><td>1200m Tapeta</td><td>#12 DOGWOOD DIVA</td><td class='num'>4/1</td><td>⚠ Zor / denk</td></tr><tr><td class='num'>5</td><td>21.08</td><td>1900m Tapeta</td><td>#3 YO DADDY</td><td class='num'>3/1</td><td>⚠ Zor / denk</td></tr><tr><td class='num'>6</td><td>21.38</td><td>1200m Tapeta</td><td>#2 CELTIC BEAU</td><td class='num'>3/1</td><td>⚠ Zor / denk</td></tr><tr><td class='num'>7</td><td>22.08</td><td>1700m Tapeta</td><td>#3 ART FAIR</td><td class='num'>8/1</td><td>⚠ Zor / denk</td></tr><tr><td class='num'>8</td><td>22.38</td><td>1200m Tapeta</td><td>#4 LAMIRADA</td><td class='num'>8/5</td><td></td></tr></tbody></table><p class='kart'><strong>GillyCapper — Belmont Park ABC kartı</strong> · 26 Aralık 2026 · X kartı 11 koşu, 40 ABC seçimi · TJK 3-8 satırları</p><table class='sonuc'><thead><tr><th>Koşu (X/TJK)</th><th>A</th><th>B</th><th>C</th><th>Güven</th></tr></thead><tbody><tr><td class="num">3</td><td>6</td><td>1, 8</td><td>—</td><td>High</td></tr><tr><td class="num">4</td><td>12</td><td>2, 9</td><td>3</td><td>Medium</td></tr><tr><td class="num">5</td><td>7</td><td>3, 6</td><td>—</td><td>High</td></tr><tr><td class="num">6</td><td>2</td><td>3, 4</td><td>14</td><td>Medium</td></tr><tr><td class="num">7</td><td>3</td><td>11, 4</td><td>—</td><td>High</td></tr><tr><td class="num">8</td><td>4</td><td>6, 7</td><td>12</td><td>Medium</td></tr></tbody></table><p class='yorum'>Kartın öne çıkanları: Best Bet R3 #6 ODENKIRK (6/5) · Second Best R5 #7 RISK TOLERANCE (4/1) · Best Value R7 #3 ART FAIR (8/1, min 5/1). Değer izleme listesi: R7 #11 MO THE MERRIER (8/1, min 7/1) · R8 #12 PLUM ISLAND (12/1, min 12/1).</p><p class='kart'><strong>Armchair Handicapping — ACH Model Lean Card</strong> · 26 Aralık 2026 · her koşu için ilk 5 reytingli at (A1 en üst seçim; parantez içi oranlar)</p><table class='sonuc'><thead><tr><th>Koşu</th><th>A1</th><th>A2</th><th>A3</th><th>B1</th><th>B2</th><th>B3</th></tr></thead><tbody><tr><td class="num">3 · Tiz the Law (6f)</td><td>1 (1.9)</td><td>6 (2.2)</td><td>—</td><td>5</td><td>4</td><td>8</td></tr><tr><td class="num">4 · Maiden (6f)</td><td>2 (3.2)</td><td>6 (3.2)</td><td>3 (3.5)</td><td>—</td><td>12</td><td>—</td></tr><tr><td class="num">5 · Red Smith G2 (9.5f)</td><td>3 (1.8)</td><td>6 (2.1)</td><td>—</td><td>7</td><td>2</td><td>5</td></tr><tr><td class="num">6 · Maiden (6f)</td><td>3 (1.7)</td><td>2 (2.3)</td><td>—</td><td>12</td><td>4</td><td>13</td></tr><tr><td class="num">7 · Opsiyonel Satış 55k (8.5f)</td><td>—</td><td>3 (4.1)</td><td>11 (4.1)</td><td>1</td><td>8</td><td>—</td></tr><tr><td class="num">8 · Bar of Gold (6f)</td><td>4 (1.9)</td><td>7 (4.3)</td><td>3 (4.3)</td><td>9</td><td>6</td><td>—</td></tr></tbody></table>
+  <article class="kosu-raporu" data-kosu="1">
+    <h3>1. Koşu - 19.10 | 1700m | Tapeta</h3>
+    <ul><li><strong>Öne Çıkan Atlar:</strong> <span class="no-x">Bu koşu için X üzerinde yeterli güncel analiz bulunamadı.</span></li></ul>
+  </article>
+  <article class="kosu-raporu" data-kosu="2">
+    <h3>2. Koşu - 19.40 | 1700m | Tapeta</h3>
+    <ul><li><strong>Öne Çıkan Atlar:</strong> <span class="no-x">Bu koşu için X üzerinde yeterli güncel analiz bulunamadı.</span></li></ul>
+  </article>
+  <article class="kosu-raporu" data-kosu="3">
+    <h3>3. Koşu - 20.10 | 1200m | Tapeta</h3>
+    <ul><li><strong>Koşu Zorluğu:</strong> <u class="zor">Kaynaklar bölünmüş: @YourBettingNews, @ThoroQuant ve @Gilly_Capper #6 ODENKIRK&#x27;ı; @ArmchairHndcp model kartında A1&#x27;de #1 D I WIRE&#x27;ı öne çıkarıyor.</u></li><li><strong>Öne Çıkan Atlar:</strong> <u>#6 ODENKIRK</u> (6/5), #1 D I WIRE (8/1)</li><li><strong>Analiz ve Tahmin Özeti:</strong><div class="analizler"><p>@YourBettingNews <span class="oran">(%22 · 2/9)</span>: Kartın en güçlü görüşü <u>#6 ODENKIRK</u> (6/5). Woodbine&#x27;deki son iki galibiyeti farklı seyirlerle geldi: 7f&#x27;de önde gidip kopmuş, 6f&#x27;de sıkışık kalkıp ikinci sırada oturarak kazanmış. İçte hız olduğu için Tiz the Law&#x27;da yine ikinci sırada oturması beklenir; lideri virajda üç boy kaçırmamak gerek. Alternatif #1 D I WIRE (8/1): Finger Lakes&#x27;te iki düz sprint galibiyeti var; Tapeta&#x27;ya uyar ve temiz çıkarsa #6 ODENKIRK&#x27;i baştan sona kovalamak zorunda bırakır.</p><p>@ThoroQuant: HCRALabs sıralamasında A: <u>#6 ODENKIRK</u> ve #1 D I WIRE; tercih edilen galibiyet #6 ODENKIRK. #6 ODENKIRK&#x27;in 6-7f Tapeta stake galibiyetleri ve taktik esnekliği var; önde de gidebilir, takipte de bitirebilir. Dikkat: üç galibiyeti de Lasix&#x27;li geldi, bugün izin verilmiyor ve etkisi belirsiz. #1 D I WIRE en güçlü alternatif; kum hızı Tapeta&#x27;ya taşınırsa tehlikeli. #4 SILVER KNIGHT üç keskin Tapeta çalışmasıyla yükseliş adayı, #8 ARINATO çimden gelip Tapeta&#x27;yı test edecek. Yarış şekli: #1 D I WIRE net lider, #4 SILVER KNIGHT baskı yapabilir; #6 ODENKIRK takipten bitirebilir.</p><p>@Gilly_Capper <span class="oran">(%25 · 13/52)</span>: ABC kartında 3. koşu A <u>#6 ODENKIRK</u> (B: 1, 8), güven &#x27;High&#x27;; kartın Best Bet&#x27;i R3 #6 ODENKIRK (6/5).</p><p>@ArmchairHndcp <span class="oran">(%33 · 2/6)</span>: ACH Model Lean Card&#x27;da A1 #1 D I WIRE (1.9), A2 <u>#6 ODENKIRK</u> (2.2); B1 #5 FULLCUP, B2 #4 SILVER KNIGHT, B3 #8 ARINATO.</p></div></li><li><strong>Sürpriz / Dikkat Çekilenler:</strong> #4 SILVER KNIGHT (@ThoroQuant &#x27;upside&#x27; seçimi).</li><li class="src">Kaynak: @YourBettingNews, @ThoroQuant, @Gilly_Capper, @ArmchairHndcp</li></ul>
+  </article>
+  <article class="kosu-raporu" data-kosu="4">
+    <h3>4. Koşu - 20.39 | 1200m | Tapeta</h3>
+    <ul><li><strong>Koşu Zorluğu:</strong> <u class="zor">Çok açık bir maiden: altı tay ilk kez koşuyor (@ThoroQuant) ve kaynaklar farklı atları öne çıkarıyor (#12 DOGWOOD DIVA, #9 GOLD CONTROL, #2 OUTLAW ANNIE).</u></li><li><strong>Öne Çıkan Atlar:</strong> <u>#12 DOGWOOD DIVA</u> (4/1), <u>#9 GOLD CONTROL</u>, #2 OUTLAW ANNIE (7/2), #10 MAGIC MIRA</li><li><strong>Analiz ve Tahmin Özeti:</strong><div class="analizler"><p>@YourBettingNews <span class="oran">(%22 · 2/9)</span>: Tercih <u>#12 DOGWOOD DIVA</u> (4/1). İlk kez koşan Maclean&#x27;s Music kızı; dış kulvardan içteki hızın ne kadar sert gideceğine bakarak yarışa girebilir. Deneyimli taylar sonlarda kırılgan; risk, yavaş kalkış veya geniş kalmak. Alternatif #2 OUTLAW ANNIE (7/2): 6f kum koşusunda üçüncü olmuş, iki kez hızlı başladı; 2. kulvardan çok daha az yer kaybedebilir.</p><p>@ThoroQuant: Sıralamada A: <u>#9 GOLD CONTROL</u>, #2 OUTLAW ANNIE, <u>#12 DOGWOOD DIVA</u>; tercih edilen galibiyet #9 GOLD CONTROL. #9 GOLD CONTROL 6f Tapeta ikinciliği ve esnek pozisyonuyla önde. #2 OUTLAW ANNIE en iyi erken hıza sahip ama Tapeta&#x27;da ilk kez koşacak. #12 DOGWOOD DIVA&#x27;nın 59.60&#x27;lık beş furlong çalışması güçlü. #10 MAGIC MIRA ilk koşusunda dokuzunculuktan üçüncülüğe gelmişti. Yarış çok açık: RVI 9/10, altı tay ilk kez koşuyor.</p><p>@ricoDATO_HIPICO <span class="oran">(%100 (1 örnek) · 1/1)</span>: Antrenör Jorge Abreu&#x27;nun tayı #10 MAGIC MIRA&#x27;nın deneyimsizliği son koşusunda sorun oldu; Abreu bu 44 günde o detaylar üzerinde çalıştı ve süreyi yeterli görüyor.</p><p>@Gilly_Capper <span class="oran">(%25 · 13/52)</span>: ABC kartında 4. koşu A <u>#12 DOGWOOD DIVA</u> (B: 2, 9; C: 3), güven &#x27;Medium&#x27;.</p><p>@ArmchairHndcp <span class="oran">(%33 · 2/6)</span>: ACH Model Lean Card&#x27;da A1 #2 OUTLAW ANNIE (3.2), A2 #6 DREAMT OF YOU (3.2), A3 #3 BIKINI CHANGER (3.5); B2 <u>#12 DOGWOOD DIVA</u>.</p></div></li><li><strong>Sürpriz / Dikkat Çekilenler:</strong> #10 MAGIC MIRA (@ThoroQuant &#x27;upside&#x27; seçimi; @ricoDATO_HIPICO&#x27;nun antrenör notu var).</li><li class="src">Kaynak: @YourBettingNews, @ThoroQuant, @ricoDATO_HIPICO, @Gilly_Capper, @ArmchairHndcp</li></ul>
+  </article>
+  <article class="kosu-raporu" data-kosu="5">
+    <h3>5. Koşu - 21.08 | 1900m | Tapeta | Red Smith Stakes</h3>
+    <ul><li><strong>Koşu Zorluğu:</strong> <u class="zor">Kaynaklar bölünmüş: @YourBettingNews ve @ArmchairHndcp #3 YO DADDY&#x27;yi, @ThoroQuant ve @Gilly_Capper #7 RISK TOLERANCE&#x27;ı, @Gacetahipica #6 SPIRIT OF ST LOUIS&#x27;u öne çıkarıyor.</u></li><li><strong>Öne Çıkan Atlar:</strong> <u>#3 YO DADDY</u> (3/1), <u>#7 RISK TOLERANCE</u>, <u>#6 SPIRIT OF ST LOUIS</u> (4/1), #2 DESVIO (10/1)</li><li><strong>Analiz ve Tahmin Özeti:</strong><div class="analizler"><p>@YourBettingNews <span class="oran">(%22 · 2/9)</span>: Tercih <u>#3 YO DADDY</u> (3/1). Son koşusunda Belmont&#x27;ta 1,5 mil kumda lideri takip edip sonra kopmuş; 106 BRIS Speed yapmış. Yine öne yakın gidecek, rakiplerin onunla gelmek isteyip istemediğini görecek. Endişe mesafe değil, Tapeta&#x27;ya geçiş. Alternatif #2 DESVIO (10/1): Woodbine&#x27;da dokuzunculuktan son hamleyle üçüncü olmuş; tempo hızlanırsa #3 YO DADDY&#x27;ye baskı yapacak at.</p><p>@Gacetahipica: <u>#6 SPIRIT OF ST LOUIS</u> (Chad Brown / Manuel Franco) morning line 4/1 ile çok cazip görünüyor. 25 startta 12 galibiyet ve 2 milyon doların üzerinde ödül var; Old Forester Turf Classic ve Pegasus World Cup Turf gibi birden çok G1 galibiyeti bulunuyor. Koşu 5. yarış, 1900m Tapeta.</p><p>@ThoroQuant: Sıralamada A: <u>#7 RISK TOLERANCE</u>, #2 DESVIO; tercih edilen galibiyet #7 RISK TOLERANCE. Bu mesafede 2,25 boy kazanmış; önde de gidebilir, takipte de. Ancak sınıf yükselişi var. #2 DESVIO en güçlü all-weather performansıyla son hamle atı. <u>#3 YO DADDY</u>&#x27;nin son G2 kum galibiyeti Tapeta&#x27;ya taşınırsa #7 RISK TOLERANCE&#x27;tan güçlü olabilir; <u>#6 SPIRIT OF ST LOUIS</u> 63 gün aradan dönüyor ve çim formu bu yüzeyde test edilecek. Upside: #5 VOTE NO.</p><p>@Gilly_Capper <span class="oran">(%25 · 13/52)</span>: ABC kartında 5. koşu A <u>#7 RISK TOLERANCE</u> (B: 3, 6), güven &#x27;High&#x27;; kartın Second Best&#x27;ı R5 #7 RISK TOLERANCE (4/1).</p><p>@ArmchairHndcp <span class="oran">(%33 · 2/6)</span>: ACH Model Lean Card&#x27;da A1 <u>#3 YO DADDY</u> (1.8), A2 <u>#6 SPIRIT OF ST LOUIS</u> (2.1); B1 <u>#7 RISK TOLERANCE</u>, B2 #2 DESVIO, B3 #5 VOTE NO.</p></div></li><li><strong>Sürpriz / Dikkat Çekilenler:</strong> #5 VOTE NO (@ThoroQuant &#x27;upside/longshot&#x27; seçimi).</li><li class="src">Kaynak: @YourBettingNews, @Gacetahipica, @ThoroQuant, @Gilly_Capper, @ArmchairHndcp</li></ul>
+  </article>
+  <article class="kosu-raporu" data-kosu="6">
+    <h3>6. Koşu - 21.38 | 1200m | Tapeta</h3>
+    <ul><li><strong>Koşu Zorluğu:</strong> <u class="zor">Kaynaklar bölünmüş: @YourBettingNews ve @ThoroQuant #2 CELTIC BEAU&#x27;yu, @Heavygambler #4 CITY OF FURY&#x27;yi, @ArmchairHndcp model kartında #3 BANKINGONIT&#x27;i öne çıkarıyor.</u></li><li><strong>Öne Çıkan Atlar:</strong> <u>#2 CELTIC BEAU</u> (3/1), <u>#4 CITY OF FURY</u> (2/1), #3 BANKINGONIT (6/1), #8 VINTAGE VELOCITY</li><li><strong>Analiz ve Tahmin Özeti:</strong><div class="analizler"><p>@YourBettingNews <span class="oran">(%22 · 2/9)</span>: Tercih <u>#2 CELTIC BEAU</u> (3/1). Tek koşusunda iç çimde geride oturup dışa kaydı, altı boy genişten gelerek 6f&#x27;de ikinci oldu. Bugün aynı mesafe Tapeta&#x27;da; 2. kulvardan hız kaçmadan boşluk bulması gerek. Alternatif #3 BANKINGONIT (6/1): son kez 7f&#x27;de yoruldu ama ondan önceki 6,5f koşusunda önde gidip yakalanarak ikinci olmuştu; yarım furlong kısalınca yakalanması zor olabilir.</p><p>@Heavygambler <span class="oran">(%36 · 9/25)</span>: Tercihi <u>#4 CITY OF FURY</u> (2/1). Antrenör George Weaver 1. ve 2. startlarda kendisini yanıltmıyor; 6f koşularında %20, ikinci startlarda %24 kazanıyor. City of Light polide %16&#x27;da ama galibiyetlerin çoğu Turfway&#x27;de ve ikinci kez koşanlarla. İlk çıkışta 6,5f&#x27;de para gördü; 11 kulvardan çarpılarak çıktı, yine de sekiz genişten gelip son 2,5f&#x27;de 30.80 ile ikinci oldu. Bugün daha iyi bir kulvarı var. <u>#2 CELTIC BEAU</u> çimde iyi ikinci olmuştu, 14 günde 3 çalışması var; #8 VINTAGE VELOCITY polide deneyimli; 12 ve 13 numaralı debutantlar iyi bağlantılarla geliyor.</p><p>@ThoroQuant: Sıralamada A: <u>#2 CELTIC BEAU</u>, <u>#4 CITY OF FURY</u>; tercih edilen galibiyet #2 CELTIC BEAU, upside #3 BANKINGONIT. #2 CELTIC BEAU tercih ama baskın değil: 6f çimde ikinci olmuş, dengeli koşu stili sıradan dürüst tempoda iş yapabilir; asıl risk çim yeteneğinin Tapeta&#x27;ya taşınıp taşınmayacağı. #4 CITY OF FURY 11.&#x27;likten ikinciliğe gelmişti. #8 VINTAGE VELOCITY en iyi all-weather formunu getiriyor. #13 TOUR OF THE SKY ve #12 FIRST FREEDOM yakın debutantlar.</p><p>@Gilly_Capper <span class="oran">(%25 · 13/52)</span>: ABC kartında 6. koşu A <u>#2 CELTIC BEAU</u> (B: 3, 4; C: 14), güven &#x27;Medium&#x27;.</p><p>@ArmchairHndcp <span class="oran">(%33 · 2/6)</span>: ACH Model Lean Card&#x27;da A1 #3 BANKINGONIT (1.7), A2 <u>#2 CELTIC BEAU</u> (2.3); B1 #12 FIRST FREEDOM, B2 <u>#4 CITY OF FURY</u>, B3 #13 TOUR OF THE SKY.</p></div></li><li><strong>Sürpriz / Dikkat Çekilenler:</strong> #3 BANKINGONIT (@ThoroQuant &#x27;upside&#x27; seçimi).</li><li class="src">Kaynak: @YourBettingNews, @Heavygambler, @ThoroQuant, @Gilly_Capper, @ArmchairHndcp</li></ul>
+  </article>
+  <article class="kosu-raporu" data-kosu="7">
+    <h3>7. Koşu - 22.08 | 1700m | Tapeta | OPSİYONEL SATIŞ KOŞUSU</h3>
+    <ul><li><strong>Koşu Zorluğu:</strong> <u class="zor">Kaynaklar bölünmüş: @YourBettingNews ve @Gilly_Capper #3 ART FAIR&#x27;i, @ThoroQuant #1 MONARCH&#x27;S GOLD&#x27;u öne çıkarıyor.</u></li><li><strong>Öne Çıkan Atlar:</strong> <u>#3 ART FAIR</u> (8/1), <u>#1 MONARCH&#x27;S GOLD</u>, #4 CHANDIGARH (4/1)</li><li><strong>Analiz ve Tahmin Özeti:</strong><div class="analizler"><p>@YourBettingNews <span class="oran">(%22 · 2/9)</span>: Tercih <u>#3 ART FAIR</u> (8/1). Kumda sprintten mile çıkınca farklı bir at gibi olmuş; öne geçti, virajda yer tasarrufu yaptı ve rahat kazandı; BRIS Speed 86&#x27;dan 94&#x27;e yükseldi. 3. kulvardan benzer seyir denenebilir, diğer hızlar dışta. Risk: ilk virajda yer tutmak için sprint atmak zorunda kalmak. Alternatif #4 CHANDIGARH (4/1): Tampa&#x27;da geriden kazandı, Churchill&#x27;de raylardan ikinci oldu; ikisi de çim. #3 ART FAIR&#x27;i takip edip ilk hamleyi yapacak güzel bir çizimi var.</p><p>@ThoroQuant: Sıralamada A: <u>#1 MONARCH&#x27;S GOLD</u>, #8 BLOWN COVER; tercih edilen galibiyet #1 MONARCH&#x27;S GOLD, upside #4 CHANDIGARH, longshot #10 HEADING. #1 MONARCH&#x27;S GOLD altı all-weather koşusunda üç galibiyet (son 7,2 boy) ve iki Tapeta çalışmasıyla hazır; ancak bu form bugünkü allowance rakiplerine yetmeyebilir. #8 BLOWN COVER dokuz furlongluk Tapeta koşusunda erken hamleye rağmen dördüncü olmuştu. <u>#3 ART FAIR</u>&#x27;in 6,5 boyluk kum mil galibiyeti var ama kumdaki zirvesi Tapeta&#x27;da henüz kanıtlanmadı. #4 CHANDIGARH dokuz furlong çimde ikinci olmuş, ardından üç Tapeta çalışması yapmış. #11 MO THE MERRIER takipten deneyebilir; #10 HEADING 267 gün aradan dönüyor. Risk: #3 ART FAIR kumdaki mil performansını Tapeta&#x27;ya taşırsa #1 MONARCH&#x27;S GOLD&#x27;un formu yetmeyebilir.</p><p>@Gilly_Capper <span class="oran">(%25 · 13/52)</span>: ABC kartında 7. koşu A <u>#3 ART FAIR</u> (B: 11, 4), güven &#x27;High&#x27;; kartın Best Value&#x27;su R7 #3 ART FAIR (8/1, min 5/1). Değer izleme listesinde R7 #11 MO THE MERRIER (8/1, min 7/1) de var.</p><p>@ArmchairHndcp <span class="oran">(%33 · 2/6)</span>: ACH Model Lean Card&#x27;da A2 <u>#3 ART FAIR</u> (4.1), A3 #11 MO THE MERRIER (4.1); B1 <u>#1 MONARCH&#x27;S GOLD</u>, B2 #8 BLOWN COVER.</p></div></li><li><strong>Sürpriz / Dikkat Çekilenler:</strong> #10 HEADING (@ThoroQuant longshot seçimi); #4 CHANDIGARH (@ThoroQuant &#x27;upside&#x27; seçimi, @YourBettingNews alternatifi).</li><li class="src">Kaynak: @YourBettingNews, @ThoroQuant, @Gilly_Capper, @ArmchairHndcp</li></ul>
+  </article>
+  <article class="kosu-raporu" data-kosu="8">
+    <h3>8. Koşu - 22.38 | 1200m | Tapeta</h3>
+    <ul><li><strong>Öne Çıkan Atlar:</strong> <u>#4 LAMIRADA</u> (8/5), <u>#7 SARAYU</u> (6/1), #12 PLUM ISLAND</li><li><strong>Analiz ve Tahmin Özeti:</strong><div class="analizler"><p>@YourBettingNews <span class="oran">(%22 · 2/9)</span>: Tercih <u>#4 LAMIRADA</u> (8/5). Woodbine&#x27;de tek başına öndeyken son 1/8 milde yorulmuştu; ancak Ekim&#x27;de 7f&#x27;de rahat kazandığı gibi bugün 6f&#x27;ye inince erken hızına rağmen evine dönebilir. Alternatif <u>#7 SARAYU</u> (6/1): Woodbine&#x27;da 6f&#x27;de raylardan öne geçerek kaçtı; takipteyken de ikinci olmuş, binicisi #4 LAMIRADA&#x27;yı salmakta serbest.</p><p>@ThoroQuant: Sıralamada A: <u>#4 LAMIRADA</u>, <u>#7 SARAYU</u>; tercih edilen galibiyet #4 LAMIRADA, upside #12 PLUM ISLAND. #4 LAMIRADA 6f ve 7f Tapeta&#x27;da 11,75 ve 8,25 boy farkla kazanmış; ama bugün daha fazla erken baskı görecek. #7 SARAYU 7f Tapeta stake ikinciliği ve 6f galibiyetiyle geliyor. #6 MIA&#x27;S WARRIOR 11,25 boyluk kum maiden galibiyetini Tapeta&#x27;ya taşımalı. #12 PLUM ISLAND zorlu çıkış ve geniş dönüşe rağmen Tapeta maiden&#x27;ını kazanmıştı. Risk: #6 MIA&#x27;S WARRIOR ve #11 LEGACY LADY&#x27;nin sürekli baskısı #4 LAMIRADA&#x27;yı yorarsa kapı #7 SARAYU veya #12 PLUM ISLAND&#x27;a açılır.</p><p>@RematesHipicos: <u>#4 LAMIRADA</u> morning line 8/5 ile favorilerden biri olacak. Analist ilk 3&#x27;e gireceğine inanmıyor ama 2&#x27;li (place) olarak mutlaka isteneceğini, yine de kazanabileceğini söylüyor; dikkatle izlenmesi gerektiğini belirtiyor.</p><p>@Gilly_Capper <span class="oran">(%25 · 13/52)</span>: ABC kartında 8. koşu A <u>#4 LAMIRADA</u> (B: 6, 7; C: 12), güven &#x27;Medium&#x27;; değer izleme listesinde R8 #12 PLUM ISLAND (12/1, min 12/1).</p><p>@ArmchairHndcp <span class="oran">(%33 · 2/6)</span>: ACH Model Lean Card&#x27;da A1 <u>#4 LAMIRADA</u> (1.9), A2 <u>#7 SARAYU</u> (4.3), A3 #3 CATTRALL (4.3); B1 #9 UNDER THE MOON, B2 #6 MIA&#x27;S WARRIOR.</p></div></li><li><strong>Sürpriz / Dikkat Çekilenler:</strong> #12 PLUM ISLAND (@ThoroQuant &#x27;upside&#x27; seçimi; @Gilly_Capper değer izleme listesinde).</li><li class="src">Kaynak: @YourBettingNews, @ThoroQuant, @RematesHipicos, @Gilly_Capper, @ArmchairHndcp</li></ul>
+  </article>
+</section>
+</body></html>
