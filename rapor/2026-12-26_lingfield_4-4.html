@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+
+<style data-sp-gate>
+html.sp-locked body > *:not(#sp-gate){display:none!important}
+#sp-gate{position:fixed;inset:0;z-index:2147483647;background:var(--color-ink);display:flex;align-items:center;justify-content:center;padding:20px;color:var(--color-paper);font-family:var(--font-body)}
+.sp-kart{background:var(--color-sheet);border-top:var(--rule-bar) solid var(--color-accent);max-width:420px;width:100%;padding:var(--space-xl);color:var(--color-ink)}
+.sp-kart h1{margin:0 0 var(--space-xs);font-family:var(--font-display);font-size:var(--text-2xl);font-weight:600;letter-spacing:-0.02em;line-height:1}
+.sp-kart h1 span{color:var(--color-muted)}
+.sp-kart p{color:var(--color-muted);font-size:var(--text-sm);margin:0 0 var(--space-md)}
+.sp-kart input{width:100%;box-sizing:border-box;min-height:48px;padding:0 var(--space-md);border:var(--rule-hair) solid var(--color-muted);border-radius:0;background:var(--color-paper);color:var(--color-ink);font:400 var(--text-md)/1.4 var(--font-body)}
+.sp-kart button{margin-top:var(--space-sm);width:100%;min-height:48px;border:var(--rule-hair) solid var(--color-accent);border-radius:2px;background:var(--color-accent);color:var(--color-accent-ink);font:500 var(--text-md)/1 var(--font-display);cursor:pointer}
+.sp-kart button:hover{background:var(--color-accent-2)}
+#sp-hata{color:var(--color-error);height:16px;margin:var(--space-xs) 0 0!important;font-size:var(--text-sm)!important}
+</style>
+<script>
+(function(){
+  var TUZ='spoodyman-global-2026', OZET='6fe2b7e9b97b78674567d9f3f2bd0b3c0a7035515feffd36903261b03e6b5fcf', COOKIE='spoody_global';
+  var PATH = location.pathname.indexOf('/global/') === 0 ? '/global/' : '/';
+  function ozet(s){
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(TUZ + s))
+      .then(function(b){
+        return Array.prototype.map.call(new Uint8Array(b), function(x){
+          return ('0' + x.toString(16)).slice(-2);
+        }).join('');
+      });
+  }
+  function girisli(){
+    return document.cookie.split('; ').some(function(c){ return c === COOKIE + '=' + OZET; });
+  }
+  function ga(){
+    if(window.__sp_ga) return;
+    window.__sp_ga = 1;
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', 'G-N0CWBQ8K4X');
+    var s = document.createElement('script');
+    s.async = 1;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-N0CWBQ8K4X';
+    document.head.appendChild(s);
+  }
+  function ac(){
+    document.documentElement.classList.remove('sp-locked');
+    var g = document.getElementById('sp-gate');
+    if(g) g.remove();
+    ga();
+  }
+  if(girisli()){ ac(); return; }
+  document.documentElement.classList.add('sp-locked');
+  document.addEventListener('DOMContentLoaded', function(){
+    if(document.getElementById('sp-gate')) return;
+    var d = document.createElement('div');
+    d.id = 'sp-gate';
+    d.innerHTML = '<div class="sp-kart"><h1>SPOODYMAN <span>GLOBAL</span></h1>' +
+      '<p>Raporları görüntülemek için şifre girin.</p>' +
+      '<form id="sp-form"><input id="sp-sifre" type="password" autocomplete="current-password" placeholder="Şifre" required>' +
+      '<button type="submit">Giriş</button></form><p id="sp-hata"></p></div>';
+    document.body.appendChild(d);
+    document.getElementById('sp-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      ozet(document.getElementById('sp-sifre').value).then(function(h){
+        if(h === OZET){
+          document.cookie = COOKIE + '=' + OZET + '; path=' + PATH + '; max-age=315360000; SameSite=Lax; Secure';
+          ac();
+        } else {
+          document.getElementById('sp-hata').textContent = 'Şifre hatalı.';
+        }
+      });
+    });
+  });
+})();
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lingfield 12:50 — 26.12.2026</title>
+<style>
+  :root{
+    --kirmizi:#b00020; --kirmizi-acik:#fdecec;
+    --turuncu:#8a5a00; --turuncu-acik:#fff3cd;
+    --yesil:#1f6b3a; --yesil-acik:#eaf5ee;
+    --mavi:#1f5f99; --mavi-acik:#eef5fb;
+    --mor:#5b2d8e; --mor-acik:#f3ecfa;
+    --cizgi:#ddd; --metin:#222; --soluk:#666;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:28px 16px 60px;background:#f4f5f7;color:var(--metin);font-family:"Segoe UI",Arial,sans-serif;line-height:1.5}
+  .wrap{max-width:1120px;margin:0 auto}
+  h1{font-size:26px;margin:0 0 6px}
+  .sub{color:var(--soluk);margin:0 0 18px}
+  .legend{background:#fff;border:1px solid var(--cizgi);border-radius:10px;padding:12px 14px;margin-bottom:18px;font-size:14px}
+  .legend-row{display:flex;align-items:center;gap:8px;margin:4px 0}
+  .legend-red{display:inline-block;width:18px;height:18px;background:var(--kirmizi-acik);border-left:4px solid var(--kirmizi)}
+  .legend-hidden{display:inline-block;background:var(--turuncu-acik);color:var(--turuncu);padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .race{background:#fff;border:1px solid var(--cizgi);border-radius:12px;padding:20px;margin:0 0 22px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+  .race h2{font-size:21px;margin:0 0 4px}
+  .race .meta{color:var(--soluk);font-size:14px;margin:0 0 14px}
+  .summary{list-style:none;padding:12px 14px;margin:0 0 16px;background:#f8f9fb;border:1px solid #e4e7ec;border-radius:8px}
+  .summary li{margin:5px 0;font-size:14px}
+  .summary strong{color:#111}
+  .verdict{border-left:4px solid var(--yesil);background:var(--yesil-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 12px;font-size:14px}
+  .verdict strong{color:var(--yesil)}
+  .atrview{border-left:4px solid var(--mavi);background:var(--mavi-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 12px;font-size:14px}
+  .atrview strong{color:var(--mavi)}
+  .atrview p.atr-uzman-secim{color:var(--soluk);font-size:13px;margin-top:8px}
+  .wire{border-left:4px solid var(--mor);background:var(--mor-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 16px;font-size:14px}
+  .wire strong{color:var(--mor)}
+  .verdict p,.atrview p,.wire p{margin:6px 0}
+  .verdict p:first-of-type,.atrview p:first-of-type,.wire p:first-of-type{margin-top:8px}
+  h3{font-size:16px;margin:18px 0 10px}
+  table{width:100%;border-collapse:collapse;margin-top:8px;font-size:14px}
+  th,td{padding:8px 10px;border-bottom:1px solid #e7e7e7;text-align:left;vertical-align:top}
+  th{background:#2f3337;color:#fff;font-weight:600}
+  td:nth-child(1),td:nth-child(3),td:nth-child(4){white-space:nowrap}
+  tr.popular td{color:var(--kirmizi);background:var(--kirmizi-acik);font-weight:600}
+  tr.popular td:first-child{border-left:4px solid var(--kirmizi)}
+  .hidden{display:inline-block;background:var(--turuncu-acik);color:var(--turuncu);padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .nr{color:#888;text-decoration:line-through}
+  .note{font-size:13px;color:var(--soluk);margin-top:10px}
+  .cupon{background:#fff;border:2px solid #2f3337;border-radius:12px;padding:20px;margin:0 0 22px}
+  .cupon h2{font-size:21px;margin:0 0 10px}
+  .cupon table{font-size:14px}
+  .src{font-size:12px;color:var(--soluk);margin-top:18px;text-align:center}
+  @media (max-width:720px){
+    body{padding:16px 8px 40px}
+    .race,.cupon{padding:14px}
+    table{font-size:12px}
+    th,td{padding:6px}
+  }
+  .olbg{margin-top:16px;border-top:1px solid #e4e7ec;padding-top:12px}
+  .olbg h4{font-size:15px;margin:0 0 8px}
+  .olbg-ozet{background:#f8f9fb;border:1px solid #e4e7ec;border-radius:8px;padding:10px 12px;font-size:13px;margin:0 0 10px}
+  .olbg-at{border-top:1px dashed #e4e7ec;padding:9px 0 7px}
+  .olbg-at:first-of-type{border-top:0;padding-top:0}
+  .olbg-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:14px}
+  .olbg-head strong{color:#000}
+  .olbg-oran{font-weight:700;white-space:nowrap}
+  .olbg-yorum{font-size:13px;margin:4px 0 0}
+  .olbg-yorum strong{color:#111}
+  .olbg-bos{min-height:18px;border-bottom:1px dashed #e4e7ec;margin-top:4px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Lingfield 12:50 — 26.12.2026</h1>
+  <p class="sub">Lingfield Park (UK) · Polytrack · Zemin: Standard · Saatler İngiltere saati (BST), TSİ +3. Baştaki sayılar at numarası. Oranlar Oddschecker'dan alınmıştır; koşu öncesi değişebilir. ATR yarış kartından 1-2-3, Expert View ve "Most popular bets" alındı. Sıklet kg: 1 pound ≈ 0,45 kg.</p>
+
+  <div class="legend">
+    <div class="legend-row"><span class="legend-red"></span><strong>Kırmızı satır:</strong> Oddschecker "Most Popular Bets" pastasına göre en çok oynanan atlar.</div>
+    <div class="legend-row"><span class="legend-hidden">GİZLENEN</span><strong>Gizlenen at:</strong> ilk 5 dışında kaldığı hâlde oranı ilk bandında sıkışmış at.</div>
+    <div class="legend-row"><strong>ATR 1-2-3:</strong> At The Races sıralaması.</div>
+    <div class="legend-row"><strong>Non-runner:</strong> —</div>
+    <div class="legend-row"><strong>Çekiliş:</strong> None.</div>
+  </div>
+
+  <!-- ================= KOŞU 4 ================= -->
+  <section class="race">
+    <h2>4. Koşu — 12:50</h2>
+    <p class="meta">Class 4 · Midnite It's Actually Pretty Good Novice Stakes (GBB Race) · 6f 1y (≈1200 m) · 4 at · Standard (AW - Polytrack) · Çekiliş hipotezi: None</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>4 - Sing Hallelujah</strong> 2026'nın koşulmuş en zayıf acemi koşusu için geç bir aday. Albertilini'nin bir miktar gelişime açık olması onu ilginç kılıyor, ancak SING HALLELUJAH son istikrarlı koşusunda oldukça iyi bir görüntü verdi ve bu onun günü olabilir.</p>
+      <p><strong>1 - Albertilini</strong> 2026'nın koşulmuş en zayıf acemi koşusu için geç bir aday. Albertilini'nin bir miktar gelişime açık olması onu ilginç kılıyor.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum"><strong>4 - Sing Hallelujah</strong> En son 6f'ye inip geniş çekilişten bol iş verilerek Wolverhampton'da maiden koşuda 3 boy farkla dördüncü olarak formuna uygun koştu; 6/7f etkili, iyi zeminde ve yapay pistte; son koşuda zor çekilişten sert bir koşu almadı, burada daha yüksek puan alabilir.</p>
+      <p class="atr-uzman-yorum"><strong>1 - Albertilini</strong> Küçük, yeşil ve yavaş başladı ama sonunda adil bir çaba, buradaki acemi koşusunda ilk startında 5 1/4 boy farkla üçüncü; miler soybağlı; ilk startında bir miktar vaat gösterdi, gelişebilir.</p>
+      <p class="atr-uzman-yorum"><strong>3 - For Ever Hopefull</strong> En son Southwell'de handikap koşusunda kickback almadan çok kötü koştu; 6/7f etkili, yapay pistte; 6f'ye dönünce daha iyi olabilir ama son form düzensiz.</p>
+      <p class="atr-uzman-secim"><strong>Seçimler:</strong> ATR 1-2-3: Sing Hallelujah (4), Albertilini (1), For Ever Hopefull (3)</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>Pacechart (race id 1639842) verisi alındı; konumlar data-width/10 üzerinden hesaplandı.</p>
+      <p>Not: Yarış öncesi veri; yarış başladıktan sonra pacechart sekmesi kalkabilir.</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>4</td><td>Sing Hallelujah</td><td>10/11</td><td>1.</td><td>Geegeez 1.</td></tr>
+        <tr class="popular"><td>1</td><td>Albertilini</td><td>10/3</td><td>2.</td><td>Geegeez 2.</td></tr>
+        <tr class="popular"><td>3</td><td>For Ever Hopefull</td><td>4/1</td><td>3.</td><td>—</td></tr>
+        <tr class="popular"><td>2</td><td>Dusk Damsel</td><td>10/1</td><td>—</td><td>—</td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Oddschecker 'Most Popular Bets' pastası: Sing Hallelujah %64, Albertilini %14, Dusk Damsel %12, For Ever Hopefull %9 — dört atın tamamı popüler.</p>
+    <p class="note">Geegeez: Paul Smith verdict — Sing Hallelujah son istikrarlı koşusunda iyi görüntü verdi, bu onun günü olabilir.</p>
+    <p class="note">ATR 1-2-3: Sing Hallelujah (1.), Albertilini (2.), For Ever Hopefull (3.).</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <p class="olbg-ozet"><strong>OLBG özeti:</strong> OLBG özeti: Sing Hallelujah 12:50 Lingfield'da açık ara öne çıkan at; tipsterların büyük çoğunluğu onu destekliyor, Daily Racing en iyi bahis olarak seçmiş. Albertilini yalnızca küçük destek aldı, For Ever Hopefull ilgi çekmedi. Tipsterlar Sing Hallelujah'a kazanma bahsi öneriyor.</p>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Sing Hallelujah</strong><span class="olbg-oran">10/11</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Albertilini</strong><span class="olbg-oran">10/3</span></div>
+        <p class="olbg-yorum"><strong>ToofanExpress</strong>: Albertilini ilk koşusundan ders çıkarmış olmalı. 19 gün önce bu pist ve mesafede koştu; başlangıçta kötü başladı, erken sonuncuydu ve hiç devreye giremedi, 4 at arasında 5 1/4 boy farkla üçüncü bitirdi. Bu koşuda son koşusunda ilk 3'e giren başka at yok. July Cup galibi U S Navy Flag'ın oğlu olarak süratli yetişmiş bir 3 yaşlı tay; yalnızca 3 rakiple temiz alan kullanarak öğrendiklerini uygulayabilir. Kieren Fox eyer alıyor; 2022'den bu yana Charlie Pike için 48 koşuda 6 galibiyet elde etti. Ahır son 30 günde 15 koşuda kazanamadı, bir galibiyete çok ihtiyaç var.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - For Ever Hopefull</strong><span class="olbg-oran">4/1</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Dusk Damsel</strong><span class="olbg-oran">10/1</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <p class="src">Kaynak: At The Races (ATR Expert View, 1-2-3, pacechart race id 1639842), Geegeez (verdict, Paul Smith), Oddschecker (oranlar, Most Popular Bets), OLBG (tipster yorumları, event_id 1148081). Bu sayfa yalnızca analiz amaçlıdır.</p>
+</div>
+</body>
+</html>
