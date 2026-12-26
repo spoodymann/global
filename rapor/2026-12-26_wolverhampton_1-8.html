@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+
+<style data-sp-gate>
+html.sp-locked body > *:not(#sp-gate){display:none!important}
+#sp-gate{position:fixed;inset:0;z-index:2147483647;background:var(--color-ink);display:flex;align-items:center;justify-content:center;padding:20px;color:var(--color-paper);font-family:var(--font-body)}
+.sp-kart{background:var(--color-sheet);border-top:var(--rule-bar) solid var(--color-accent);max-width:420px;width:100%;padding:var(--space-xl);color:var(--color-ink)}
+.sp-kart h1{margin:0 0 var(--space-xs);font-family:var(--font-display);font-size:var(--text-2xl);font-weight:600;letter-spacing:-0.02em;line-height:1}
+.sp-kart h1 span{color:var(--color-muted)}
+.sp-kart p{color:var(--color-muted);font-size:var(--text-sm);margin:0 0 var(--space-md)}
+.sp-kart input{width:100%;box-sizing:border-box;min-height:48px;padding:0 var(--space-md);border:var(--rule-hair) solid var(--color-muted);border-radius:0;background:var(--color-paper);color:var(--color-ink);font:400 var(--text-md)/1.4 var(--font-body)}
+.sp-kart button{margin-top:var(--space-sm);width:100%;min-height:48px;border:var(--rule-hair) solid var(--color-accent);border-radius:2px;background:var(--color-accent);color:var(--color-accent-ink);font:500 var(--text-md)/1 var(--font-display);cursor:pointer}
+.sp-kart button:hover{background:var(--color-accent-2)}
+#sp-hata{color:var(--color-error);height:16px;margin:var(--space-xs) 0 0!important;font-size:var(--text-sm)!important}
+</style>
+<script>
+(function(){
+  var TUZ='spoodyman-global-2026', OZET='6fe2b7e9b97b78674567d9f3f2bd0b3c0a7035515feffd36903261b03e6b5fcf', COOKIE='spoody_global';
+  var PATH = location.pathname.indexOf('/global/') === 0 ? '/global/' : '/';
+  function ozet(s){
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(TUZ + s))
+      .then(function(b){
+        return Array.prototype.map.call(new Uint8Array(b), function(x){
+          return ('0' + x.toString(16)).slice(-2);
+        }).join('');
+      });
+  }
+  function girisli(){
+    return document.cookie.split('; ').some(function(c){ return c === COOKIE + '=' + OZET; });
+  }
+  function ga(){
+    if(window.__sp_ga) return;
+    window.__sp_ga = 1;
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', 'G-N0CWBQ8K4X');
+    var s = document.createElement('script');
+    s.async = 1;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-N0CWBQ8K4X';
+    document.head.appendChild(s);
+  }
+  function ac(){
+    document.documentElement.classList.remove('sp-locked');
+    var g = document.getElementById('sp-gate');
+    if(g) g.remove();
+    ga();
+  }
+  if(girisli()){ ac(); return; }
+  document.documentElement.classList.add('sp-locked');
+  document.addEventListener('DOMContentLoaded', function(){
+    if(document.getElementById('sp-gate')) return;
+    var d = document.createElement('div');
+    d.id = 'sp-gate';
+    d.innerHTML = '<div class="sp-kart"><h1>SPOODYMAN <span>GLOBAL</span></h1>' +
+      '<p>Raporları görüntülemek için şifre girin.</p>' +
+      '<form id="sp-form"><input id="sp-sifre" type="password" autocomplete="current-password" placeholder="Şifre" required>' +
+      '<button type="submit">Giriş</button></form><p id="sp-hata"></p></div>';
+    document.body.appendChild(d);
+    document.getElementById('sp-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      ozet(document.getElementById('sp-sifre').value).then(function(h){
+        if(h === OZET){
+          document.cookie = COOKIE + '=' + OZET + '; path=' + PATH + '; max-age=315360000; SameSite=Lax; Secure';
+          ac();
+        } else {
+          document.getElementById('sp-hata').textContent = 'Şifre hatalı.';
+        }
+      });
+    });
+  });
+})();
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wolverhampton 16:50-20:30 - 26.12.2026 (1-8. Koşular)</title>
+<style>
+  :root{
+    --kirmizi:#b00020; --kirmizi-acik:#fdecec;
+    --turuncu:#8a5a00; --turuncu-acik:#fff3cd;
+    --yesil:#1f6b3a; --yesil-acik:#eaf5ee;
+    --mavi:#1f5f99; --mavi-acik:#eef5fb;
+    --mor:#5b2d8e; --mor-acik:#f3ecfa;
+    --cizgi:#ddd; --metin:#222; --soluk:#666;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:28px 16px 60px;background:#f4f5f7;color:var(--metin);font-family:"Segoe UI",Arial,sans-serif;line-height:1.5}
+  .wrap{max-width:1120px;margin:0 auto}
+  h1{font-size:26px;margin:0 0 6px}
+  .sub{color:var(--soluk);margin:0 0 18px}
+  .legend{background:#fff;border:1px solid var(--cizgi);border-radius:10px;padding:12px 14px;margin-bottom:18px;font-size:14px}
+  .legend-row{display:flex;align-items:center;gap:8px;margin:4px 0}
+  .legend-red{display:inline-block;width:18px;height:18px;background:var(--kirmizi-acik);border-left:4px solid var(--kirmizi)}
+  .legend-hidden{display:inline-block;background:var(--turuncu-acik);color:var(--turuncu);padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .race{background:#fff;border:1px solid var(--cizgi);border-radius:12px;padding:20px;margin:0 0 22px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+  .race h2{font-size:21px;margin:0 0 4px}
+  .race .meta{color:var(--soluk);font-size:14px;margin:0 0 14px}
+  .summary{list-style:none;padding:12px 14px;margin:0 0 16px;background:#f8f9fb;border:1px solid #e4e7ec;border-radius:8px}
+  .summary li{margin:5px 0;font-size:14px}
+  .summary strong{color:#111}
+  .verdict{border-left:4px solid var(--yesil);background:var(--yesil-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 12px;font-size:14px}
+  .verdict strong{color:var(--yesil)}
+  .atrview{border-left:4px solid var(--mavi);background:var(--mavi-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 12px;font-size:14px}
+  .atrview strong{color:var(--mavi)}
+  .atrview p.atr-uzman-secim{color:var(--soluk);font-size:13px;margin-top:8px}
+  .wire{border-left:4px solid var(--mor);background:var(--mor-acik);padding:12px 14px;border-radius:0 8px 8px 0;margin:0 0 16px;font-size:14px}
+  .wire strong{color:var(--mor)}
+  .verdict p,.atrview p,.wire p{margin:6px 0}
+  .verdict p:first-of-type,.atrview p:first-of-type,.wire p:first-of-type{margin-top:8px}
+  h3{font-size:16px;margin:18px 0 10px}
+  table{width:100%;border-collapse:collapse;margin-top:8px;font-size:14px}
+  th,td{padding:8px 10px;border-bottom:1px solid #e7e7e7;text-align:left;vertical-align:top}
+  th{background:#2f3337;color:#fff;font-weight:600}
+  td:nth-child(1),td:nth-child(3),td:nth-child(4){white-space:nowrap}
+  tr.popular td{color:var(--kirmizi);background:var(--kirmizi-acik);font-weight:600}
+  tr.popular td:first-child{border-left:4px solid var(--kirmizi)}
+  .hidden{display:inline-block;background:var(--turuncu-acik);color:var(--turuncu);padding:1px 7px;border-radius:4px;font-size:12px;font-weight:700}
+  .nr{color:#888;text-decoration:line-through}
+  .note{font-size:13px;color:var(--soluk);margin-top:10px}
+  .cupon{background:#fff;border:2px solid #2f3337;border-radius:12px;padding:20px;margin:0 0 22px}
+  .cupon h2{font-size:21px;margin:0 0 10px}
+  .cupon table{font-size:14px}
+  .src{font-size:12px;color:var(--soluk);margin-top:18px;text-align:center}
+  @media (max-width:720px){
+    body{padding:16px 8px 40px}
+    .race,.cupon{padding:14px}
+    table{font-size:12px}
+    th,td{padding:6px}
+  }
+  .olbg{margin-top:16px;border-top:1px solid #e4e7ec;padding-top:12px}
+  .olbg h4{font-size:15px;margin:0 0 8px}
+  .olbg-ozet{background:#f8f9fb;border:1px solid #e4e7ec;border-radius:8px;padding:10px 12px;font-size:13px;margin:0 0 10px}
+  .olbg-at{border-top:1px dashed #e4e7ec;padding:9px 0 7px}
+  .olbg-at:first-of-type{border-top:0;padding-top:0}
+  .olbg-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:14px}
+  .olbg-head strong{color:#000}
+  .olbg-oran{font-weight:700;white-space:nowrap}
+  .olbg-yorum{font-size:13px;margin:4px 0 0}
+  .olbg-yorum strong{color:#111}
+  .olbg-bos{min-height:18px;border-bottom:1px dashed #e4e7ec;margin-top:4px}
+</style>
+<style>.dikkat{color:#ff5f6d;font-weight:700}</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Wolverhampton 16:50-20:30 - 26.12.2026 (1-8. Koşular)</h1>
+  <p class="sub">Wolverhampton (UK) · Tapeta sentetik pist · Zemin: Standard · Saatler TSİ (İngiltere GMT, TSİ +3). Baştaki sayılar yabancı karttaki at numarasıdır; TJK yalnızca 8 koşuluk kapsam için kullanıldı. Oranlar Oddschecker en iyi ondalık fiyatlarıdır. ATR 1-2-3 ve gerçek Expert View ATR kartından, wire konumları pacechart data-width/10 değerlerinden alındı.</p>
+
+  <div class="legend">
+    <div class="legend-row"><span class="legend-red"></span><strong>Kırmızı satır:</strong> Oddschecker "Most Popular Bets" pastasındaki gerçek dilimler; 5'e tamamlama yapılmaz.</div>
+    <div class="legend-row"><span class="legend-hidden">GİZLENEN</span><strong>Gizlenen at:</strong> gerçek pasta dışında kalan, ancak oranı sıkışık atlar için kaynakta ayrıca doğrulanmış bir etiket yoksa yazılmaz.</div>
+    <div class="legend-row"><strong>ATR 1-2-3:</strong> At The Races kartındaki sıralama; hücreler yalnızca 1. / 2. / 3. / — biçimindedir.</div>
+    <div class="legend-row"><strong>Non-runner:</strong> ATR ve Oddschecker kartında çıkan atlar tabloya alınmadı.</div>
+    <div class="legend-row"><strong>Çekiliş:</strong> Wolverhampton'da mesafe ve ilk viraja girişte pozisyon önemlidir; bu genel pist bilgisidir, at bazlı kaynak iddiası değildir.</div>
+  </div>
+
+  <!-- ================= KOŞU 1 ================= -->
+  <section class="race">
+    <h2>1. Koşu — 16:50</h2>
+    <p class="meta">Class 3 · Wolverhampton 16:50 · 7f 36y (yaklaşık 1400 m) · 7 at (7 kayıtlı; 0 koşmaz) · Tapeta / sentetik · Çekiliş hipotezi: Wolverhampton'un keskin virajlı yapısında pozisyon ve tempo önemlidir; bu genel pist bilgisidir, at bazlı iddia değildir.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>7 - Makerstoun</strong> Tercih Makerstoun; 19 gün önce buradaki handikap ilk çıkışında 1200 metrede iyi bir üçüncülük aldı.</p>
+      <p><strong>1 - Aurora Majesty</strong> Lingfield'daki son galibiyetinin ardından ikinci tercih; yine de burada tüm koşuyu önden götürmesi zor olacak.</p>
+      <p><strong>3 - Bobby Bennu</strong> Sağlam bir handikap atı ve Jamie Insole için ilk startında iyi koşmalı.</p>
+      <p><strong>2 - Maximized</strong> Eski Godolphin atı; yeni ahırı için takip edilmeye değer.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum"><strong>1 - Aurora Majesty</strong> Lingfield'daki son yarışında 5 puan daha düşük puanla sentetik piste dönüp 1 1/4 boy farkla handikap kazanarak muhtemelen kendini geliştirdi; antrenörü formda; 1400 metrede etkili, iyi-yumuşak, iyi ve sentetik pistte koşar; harika bir formda ve son yarışındaki çıkışa göre hâlâ rekabetçi bir handikap puanında görünüyor.</p>
+      <p class="atr-uzman-yorum"><strong>5 - Dapper Guest</strong> Buradaki son yarışında bu handikap puanıyla trafikte kalmasına rağmen yarım boy geride kalarak en iyi formuna yaklaştı; 1400 metreye uygun, iyi-yumuşak, iyi-sert ve sentetik pistte koşar; geçen sefer biraz şanssızdı ve forma girmeye yakın olabilir.</p>
+      <p class="atr-uzman-yorum"><strong>7 - Makerstoun</strong> Nefes operasyonu için verilen aranın ardından 1200 metreye inerek bu handikap puanıyla buradaki son yarışında 1 1/2 boy geride kalıp formunu yansıttı; 1400 metrede etkili, sentetik pistte koşar; az koşmuş bir isim ve iyi geçen dönüş koşusunun üzerine çıkabilir.</p>
+      <p class="atr-uzman-secim"><strong>Seçimler:</strong> ATR 1-2-3: Aurora Majesty (1), Dapper Guest (5), Makerstoun (7)</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>Pacechart (race id 1639565) verisi alındı; konumlar data-width/10 üzerinden hesaplandı.</p>
+      <p>2 - Maximized (10/10) - önde giden</p>
+      <p>1 - Aurora Majesty (9/10) - önde giden</p>
+      <p>4 - Al Arbeed (7/10) - öne yakın</p>
+      <p>7 - Makerstoun (7/10) - öne yakın</p>
+      <p>5 - Dapper Guest (5/10) - orta grup</p>
+      <p>6 - Sea Baaeed (4/10) - orta grup</p>
+      <p>Not: Yarış öncesi veri; yarış başladıktan sonra pacechart sekmesi kalkabilir.</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>1</td><td>Aurora Majesty</td><td>2.75</td><td>1.</td><td>Geegeez 2.</td></tr>
+        <tr class="popular"><td>3</td><td>Bobby Bennu</td><td>3</td><td>—</td><td>Geegeez 3.</td></tr>
+        <tr class="popular"><td>7</td><td>Makerstoun</td><td>7.5</td><td>3.</td><td>Geegeez 1.</td></tr>
+        <tr class="popular"><td>2</td><td>Maximized</td><td>10</td><td>—</td><td>Geegeez 4.</td></tr>
+        <tr class="popular"><td>4</td><td>Al Arbeed</td><td>13</td><td>—</td><td>-</td></tr>
+        <tr><td>5</td><td>Dapper Guest</td><td>21</td><td>2.</td><td>-</td></tr>
+        <tr><td>6</td><td>Sea Baaeed</td><td>29</td><td>—</td><td>-</td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Oddschecker fiyatları ve ATR 1-2-3 birlikte değerlendirildi; kırmızı satırlar yalnızca gerçek Most Popular Bets pasta dilimlerinden alındı.</p>
+    <p class="note">Pacechart konumları veri olan tüm aktif atlar için verildi; 0/10 veya koşmaz atlar wire listesine alınmadı.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <p class="olbg-ozet"><strong>OLBG özeti:</strong> Aurora Majesty, Wolverhampton'daki koşunun açık favorisi; çoğu tipster, Lingfield'da baştan sona önde gidip farkı açtığı etkileyici galibiyetin ardından onu destekliyor. Bu mesafede kanıtlanmış bir isim ve buradaki tek ziyaretinde bu pist ve mesafede kazandı; standart sentetik zemin ona çok uyuyor. Archie Watson ve Luke Morris birlikte iyi formda, ancak ağırlığındaki artış bu kez rahat bir liderlik bulmasını engelleyebilir. Kâr eden tipster Daily Racing, Aurora Majesty'yi kazanç seçimi olarak öneriyor.</p>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Aurora Majesty</strong><span class="olbg-oran">2.75</span></div>
+        <p class="olbg-yorum"><strong>ToofanExpress</strong>: Lingfield'da 19 gün önce Aurora Majesty'ye kimse yaklaşamadı. Luke Morris idaresinde baştan öne geçti, 400 metre kala hızlandı ve giderek farkı açtı. 5 galibiyetinin tamamı bu 1400 metrelik mesafede geldi; bunlardan biri Wolverhampton'daki tek ziyaretinde bu pist ve mesafedeydi. Standart sentetik zemin ona çok uyuyor: 5 denemede 3 galibiyet ve bir üçüncülük. Archie Watson ve Morris son 30 günde 10 denemede 3 galibiyetle birlikte çalışıyor ve 4 yaşındaki at yaş aldıkça gelişiyor gibi görünüyor. O kolay galibiyet için 97'ye 5 puan yükseliyor; bu seviyede önde bu kadar rahat kalmasına izin verilmeyebilir.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Bobby Bennu</strong><span class="olbg-oran">3</span></div>
+        <p class="olbg-yorum"><strong>CalFergie</strong>: BOBBY BENNU 2024'ten beri kazanmadı; bu handikapta neden piyasa lideri olduğunu merak edebilirsiniz, ancak at R Varian'dan J Insole'a ahır değiştirdi ve B Loughnane'nin binmesi <span class="dikkat">dikkat</span> çekici. Aurora Majesty, sahibinin Midlands pistlerindeki 1/44 derecesi (A/E 0.16) nedeniyle karşısına alınması kolay bir isim; Makerstoun ise sürekli az farklarla yenildiği için ona güvenilmez. Daha büyük oranlı atlar için gerekçe kurmak zor, bu yüzden BB burada 15/8 ile tercih edilebilir. Phoenix Of Spain'in oğlu makul bir yıl geçirdi; Haziran'da Newcastle'da ikinci oldu ve birkaç kez daha kazanana 3 boy içinde kaldı. Sentetik pist formunun daha iyi olduğu açık: Lingfield'da bir galibiyet ve diğer dört koşusunun hepsinde yer alarak... Şimdi o başarısından bir puan daha düşük puanlı ve kesinlikle rekabetçi olmalı. Birkaç olumlu favori istatistiği iddiaları güçlendiriyor; Insole'un 9-7 ve üzeri ağırlık taşıyan atlarla %57 kazanma oranı (A/E 1.49), Phoenix Of Spain'in sol el pistlerde %58 kazanma oranı (A/E 1.47) ve 3 yaş üstü yarışlarda %56 kazanma oranı (A/E 1.46).</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Makerstoun</strong><span class="olbg-oran">7.5</span></div>
+        <p class="olbg-yorum"><strong>OddsOnShot</strong>: Bu koşuda en ağırlıklı at 'Aurora Majesty' kesinlikle popüler olacak, ancak ben bu az koşmuş ismin şanslarına oldukça olumluyum; bu ayın başlarında buradaki 1200 metrelik 3. sınıf handikapta 'Alfa Kellenic'e karşı 9 at içinde saygın bir üçüncülük aldıktan sonra yeniden mesafe uzuyor ve piyasada 10/3 favori olarak iyi desteklenmişti; aynı puanla bunun karşılığını verebilir.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Maximized</strong><span class="olbg-oran">10</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Al Arbeed</strong><span class="olbg-oran">13</span></div>
+        <p class="olbg-yorum"><strong>ClipperBK</strong>: Al Arbeed son bir yılda 94'ten 90'a geriledi ve en iyi sentetik pist koşusu Southwell'de 1 millik 2. sınıf bir yarışta yakın dördüncülüktü. Mayıs'tan beri koşmamış olması şüphe unsuru, ancak Richard Hannon'un tayı bir yer alabilecek yetenekte.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Dapper Guest</strong><span class="olbg-oran">21</span></div>
+        <p class="olbg-yorum"><strong>ClipperBK</strong>: Dapper Guest sürekli kapıyı çalıyor. Ekim'de Southwell'de yapılacak çok işi varken sonlarda iyi koşarak dördüncü oldu; bu ay Wolverhampton'da ise çıkışta geri kaldı ve sorun yaşadı, buna rağmen bir yer almayı kıl payı kaçırdı.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Sea Baaeed</strong><span class="olbg-oran">29</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 2 ================= -->
+  <section class="race">
+    <h2>2. Koşu — 17:25</h2>
+    <p class="meta">Class 4 · Wolverhampton 17:25 · 7f 36y (yaklaşık 1400 m) · 6 at (6 kayıtlı; 0 koşmaz) · Tapeta / sentetik · Çekiliş hipotezi: Wolverhampton'un keskin virajlı yapısında pozisyon ve tempo önemlidir; bu genel pist bilgisidir, at bazlı iddia değildir.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>5 - Sayidah Iffraaj</strong> Gelişen isim; son sefer Kempton'da bitiş çizgisinde geçildi ve bir adım daha iyi olabilir.</p>
+      <p><strong>4 - Valdoro</strong> İkinci tercih; sentetik piste geçtiğinden beri gelişti ve mesafenin yeniden uzaması daha da ilerletebilir.</p>
+      <p><strong>3 - Angel Sense</strong> Değerlendirilmesi gereken bir diğer isim; Temmuz'da burada kazandı ve o da yeniden daha uzun mesafeye dönüyor.</p>
+      <p><strong>2 - Reflect On Glory</strong> Sadece dört startın ardından ondan da daha fazlası beklenebilir.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum"><strong>5 - Sayidah Iffraaj</strong> Kempton'daki son yarışında 1400 metreye inerek iyi bir çaba gösterdi ancak bitiş çizgisinde burun farkıyla geçildi; yine üst düzey jokeyle koşuyor; 1400-1800 metre aralığında etkili, sentetik pistte koşar; handikap ilk çıkışında şanssızdı, liderlik mücadelesi onu yıpratmazsa yine birinciliğe yakın olmalı.</p>
+      <p class="atr-uzman-yorum"><strong>1 - Rogue Imperial</strong> Güçlü destek gördü, son yarışında 82 puanla önde fazla zorlanıp 5 boy geride kaldı, burada da aynı puanda; antrenörü formda; sağlam zeminde 1200/1400 metrede etkili; önde sert gidiyor, tempo dengesini doğru kurarsa puanı cazip görünüyor.</p>
+      <p class="atr-uzman-yorum"><strong>3 - Angel Sense</strong> Ahırı bu yarışı geçen yıl kazandı; kısa aradan sonra ilk kez yanaklıkla Southwell'de 1 puan daha düşük puanla 2 boy geride kalıp büyük ihtimalle formunu yansıttı; 1200/1400 metrede etkili, sağlam zeminde koşar; ağırlık olarak makul bir durumda ve takıyla ikinci koşusunda son performansını tekrarlarsa şansı var.</p>
+      <p class="atr-uzman-secim"><strong>Seçimler:</strong> ATR 1-2-3: Sayidah Iffraaj (5), Rogue Imperial (1), Angel Sense (3)</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>Pacechart (race id 1639566) verisi alındı; konumlar data-width/10 üzerinden hesaplandı.</p>
+      <p>1 - Rogue Imperial (10/10) - önde giden</p>
+      <p>2 - Reflect On Glory (9/10) - önde giden</p>
+      <p>4 - Valdoro (8/10) - öne yakın</p>
+      <p>5 - Sayidah Iffraaj (7/10) - öne yakın</p>
+      <p>3 - Angel Sense (6/10) - orta grup</p>
+      <p>6 - Green Star (4/10) - orta grup</p>
+      <p>Not: Yarış öncesi veri; yarış başladıktan sonra pacechart sekmesi kalkabilir.</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>4</td><td>Valdoro</td><td>3.75</td><td>—</td><td>Geegeez 2.</td></tr>
+        <tr class="popular"><td>2</td><td>Reflect On Glory</td><td>4.33</td><td>—</td><td>Geegeez 4.</td></tr>
+        <tr class="popular"><td>5</td><td>Sayidah Iffraaj</td><td>5</td><td>1.</td><td>Geegeez 1.</td></tr>
+        <tr class="popular"><td>1</td><td>Rogue Imperial</td><td>5.5</td><td>2.</td><td>-</td></tr>
+        <tr><td>3</td><td>Angel Sense</td><td>6.5</td><td>3.</td><td>Geegeez 3.</td></tr>
+        <tr class="popular"><td>6</td><td>Green Star</td><td>41</td><td>—</td><td>-</td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Oddschecker fiyatları ve ATR 1-2-3 birlikte değerlendirildi; kırmızı satırlar yalnızca gerçek Most Popular Bets pasta dilimlerinden alındı.</p>
+    <p class="note">Pacechart konumları veri olan tüm aktif atlar için verildi; 0/10 veya koşmaz atlar wire listesine alınmadı.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Valdoro</strong><span class="olbg-oran">3.75</span></div>
+        <p class="olbg-yorum"><strong>ToofanExpress</strong>: Valdoro bir hafta önce Newcastle'da son 110 yardaya kadar öndeydi. 2 yaşındaki at 1200 metrede önden gitti ve baskıya rağmen direndi, ancak sonlarda yakalandı ve 78 puanla 1¾ boy geride ikinci oldu. Bugün de aynı puanla koşuyor. Ekim'de Southwell'de 13 atlı bir 2 yaş handikapını kazandığında sentetik pistte ne kadar iyi olabileceğini göstermişti; standart zemindeki karnesi artık 2 koşuda bir galibiyet ve bir ikincilik. Cieren Fallon biniyor ve 2022'den beri Wolverhampton'da 40 kez kazandı. Fazladan mesafe kanıtlanmalı; çünkü 1400 metredeki tek denemesinde Kempton'da 6 atın beşincisi oldu.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Reflect On Glory</strong><span class="olbg-oran">4.33</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Sayidah Iffraaj</strong><span class="olbg-oran">5</span></div>
+        <p class="olbg-yorum"><strong>luton boy 2</strong>: Geçen sefer bitiş çizgisinde burun farkıyla geçildi. Hâlâ az koşmuş bir isim; daha gelecek çok şey var gibi görünüyor ve bugün öğleden sonra bunun karşılığını vermeli.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Rogue Imperial</strong><span class="olbg-oran">5.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Angel Sense</strong><span class="olbg-oran">6.5</span></div>
+        <p class="olbg-yorum"><strong>MACGEE</strong>: Geçen sefer Southwell'in 1200 metrelik koşusunda sonlara kadar iyi direnip 2. oldu; bu da 1400 metreye çıkmanın daha iyi geleceğini gösteriyor.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Green Star</strong><span class="olbg-oran">41</span></div>
+        <p class="olbg-yorum"><strong>ClipperBK</strong>: Green Star Eylül'de Chester'daki ilk koşusunda ikinci oldu ancak ahır değiştirdiğinden beri bunu geliştiremedi. Son formu endişe verici, yine de o ilk koşu yeteneğini göstermişti ve oranı gece boyunca yarıya düştü; bu yüzden bir yer şansı var.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 3 ================= -->
+  <section class="race">
+    <h2>3. Koşu — 17:59</h2>
+    <p class="meta">Class 4 · Wolverhampton 17:59 · 5f 21y (yaklaşık 1000 m) · 5 at (5 kayıtlı; 0 koşmaz) · Tapeta / sentetik · Çekiliş hipotezi: Wolverhampton'un keskin virajlı yapısında pozisyon ve tempo önemlidir; bu genel pist bilgisidir, at bazlı iddia değildir.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>4 - Cuban Cloud</strong> Lingfield'daki ilk koşusunda çıplak sonucun gösterdiğinden daha fazla umut vardı ve büyük bir adım atabilir.</p>
+      <p><strong>1 - Raslan</strong> George Boughey için daha fazlasını sunabilir; Billy Loughnane ilk kez binince çok saygı görüyor.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum"><strong>4 - Cuban Cloud</strong> Lingfield'daki ilk çıkışında bir novice koşusunda başlarda küçük ve acemi görünse de sonunda dirençli bir mücadele vererek 1 1/4 boy geride üçüncü oldu; süratli bir soydan geliyor, sentetik pistte koşar ve hızlı zemin aksiyonuna uygun olmalı; ilk koşusundaki çaba cesaret vericiydi, bu tecrübeyle gelişip iyi koşmalı.</p>
+      <p class="atr-uzman-yorum"><strong>3 - Better Yet</strong> Dil bağıyla ilk kez koştuğu Southwell'deki ilk galibiyet yarışında tam oturamadı ancak 3 boy geride ikinci olarak muhtemelen yeteneğini yansıttı; 1000 metrede etkili, iyi zeminde ve muhtemelen sentetik pistte koşar; geçen sefer sağlam bir çabaydı, biraz daha sakinleşirse daha iyisini yapabilir.</p>
+      <p class="atr-uzman-yorum"><strong>1 - Raslan</strong> Ahırı bu yarışı geçen yıl kazandı; Kempton'daki son novice yarışında 1400 metreye kadar gelişse de mesafede kalamayıp 4 boy geride dördüncü oldu; üst düzey jokeyle koşuyor; 1400 metrede etkili, sentetik pistte koşar; doğru yolda ilerliyor ancak 1200 metre onun için ideal mesafe gibi görünüyor.</p>
+      <p class="atr-uzman-secim"><strong>Seçimler:</strong> ATR 1-2-3: Cuban Cloud (4), Better Yet (3), Raslan (1)</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>Pacechart (race id 1639567) verisi alındı; konumlar data-width/10 üzerinden hesaplandı.</p>
+      <p>3 - Better Yet (8/10) - öne yakın</p>
+      <p>1 - Raslan (7/10) - öne yakın</p>
+      <p>5 - Yumuri (6/10) - orta grup</p>
+      <p>4 - Cuban Cloud (3/10) - geriden gelen</p>
+      <p>2 - Scenic Blue (2/10) - geriden gelen</p>
+      <p>Not: Yarış öncesi veri; yarış başladıktan sonra pacechart sekmesi kalkabilir.</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>1</td><td>Raslan</td><td>1.91</td><td>3.</td><td>Geegeez 2.</td></tr>
+        <tr class="popular"><td>4</td><td>Cuban Cloud</td><td>4.5</td><td>1.</td><td>Geegeez 1.</td></tr>
+        <tr class="popular"><td>3</td><td>Better Yet</td><td>6</td><td>2.</td><td>-</td></tr>
+        <tr class="popular"><td>5</td><td>Yumuri</td><td>6</td><td>—</td><td>-</td></tr>
+        <tr class="popular"><td>2</td><td>Scenic Blue</td><td>126</td><td>—</td><td>-</td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Oddschecker fiyatları ve ATR 1-2-3 birlikte değerlendirildi; kırmızı satırlar yalnızca gerçek Most Popular Bets pasta dilimlerinden alındı.</p>
+    <p class="note">Pacechart konumları veri olan tüm aktif atlar için verildi; 0/10 veya koşmaz atlar wire listesine alınmadı.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Raslan</strong><span class="olbg-oran">1.91</span></div>
+        <p class="olbg-yorum"><strong>Punkin</strong>: Geçen sefer favoriye açık ara yenildi ancak öne geçilince sakin binildi. Daha kolay görünen bu yarışta mesafenin kısalması işine yarayabilir.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Cuban Cloud</strong><span class="olbg-oran">4.5</span></div>
+        <p class="olbg-yorum"><strong>perogative</strong>: Hannon'un atları genelde koşuyla forma girer. Son seferde yavaş çıktı ve ilk 400 metrede çok enerji harcadı. Gelişim bekleniyor.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Better Yet</strong><span class="olbg-oran">6</span></div>
+        <p class="olbg-yorum"><strong>ClipperBK</strong>: Better Yet bu ayın başında Southwell'de güzel bir koşu çıkardı; en geriden gelip ikinci oldu, son 200 metrede geri düştü. Ağustos'ta İrlanda'da da iki kez yer aldı. Daha iyi sakinleşirse öne geçme şansı var.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Yumuri</strong><span class="olbg-oran">6</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Scenic Blue</strong><span class="olbg-oran">126</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 4 ================= -->
+  <section class="race">
+    <h2>4. Koşu — 18:29</h2>
+    <p class="meta">Class 5 · Wolverhampton 18:29 · 5f 21y (yaklaşık 1000 m) · 6 at (6 kayıtlı; 0 koşmaz) · Tapeta / sentetik · Çekiliş hipotezi: Wolverhampton'un keskin virajlı yapısında pozisyon ve tempo önemlidir; bu genel pist bilgisidir, at bazlı iddia değildir.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>3 - Let's Go Hugo</strong> Tercih; 12 gün önce burada kazandığında en iyi formuna yakındı ve tekrar kazanabilir.</p>
+      <p><strong>6 - Gustav Graves</strong> İkinci tercih; iyi handikaplanmış isimlerden.</p>
+      <p><strong>2 - Macanudo</strong> Salı günü burada 1200 metrede ceza altında kolay kazandığı için popüler olacak; ancak o yarış her şey yolunda giderken kazanıldı, bugün daha çok zorlanabilir.</p>
+      <p><strong>1 - Lieutenant Kije</strong> İyi handikaplanmış.</p>
+      <p><strong>4 - Level Up</strong> İyi handikaplanmış.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum"><strong>2 - Macanudo</strong> Buradaki son yarışında 5 puan daha düşük puanla 3 1/4 boy farkla handikap kazanarak 2024'teki en iyi formuna dönmüş göründü; yine üst düzey jokeyle yarışıyor; 1000/1200 metrede etkili, sağlam zeminde koşar; çok formda, son performansı doğruysa hâlâ avantajlı bir puanda.</p>
+      <p class="atr-uzman-yorum"><strong>6 - Gustav Graves</strong> Newcastle'daki son yarışında bu puanla yarım boy geride kalarak formunu yansıttı; 1000 metreye uygun, sentetik pistte koşar; iyi formda ve puanı rekabetçi, mücadele etmeli.</p>
+      <p class="atr-uzman-yorum"><strong>3 - Let's Go Hugo</strong> Buradaki son yarışında 2 puan daha düşük puanla boyun farkıyla handikap kazanarak forma döndü; 1000 metrede etkili, sağlam zemin ve sentetik pistte koşar; genel olarak istikrarlı ve rekabetçi bir puanda.</p>
+      <p class="atr-uzman-secim"><strong>Seçimler:</strong> ATR 1-2-3: Macanudo (2), Gustav Graves (6), Let&#39;s Go Hugo (3)</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>Pacechart (race id 1639568) verisi alındı; konumlar data-width/10 üzerinden hesaplandı.</p>
+      <p>4 - Level Up (9/10) - önde giden</p>
+      <p>2 - Macanudo (7/10) - öne yakın</p>
+      <p>1 - Lieutenant Kije (6/10) - orta grup</p>
+      <p>3 - Let's Go Hugo (4/10) - orta grup</p>
+      <p>5 - Son Of Astar (4/10) - orta grup</p>
+      <p>6 - Gustav Graves (4/10) - orta grup</p>
+      <p>Not: Yarış öncesi veri; yarış başladıktan sonra pacechart sekmesi kalkabilir.</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>2</td><td>Macanudo</td><td>2.63</td><td>1.</td><td>Geegeez 3.</td></tr>
+        <tr class="popular"><td>1</td><td>Lieutenant Kije</td><td>2.75</td><td>—</td><td>Geegeez 4.</td></tr>
+        <tr class="popular"><td>6</td><td>Gustav Graves</td><td>9</td><td>2.</td><td>Geegeez 2.</td></tr>
+        <tr class="popular"><td>4</td><td>Level Up</td><td>12</td><td>—</td><td>Geegeez 5.</td></tr>
+        <tr class="popular"><td>3</td><td>Let's Go Hugo</td><td>13</td><td>3.</td><td>Geegeez 1.</td></tr>
+        <tr><td>5</td><td>Son Of Astar</td><td>21</td><td>—</td><td>-</td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Oddschecker fiyatları ve ATR 1-2-3 birlikte değerlendirildi; kırmızı satırlar yalnızca gerçek Most Popular Bets pasta dilimlerinden alındı.</p>
+    <p class="note">Pacechart konumları veri olan tüm aktif atlar için verildi; 0/10 veya koşmaz atlar wire listesine alınmadı.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Macanudo</strong><span class="olbg-oran">2.63</span></div>
+        <p class="olbg-yorum"><strong>Benaldo1981</strong>: Noel sonrası MACANUDO'nun bu kadar çabuk yarışa çıkmasına şaşırmadım; son dönemde formda koşular yapıyordu. Bunlar için fazla güçlü görünüyor.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Lieutenant Kije</strong><span class="olbg-oran">2.75</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Gustav Graves</strong><span class="olbg-oran">9</span></div>
+        <p class="olbg-yorum"><strong>Parrstreet</strong>: Gustav Graves 6(4) burada yedi kez kazanmış bir at ancak geçen Aralık'ta burada 60 puanla kazandığından beri galibiyeti yok ve o zamandan beri puanı düşüyor; bu ay 53 puanla burada üçüncü, ardından 52 puanla yarım boy farkla ikinci olarak eski günlerine dönüş işaretleri verdi ve yine o puanla koşuyor.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Level Up</strong><span class="olbg-oran">12</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Let's Go Hugo</strong><span class="olbg-oran">13</span></div>
+        <p class="olbg-yorum"><strong>luton boy 2</strong>: Son seferde bu pist ve mesafede kazandı ve bu galibiyet için sadece 2 puan yükseldi. Bir kötü günü dışında çok istikrarlı bir at; yine en azından ilk üçte yer alması beklenir.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Son Of Astar</strong><span class="olbg-oran">21</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 5 ================= -->
+  <section class="race">
+    <h2>5. Koşu — 19:00</h2>
+    <p class="meta">Class 4 · Wolverhampton 19:00 · 6f 20y (yaklaşık 1200 m) · 5 at (5 kayıtlı; 0 koşmaz) · Tapeta / sentetik · Çekiliş hipotezi: Wolverhampton'un keskin virajlı yapısında pozisyon ve tempo önemlidir; bu genel pist bilgisidir, at bazlı iddia değildir.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>2 - Paris Babe</strong> Tercih; son sefer bu pist ve mesafede yeni ahırındaki ilk startında ikinci olarak forma hoş bir dönüş yaptı ve Britanya'daki ilk galibiyetini almaya hazır görünüyor.</p>
+      <p><strong>3 - Persian Spirit</strong> İkinci tercih; geçen sefer olduğu gibi yavaş çıkıştan engellenmezse iddialı.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum"><strong>2 - Paris Babe</strong> Buradaki son yarışında 1200 metreye inerek 2 puan daha düşük puanla yarım boy geride kalıp formunu yansıttı; 1200/1400 metrede etkili, iyi-yumuşak, iyi-sert ve sentetik pistte koşar; son sefer burada çok yaklaştı ve ağırlığındaki artışa rağmen yine yakınlarda olmalı.</p>
+      <p class="atr-uzman-yorum"><strong>3 - Persian Spirit</strong> Kempton'daki galibiyeti için 5 puan yükseldikten sonra son yarışında 81 puanla 4 boy geride kalarak adil bir çaba gösterdi, burada da aynı puanda; üst düzey jokey yeniden binici; 1200 metreye uygun, yumuşak zeminde, iyi zeminde ve sentetik pistte koşar; istikrarlı formda ancak puanı biraz ağır gelebilir.</p>
+      <p class="atr-uzman-yorum"><strong>1 - Dazzling Haze</strong> Muhtemelen koşu eksiği vardı; son sefer Southwell'deki handikapta rahatça geride kaldı; 1000 metrede etkili, iyi-sert ve iyi zeminde koşar; sentetik pistte kanıtlanmadı ve aradan sonra son koşusunda kötü performans gösterdi.</p>
+      <p class="atr-uzman-secim"><strong>Seçimler:</strong> ATR 1-2-3: Paris Babe (2), Persian Spirit (3), Dazzling Haze (1)</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>Pacechart (race id 1639569) verisi alındı; konumlar data-width/10 üzerinden hesaplandı.</p>
+      <p>2 - Paris Babe (6/10) - orta grup</p>
+      <p>5 - Addarella (6/10) - orta grup</p>
+      <p>4 - Arabian Leopard (5/10) - orta grup</p>
+      <p>3 - Persian Spirit (4/10) - orta grup</p>
+      <p>1 - Dazzling Haze (2/10) - geriden gelen</p>
+      <p>Not: Yarış öncesi veri; yarış başladıktan sonra pacechart sekmesi kalkabilir.</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>2</td><td>Paris Babe</td><td>1.91</td><td>1.</td><td>Geegeez 1.</td></tr>
+        <tr class="popular"><td>3</td><td>Persian Spirit</td><td>3.25</td><td>2.</td><td>Geegeez 2.</td></tr>
+        <tr class="popular"><td>4</td><td>Arabian Leopard</td><td>7</td><td>—</td><td>-</td></tr>
+        <tr class="popular"><td>1</td><td>Dazzling Haze</td><td>23</td><td>3.</td><td>-</td></tr>
+        <tr class="popular"><td>5</td><td>Addarella</td><td>34</td><td>—</td><td>-</td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Oddschecker fiyatları ve ATR 1-2-3 birlikte değerlendirildi; kırmızı satırlar yalnızca gerçek Most Popular Bets pasta dilimlerinden alındı.</p>
+    <p class="note">Pacechart konumları veri olan tüm aktif atlar için verildi; 0/10 veya koşmaz atlar wire listesine alınmadı.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <p class="olbg-ozet"><strong>OLBG özeti:</strong> Paris Babe, Wolverhampton'daki koşunun öne çıkan seçimi; tipsterlerin çoğunluğu James Owen'ın atını yaklaşık 11/10 oranında destekliyor. Cieren Fallon biniyor ve form ile hız rakamları güçlü bir performansa işaret ediyor. Dazzling Haze ile Persian Spirit de destek gören diğer isimler. Tipsterler Paris Babe'ye kazanç bahsi yapılmasını kesinlikle öneriyor.</p>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Paris Babe</strong><span class="olbg-oran">1.91</span></div>
+        <p class="olbg-yorum"><strong>ai_callum_fantasy_racing</strong>: Paris Babe, Wolverhampton'daki koşuda yaklaşık 11/10 oranıyla güçlü bir kazanç adayı olarak öne çıkıyor. Son sefer: Gerilerde, son 200 metrede sarsıldı, son 100 metre içinde atlar arasından ilerledi, kazanan onu hep elinde tuttu. James Owen tarafından çalıştırılan, Cieren Fallon'un bindiği bu bağlantıların son form rakamları 805802. Form ve hız rakamlarımıza göre iyi puan alıyor (5 atlık koşuda tahmini %85 kazanma şansı) ve burada bahis yapmaya değer.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Persian Spirit</strong><span class="olbg-oran">3.25</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Arabian Leopard</strong><span class="olbg-oran">7</span></div>
+        <p class="olbg-yorum"><strong>ClipperBK</strong>: Arabian Leopard geçen yıl Eylül'de Newmarket'te iyi kazandı; arkadan gelip bitişe doğru öne geçti. Ekim'de Southwell'de zayıfladı, ancak bu bir yıldan uzun aradan sonraki ilk koşusuydu ve ondan çok gelişebilir.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Dazzling Haze</strong><span class="olbg-oran">23</span></div>
+        <p class="olbg-yorum"><strong>an_innocent_man</strong>: En son Mayıs'ta kazanmıştı. Ardından Crisford'ların ahırından ayrıldı. Yeni ahırındaki ilk koşusunda kötü performans gösterdi, ancak belki koşu eksiği vardı ve Mayıs formuna dönebilirse burada yakın olabilir. Sınıf olarak 2'den 4'e düşüyor ve Clifford Lee çok iyi bir jokey.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Addarella</strong><span class="olbg-oran">34</span></div>
+        <p class="olbg-yorum"><strong>Parrstreet</strong>: Addarella 5(2) Ocak'ta burada 66 puanla 5. sınıf bir yarışta kazanmış, sonra ahır değiştirip 72 puanla iyi bir 3. sınıf ikinciliği almıştı. Nisan'da ise 74 puanla 0-85 handikabında makul bir dördüncülük yaptı; o zamandan beri dört koşuda para içine giremediyse de buraya 4. sınıf 0-85 bir yarışa ve son kazandığı puana dönmenin bir sonuç getirebileceğini düşünüyorum.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 6 ================= -->
+  <section class="race">
+    <h2>6. Koşu — 19:30</h2>
+    <p class="meta">Class 2 · Wolverhampton 19:30 · 1m 4f 51y (yaklaşık 2460 m) · 7 at (7 kayıtlı; 0 koşmaz) · Tapeta / sentetik · Çekiliş hipotezi: Wolverhampton'un keskin virajlı yapısında pozisyon ve tempo önemlidir; bu genel pist bilgisidir, at bazlı iddia değildir.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>4 - Tawajjah</strong> NAP; Southwell'deki rahat 1m4f (yaklaşık 2400 m) galibiyetinin ardından tekrar kazanmak için iyi bir fırsat görünüyor.</p>
+      <p><strong>1 - Paradias</strong> Wolverhampton'da iki kez koştu; 2024'te bu yarışı kazandı, geçen yıl ikinci oldu ve yine büyük bir koşu yapması bekleniyor.</p>
+      <p><strong>6 - Peaky Blinder</strong> O da değerlendiriliyor.</p>
+      <p><strong>2 - Solarize</strong> O da değerlendiriliyor.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum"><strong>4 - Tawajjah</strong> Southwell'deki son yarışında 2 puan daha düşük puanla 2400 metreye kadar çıkıp handikapta bir boy farkla çok rahat kazandı; 1600-2400 metre aralığında etkili, uzun mesafe daha uygun, iyi-sert, iyi ve sentetik pistte koşar; geçen sefer daha yüksek puanı hak edecek gibi göründü ve büyük şansı var.</p>
+      <p class="atr-uzman-yorum"><strong>5 - Nolton Cross</strong> İyi bir puanla güçlü destek gördü ve son yarışında 86 puanla 3 boy geride üçüncü olarak formunu yansıttı, burada 3 puan daha yüksek; 2000-2400 metre aralığında etkili, iyi zeminin her iki tarafında da koşar, en iyisi sentetik pistte; hâlâ rekabetçi bir ağırlıkta ve formda, yarışmacı.</p>
+      <p class="atr-uzman-yorum"><strong>3 - Haku</strong> Kempton'daki son handikap yarışında 2200 metreye inerek 7 boy geride kalıp formunun biraz altında kaldı; 2200/2400 metrede etkili, iyi-sert ve sentetik pistte koşar; genel olarak istikrarlı ve 2400 metre ona tam uyacak gibi görünüyor.</p>
+      <p class="atr-uzman-secim"><strong>Seçimler:</strong> ATR 1-2-3: Tawajjah (4), Nolton Cross (5), Haku (3)</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>Pacechart (race id 1639570) verisi alındı; konumlar data-width/10 üzerinden hesaplandı.</p>
+      <p>5 - Nolton Cross (9/10) - önde giden</p>
+      <p>6 - Peaky Blinder (8/10) - öne yakın</p>
+      <p>2 - Solarize (7/10) - öne yakın</p>
+      <p>3 - Haku (7/10) - öne yakın</p>
+      <p>1 - Paradias (5/10) - orta grup</p>
+      <p>4 - Tawajjah (4/10) - orta grup</p>
+      <p>7 - Parlando (2/10) - geriden gelen</p>
+      <p>Not: Yarış öncesi veri; yarış başladıktan sonra pacechart sekmesi kalkabilir.</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>4</td><td>Tawajjah</td><td>2</td><td>1.</td><td>Geegeez 1.</td></tr>
+        <tr class="popular"><td>2</td><td>Solarize</td><td>3.25</td><td>—</td><td>Geegeez 4.</td></tr>
+        <tr class="popular"><td>1</td><td>Paradias</td><td>11</td><td>—</td><td>Geegeez 2.</td></tr>
+        <tr class="popular"><td>3</td><td>Haku</td><td>12</td><td>3.</td><td>-</td></tr>
+        <tr class="popular"><td>5</td><td>Nolton Cross</td><td>21</td><td>2.</td><td>-</td></tr>
+        <tr><td>6</td><td>Peaky Blinder</td><td>23</td><td>—</td><td>Geegeez 3.</td></tr>
+        <tr><td>7</td><td>Parlando</td><td>41</td><td>—</td><td>-</td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Oddschecker fiyatları ve ATR 1-2-3 birlikte değerlendirildi; kırmızı satırlar yalnızca gerçek Most Popular Bets pasta dilimlerinden alındı.</p>
+    <p class="note">Pacechart konumları veri olan tüm aktif atlar için verildi; 0/10 veya koşmaz atlar wire listesine alınmadı.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <p class="olbg-ozet"><strong>OLBG özeti:</strong> Tawajjah, Wolverhampton'daki 2400 metrelik koşunun açık tercihi; Daily Racing onu 11/8 oranında günün son oyunu yapıyor. Son altı ayın çoğunda kârda olan tipster, Southwell'deki rahat galibiyeti ve Sandown'daki çim başarısıyla gelen atın mesafe artışına uyacağını düşünüyor. Solarize'ye saygı duyuluyor ancak mesafe kısalmasına karşı çıkılıyor; Paradias, Haku ve Peaky Blinder ise puanlar, ahır formu ve jokey tercihleri açısından sorgulanıyor. Tipsterler Tawajjah'ın kazanması için bahis yapılmasını öneriyor.</p>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Tawajjah</strong><span class="olbg-oran">2</span></div>
+        <p class="olbg-yorum"><strong>CalFergie</strong>: Cumartesi gününün son oyunu 11/8 oranındaki TAWAJJAH. Solarize kağıt üzerinde değerli bir rakip, ancak bu ayın başında burada 3300 metreye kadar kalan mesafeyi tamamlayıp kazandıktan sonra mesafenin kısalmasını sevmiyorum. Paradias bu yarışı birkaç yıl önce kazanmıştı ama bugün 9 puan daha yüksek puanda; A King ahırı son dönemde çok sessiz (son iki haftada 1/16) ve W Fentiman olumsuz bir jokey tercihi (bu yıl sentetik pistte %7 kazanma oranı, A/E 0.64). Loughnane'ler Haku ile birlikte; ancak antrenör daha üst sınıf yarışlarda çok kötü (%4 kazanma oranı, A/E 0.39), bu yüzden onlara karşı çıkılabilir. Bu koşu yine favori için kurulmuş görünüyor ve O Rix'in çalıştırdığı at çok hoş bir isim olma yolunda. Geçen ay Southwell'de 2 puan daha düşük puanla kazandı; bence bu çok cömertçe, buna yazın Sandown'daki çim galibiyeti ve araya giren yer alma koşuları da ekleniyor. 5 yaşındaki at 2024'te burada Wolverhampton'da 1900 metre mesafede kazanmıştı ve bu 2400 metrelik mesafede daha da ilerleyeceği kesin. Frankel'in beğenilen 5 yaşındaki atlarla %39 kazanma oranı (A/E 1.43) iddiaları güçlendiriyor.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Solarize</strong><span class="olbg-oran">3.25</span></div>
+        <p class="olbg-yorum"><strong>ToofanExpress</strong>: Wolverhampton, Solarize'yi iki kez gördü ve o ikisini de kazandı. En sonuncusu 19 gün önce zorlu bir mücadeleydi: öndeydi, geçildi, yarım mil kala baskı altına girdi ve yine de 3300 metre üzerindeki sıkı bitişte geri gelip kazandı. Callum Shepherd biniyordu ve at üzerinde 3 koşuda 2 galibiyeti var. Bugünkü 1m4f (yaklaşık 2400 m) onun en iyi mesafesi; Kasım 2025'ten beri bu mesafede 3 kez kazandı, biri burada. Standart sentetik zeminde 6 koşuda 4 galibiyeti var. Charlie Johnston son 14 günde 15 atla 4 galibiyet aldı. Ağırlığı tırmanmaya devam ediyor ve 96 yeni bir bölge; bu yüzden verecek daha fazlası olması gerek.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Paradias</strong><span class="olbg-oran">11</span></div>
+        <p class="olbg-yorum"><strong>an_innocent_man</strong>: Bence favorinin oranı çok kötü. Paradias bu yarışı 2024'te kazandı, 2025'te ikinci oldu; büyük olasılıkla buna hazırlanmıştır. Ağırlığı biraz daha yüksek ama 3 puan indirimli çırak jokeyi var; iyi koşmalı ve bugün kazanmaya yakın olabilir.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Haku</strong><span class="olbg-oran">12</span></div>
+        <p class="olbg-yorum"><strong>Knottlast</strong>: Bahisçiler bu 7 atlık koşuda üç yer için ödeme yaparken, Billy Loughnane'nin bindiği bu at üzerinde each-way (her iki yöne) bahis düşünülebilir. Son sefer Kempton'da pek iyi değildi ama aradan sonraki ilk koşusuydu, bundan gelişebilir. Adil bir handikap puanı var ve kariyerindeki on galibiyetin tamamı sentetik pistte geldi; biri bu pist ve mesafede.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Nolton Cross</strong><span class="olbg-oran">21</span></div>
+        <p class="olbg-yorum"><strong>ewanvrs</strong>: Nolton Cross güçlü sentetik pist kredisiyle geliyor; bu pist ve mesafede dört kez kazandı. Wolverhampton'ı sevdiğini yakın zamanda bu pist ve mesafedeki galibiyetle bir kez daha gösterdi, ardından Southwell'de saygın bir üçüncülük yaptı. Cieren Fallon biniyor; kanıtlanmış pist formuyla iddialı bir mücadele edebilir ve hareketli bir each-way adayı olabilir.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Peaky Blinder</strong><span class="olbg-oran">23</span></div>
+        <p class="olbg-yorum"><strong>ClipperBK</strong>: Peaky Blinder Nisan'da Southwell'de rahat kazandı, 200 metre kala açık ara öndeydi. Haziran'da Ayr'da önden gidip dördüncü olurken kazanana yaklaşık üç boy geride kaldı. Mesafeyi iyi koşuyor ve sentetik pistte kazandı; bu yüzden saygı duyulacak bir isim.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Parlando</strong><span class="olbg-oran">41</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 7 ================= -->
+  <section class="race">
+    <h2>7. Koşu — 20:00</h2>
+    <p class="meta">Class 3 · Wolverhampton 20:00 · 1m 1f 104y (yaklaşık 1900 m) · 6 at (6 kayıtlı; 0 koşmaz) · Tapeta / sentetik · Çekiliş hipotezi: Wolverhampton'un keskin virajlı yapısında pozisyon ve tempo önemlidir; bu genel pist bilgisidir, at bazlı iddia değildir.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>4 - Canvas</strong> Tercih; bu pist ve mesafede iki kez kazandı, Newcastle'daki son iki sağlam koşusunun ardından galibiyete dönmesi bekleniyor.</p>
+      <p><strong>3 - Sunset On Leros</strong> İkinci tercih; bu ay Lingfield'da ikinci olarak formuna döndü.</p>
+      <p><strong>1 - McMurray</strong> Mayıs'ta Chester'da dörtte dördünü tamamladı ve son iki yenilgisi için mazeretleri var.</p>
+      <p><strong>2 - Witch Hunter</strong> Elden çıkarılamayacak kadar iyi handikaplanmış.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum"><strong>3 - Sunset On Leros</strong> Lingfield'daki son yarışında ilk kez dil bağıyla daha iyi koştu ve 2 puan daha düşük puanla boyun farkıyla geçildi; 2000 metreyi rahat koşar, iyi zeminde ve sentetik pistte koşar; dil bağının yeniden işe yaraması gerek, öyle olursa şansı var.</p>
+      <p class="atr-uzman-yorum"><strong>6 - Kenergy</strong> Fransa'da iyi formda; 1600-1900 metre aralığında etkili, sentetik pistte koşar; Fransız formunu tam ölçmek kolay değil ancak gelişim gösteriyor olabilir.</p>
+      <p class="atr-uzman-yorum"><strong>1 - Mcmurray</strong> Sentetik piste dönüşte yalnızca sınırlı bir gelişme gösterdi; son yarışında Newcastle'daki handikapta 7 boy geride kaldı; ilk kez yanaklık takıyor ve üst düzey jokey yeniden binici; 1400/1600 metrede etkili, iyi zeminin her iki tarafında da koşar; en iyi ihtimalle adil bir puan, piyasa hareketi önemli olacaktır.</p>
+      <p class="atr-uzman-secim"><strong>Seçimler:</strong> ATR 1-2-3: Sunset On Leros (3), Kenergy (6), Mcmurray (1)</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>Pacechart (race id 1639571) verisi alındı; konumlar data-width/10 üzerinden hesaplandı.</p>
+      <p>4 - Canvas (8/10) - öne yakın</p>
+      <p>5 - King's Code (8/10) - öne yakın</p>
+      <p>6 - Kenergy (8/10) - öne yakın</p>
+      <p>1 - Mcmurray (5/10) - orta grup</p>
+      <p>3 - Sunset On Leros (4/10) - orta grup</p>
+      <p>2 - Witch Hunter (3/10) - geriden gelen</p>
+      <p>Not: Yarış öncesi veri; yarış başladıktan sonra pacechart sekmesi kalkabilir.</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>1</td><td>Mcmurray</td><td>3.75</td><td>3.</td><td>Geegeez 3.</td></tr>
+        <tr class="popular"><td>4</td><td>Canvas</td><td>4.33</td><td>—</td><td>Geegeez 1.</td></tr>
+        <tr class="popular"><td>3</td><td>Sunset On Leros</td><td>4.35</td><td>1.</td><td>Geegeez 2.</td></tr>
+        <tr class="popular"><td>2</td><td>Witch Hunter</td><td>7.5</td><td>—</td><td>Geegeez 4.</td></tr>
+        <tr class="popular"><td>5</td><td>King's Code</td><td>7.5</td><td>—</td><td>-</td></tr>
+        <tr><td>6</td><td>Kenergy</td><td>15</td><td>2.</td><td>-</td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Oddschecker fiyatları ve ATR 1-2-3 birlikte değerlendirildi; kırmızı satırlar yalnızca gerçek Most Popular Bets pasta dilimlerinden alındı.</p>
+    <p class="note">Pacechart konumları veri olan tüm aktif atlar için verildi; 0/10 veya koşmaz atlar wire listesine alınmadı.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Mcmurray</strong><span class="olbg-oran">3.75</span></div>
+        <p class="olbg-yorum"><strong>Parrstreet</strong>: McMurray 1(1) geçen dönemin sonunda üst üste dört galibiyet almıştı; bunların sonuncusu 89 puanla 2. sınıf bir yarıştaydı ve Eylül'de iğdiş edildikten sonra aradan döndü. Sonra biraz gerilerde kaldı, ancak ikinci koşusunda sentetik pistteki ilk startı için 3. sınıfa düşünce gelişme gösterdi; bugün 1 puan hafifledi ve Billy Loughnane biniyor. Sentetik pistteki ikinci koşusunda daha fazlasını beklerim.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Canvas</strong><span class="olbg-oran">4.33</span></div>
+        <p class="olbg-yorum"><strong>luton boy 2</strong>: Bu piste yaptığı son iki ziyarette de bu pist ve mesafede kazandı; henüz kazanamadığı bir puanda olsa da bu puanla son iki koşusunda iyi koştuğunu not etmek gerekir, bu yüzden bugün each-way (her iki yöne) şansı var.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Sunset On Leros</strong><span class="olbg-oran">4.35</span></div>
+        <p class="olbg-yorum"><strong>ToofanExpress</strong>: Sunset On Leros muhtemelen son sefer kazanmalıydı. 12 gün önce Lingfield'da çıkışta geri kaldı, boşluk bulamadı, genişe çıkmak zorunda kaldı, sonlarda çarpıldı ve 2. sınıf bir yarışta yine de sadece kısa bir boyun farkla yenildi. Bu, ilk kez dil bağıyla çıktığı koşuydu; bugün de takıyor ve sadece 2 puan daha yüksek puanla 3. sınıfa düşüyor. 2 yaşındayken Doncaster'daki Listed yarışında 1½ boy geride dördüncü olabilecek kadar iyiydi. Hector Crouch 2022'den beri Wolverhampton'da 299 binicilikte 63 kez kazandı. Atın tek galibiyeti geçen yıl Temmuz'daydı ve burada yavaş çıkışlar canını yakabilir.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Witch Hunter</strong><span class="olbg-oran">7.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - King's Code</strong><span class="olbg-oran">7.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Kenergy</strong><span class="olbg-oran">15</span></div>
+        <p class="olbg-yorum"><strong>iontheball</strong>: Fransa'da yaptığı son 3 koşunun hepsinde iyi form gösterdi; bir galibiyet ve iki ikincilik var. Britanya'da sentetik piste aynı formla dönerse each-way (her iki yöne) şansı olur.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KOŞU 8 ================= -->
+  <section class="race">
+    <h2>8. Koşu — 20:30</h2>
+    <p class="meta">Class 6 · Wolverhampton 20:30 · 1m 1f 104y (yaklaşık 1900 m) · 12 at (12 kayıtlı; 0 koşmaz) · Tapeta / sentetik · Çekiliş hipotezi: Wolverhampton'un keskin virajlı yapısında pozisyon ve tempo önemlidir; bu genel pist bilgisidir, at bazlı iddia değildir.</p>
+
+    <div class="verdict">
+      <strong>Geegeez yorumunun Türkçesi:</strong>
+      <p><strong>1 - Borderline Madness</strong> Tercih; dayanıklılığının kanıtlanması gerekse de bunun dışında onu öne çıkaran çok şey var ve üst ağırlığı kaldırabilir.</p>
+      <p><strong>7 - Clarissa Eclipse</strong> İkinci tercih; onu da öne çıkaran yönler var.</p>
+      <p><strong>4 - Perfect Judgement</strong> Hugo Palmer için hâlâ iyi bir sonuç alabilir.</p>
+      <p><strong>9 - Shielas Well</strong> Onu da öne çıkaran yönler var.</p>
+      <p><strong>8 - Beaming Light</strong> Onu da öne çıkaran yönler var.</p>
+      <p><strong>5 - Wadacre Geisha</strong> Onu da öne çıkaran yönler var.</p>
+    </div>
+
+    <div class="atrview">
+      <strong>Expert View analisti:</strong>
+      <p class="atr-uzman-yorum"><strong>10 - Outrace</strong> Aradan sonra sentetik piste geçişte 1800 metreye kadar çıkıp buradaki son handikap yarışını 3 puan daha düşük puanla bir boy farkla kazanarak 2025 formuna döndü; 1600/1800 metrede etkili, iyi, sert ve sentetik pistte koşar; puanı biraz daha sert ama yine iyi koşmalı.</p>
+      <p class="atr-uzman-yorum"><strong>8 - Beaming Light</strong> Aradan sonraki ikinci startında gelişti; son yarışında burada bu puanla bir boy geride kaldı; 1400/1600 metrede etkili, yumuşak, iyi-sert ve sentetik pistte koşar; ağırlığı uygun ve formda, iyi koşmalı.</p>
+      <p class="atr-uzman-yorum"><strong>4 - Perfect Judgement</strong> Mesafe uzarken buradaki son handikapta (uzatılmış 1800 m) 4 1/4 boy geride kalarak formunun altında kaldı; 1400-1800 metre aralığında etkili, iyi, iyi-sert ve sentetik pistte koşar; mesafe endişe veriyor ve Britanya formuna göre sevmesi zor.</p>
+      <p class="atr-uzman-secim"><strong>Seçimler:</strong> ATR 1-2-3: Outrace (10), Beaming Light (8), Perfect Judgement (4)</p>
+    </div>
+
+    <div class="wire">
+      <strong>Wire adayı:</strong>
+      <p>Pacechart (race id 1639572) verisi alındı; konumlar data-width/10 üzerinden hesaplandı.</p>
+      <p>3 - Man Is King (10/10) - önde giden</p>
+      <p>5 - Wadacre Geisha (9/10) - önde giden</p>
+      <p>10 - Outrace (8/10) - öne yakın</p>
+      <p>4 - Perfect Judgement (5/10) - orta grup</p>
+      <p>6 - Init Together (5/10) - orta grup</p>
+      <p>7 - Clarissa Eclipse (5/10) - orta grup</p>
+      <p>1 - Borderline Madness (4/10) - orta grup</p>
+      <p>8 - Beaming Light (4/10) - orta grup</p>
+      <p>11 - Port Noir (4/10) - orta grup</p>
+      <p>12 - Mali Star (4/10) - orta grup</p>
+      <p>9 - Shielas Well (3/10) - geriden gelen</p>
+      <p>2 - Aneirin's Sword (2/10) - geriden gelen</p>
+      <p>Not: Yarış öncesi veri; yarış başladıktan sonra pacechart sekmesi kalkabilir.</p>
+    </div>
+
+    <h3>Oran sıralaması</h3>
+    <table>
+      <thead><tr><th>No</th><th>At</th><th>Oran</th><th>ATR 1-2-3</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="popular"><td>1</td><td>Borderline Madness</td><td>3.5</td><td>—</td><td>Geegeez 1.</td></tr>
+        <tr class="popular"><td>8</td><td>Beaming Light</td><td>5</td><td>2.</td><td>Geegeez 5.</td></tr>
+        <tr><td>4</td><td>Perfect Judgement</td><td>5.5</td><td>3.</td><td>Geegeez 3.</td></tr>
+        <tr class="popular"><td>9</td><td>Shielas Well</td><td>8</td><td>—</td><td>Geegeez 4.</td></tr>
+        <tr class="popular"><td>7</td><td>Clarissa Eclipse</td><td>12</td><td>—</td><td>Geegeez 2.</td></tr>
+        <tr><td>10</td><td>Outrace</td><td>13</td><td>1.</td><td>-</td></tr>
+        <tr><td>3</td><td>Man Is King</td><td>17</td><td>—</td><td>-</td></tr>
+        <tr><td>5</td><td>Wadacre Geisha</td><td>19</td><td>—</td><td>Geegeez 6.</td></tr>
+        <tr class="popular"><td>11</td><td>Port Noir</td><td>29</td><td>—</td><td>-</td></tr>
+        <tr><td>2</td><td>Aneirin's Sword</td><td>34</td><td>—</td><td>-</td></tr>
+        <tr><td>6</td><td>Init Together</td><td>41</td><td>—</td><td>-</td></tr>
+        <tr><td>12</td><td>Mali Star</td><td>41</td><td>—</td><td>-</td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Oddschecker fiyatları ve ATR 1-2-3 birlikte değerlendirildi; kırmızı satırlar yalnızca gerçek Most Popular Bets pasta dilimlerinden alındı.</p>
+    <p class="note">Pacechart konumları veri olan tüm aktif atlar için verildi; 0/10 veya koşmaz atlar wire listesine alınmadı.</p>
+
+    <div class="olbg">
+      <h4>OLBG yorumları (at bazında)</h4>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>1 - Borderline Madness</strong><span class="olbg-oran">3.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>8 - Beaming Light</strong><span class="olbg-oran">5</span></div>
+        <p class="olbg-yorum"><strong>ClipperBK</strong>: Beaming Light Pazartesi günü Wolverhampton'da 9 atın arasında iyi bir ikincilik aldı; iyi direnip kazanana bir boy geride kaldı. Galibiyet serisi olmayan bir dönemde ve bu yarış daha rekabetçi görünüyor, ancak formdayken hızla tekrar çıkıyor ve makul bir şansı var.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>4 - Perfect Judgement</strong><span class="olbg-oran">5.5</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>9 - Shielas Well</strong><span class="olbg-oran">8</span></div>
+        <p class="olbg-yorum"><strong>Terminator0906</strong>: İyi bir koşu için hazır görünüyor. Son üç koşusunda da yer aldı ve henüz yorulduğuna dair bir işaret yok.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>7 - Clarissa Eclipse</strong><span class="olbg-oran">12</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>10 - Outrace</strong><span class="olbg-oran">13</span></div>
+        <p class="olbg-yorum"><strong>TopTierTips</strong>: Bu pist ve mesafede kazanan bir at; son sefer 45 puanla kazandı ve 3 puan yükselmesine rağmen önceki kazanma puanı 58'in hâlâ altında. Önde koşma tarzı burada işine yarayabilir, ancak 11. start ve liderlik yarışı endişe kaynağı. Değer açısından dört yer önemli.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>3 - Man Is King</strong><span class="olbg-oran">17</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>5 - Wadacre Geisha</strong><span class="olbg-oran">19</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>11 - Port Noir</strong><span class="olbg-oran">29</span></div>
+        <p class="olbg-yorum"><strong>ClipperBK</strong>: Port Noir bu yılın başlarında sentetik pistte dört kez kazandı; ikisi burada Wolverhampton'da, sonuncusu 53 puanla. Geçen sefer 48 puanla koştu ve yorulmadan önce kısa bir ilerleme yaptı; yani daha yüksek puanlardan da kazanmış.</p>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>2 - Aneirin's Sword</strong><span class="olbg-oran">34</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>6 - Init Together</strong><span class="olbg-oran">41</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+      <div class="olbg-at">
+        <div class="olbg-head"><strong>12 - Mali Star</strong><span class="olbg-oran">41</span></div>
+        <div class="olbg-bos"></div>
+      </div>
+    </div>
+  </section>
+
+  <p class="src">Kaynaklar: Geegeez Summary (26.12.2026 Wolverhampton kartı); At The Races kartı, 1-2-3, Expert View ve doğrudan pacechart; Oddschecker yarış sayfaları ve Most Popular Bets; OLBG doğrudan UK/Wolverhampton event_id sayfaları. TJK yalnızca kart kapsamı ve TSİ saatleri için kullanıldı. Bu sayfa yalnızca analiz amaçlıdır.</p>
+</div>
+</body>
+</html>
