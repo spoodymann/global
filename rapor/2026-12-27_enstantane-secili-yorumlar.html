@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+
+<style data-sp-gate>
+html.sp-locked body > *:not(#sp-gate){display:none!important}
+#sp-gate{position:fixed;inset:0;z-index:2147483647;background:var(--color-ink);display:flex;align-items:center;justify-content:center;padding:20px;color:var(--color-paper);font-family:var(--font-body)}
+.sp-kart{background:var(--color-sheet);border-top:var(--rule-bar) solid var(--color-accent);max-width:420px;width:100%;padding:var(--space-xl);color:var(--color-ink)}
+.sp-kart h1{margin:0 0 var(--space-xs);font-family:var(--font-display);font-size:var(--text-2xl);font-weight:600;letter-spacing:-0.02em;line-height:1}
+.sp-kart h1 span{color:var(--color-muted)}
+.sp-kart p{color:var(--color-muted);font-size:var(--text-sm);margin:0 0 var(--space-md)}
+.sp-kart input{width:100%;box-sizing:border-box;min-height:48px;padding:0 var(--space-md);border:var(--rule-hair) solid var(--color-muted);border-radius:0;background:var(--color-paper);color:var(--color-ink);font:400 var(--text-md)/1.4 var(--font-body)}
+.sp-kart button{margin-top:var(--space-sm);width:100%;min-height:48px;border:var(--rule-hair) solid var(--color-accent);border-radius:2px;background:var(--color-accent);color:var(--color-accent-ink);font:500 var(--text-md)/1 var(--font-display);cursor:pointer}
+.sp-kart button:hover{background:var(--color-accent-2)}
+#sp-hata{color:var(--color-error);height:16px;margin:var(--space-xs) 0 0!important;font-size:var(--text-sm)!important}
+</style>
+<script>
+(function(){
+  var TUZ='spoodyman-global-2026', OZET='6fe2b7e9b97b78674567d9f3f2bd0b3c0a7035515feffd36903261b03e6b5fcf', COOKIE='spoody_global';
+  var PATH = location.pathname.indexOf('/global/') === 0 ? '/global/' : '/';
+  function ozet(s){
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(TUZ + s))
+      .then(function(b){
+        return Array.prototype.map.call(new Uint8Array(b), function(x){
+          return ('0' + x.toString(16)).slice(-2);
+        }).join('');
+      });
+  }
+  function girisli(){
+    return document.cookie.split('; ').some(function(c){ return c === COOKIE + '=' + OZET; });
+  }
+  function ga(){
+    if(window.__sp_ga) return;
+    window.__sp_ga = 1;
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', 'G-N0CWBQ8K4X');
+    var s = document.createElement('script');
+    s.async = 1;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-N0CWBQ8K4X';
+    document.head.appendChild(s);
+  }
+  function ac(){
+    document.documentElement.classList.remove('sp-locked');
+    var g = document.getElementById('sp-gate');
+    if(g) g.remove();
+    ga();
+  }
+  if(girisli()){ ac(); return; }
+  document.documentElement.classList.add('sp-locked');
+  document.addEventListener('DOMContentLoaded', function(){
+    if(document.getElementById('sp-gate')) return;
+    var d = document.createElement('div');
+    d.id = 'sp-gate';
+    d.innerHTML = '<div class="sp-kart"><h1>SPOODYMAN <span>GLOBAL</span></h1>' +
+      '<p>Raporları görüntülemek için şifre girin.</p>' +
+      '<form id="sp-form"><input id="sp-sifre" type="password" autocomplete="current-password" placeholder="Şifre" required>' +
+      '<button type="submit">Giriş</button></form><p id="sp-hata"></p></div>';
+    document.body.appendChild(d);
+    document.getElementById('sp-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      ozet(document.getElementById('sp-sifre').value).then(function(h){
+        if(h === OZET){
+          document.cookie = COOKIE + '=' + OZET + '; path=' + PATH + '; max-age=315360000; SameSite=Lax; Secure';
+          ac();
+        } else {
+          document.getElementById('sp-hata').textContent = 'Şifre hatalı.';
+        }
+      });
+    });
+  });
+})();
+</script>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Enstantane — Seçili Yorumlar — 27 Aralık 2026 | Spoodyman Global</title>
+<style>
+:root{--bg:#08131f;--card:#0e1f31;--card2:#0a1929;--line:#1c3a55;--tx:#e9f1f7;--dim:#8fa8bd;--acc:#19d3c5;--gold:#f0b429}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.7 -apple-system,Segoe UI,Roboto,Arial,sans-serif;padding:26px 16px 40px}
+.kap{max-width:1000px;margin:0 auto}
+h1{font-size:26px;line-height:1.2;margin:0 0 4px}
+.alt{color:var(--dim);font-size:14px;margin:0 0 8px}
+.giris{color:#b9c9d9;font-size:15px;margin:12px 0 26px;border-left:3px solid var(--acc);padding-left:12px}
+.madde{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:14px}
+.ust{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;color:var(--dim)}
+.pist{color:var(--acc);font-weight:700;font-size:13px;letter-spacing:.02em}
+.tag{border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:12px;color:var(--dim)}
+.best{color:#08131f;background:var(--gold);border-radius:999px;padding:2px 10px;font-size:11px;font-weight:700}
+.at{font-size:19px;font-weight:700;margin:8px 0 2px}
+.at .no{color:var(--gold);margin-right:4px}
+.analist{color:var(--dim);font-size:13px;margin:0}
+.neden{margin:12px 0 0;font-size:14.5px;color:#cfe0ee}
+.neden b{color:var(--acc)}
+blockquote{margin:10px 0 0;padding:11px 14px;border-left:3px solid var(--acc);background:var(--card2);border-radius:0 8px 8px 0;color:#dbe8f3;font-size:15px}
+details{margin-top:10px}
+summary{cursor:pointer;color:var(--dim);font-size:13px}
+details p{margin:8px 0 0;font-size:14.5px;color:#c9d9e7}
+.kaynak{margin-top:10px;font-size:12px;color:var(--dim)}
+a{color:var(--acc)}
+.dikkat{color:#ff5f6d;font-weight:700}
+footer{margin-top:30px;color:var(--dim);font-size:12px;border-top:1px solid var(--line);padding-top:12px}
+</style></head>
+<body>
+<div class="kap">
+  <h1>Enstantane — Seçili Yorumlar — 27 Aralık 2026</h1>
+  <p class="alt">Enstantane raporları · DRF yorumları arasından seçilenler</p>
+  <p class="giris">27 Aralık 2026 enstantane raporlarındaki DRF yorumları arasından seçilen, hikâyesi güçlü ve ikna edici bulunan yorumlar; her biri atın neden öne çıktığını anlatan bir gerekçeyle.</p>
+<article class="madde">
+  <div class="ust"><span class="pist">Belmont Park</span><span>8. Koşu · 23:09</span><span class="best">EN İYİ BAHİS</span><span class="tag">ALLOWANCE OPTIONAL CLAIMING $110,000</span></div>
+  <h2 class="at"><span class="no">4</span> - BITE AND STRIKE</h2>
+  <p class="analist">DRF analisti: David Aragona</p>
+  <p class="neden"><b>Neden öne çıktı:</b> Satın alma + sentetik uyumu; &#x27;bu rekabetçi grupta biraz gözden kaçabilir&#x27; diyen net bir hikâye. Analistin en iyi bahsi.</p>
+  <blockquote>Linda Rice onu ilkbaharda satın aldığında, kışın sentetik yarışları için uygun bir at olabileceğini düşündüğünü tahmin ediyorum... Bu yüzeye iyi uyum sağlamalı ve bu rekabetçi grupta biraz gözden kaçabilir.</blockquote>
+  <details><summary>Yorumun tamamı</summary><p>Linda Rice onu ilkbaharda satın aldığında, kışın sentetik yarışları için uygun bir at olabileceğini düşündüğünü tahmin ediyorum. Ocak ayında Gulfstream&#x27;deki tek sentetik startında göründüğünden daha iyi koştu ve o zamandan beri Linda için iyi bir sprintere dönüştü. Formu sonbahara doğru biraz düştü; ancak bunlardan biri stake denemesiydi ve geçen sefer sevmediği anlaşılan ıslak bir çim pistine denk geldi. Bu yüzeye iyi uyum sağlamalı ve bu rekabetçi grupta biraz gözden kaçabilir.</p></details>
+  <p class="kaynak"><a href="rapor/2026-12-27_belmont-park_1-8.html">Kaynak rapor: Belmont Park, 8. Koşu</a></p>
+</article>
+<article class="madde">
+  <div class="ust"><span class="pist">Santa Anita</span><span>9. Koşu · 03:01</span><span class="tag">analist seçimi</span><span class="tag">MAIDEN SPECIAL WEIGHT</span></div>
+  <h2 class="at"><span class="no">7</span> - TRUTH OR DARE</h2>
+  <p class="analist">DRF analisti: Steve Andersen</p>
+  <p class="neden"><b>Neden öne çıktı:</b> Sahiplik/antrenör değişimi ve anne hattı — tam bir nakil hikâyesi; yorum, yedek listeden girmesi hâlinde yeni sahibiyle daha iyi olabileceğini söylüyor.</p>
+  <blockquote>Truth or Dare eylül koşusundan sonra sahip değiştirdi: Coolmore sendikasından Baffert ve George Jacobs&#x27;a geçti. Truth or Dare, 2020&#x27;nin şampiyon dişi sprinteri Gamine&#x27;in yavrusudur.</blockquote>
+  <details><summary>Yorumun tamamı</summary><p>Eylül başında Del Mar&#x27;da bir millik ilk galibiyet koşusunda altıncı olduğundan beri ilk kez start alıyor. Truth or Dare ekim başında kısırlaştırıldı ve kasım başında çalışmalara döndü. Yazın hız göstermişti ama sekiz atlık bu kadroda 7 numaralı kapıdan aynı şeyi yapmayabilir. O konumdan lideri takip eden bir at olarak daha etkili olabilir. İlginç olarak Truth or Dare eylül koşusundan sonra sahip değiştirdi: Coolmore sendikasından Baffert ve George Jacobs&#x27;a geçti. Truth or Dare, 2020&#x27;nin şampiyon dişi sprinteri Gamine&#x27;in yavrusudur.</p></details>
+  <p class="kaynak"><a href="rapor/2026-12-27_santa-anita_1-8.html">Kaynak rapor: Santa Anita, 9. Koşu</a></p>
+</article>
+<article class="madde">
+  <div class="ust"><span class="pist">Belmont Park</span><span>4. Koşu · 21:08</span><span class="tag">analist seçimi</span><span class="tag">CLAIMING $17,500</span></div>
+  <h2 class="at"><span class="no">11</span> - LAUREL VALLEY</h2>
+  <p class="analist">DRF analisti: David Aragona</p>
+  <p class="neden"><b>Neden öne çıktı:</b> Sınıf düşüşü + tercih ettiği mesafe + yüzey uyumu; &#x27;oldukça açık&#x27; diyen kararlı ton.</p>
+  <blockquote>Şimdi önemli ölçüde sınıf düşüyor ve tercih ettiği mesafeye dönüyor; sentetiği kaldıracak iyi bir aday gibi görünüyor ve tercih etmek oldukça açık.</blockquote>
+  <details><summary>Yorumun tamamı</summary><p>Kasımdaki dönüş koşusuna ihtiyacı vardı ve zaten gerçek bir sprint atı değil. En azından yorulmadan önce biraz hız göstermesi cesaret verici. Şimdi önemli ölçüde sınıf düşüyor ve tercih ettiği mesafeye dönüyor; sentetiği kaldıracak iyi bir aday gibi görünüyor ve tercih etmek oldukça açık.</p></details>
+  <p class="kaynak"><a href="rapor/2026-12-27_belmont-park_1-8.html">Kaynak rapor: Belmont Park, 4. Koşu</a></p>
+</article>
+<article class="madde">
+  <div class="ust"><span class="pist">Belmont Park</span><span>7. Koşu · 22:38</span><span class="tag">analist seçimi</span><span class="tag">CLAIMING $40,000</span></div>
+  <h2 class="at"><span class="no">8</span> - ILENAS KAZ WAY</h2>
+  <p class="analist">DRF analisti: David Aragona</p>
+  <p class="neden"><b>Neden öne çıktı:</b> Antrenör istatistiği + genetik + koşu stili: &#x27;bu ilk Tapeta galibiyetini getirmeye en uygun kısrak&#x27; diyor.</p>
+  <blockquote>Bu yüzeyde hâlâ ilk galibiyetini arayan tehlikeli bir antrenörle koşuyor; ancak bu ilk Tapeta galibiyetini getirmeye en uygun kısrak bu gibi görünüyor. Sentetik sprintte %27 kazandıran Charlatan&#x27;ın kızı olarak bu yüzeyi sorunsuz kaldırması gerekir.</blockquote>
+  <details><summary>Yorumun tamamı</summary><p>Bu yüzeyde hâlâ ilk galibiyetini arayan tehlikeli bir antrenörle koşuyor; ancak bu ilk Tapeta galibiyetini getirmeye en uygun kısrak bu gibi görünüyor. Çimde biraz tutarsız oldu ama geçen sefer uzun mesafeyi hiç istemedi; iki koşu önceki galibiyetinde ise etkileyiciydi. Geride tutulup sonlarda güçlü bir atak yaptığında en iyi koşuyor ve Dylan&#x27;ın da onu öyle bineceği tahmin ediliyor. Sentetik sprintte %27 kazandıran Charlatan&#x27;ın kızı olarak bu yüzeyi sorunsuz kaldırması gerekir.</p></details>
+  <p class="kaynak"><a href="rapor/2026-12-27_belmont-park_1-8.html">Kaynak rapor: Belmont Park, 7. Koşu</a></p>
+</article>
+<article class="madde">
+  <div class="ust"><span class="pist">Fair Grounds</span><span>5. Koşu · 23:45</span><span class="best">EN İYİ BAHİS</span><span class="tag">STARTER ALLOWANCE $30,000</span></div>
+  <h2 class="at"><span class="no">7</span> - AWESOME RUTA</h2>
+  <p class="analist">DRF analisti: Marcus Hersh</p>
+  <p class="neden"><b>Neden öne çıktı:</b> Analistin kendi hatasını itiraf edip atı yeniden keşfetmesi; samimi ve ikna edici. Analistin en iyi bahsi.</p>
+  <blockquote>Aptallık bende; bu atın çimde de en az kumdaki kadar iyi olabileceğini unutmuşum... neredeyse dört aylık aradan ilk dönüşünde bir N2X allowance kazandı ve bunu alışılmış koşu stilini değiştirip dokuz atlık kadroda sekizinci sıraya gerileyerek yaptı.</blockquote>
+  <details><summary>Yorumun tamamı</summary><p>Aptallık bende; bu atın çimde de en az kumdaki kadar iyi olabileceğini unutmuşum ve 26 Kasım&#x27;daki dönüş galibiyetinde çok makul 2.90-1 oranında onu gözden kaçırmışım. N2X allowance sınıfı için zayıf bir koşuydu; ancak neredeyse dört aylık aradan ilk dönüşünde bir N2X allowance kazandı ve bunu alışılmış koşu stilini belirgin biçimde değiştirip dokuz atlık kadroda sekizinci sıraya gerileyerek yaptı. Böyle koşabildiğini bilmek iyi, çünkü burada kayıtlı çok fazla hız var.</p></details>
+  <p class="kaynak"><a href="rapor/2026-12-27_fair-grounds_1-8.html">Kaynak rapor: Fair Grounds, 5. Koşu</a></p>
+</article>
+<article class="madde">
+  <div class="ust"><span class="pist">Fair Grounds</span><span>6. Koşu · 00:15</span><span class="tag">analist seçimi</span><span class="tag">CLAIMING $20,000 - $15,000</span></div>
+  <h2 class="at"><span class="no">2</span> - MESCAT</h2>
+  <p class="analist">DRF analisti: Marcus Hersh</p>
+  <p class="neden"><b>Neden öne çıktı:</b> Çalışma verisi + antrenörün Delta dönüş alışkanlığı: veriyle konuşan bir yorum.</p>
+  <blockquote>18 Aralık&#x27;ta starttan yapılan yarım millik çalışma, o sabah 65 çalışma arasında en hızlısı, sayfadan adeta fışkırıyor. Antrenör W.B. Calhoun, Fair Grounds için bir yer hedeflerken atlara sıklıkla Delta&#x27;da dönüş koşusu &#x27;verir&#x27;; bunu burada da görüyor olabiliriz.</blockquote>
+  <details><summary>Yorumun tamamı</summary><p>Antrenör A. Claire eylül, ekim ve kasım aylarında yalnızca altı at çıkarmıştı; bu, onun alışılmış faaliyetine göre az. Ancak bu kartta ahırına yeni katılan iki atla yeniden sahalarda. Satın alındıktan sonra sınıfta küçük bir basamak yükselen 3 yaşındaki bu kısrağın bir koşusu var: bu 6 furlongluk mesafedeki yaş sınırlı IND N1X. Bu da onun &#x27;yeterince hızlı&#x27; olduğunu gösteriyor. Video olmaması yazık, çünkü 18 Aralık&#x27;ta starttan yapılan yarım millik çalışma, o sabah 65 çalışma arasında en hızlısı, sayfadan adeta fışkırıyor. Antrenör W.B. Calhoun, Fair Grounds için bir yer hedeflerken atlara sıklıkla Delta&#x27;da dönüş koşusu &#x27;verir&#x27;; bunu burada da görüyor olabiliriz.</p></details>
+  <p class="kaynak"><a href="rapor/2026-12-27_fair-grounds_1-8.html">Kaynak rapor: Fair Grounds, 6. Koşu</a></p>
+</article>
+<article class="madde">
+  <div class="ust"><span class="pist">Laurel Park</span><span>8. Koşu · 23:17</span><span class="tag">analist seçimi</span><span class="tag">ALLOWANCE</span></div>
+  <h2 class="at"><span class="no">1</span> - BIKER BALEY</h2>
+  <p class="analist">DRF analisti: Art Gropper</p>
+  <p class="neden"><b>Neden öne çıktı:</b> Form teyidi (üçüncü bitiren sonraki startında 80 Beyer&#x27;le kazandı) + iç kulvar istatistiği; rakamla ikna eden yorum.</p>
+  <blockquote>İlk galibiyetini aldığı mesafeye yeniden kısalan ve o gün 15 boydan fazla farkla kazanan atı yakalamaya çalışın... bu toplantıda kum sprintlerinde iç kulvar altın gibi: 197 koşuda 45 galibiyet (%23).</blockquote>
+  <details><summary>Yorumun tamamı</summary><p>İlk galibiyetini aldığı mesafeye yeniden kısalan ve o gün 15 boydan fazla farkla kazanan atı yakalamaya çalışın. Geçen sefer 3-5 favorisi olarak liderliği kaybedip yenildi; ancak üçüncü bitireni yenmişti ve o at sonraki koşusunda Laurel Park&#x27;ta 80 Beyer&#x27;le kazandı, bu da tabloyu çok daha iyi gösteriyor. Üst üste ikinci startında yine 1 numaralı kapıyı alıyor; bu toplantıda kum sprintlerinde iç kulvar altın gibi: 197 koşuda 45 galibiyet (%23).</p></details>
+  <p class="kaynak"><a href="rapor/2026-12-27_laurel-park_1-8.html">Kaynak rapor: Laurel Park, 8. Koşu</a></p>
+</article>
+<article class="madde">
+  <div class="ust"><span class="pist">Laurel Park</span><span>9. Koşu · 23:46</span><span class="tag">analist seçimi</span><span class="tag">ALLOWANCE OPTIONAL CLAIMING $55,000 - $44,000</span></div>
+  <h2 class="at"><span class="no">7</span> - PREACHA MEYERS</h2>
+  <p class="analist">DRF analisti: Art Gropper</p>
+  <p class="neden"><b>Neden öne çıktı:</b> Mesafe profili (4-2-2-0) + formu güçlenen koşu (franked) kanıtı; toplantının lider antrenörü Ness için.</p>
+  <blockquote>Son koşusunda 7 furlongda kadroyla paylaştığı en iyi Beyer performansıyla daha fazla mesafe istediği açıktı; bugün kariyerinde başarılı olduğu 8.5 furlongluk dayanıklılık sınavına dönüyor (4-2-2-0). İki koşu önceki galibiyeti, ikinci bitiren sonraki iki startını kazandığından beri çok daha iyi görünüyor.</blockquote>
+  <details><summary>Yorumun tamamı</summary><p>Son koşusunda 7 furlongda kadroyla paylaştığı en iyi Beyer performansıyla daha fazla mesafe istediği açıktı; bugün kariyerinde başarılı olduğu 8.5 furlongluk dayanıklılık sınavına dönüyor (4-2-2-0). Bu, toplantının lider antrenörü Ness için harika bir toplantıyı taçlandırır. İki koşu önceki galibiyeti, ikinci bitiren sonraki iki startını (86-83 Beyer&#x27;lerle), biri Park&#x27;taki 75 bin dolarlık stake zaferi olmak üzere kazandığından beri çok daha iyi görünüyor.</p></details>
+  <p class="kaynak"><a href="rapor/2026-12-27_laurel-park_1-8.html">Kaynak rapor: Laurel Park, 9. Koşu</a></p>
+</article>
+<article class="madde">
+  <div class="ust"><span class="pist">Gulfstream Park</span><span>6. Koşu · 22:51</span><span class="tag">analist seçimi</span><span class="tag">CLAIMING $10,000 - $8,000</span></div>
+  <h2 class="at"><span class="no">4</span> - MINE STRIKE</h2>
+  <p class="analist">DRF analisti: Mike Welsch</p>
+  <p class="neden"><b>Neden öne çıktı:</b> Sınıf düşüşü + patlama: önceki en iyi Beyer&#x27;inden 46 puan yüksek derece ve favoriyi kolayca yenmesi.</p>
+  <blockquote>Büyük bir çıkış yaptı; bu satılık etiketi için sınıf düşüşüyle aradan sonraki ikinci koşusunda, önceki en iyi Beyer&#x27;inden 46 puan yüksek bir derece yaptı. Bu süreçte favori 1 - Miss Valentina&#x27;yı kolayca yendi.</blockquote>
+  <details><summary>Yorumun tamamı</summary><p>Büyük bir çıkış yaptı; bu satılık etiketi için sınıf düşüşüyle aradan sonraki ikinci koşusunda, önceki en iyi Beyer&#x27;inden 46 puan yüksek bir derece yaptı. Bu süreçte favori 1 - Miss Valentina&#x27;yı kolayca yendi. Bir basamak yükseliyor ama dört haftalık aradan sonra son koşusunu tekrarlayabilirse bir kez daha kazanabilir gibi görünüyor.</p></details>
+  <p class="kaynak"><a href="rapor/2026-12-27_gulfstream_1-8.html">Kaynak rapor: Gulfstream Park, 6. Koşu</a></p>
+</article>
+<article class="madde">
+  <div class="ust"><span class="pist">Oaklawn Park</span><span>4. Koşu · 22:58</span><span class="best">EN İYİ BAHİS</span><span class="tag">STARTER ALLOWANCE $25,000</span></div>
+  <h2 class="at"><span class="no">5</span> - RUNAMILEINMYSHOES</h2>
+  <p class="analist">DRF analisti: Patrick Moquin</p>
+  <p class="neden"><b>Neden öne çıktı:</b> Üst sınıfta oranını aşan performans + seviye düşüşü; analistin en iyi bahsi.</p>
+  <blockquote>Geçen sefer Del Mar&#x27;da Grade 3 seviyesinde oranını aşan bir koşuyla açık ara öne çıkıyor; o kalabalık kadroda erken liderliği almış ve 78 Beyer&#x27;le dördüncü olacak kadar iyi dayanmıştı. Oaklawn&#x27;a dönüşünde ideal bir yere denk gelmiş gibi görünüyor.</blockquote>
+  <details><summary>Yorumun tamamı</summary><p>Geçen sefer Del Mar&#x27;da Grade 3 seviyesinde oranını aşan bir koşuyla açık ara öne çıkıyor; o kalabalık kadroda erken liderliği almış ve 78 Beyer&#x27;le dördüncü olacak kadar iyi dayanmıştı. Miller için allowance seviyesindeki son iki startını kazanmıştı ve Oaklawn&#x27;a dönüşünde ideal bir yere denk gelmiş gibi görünüyor; bu koşu onun için bir ısınma olacak.</p></details>
+  <p class="kaynak"><a href="rapor/2026-12-27_oaklawn-park_1-8.html">Kaynak rapor: Oaklawn Park, 4. Koşu</a></p>
+</article>
+  <footer>Kaynak: günün enstantane raporlarındaki DRF analist yorumları. Seçimler editöryeldir; bilgilendirme amaçlıdır, bahis önerisi içermez.</footer>
+</div>
+</body></html>

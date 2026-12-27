@@ -114,6 +114,7 @@ PISTLER = [
     ("southwell", "İNGİLTERE", "Southwell", 0, "uk"),
     ("newcastle", "İNGİLTERE", "Newcastle", 0, "uk"),
     ("wolverhampton", "İNGİLTERE", "Wolverhampton", 0, "uk"),
+    ("enstantane-secili-yorumlar", "ABD", "Enstantane Seçili Yorumlar", 1, "secili"),
     ("belmont-park", "ABD", "Belmont Park", 1, "abd"),
     ("charles-town", "ABD", "Charles Town", 1, "abd"),
     ("del-mar", "ABD", "Del Mar", 1, "abd"),
@@ -134,6 +135,7 @@ ACIKLAMA = {
     "abd": "Enstantane kart: M/L ve canlı oranlar, E hız figürleri, Beyer son 3, DRF seçim/yorum, sınıf ve claim/purse hareketi.",
     "fr": "Canalturf / ZEturf / Equidia yorumları, banko ve Oddschecker oran tablosu.",
     "sinyal": "Türkiye programı için değişen antrenör ve başarılı jokey tercihi sinyalleri; jokeylerin toplam ve 14/30/90 günlük galibiyet sayıları.",
+    "secili": "Enstantane raporlarındaki DRF yorumları arasından seçilen, hikâyesi güçlü ve ikna edici yorumlar.",
 }
 
 ULKE_SIRASI = {"TÜRKİYE": -1, "İNGİLTERE": 0, "ABD": 1, "KANADA": 2, "FRANSA": 3}
