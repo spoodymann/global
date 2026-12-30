@@ -110,6 +110,16 @@ AYLAR = {
 # slug öneki -> (ülke, pist adı, sıralama, rapor türü)
 PISTLER = [
     ("degisen-antrenor-jokey-tercihi", "TÜRKİYE", "Değişen Antrenör ve Jokey Tercihi", -1, "sinyal"),
+    ("adana-spoody", "TÜRKİYE", "Adana Spoody Figürü", -1, "spoody"),
+    ("ankara-spoody", "TÜRKİYE", "Ankara Spoody Figürü", -1, "spoody"),
+    ("antalya-spoody", "TÜRKİYE", "Antalya Spoody Figürü", -1, "spoody"),
+    ("bursa-spoody", "TÜRKİYE", "Bursa Spoody Figürü", -1, "spoody"),
+    ("diyarbakir-spoody", "TÜRKİYE", "Diyarbakır Spoody Figürü", -1, "spoody"),
+    ("elazig-spoody", "TÜRKİYE", "Elazığ Spoody Figürü", -1, "spoody"),
+    ("istanbul-spoody", "TÜRKİYE", "İstanbul Spoody Figürü", -1, "spoody"),
+    ("izmir-spoody", "TÜRKİYE", "İzmir Spoody Figürü", -1, "spoody"),
+    ("kocaeli-spoody", "TÜRKİYE", "Kocaeli Spoody Figürü", -1, "spoody"),
+    ("sanliurfa-spoody", "TÜRKİYE", "Şanlıurfa Spoody Figürü", -1, "spoody"),
     ("chelmsford", "İNGİLTERE", "Chelmsford City", 0, "uk"),
     ("southwell", "İNGİLTERE", "Southwell", 0, "uk"),
     ("newcastle", "İNGİLTERE", "Newcastle", 0, "uk"),
@@ -134,6 +144,7 @@ ACIKLAMA = {
     "uk": "Geegeez özeti, ATR Expert View ve 1-2-3, ATR pacechart wire adayı, Oddschecker oranları ve OLBG at yorumları.",
     "abd": "Enstantane kart: M/L ve canlı oranlar, E hız figürleri, Beyer son 3, DRF seçim/yorum, sınıf ve claim/purse hareketi.",
     "fr": "Canalturf / ZEturf / Equidia yorumları, banko ve Oddschecker oran tablosu.",
+    "spoody": "Eski ve yeni sistem yan yana: erken hız, kapanış hızı, genel hız ve son 5 Spoody figürü.",
     "sinyal": "Türkiye programı için değişen antrenör ve başarılı jokey tercihi sinyalleri; jokeylerin toplam ve 14/30/90 günlük galibiyet sayıları.",
     "secili": "Enstantane raporlarındaki DRF yorumları arasından seçilen, hikâyesi güçlü ve ikna edici yorumlar.",
 }
