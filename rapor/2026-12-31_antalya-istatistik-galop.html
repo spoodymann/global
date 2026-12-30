@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+
+<style data-sp-gate>
+html.sp-locked body > *:not(#sp-gate){display:none!important}
+#sp-gate{position:fixed;inset:0;z-index:2147483647;background:var(--color-ink);display:flex;align-items:center;justify-content:center;padding:20px;color:var(--color-paper);font-family:var(--font-body)}
+.sp-kart{background:var(--color-sheet);border-top:var(--rule-bar) solid var(--color-accent);max-width:420px;width:100%;padding:var(--space-xl);color:var(--color-ink)}
+.sp-kart h1{margin:0 0 var(--space-xs);font-family:var(--font-display);font-size:var(--text-2xl);font-weight:600;letter-spacing:-0.02em;line-height:1}
+.sp-kart h1 span{color:var(--color-muted)}
+.sp-kart p{color:var(--color-muted);font-size:var(--text-sm);margin:0 0 var(--space-md)}
+.sp-kart input{width:100%;box-sizing:border-box;min-height:48px;padding:0 var(--space-md);border:var(--rule-hair) solid var(--color-muted);border-radius:0;background:var(--color-paper);color:var(--color-ink);font:400 var(--text-md)/1.4 var(--font-body)}
+.sp-kart button{margin-top:var(--space-sm);width:100%;min-height:48px;border:var(--rule-hair) solid var(--color-accent);border-radius:2px;background:var(--color-accent);color:var(--color-accent-ink);font:500 var(--text-md)/1 var(--font-display);cursor:pointer}
+.sp-kart button:hover{background:var(--color-accent-2)}
+#sp-hata{color:var(--color-error);height:16px;margin:var(--space-xs) 0 0!important;font-size:var(--text-sm)!important}
+</style>
+<script>
+(function(){
+  var TUZ='spoodyman-global-2026', OZET='6fe2b7e9b97b78674567d9f3f2bd0b3c0a7035515feffd36903261b03e6b5fcf', COOKIE='spoody_global';
+  var PATH = location.pathname.indexOf('/global/') === 0 ? '/global/' : '/';
+  function ozet(s){
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(TUZ + s))
+      .then(function(b){
+        return Array.prototype.map.call(new Uint8Array(b), function(x){
+          return ('0' + x.toString(16)).slice(-2);
+        }).join('');
+      });
+  }
+  function girisli(){
+    return document.cookie.split('; ').some(function(c){ return c === COOKIE + '=' + OZET; });
+  }
+  function ga(){
+    if(window.__sp_ga) return;
+    window.__sp_ga = 1;
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', 'G-N0CWBQ8K4X');
+    var s = document.createElement('script');
+    s.async = 1;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-N0CWBQ8K4X';
+    document.head.appendChild(s);
+  }
+  function ac(){
+    document.documentElement.classList.remove('sp-locked');
+    var g = document.getElementById('sp-gate');
+    if(g) g.remove();
+    ga();
+  }
+  if(girisli()){ ac(); return; }
+  document.documentElement.classList.add('sp-locked');
+  document.addEventListener('DOMContentLoaded', function(){
+    if(document.getElementById('sp-gate')) return;
+    var d = document.createElement('div');
+    d.id = 'sp-gate';
+    d.innerHTML = '<div class="sp-kart"><h1>SPOODYMAN <span>GLOBAL</span></h1>' +
+      '<p>Raporları görüntülemek için şifre girin.</p>' +
+      '<form id="sp-form"><input id="sp-sifre" type="password" autocomplete="current-password" placeholder="Şifre" required>' +
+      '<button type="submit">Giriş</button></form><p id="sp-hata"></p></div>';
+    document.body.appendChild(d);
+    document.getElementById('sp-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      ozet(document.getElementById('sp-sifre').value).then(function(h){
+        if(h === OZET){
+          document.cookie = COOKIE + '=' + OZET + '; path=' + PATH + '; max-age=315360000; SameSite=Lax; Secure';
+          ac();
+        } else {
+          document.getElementById('sp-hata').textContent = 'Şifre hatalı.';
+        }
+      });
+    });
+  });
+})();
+</script>
+
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=10, user-scalable=yes">
+  <title>Antalya 31 Aralık 2026 istatistik ve galop | Spoodyman Global</title><style>:root{--color-ink:#17212b;--color-paper:#fff;--color-sheet:#fff;--color-accent:#0b6b53;--color-accent-2:#095943;--color-accent-ink:#fff;--color-muted:#5b6875;--color-error:#b60000;--rule-bar:4px;--rule-hair:1px;--space-xl:28px;--space-md:14px;--space-sm:10px;--space-xs:6px;--text-2xl:26px;--text-md:16px;--text-sm:14px;--font-body:Arial,sans-serif;--font-display:Arial,sans-serif}</style>
+  <style>
+    html, body {
+      touch-action: pan-x pan-y pinch-zoom;
+    }
+    body {
+      margin: 0;
+      background: #ffffff;
+      color: #1f2328;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.55;
+      font-size: 16px;
+      overflow-x: auto;
+      --report-zoom: 1;
+    }
+    .page {
+      zoom: var(--report-zoom);
+      width: 100%;
+      max-width: 100vw;
+      box-sizing: border-box;
+    }
+    @supports not (zoom: 1) {
+      .page {
+        transform: scale(var(--report-zoom));
+        transform-origin: top left;
+        width: calc(100% / var(--report-zoom));
+        max-width: none;
+      }
+    }
+    .zoom-bar {
+      position: fixed;
+      top: 8px;
+      right: 8px;
+      z-index: 200;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      background: #ffffff;
+      border: 1px solid #c9c9c9;
+      border-radius: 8px;
+      padding: 4px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, .18);
+    }
+    .zoom-bar button {
+      width: 38px;
+      height: 34px;
+      font-size: 18px;
+      font-weight: 700;
+      color: #111111;
+      border: 1px solid #c9c9c9;
+      background: #f6f6f6;
+      border-radius: 6px;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+    .zoom-bar button:active { background: #e0e0e0; }
+    .zoom-label {
+      min-width: 46px;
+      text-align: center;
+      font-size: 12px;
+      font-weight: 700;
+      color: #111111;
+    }
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 70px 18px 64px;
+    }
+    h1 { font-size: 26px; font-weight: 700; color: #111111; margin: 0 0 10px; }
+    h2 { font-size: 22px; font-weight: 700; color: #111111; margin: 34px 0 12px; }
+    h3 { font-size: 16px; font-weight: 700; color: #111111; margin: 22px 0 8px; }
+    p { margin: 6px 0; }
+    .section {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: #111111;
+      margin: 26px 0 8px;
+      text-transform: uppercase;
+    }
+    .note-title { font-size: 13px; font-weight: 700; color: #444444; margin: 30px 0 6px; }
+    .table-wrap { margin: 8px 0 24px; }
+    table { width: 100%; border-collapse: collapse; min-width: 560px; }
+    th {
+      text-align: left;
+      font-weight: 700;
+      color: #000000;
+      border-bottom: 2px solid #c9c9c9;
+      padding: 9px 12px;
+      font-size: 14px;
+      white-space: nowrap;
+    }
+    td {
+      border-bottom: 1px solid #ececec;
+      padding: 10px 12px;
+      font-size: 14px;
+      vertical-align: top;
+    }
+    strong { font-weight: 700; color: #000000; }
+    .sep { color: #9aa0a6; font-weight: 400; margin: 0 2px; }
+    .horse-block { margin: 12px 0 22px; }
+    .horse { font-weight: 700; color: #111111; font-size: 15px; margin-bottom: 4px; }
+    .horse-block p { margin: 2px 0; font-size: 14px; }
+    @media (max-width: 640px) {
+      body { font-size: 15px; }
+      h2 { font-size: 19px; }
+      td, th { padding: 8px 8px; font-size: 13px; }
+    }
+    .table-wrap.signal-table-wrap { overflow-x: visible; }
+    table.signal-table {
+      width: 100%;
+      min-width: 0;
+      table-layout: fixed;
+      font-size: clamp(0.62rem, 0.55vw + 0.5rem, 0.9rem);
+    }
+    table.signal-table th {
+      padding: 6px 5px;
+      font-size: clamp(0.6rem, 0.5vw + 0.48rem, 0.8125rem);
+      line-height: 1.2;
+      white-space: normal;
+      vertical-align: bottom;
+      overflow-wrap: anywhere;
+    }
+    table.signal-table td {
+      padding: 7px 5px;
+      line-height: 1.3;
+      overflow-wrap: anywhere;
+    }
+    table.signal-table th:nth-child(3),
+    table.signal-table td:nth-child(3) {
+      width: 7%;
+      text-align: center;
+    }
+    table.signal-table td:nth-child(3) strong {
+      font-variant-numeric: tabular-nums;
+    }
+    @media (max-width: 640px) {
+      table.signal-table { font-size: 0.68rem; }
+      table.signal-table th { font-size: 0.6rem; }
+      table.signal-table th, table.signal-table td { padding: 4px 3px; }
+      table.signal-table th:nth-child(3),
+      table.signal-table td:nth-child(3) { width: 9%; }
+    }
+  </style>
+</head>
+<body><div style="margin:0 0 10px;padding:8px 0 0 10px;font:13px Arial,sans-serif"><a href="../index.html" style="color:#1f4e9c;font-weight:700">Global Ana Sayfa</a> · <a href="../raporlar.html" style="color:#1f4e9c;font-weight:700">Raporlar</a></div>
+  <div class="zoom-bar">
+    <button type="button" onclick="setZoom(-0.15)" aria-label="Küçült">−</button>
+    <span class="zoom-label" id="zoomLabel">100%</span>
+    <button type="button" onclick="setZoom(0.15)" aria-label="Büyüt">+</button>
+    <button type="button" onclick="resetZoom()" aria-label="Sığdır">0</button>
+  </div>
+  <div class="page">
+  <main>
+<h1>Antalya 31 Aralık 2026 istatistik ve galop</h1>
+<p>Not: İstatistik verileri 01.06.2023 – 30.12.2026 tarih aralığını kapsar.</p>
+<p>Galop puanı: atın son <strong>10 gün</strong> içindeki son galobunun hızı. Irk, yaş, pist, hafta ve galop uzunluğu eşitlenir; 85 puan, galopların <strong>%85</strong>&#x27;inden hızlı demektir. 85 ve üstü &quot;çok hızlı&quot; yazılır. Kazanma şansı: soldaki galopsuz, sağdaki galop katılmış hesap; ikisinde de kilit yarış, sınıf, zemin, tempo, jokey ve antrenör bilgisi var.</p>
+<p>Mesafe geçiş istatistiği: Sprint ≤1400 m, Mesafe ≥1900 m (2 yaşlı atlarda ≥1600 m). Antrenör karnesi tüm pistlerdeki sprint↔mesafe geçişlerini kapsar.</p>
+<div class="section">SON TOPLANTILARDA ÖN GRUP</div>
+<p>Bir toplantının eğilimi sonraki güne neredeyse hiç taşınmıyor; pistin uzun dönem ortalamasını esas alın.</p><p>Referans yarış günü: <strong>2026-12-29</strong></p>
+<div class="table-wrap"><table><thead><tr><th>Pist</th><th>Koşu</th><th>Kazanan Ön Grup</th><th>İlk 3 Derecesinde Ön Grup</th><th>Pist Ortalaması</th><th>Hat Eğilimi</th></tr></thead><tbody><tr><td>KUM</td><td><strong>2</strong></td><td><strong>2/2 = %100.0</strong></td><td><strong>5/6 = %83.3</strong></td><td><strong>%57</strong> (519 koşu)</td><td>İç/dış hat dengeli</td></tr><tr><td>SENTETİK</td><td><strong>6</strong></td><td><strong>0/6 = %0.0</strong></td><td><strong>4/18 = %22.2</strong></td><td><strong>%42</strong> (781 koşu)</td><td>İç/dış hat dengeli</td></tr></tbody></table></div>
+<p>Son üç toplantı: <strong>2026-12-29 / 2026-12-24 / 2026-12-22</strong></p>
+<div class="table-wrap"><table><thead><tr><th>Pist</th><th>Koşu</th><th>Kazanan Ön Grup</th><th>İlk 3 Derecesinde Ön Grup</th><th>Pist Ortalaması</th><th>Hat Eğilimi</th></tr></thead><tbody><tr><td>KUM</td><td><strong>7</strong></td><td><strong>4/7 = %57.1</strong></td><td><strong>12/21 = %57.1</strong></td><td><strong>%57</strong> (519 koşu)</td><td>İç/dış hat dengeli</td></tr><tr><td>SENTETİK</td><td><strong>14</strong></td><td><strong>4/14 = %28.6</strong></td><td><strong>13/42 = %31.0</strong></td><td><strong>%42</strong> (781 koşu)</td><td>İç/dış hat dengeli</td></tr></tbody></table></div>
+<div class="section">GÖZDEN KAÇMASIN: SONUÇLARI KÖTÜ, GALOBU PARLAK</div>
+<p>Geçmişte bu tanıma uyan 605 atın <strong>%16,5</strong>&#x27;i, yani yaklaşık altıda biri kazandı. Kesin tahmin ya da bahis tavsiyesi değildir.</p>
+<div class="table-wrap"><table><thead><tr><th>Koşu</th><th>At</th><th>Son galop</th><th>Galop puanı</th><th>Kazanma şansı</th></tr></thead><tbody><tr><td>6</td><td><strong>3-ELLİBİR</strong></td><td>600: 0.36.00 / 400: 0.23.00, 29.12 Antalya sentetik</td><td><strong>97</strong></td><td><strong>%7</strong></td></tr></tbody></table></div>
+<h2>1. Koşu - 1500 m - SENTETİK - Maiden/Dişi</h2>
+<div class="section">GALOP</div>
+<div class="table-wrap"><table><thead><tr><th>At</th><th>Son galop</th><th>Galop puanı</th><th><strong>30 gün</strong></th><th>Kazanma şansı</th></tr></thead><tbody><tr><td>8-MISS NALÇAKAN (ilk kez)</td><td>1200: 1.15.00 / 1000: 1.02.00 / 400: 0.23.00, 27.12 Antalya sentetik</td><td><strong>92 çok hızlı</strong></td><td>8 galop</td><td><strong>%7</strong> → <strong>%16</strong></td></tr></tbody></table></div>
+<p>Diğerleri (puan): 10-STORM OF SARYA 59, 11-YILDIZLAR PRENSESİ 57, 5-ELİFCİM 56, 6-HEBUBA 51, 4-CLOVE 46, 9-QUEEN NİNA 25, 3-SHA CARRI 16, 7-MADDYCAN 12, 1-AURORA NOVA 7, 2-CARITA LINDA 6</p>
+<p><strong>Son 30 günde yalnız 1 galop:</strong> 3-SHA CARRI</p>
+<div class="section">61+ GÜN ARA VEREN AT</div>
+<div class="table-wrap"><table><thead><tr><th>At</th><th>Ara / Son Yarış</th><th>Ant 61+ Dönüş</th><th>2. Yarış</th></tr></thead><tbody><tr><td>7-MADDYCAN</td><td><strong>86 gün</strong>; 2026-10-06 KOCAELI S=2</td><td><strong>5/0 = %0.0</strong></td><td><strong>2/0 = %0.0</strong></td></tr></tbody></table></div>
+<div class="section">İLK DEFA KOŞAN AT - ANTRENÖR VE ANNE KARDEŞ İLK YARIŞI KAZANMA ORANLARI</div>
+<div class="table-wrap"><table><thead><tr><th>At</th><th>Antrenör İlk Koşan</th><th>Anne Kardeş İlk Yarış</th><th>Sonuçlar</th></tr></thead><tbody><tr><td>8-MISS NALÇAKAN</td><td><strong>26/7 = %26.9</strong> ▲ ilk koşanda başarılı</td><td><strong>2/0 = %0.0</strong></td><td><strong>(8-5)</strong></td></tr></tbody></table></div>
+<div class="section">GENEL J/A KOMBO İLK 5</div>
+<div class="table-wrap"><table><thead><tr><th>#</th><th>At</th><th>Jokey / Antrenör</th><th>J/A Kombo</th></tr></thead><tbody><tr><td>1</td><td>5-ELİFCİM</td><td>M.KAYA / F.DİZDAROĞLU</td><td><strong>17/5 = %29.4</strong></td></tr><tr><td>2</td><td>2-CARITA LINDA</td><td>M.S.ÇELİK / M.DOLAK</td><td><strong>111/25 = %22.5</strong></td></tr><tr><td>3</td><td>10-STORM OF SARYA</td><td>MÜS.ÇELİK / S.ALTUNBAŞ</td><td><strong>10/2 = %20.0</strong></td></tr><tr><td>4</td><td>1-AURORA NOVA</td><td>Ö.YILDIRIM / A.R.YILDIZ</td><td><strong>12/2 = %16.7</strong></td></tr><tr><td>5</td><td>8-MISS NALÇAKAN</td><td>A.KURŞUN / H.TURAN</td><td><strong>19/3 = %15.8</strong></td></tr></tbody></table></div>
+<h2>2. Koşu - 1400 m - KUM - ŞARTLI 4/DHÖW</h2>
+<div class="section">GALOP</div>
+<p>Diğerleri (puan): 11-BONJOUR AL HAYAT 52, 10-LAVİN FIRTINASI 43, 1-CİHANA BEDEL 39, 3-DERYADİL 37, 4-HADEHANIM 19, 6-SİNOPLU MERVE 14, 12-DAĞLIOĞLU 7</p>
+<p><strong>Son 10 günde galobu görünmeyen:</strong> 2-SUBİKE, 5-KULAGER, 7-AKLIMCAN, 8-ASIM EFE, 9-BARINBEY</p>
+<div class="section">61+ GÜN ARA VEREN AT</div>
+<div class="table-wrap"><table><thead><tr><th>At</th><th>Ara / Son Yarış</th><th>Ant 61+ Dönüş</th><th>2. Yarış</th></tr></thead><tbody><tr><td>4-HADEHANIM</td><td><strong>63 gün</strong>; 2026-10-29 ANKARA S=7</td><td><strong>10/0 = %0.0</strong></td><td><strong>9/0 = %0.0</strong></td></tr><tr><td>11-BONJOUR AL HAYAT</td><td><strong>225 gün</strong>; 2026-05-20 ISTANBUL S=9</td><td><strong>34/0 = %0.0</strong></td><td><strong>29/2 = %6.9</strong></td></tr><tr><td>12-DAĞLIOĞLU</td><td><strong>141 gün</strong>; 2026-08-12 ISTANBUL S=9</td><td><strong>6/0 = %0.0</strong></td><td><strong>3/1 = %33.3</strong></td></tr></tbody></table></div>
+<div class="section">İLK BULUŞAN JOKEY / ANTRENÖR (BİLGİ, OLUMLU İŞARET DEĞİL)</div>
+<div class="table-wrap"><table><thead><tr><th>At</th><th>Jokey / Antrenör</th><th>J/A Geçmişi</th><th>Jokey Genel</th></tr></thead><tbody><tr><td>1-CİHANA BEDEL</td><td>M.KAYA / ÇET.ARSLAN</td><td><strong>2/0 = %0.0</strong></td><td><strong>3838/624 = %16.3</strong></td></tr><tr><td>7-AKLIMCAN</td><td>M.S.ÇELİK / M.CAN</td><td><strong>0/0 = veri yok</strong></td><td><strong>3354/576 = %17.2</strong></td></tr></tbody></table></div>
+<div class="section">GENEL J/A KOMBO İLK 5</div>
+<div class="table-wrap"><table><thead><tr><th>#</th><th>At</th><th>Jokey / Antrenör</th><th>J/A Kombo</th></tr></thead><tbody><tr><td>1</td><td>6-SİNOPLU MERVE</td><td>A.KURŞUN / M.ÖZGÜL</td><td><strong>3/1 = %33.3</strong> (az örnek)</td></tr><tr><td>2</td><td>2-SUBİKE</td><td>B.AKÇAY / HAS.ALTUNBAŞ</td><td><strong>45/7 = %15.6</strong></td></tr><tr><td>3</td><td>8-ASIM EFE</td><td>A.VURAL AP / F.DİZDAROĞLU</td><td><strong>7/1 = %14.3</strong> (az örnek)</td></tr><tr><td>4</td><td>5-KULAGER</td><td>M.N.SUNKAR / İ.ÇEÇAN</td><td><strong>124/5 = %4.0</strong></td></tr></tbody></table></div>
+<div class="section">MESAFE GEÇİŞLERİ (SPRINT ↔ MESAFE)</div>
+<div class="table-wrap"><table><thead><tr><th>At</th><th>Geçiş</th><th>Son Start</th><th>Antrenör</th><th>Antrenör Geçiş Karnesi</th></tr></thead><tbody><tr><td>1-CİHANA BEDEL</td><td>Mesafe → Sprint (1400m)</td><td>15.12.2026 ANTALYA 2000m S=1</td><td>ÇET.ARSLAN</td><td><strong>27/4 = %14.8</strong>; İlk3: <strong>27/9 = %33.3</strong></td></tr><tr><td>3-DERYADİL</td><td>Mesafe → Sprint (1400m)</td><td>18.12.2026 IZMIR 2100m S=3</td><td>İ.TURAN</td><td><strong>17/0 = %0.0</strong>; İlk3: <strong>17/3 = %17.6</strong></td></tr><tr><td>7-AKLIMCAN</td><td>Mesafe → Sprint (1400m)</td><td>15.12.2026 ANTALYA 2000m S=4</td><td>M.CAN</td><td><strong>4/0 = %0.0</strong>; İlk3: <strong>4/0 = %0.0</strong></td></tr><tr><td>10-LAVİN FIRTINASI</td><td>Mesafe → Sprint (1400m)</td><td>18.12.2026 ANTALYA 2100m S=8</td><td>M.TEKİNALP</td><td><strong>10/0 = %0.0</strong>; İlk3: <strong>10/0 = %0.0</strong></td></tr><tr><td>11-BONJOUR AL HAYAT</td><td>Mesafe → Sprint (1400m)</td><td>20.05.2026 ISTANBUL 2000m S=9</td><td>A.E.BAŞ</td><td><strong>31/3 = %9.7</strong>; İlk3: <strong>31/5 = %16.1</strong></td></tr></tbody></table></div>
+<h2>3. Koşu - 2100 m - SENTETİK - ŞARTLI 4</h2>
+<div class="section">GALOP</div>
+<div class="table-wrap"><table><thead><tr><th>At</th><th>Son galop</th><th>Galop puanı</th><th><strong>30 gün</strong></th><th>Kazanma şansı</th></tr></thead><tbody><tr><td>7-COOL POWER</td><td>800: 0.49.70 / 400: 0.24.80, 29.12 Antalya kum (i̇ç)</td><td><strong>90 çok hızlı</strong></td><td>5 galop</td><td><strong>%2</strong> → <strong>%3</strong></td></tr><tr><td>4-CAN SADİ</td><td>1200: 1.16.40 / 1000: 1.02.40 / 400: 0.25.40, 27.12 İzmir kum</td><td>80</td><td>5 galop</td><td><strong>%7</strong> → <strong>%8</strong></td></tr><tr><td>6-CANTALOUPE</td><td>800: 0.50.60 / 400: 0.25.00, 27.12 İzmir kum</td><td>73</td><td>4 galop</td><td><strong>%54</strong> → <strong>%53</strong></td></tr><tr><td>3-SOLİDO HERMANOS</td><td>600: 0.38.20 / 400: 0.25.00, 29.12 Antalya kum (i̇ç)</td><td>68</td><td>3 galop</td><td><strong>%2</strong> → <strong>%2</strong></td></tr><tr><td>9-DATABASE</td><td>600: 0.38.00 / 400: 0.25.00, 29.12 Antalya kum (i̇ç)</td><td>68</td><td>6 galop</td><td><strong>%12</strong> → <strong>%14</strong></td></tr></tbody></table></div>
+<p>Diğerleri (puan): 1-ŞEN AKYÜZ 35, 2-ATOMİC FORCE 30, 8-AĞA HALİL 10</p>
+<p><strong>Son 10 günde galobu görünmeyen:</strong> 5-FOOT LOOS</p>
+<div class="section">GENEL J/A KOMBO İLK 5</div>
+<div class="table-wrap"><table><thead><tr><th>#</th><th>At</th><th>Jokey / Antrenör</th><th>J/A Kombo</th></tr></thead><tbody><tr><td>1</td><td>6-CANTALOUPE</td><td>Ö.YILDIRIM / C.YILDIRIM</td><td><strong>4/2 = %50.0</strong> (az örnek)</td></tr><tr><td>2</td><td>1-ŞEN AKYÜZ</td><td>A.CEYLAN AP / U.YOĞURTCU</td><td><strong>3/1 = %33.3</strong> (az örnek)</td></tr><tr><td>3</td><td>4-CAN SADİ</td><td>M.KAYA / C.YILDIRIM</td><td><strong>4/1 = %25.0</strong> (az örnek)</td></tr><tr><td>4</td><td>8-AĞA HALİL</td><td>M.S.ÇELİK / T.SÜSLÜ</td><td><strong>4/1 = %25.0</strong> (az örnek)</td></tr><tr><td>5</td><td>5-FOOT LOOS</td><td>Ç.TAŞCI AP / MAHMUT DOĞAN</td><td><strong>7/1 = %14.3</strong> (az örnek)</td></tr></tbody></table></div>
+<div class="section">MESAFE GEÇİŞLERİ (SPRINT ↔ MESAFE)</div>
+<div class="table-wrap"><table><thead><tr><th>At</th><th>Geçiş</th><th>Son Start</th><th>Antrenör</th><th>Antrenör Geçiş Karnesi</th></tr></thead><tbody><tr><td>2-ATOMİC FORCE</td><td>Sprint → Mesafe (2100m)</td><td>18.12.2026 ANTALYA 1400m S=4</td><td>K.KORKMAZ</td><td><strong>80/7 = %8.8</strong>; İlk3: <strong>80/19 = %23.8</strong></td></tr></tbody></table></div>
+<h2>4. Koşu - 2100 m - SENTETİK - Handikap 15/DHÖW /H1</h2>
+<div class="section">GALOP</div>
+<div class="table-wrap"><table><thead><tr><th>At</th><th>Son galop</th><th>Galop puanı</th><th><strong>30 gün</strong></th><th>Kazanma şansı</th></tr></thead><tbody><tr><td>2-DAĞ YONCASI</td><td>600: 0.41.00 / 400: 0.27.00, 29.12 Antalya sentetik</td><td>69</td><td>4 galop</td><td><strong>%18</strong> → <strong>%21</strong></td></tr></tbody></table></div>
+<p>Diğerleri (puan): 3-BABA TUNA 59, 1-TABİP BEY 54, 5-ÖNDER 29, 10-MAVİ DÜŞ 20, 11-DERMANCAN 17</p>
+<p>Son çalışması derecesiz: 7-ERSOYHAN</p>
+<p><strong>Son 10 günde galobu görünmeyen:</strong> 4-AFŞARBEY, 6-RÜZGAR DELEN, 8-KEMİK KAPTAN, 9-CÜDA</p>
+<p><strong>Son 30 günde yalnız 1 galop:</strong> 1-TABİP BEY, 10-MAVİ DÜŞ</p>
+<div class="section">İLK BULUŞAN JOKEY / ANTRENÖR (BİLGİ, OLUMLU İŞARET DEĞİL)</div>
+<div class="table-wrap"><table><thead><tr><th>At</th><th>Jokey / Antrenör</th><th>J/A Geçmişi</th><th>Jokey Genel</th></tr></thead><tbody><tr><td>2-DAĞ YONCASI</td><td>A.KURŞUN / U.YOĞURTCU</td><td><strong>2/0 = %0.0</strong></td><td><strong>3516/626 = %17.8</strong></td></tr></tbody></table></div>
+<div class="section">GENEL J/A KOMBO İLK 5</div>
+<div class="table-wrap"><table><thead><tr><th>#</th><th>At</th><th>Jokey / Antrenör</th><th>J/A Kombo</th></tr></thead><tbody><tr><td>1</td><td>7-ERSOYHAN</td><td>R.YILDIZ AP / S.CEYLAN</td><td><strong>2/1 = %50.0</strong> (az örnek)</td></tr><tr><td>2</td><td>11-DERMANCAN</td><td>MÜS.ÇELİK / RAM. KAYA</td><td><strong>6/1 = %16.7</strong> (az örnek)</td></tr><tr><td>3</td><td>1-TABİP BEY</td><td>E.ATLAMAZ AP / M.DOLAK</td><td><strong>30/3 = %10.0</strong></td></tr><tr><td>4</td><td>9-CÜDA</td><td>R.KETME AP / M.ÖZGÜL</td><td><strong>68/6 = %8.8</strong></td></tr><tr><td>5</td><td>6-RÜZGAR DELEN</td><td>MAH.TURAN / İ.TURAN</td><td><strong>46/2 = %4.3</strong></td></tr></tbody></table></div>
+<div class="section">MESAFE GEÇİŞLERİ (SPRINT ↔ MESAFE)</div>
+<div class="table-wrap"><table><thead><tr><th>At</th><th>Geçiş</th><th>Son Start</th><th>Antrenör</th><th>Antrenör Geçiş Karnesi</th></tr></thead><tbody><tr><td>1-TABİP BEY</td><td>Sprint → Mesafe (2100m)</td><td>24.12.2026 ANTALYA 1400m S=3</td><td>M.DOLAK</td><td><strong>57/5 = %8.8</strong>; İlk3: <strong>57/22 = %38.6</strong></td></tr><tr><td>6-RÜZGAR DELEN</td><td>Sprint → Mesafe (2100m)</td><td>24.12.2026 ANTALYA 1400m S=5</td><td>İ.TURAN</td><td><strong>11/0 = %0.0</strong>; İlk3: <strong>11/3 = %27.3</strong></td></tr><tr><td>7-ERSOYHAN</td><td>Sprint → Mesafe (2100m)</td><td>24.12.2026 ANTALYA 1400m S=7</td><td>S.CEYLAN</td><td><strong>9/1 = %11.1</strong>; İlk3: <strong>9/4 = %44.4</strong></td></tr><tr><td>8-KEMİK KAPTAN</td><td>Sprint → Mesafe (2100m)</td><td>24.12.2026 ANTALYA 1400m S=12</td><td>C.AYDOĞAN</td><td><strong>10/1 = %10.0</strong>; İlk3: <strong>10/4 = %40.0</strong></td></tr><tr><td>9-CÜDA</td><td>Sprint → Mesafe (2100m)</td><td>23.12.2026 ISTANBUL 1400m S=6</td><td>M.ÖZGÜL</td><td><strong>185/13 = %7.0</strong>; İlk3: <strong>185/38 = %20.5</strong></td></tr></tbody></table></div>
+<h2>5. Koşu - 1400 m - KUM - Handikap 15/Dişi /H1</h2>
+<div class="section">GALOP</div>
+<div class="table-wrap"><table><thead><tr><th>At</th><th>Son galop</th><th>Galop puanı</th><th><strong>30 gün</strong></th><th>Kazanma şansı</th></tr></thead><tbody><tr><td>2-VICTORY LANE</td><td>800: 0.50.50 / 400: 0.24.80, 29.12 Antalya kum (i̇ç)</td><td>80</td><td>5 galop</td><td><strong>%22</strong> → <strong>%27</strong></td></tr><tr><td>5-SAVE YOUR TEARS</td><td>600: 0.39.00 / 400: 0.25.30, 29.12 Ankara kum (i̇ç)</td><td>75</td><td>3 galop</td><td><strong>%3</strong> → <strong>%4</strong></td></tr><tr><td>1-DEEP IRON</td><td>800: 0.51.20 / 400: 0.25.00, 29.12 Antalya kum (i̇ç)</td><td>65</td><td>4 galop</td><td><strong>%4</strong> → <strong>%4</strong></td></tr></tbody></table></div>
+<p>Diğerleri (puan): 7-MAXIMAND 58, 9-ILGAZ WIND 48, 4-MELİS HANIM 43, 8-ASTRID 40, 6-BLACK RUBY 31, 10-DUMANLI PARS 26, 12-QUEEN PARLA 13, 3-ESİN GÜZELİ 7</p>
+<p><strong>Son 10 günde galobu görünmeyen:</strong> 11-CENTURIES VICTORY</p>
+<p><strong>Son 30 günde yalnız 1 galop:</strong> 6-BLACK RUBY, 12-QUEEN PARLA</p>
+<div class="section">61+ GÜN ARA VEREN AT</div>
+<div class="table-wrap"><table><thead><tr><th>At</th><th>Ara / Son Yarış</th><th>Ant 61+ Dönüş</th><th>2. Yarış</th></tr></thead><tbody><tr><td>3-ESİN GÜZELİ</td><td><strong>91 gün</strong>; 2026-10-01 KOCAELI S=9</td><td><strong>70/4 = %5.7</strong></td><td><strong>68/6 = %8.8</strong></td></tr><tr><td>8-ASTRID</td><td><strong>323 gün</strong>; 2026-02-11 ISTANBUL S=4</td><td><strong>34/0 = %0.0</strong></td><td><strong>29/2 = %6.9</strong></td></tr></tbody></table></div>
+<div class="section">İLK BULUŞAN JOKEY / ANTRENÖR (BİLGİ, OLUMLU İŞARET DEĞİL)</div>
+<div class="table-wrap"><table><thead><tr><th>At</th><th>Jokey / Antrenör</th><th>J/A Geçmişi</th><th>Jokey Genel</th></tr></thead><tbody><tr><td>2-VICTORY LANE</td><td>A.KURŞUN / B.REFİKOĞLU</td><td><strong>0/0 = veri yok</strong></td><td><strong>3516/626 = %17.8</strong></td></tr></tbody></table></div>
+<div class="section">GENEL J/A KOMBO İLK 5</div>
+<div class="table-wrap"><table><thead><tr><th>#</th><th>At</th><th>Jokey / Antrenör</th><th>J/A Kombo</th></tr></thead><tbody><tr><td>1</td><td>9-ILGAZ WIND</td><td>HAK.YILDIZ / MAHMUT DOĞAN</td><td><strong>5/1 = %20.0</strong> (az örnek)</td></tr><tr><td>2</td><td>12-QUEEN PARLA</td><td>C.YILDIRIM AP / MAHMUT DOĞAN</td><td><strong>7/1 = %14.3</strong> (az örnek)</td></tr><tr><td>3</td><td>5-SAVE YOUR TEARS</td><td>E.ATLAMAZ AP / M.DOLAK</td><td><strong>30/3 = %10.0</strong></td></tr><tr><td>4</td><td>3-ESİN GÜZELİ</td><td>T.YILDIZ / T.ATEŞ</td><td><strong>79/6 = %7.6</strong></td></tr><tr><td>5</td><td>7-MAXIMAND</td><td>MAH.TURAN / İ.TURAN</td><td><strong>46/2 = %4.3</strong></td></tr></tbody></table></div>
+<div class="section">MESAFE GEÇİŞLERİ (SPRINT ↔ MESAFE)</div>
+<div class="table-wrap"><table><thead><tr><th>At</th><th>Geçiş</th><th>Son Start</th><th>Antrenör</th><th>Antrenör Geçiş Karnesi</th></tr></thead><tbody><tr><td>4-MELİS HANIM</td><td>Mesafe → Sprint (1400m)</td><td>18.12.2026 ANTALYA 2200m S=2</td><td>R.BARMAN</td><td><strong>39/4 = %10.3</strong>; İlk3: <strong>39/16 = %41.0</strong></td></tr><tr><td>6-BLACK RUBY</td><td>Mesafe → Sprint (1400m)</td><td>15.12.2026 ANTALYA 2100m S=10</td><td>V.AKBAŞ</td><td><strong>13/1 = %7.7</strong>; İlk3: <strong>13/4 = %30.8</strong></td></tr><tr><td>8-ASTRID</td><td>Mesafe → Sprint (1400m)</td><td>11.02.2026 ISTANBUL 2000m S=4</td><td>A.E.BAŞ</td><td><strong>31/3 = %9.7</strong>; İlk3: <strong>31/5 = %16.1</strong></td></tr><tr><td>9-ILGAZ WIND</td><td>Mesafe → Sprint (1400m)</td><td>18.12.2026 ANTALYA 2200m S=5</td><td>MAHMUT DOĞAN</td><td><strong>36/4 = %11.1</strong>; İlk3: <strong>36/13 = %36.1</strong></td></tr><tr><td>11-CENTURIES VICTORY</td><td>Mesafe → Sprint (1400m)</td><td>22.12.2026 ANTALYA 2000m S=4</td><td>ENG.ALTIN</td><td><strong>15/2 = %13.3</strong>; İlk3: <strong>15/3 = %20.0</strong></td></tr><tr><td>12-QUEEN PARLA</td><td>Mesafe → Sprint (1400m)</td><td>08.12.2026 ANTALYA 2000m S=6</td><td>MAHMUT DOĞAN</td><td><strong>36/4 = %11.1</strong>; İlk3: <strong>36/13 = %36.1</strong></td></tr></tbody></table></div>
+<h2>6. Koşu - 1500 m - SENTETİK - Maiden/Dişi</h2>
+<div class="section">GALOP</div>
+<div class="table-wrap"><table><thead><tr><th>At</th><th>Son galop</th><th>Galop puanı</th><th><strong>30 gün</strong></th><th>Kazanma şansı</th></tr></thead><tbody><tr><td>7-MUCİZENLE GEL</td><td>600: 0.36.00 / 400: 0.23.00, 29.12 Antalya sentetik</td><td><strong>97 çok hızlı</strong></td><td>3 galop</td><td><strong>%2</strong> → <strong>%2</strong></td></tr><tr><td>3-ELLİBİR</td><td>600: 0.36.00 / 400: 0.23.00, 29.12 Antalya sentetik</td><td><strong>97 çok hızlı</strong></td><td>3 galop</td><td><strong>%5</strong> → <strong>%7</strong></td></tr><tr><td>4-KANERA</td><td>800: 0.49.00 / 400: 0.24.00, 28.12 Antalya sentetik</td><td><strong>88 çok hızlı</strong></td><td>4 galop</td><td><strong>%13</strong> → <strong>%15</strong></td></tr><tr><td>5-LADY FINESSE</td><td>800: 0.51.00 / 400: 0.25.40, 29.12 Antalya kum (i̇ç)</td><td>68</td><td>3 galop</td><td><strong>%29</strong> → <strong>%29</strong></td></tr></tbody></table></div>
+<p>Diğerleri (puan): 9-SIDE FIRE 56, 6-LADY SURVIVOR 37, 1-CLASSIC MELISSA (ilk kez) 30, 10-UYGURGIRL 27, 8-PICCADILLY LINE 26, 2-DARKWAY 25</p>
+<p><strong>Son 10 günde galobu görünmeyen:</strong> 11-VİLDANIM</p>
+<div class="section">61+ GÜN ARA VEREN AT</div>
+<div class="table-wrap"><table><thead><tr><th>At</th><th>Ara / Son Yarış</th><th>Ant 61+ Dönüş</th><th>2. Yarış</th></tr></thead><tbody><tr><td>2-DARKWAY</td><td><strong>66 gün</strong>; 2026-10-26 BURSA S=2</td><td><strong>1/0 = %0.0</strong></td><td><strong>1/0 = %0.0</strong></td></tr><tr><td>7-MUCİZENLE GEL</td><td><strong>81 gün</strong>; 2026-10-11 ISTANBUL S=8</td><td><strong>34/0 = %0.0</strong></td><td><strong>29/2 = %6.9</strong></td></tr></tbody></table></div>
+<div class="section">ARADAN SONRA 3. YARIŞ</div>
+<div class="table-wrap"><table><thead><tr><th>At</th><th>Ara</th><th>Dönüş Yarışı</th><th>2. Yarış</th></tr></thead><tbody><tr><td>11-VİLDANIM</td><td><strong>158 gün</strong></td><td>2026-12-03 ANTALYA S=11</td><td>2026-12-10 ANTALYA S=12</td></tr></tbody></table></div>
+<div class="section">İLK DEFA KOŞAN AT - ANTRENÖR VE ANNE KARDEŞ İLK YARIŞI KAZANMA ORANLARI</div>
+<div class="table-wrap"><table><thead><tr><th>At</th><th>Antrenör İlk Koşan</th><th>Anne Kardeş İlk Yarış</th><th>Sonuçlar</th></tr></thead><tbody><tr><td>1-CLASSIC MELISSA</td><td><strong>6/0 = %0.0</strong> (az örnek)</td><td><strong>0/0 = veri yok</strong></td><td>-</td></tr></tbody></table></div>
+<div class="section">İLK BULUŞAN JOKEY / ANTRENÖR (BİLGİ, OLUMLU İŞARET DEĞİL)</div>
+<div class="table-wrap"><table><thead><tr><th>At</th><th>Jokey / Antrenör</th><th>J/A Geçmişi</th><th>Jokey Genel</th></tr></thead><tbody><tr><td>2-DARKWAY</td><td>M.S.ÇELİK / H.ERGİN</td><td><strong>0/0 = veri yok</strong></td><td><strong>3354/576 = %17.2</strong></td></tr><tr><td>8-PICCADILLY LINE</td><td>Ö.YILDIRIM / Y.ERDEMİR</td><td><strong>1/0 = %0.0</strong></td><td><strong>2599/524 = %20.2</strong></td></tr></tbody></table></div>
+<div class="section">GENEL J/A KOMBO İLK 5</div>
+<div class="table-wrap"><table><thead><tr><th>#</th><th>At</th><th>Jokey / Antrenör</th><th>J/A Kombo</th></tr></thead><tbody><tr><td>1</td><td>3-ELLİBİR</td><td>R.KETME AP / O.BOZYEL</td><td><strong>4/1 = %25.0</strong> (az örnek)</td></tr><tr><td>2</td><td>7-MUCİZENLE GEL</td><td>F.S.M.SANSAR / A.E.BAŞ</td><td><strong>14/2 = %14.3</strong></td></tr><tr><td>3</td><td>11-VİLDANIM</td><td>A.CEYLAN AP / H.E.UYSAL</td><td><strong>23/1 = %4.3</strong></td></tr></tbody></table></div>
+<h2>7. Koşu - 1400 m - SENTETİK - Handikap 15 /H2</h2>
+<div class="section">GALOP</div>
+<div class="table-wrap"><table><thead><tr><th>At</th><th>Son galop</th><th>Galop puanı</th><th><strong>30 gün</strong></th><th>Kazanma şansı</th></tr></thead><tbody><tr><td>5-İZOL ASLANI</td><td>400: 0.24.00, 22.12 Antalya sentetik</td><td>74</td><td>4 galop</td><td><strong>%6</strong> → <strong>%7</strong></td></tr><tr><td>6-LION MAN</td><td>800: 0.51.50 / 400: 0.25.00, 27.12 Antalya kum (i̇ç)</td><td>66</td><td>6 galop</td><td><strong>%12</strong> → <strong>%17</strong></td></tr></tbody></table></div>
+<p>Diğerleri (puan): 3-FATHERSD 52, 2-BECENE REİS 41, 1-DRAGON IS FATHER 11</p>
+<p><strong>Son 10 günde galobu görünmeyen:</strong> 4-SAND PIPER, 7-ÇİMEN BERA, 8-GÖKTE YAZI</p>
+<div class="section">GENEL J/A KOMBO İLK 5</div>
+<div class="table-wrap"><table><thead><tr><th>#</th><th>At</th><th>Jokey / Antrenör</th><th>J/A Kombo</th></tr></thead><tbody><tr><td>1</td><td>5-İZOL ASLANI</td><td>İ.GÜREKE AP / SEV.BEKTAŞ</td><td><strong>2/1 = %50.0</strong> (az örnek)</td></tr><tr><td>2</td><td>1-DRAGON IS FATHER</td><td>A.KURŞUN / O.BULUT</td><td><strong>45/10 = %22.2</strong></td></tr><tr><td>3</td><td>2-BECENE REİS</td><td>M.N.SUNKAR / İ.TURAN</td><td><strong>8/1 = %12.5</strong> (az örnek)</td></tr><tr><td>4</td><td>3-FATHERSD</td><td>E.AKTUĞ / O.BULUT</td><td><strong>18/2 = %11.1</strong></td></tr><tr><td>5</td><td>4-SAND PIPER</td><td>M.S.ÇELİK / R.SUNA</td><td><strong>11/1 = %9.1</strong></td></tr></tbody></table></div>
+<h2>8. Koşu - 1500 m - SENTETİK - Maiden/Dişi</h2>
+<div class="section">GALOP</div>
+<div class="table-wrap"><table><thead><tr><th>At</th><th>Son galop</th><th>Galop puanı</th><th><strong>30 gün</strong></th><th>Kazanma şansı</th></tr></thead><tbody><tr><td>8-MADAME ADA</td><td>1000: 1.04.00 / 400: 0.25.00, 26.12 Antalya kum</td><td>67</td><td>4 galop</td><td><strong>%10</strong> → <strong>%11</strong></td></tr></tbody></table></div>
+<p>Diğerleri (puan): 6-HAS GAMZEM 49, 5-DRAGON STAR 48, 1-TATLI AKYÜZ 45, 2-ALL THE STARS 29, 4-BEAT OF HEART 27, 10-SUN OFF ADIGÜZEL 27, 9-SILENT ALLIANCE 19, 7-KRASİVAYA KOROLEVA 7</p>
+<p><strong>Son 10 günde galobu görünmeyen:</strong> 3-MISS VIRGINIA</p>
+<div class="section">61+ GÜN ARA VEREN AT</div>
+<div class="table-wrap"><table><thead><tr><th>At</th><th>Ara / Son Yarış</th><th>Ant 61+ Dönüş</th><th>2. Yarış</th></tr></thead><tbody><tr><td>7-KRASİVAYA KOROLEVA</td><td><strong>91 gün</strong>; 2026-10-01 IZMIR S=9</td><td><strong>12/1 = %8.3</strong></td><td><strong>6/1 = %16.7</strong></td></tr></tbody></table></div>
+<div class="section">GENEL J/A KOMBO İLK 5</div>
+<div class="table-wrap"><table><thead><tr><th>#</th><th>At</th><th>Jokey / Antrenör</th><th>J/A Kombo</th></tr></thead><tbody><tr><td>1</td><td>4-BEAT OF HEART</td><td>MÜS.ÇELİK / M.ATAL</td><td><strong>30/5 = %16.7</strong></td></tr><tr><td>2</td><td>9-SILENT ALLIANCE</td><td>M.KAYA / RAM. KAYA</td><td><strong>112/15 = %13.4</strong></td></tr><tr><td>3</td><td>10-SUN OFF ADIGÜZEL</td><td>M.N.SUNKAR / İ.TURAN</td><td><strong>8/1 = %12.5</strong> (az örnek)</td></tr><tr><td>4</td><td>6-HAS GAMZEM</td><td>H.ÇİZİK / H.E.UYSAL</td><td><strong>12/1 = %8.3</strong></td></tr></tbody></table></div>
+<h2>9. Koşu - 1700 m - SENTETİK - ŞARTLI 3/DHÖW</h2>
+<div class="section">GALOP</div>
+<div class="table-wrap"><table><thead><tr><th>At</th><th>Son galop</th><th>Galop puanı</th><th><strong>30 gün</strong></th><th>Kazanma şansı</th></tr></thead><tbody><tr><td>8-ALBAYRAKHAN</td><td>600: 0.41.80 / 400: 0.27.60, 29.12 Antalya kum (i̇ç)</td><td>84</td><td>5 galop</td><td><strong>%58</strong> → <strong>%61</strong></td></tr><tr><td>5-TOPCUAĞA</td><td>1000: 1.11.80 / 400: 0.27.50, 25.12 Antalya kum (i̇ç)</td><td>82</td><td>1 galop</td><td><strong>%6</strong> → <strong>%6</strong></td></tr><tr><td>10-HÜNERİM</td><td>800: 0.56.60 / 400: 0.28.00, 29.12 Antalya kum (i̇ç)</td><td>78</td><td>3 galop</td><td><strong>%1</strong> → <strong>%1</strong></td></tr><tr><td>1-ADANALI DEMİR</td><td>800: 0.55.00 / 400: 0.27.50, 29.12 Antalya sentetik</td><td>73</td><td>3 galop</td><td><strong>%1</strong> → <strong>%1</strong></td></tr><tr><td>15-HÜKÜMDAR KILICI</td><td>600: 0.41.70 / 400: 0.28.70, 29.12 Antalya kum (i̇ç)</td><td>67</td><td>5 galop</td><td><strong>%1</strong> → <strong>%1</strong></td></tr><tr><td>12-MİREKTAY</td><td>800: 0.55.50 / 400: 0.27.60, 29.12 Antalya sentetik</td><td>65</td><td>7 galop</td><td><strong>%4</strong> → <strong>%5</strong></td></tr></tbody></table></div>
+<p>Diğerleri (puan): 9-TERZİCAN 57, 4-ŞENERHAN 37, 13-SEVERBEY 34, 6-TOSBEY 22, 3-DOSTCAN 8, 14-ÜNYE BEYİ 7, 11-KÖKBURŞUN 5</p>
+<p><strong>Son 10 günde galobu görünmeyen:</strong> 2-CİHANDERE, 7-YAĞIZSOY, 16-KADİFE KIZ</p>
+<p><strong>Son 30 günde yalnız 1 galop:</strong> 5-TOPCUAĞA</p>
+<div class="section">ARADAN SONRA 3. YARIŞ</div>
+<div class="table-wrap"><table><thead><tr><th>At</th><th>Ara</th><th>Dönüş Yarışı</th><th>2. Yarış</th></tr></thead><tbody><tr><td>8-ALBAYRAKHAN</td><td><strong>187 gün</strong></td><td>2026-12-10 ANTALYA S=7</td><td>2026-12-22 ANTALYA S=5</td></tr></tbody></table></div>
+<div class="section">İLK BULUŞAN JOKEY / ANTRENÖR (BİLGİ, OLUMLU İŞARET DEĞİL)</div>
+<div class="table-wrap"><table><thead><tr><th>At</th><th>Jokey / Antrenör</th><th>J/A Geçmişi</th><th>Jokey Genel</th></tr></thead><tbody><tr><td>8-ALBAYRAKHAN</td><td>M.KAYA / C.AYDOĞAN</td><td><strong>2/1 = %50.0</strong></td><td><strong>3838/624 = %16.3</strong></td></tr><tr><td>12-MİREKTAY</td><td>A.KURŞUN / U.YOĞURTCU</td><td><strong>2/0 = %0.0</strong></td><td><strong>3516/626 = %17.8</strong></td></tr></tbody></table></div>
+<div class="section">GENEL J/A KOMBO İLK 5</div>
+<div class="table-wrap"><table><thead><tr><th>#</th><th>At</th><th>Jokey / Antrenör</th><th>J/A Kombo</th></tr></thead><tbody><tr><td>1</td><td>8-ALBAYRAKHAN</td><td>M.KAYA / C.AYDOĞAN</td><td><strong>2/1 = %50.0</strong> (az örnek)</td></tr><tr><td>2</td><td>5-TOPCUAĞA</td><td>F.S.M.SANSAR / H.TURAN</td><td><strong>11/2 = %18.2</strong></td></tr><tr><td>3</td><td>4-ŞENERHAN</td><td>R.YILDIZ AP / İ.TURAN</td><td><strong>6/1 = %16.7</strong> (az örnek)</td></tr><tr><td>4</td><td>11-KÖKBURŞUN</td><td>E.ATLAMAZ AP / M.DOLAK</td><td><strong>30/3 = %10.0</strong></td></tr><tr><td>5</td><td>1-ADANALI DEMİR</td><td>MAH.TURAN / İ.TURAN</td><td><strong>46/2 = %4.3</strong></td></tr></tbody></table></div>
+  </main>
+  </div>
+  <script>
+    (function () {
+      var MIN = 0.25, MAX = 3;
+      var page = document.querySelector('.page');
+      var label = document.getElementById('zoomLabel');
+      function load() {
+        try { return Number(localStorage.getItem('istatistikReportZoom') || '1'); }
+        catch (e) { return 1; }
+      }
+      function save(v) {
+        try { localStorage.setItem('istatistikReportZoom', v.toFixed(2)); }
+        catch (e) {}
+      }
+      function naturalWidth() {
+        page.style.setProperty('--report-zoom', '1');
+        var w = document.documentElement.scrollWidth;
+        return w;
+      }
+      var reportZoom = 1;
+      function applyZoom() {
+        reportZoom = Math.max(MIN, Math.min(MAX, reportZoom));
+        page.style.setProperty('--report-zoom', reportZoom.toFixed(2));
+        label.textContent = Math.round(reportZoom * 100) + '%';
+        save(reportZoom);
+      }
+      function fitToViewport() {
+        var w = naturalWidth();
+        var vw = window.innerWidth;
+        reportZoom = (vw / w) < 1 ? (vw / w) : 1;
+        reportZoom = Math.max(MIN, Math.min(MAX, reportZoom));
+        applyZoom();
+      }
+      window.setZoom = function (d) { reportZoom = Math.max(MIN, Math.min(MAX, (Number.isFinite(reportZoom) ? reportZoom : 1) + d)); applyZoom(); };
+      window.resetZoom = function () { fitToViewport(); };
+      var stored = load();
+      if (stored > 1.001) {
+        reportZoom = stored;
+        applyZoom();
+      } else {
+        fitToViewport();
+      }
+      window.addEventListener('resize', function () {
+        if (reportZoom <= 1.001) { fitToViewport(); }
+      });
+    })();
+  </script>
+</body>
+</html>
