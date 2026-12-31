@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+
+<style data-sp-gate>
+html.sp-locked body > *:not(#sp-gate){display:none!important}
+#sp-gate{position:fixed;inset:0;z-index:2147483647;background:var(--color-ink);display:flex;align-items:center;justify-content:center;padding:20px;color:var(--color-paper);font-family:var(--font-body)}
+.sp-kart{background:var(--color-sheet);border-top:var(--rule-bar) solid var(--color-accent);max-width:420px;width:100%;padding:var(--space-xl);color:var(--color-ink)}
+.sp-kart h1{margin:0 0 var(--space-xs);font-family:var(--font-display);font-size:var(--text-2xl);font-weight:600;letter-spacing:-0.02em;line-height:1}
+.sp-kart h1 span{color:var(--color-muted)}
+.sp-kart p{color:var(--color-muted);font-size:var(--text-sm);margin:0 0 var(--space-md)}
+.sp-kart input{width:100%;box-sizing:border-box;min-height:48px;padding:0 var(--space-md);border:var(--rule-hair) solid var(--color-muted);border-radius:0;background:var(--color-paper);color:var(--color-ink);font:400 var(--text-md)/1.4 var(--font-body)}
+.sp-kart button{margin-top:var(--space-sm);width:100%;min-height:48px;border:var(--rule-hair) solid var(--color-accent);border-radius:2px;background:var(--color-accent);color:var(--color-accent-ink);font:500 var(--text-md)/1 var(--font-display);cursor:pointer}
+.sp-kart button:hover{background:var(--color-accent-2)}
+#sp-hata{color:var(--color-error);height:16px;margin:var(--space-xs) 0 0!important;font-size:var(--text-sm)!important}
+</style>
+<script>
+(function(){
+  var TUZ='spoodyman-global-2026', OZET='6fe2b7e9b97b78674567d9f3f2bd0b3c0a7035515feffd36903261b03e6b5fcf', COOKIE='spoody_global';
+  var PATH = location.pathname.indexOf('/global/') === 0 ? '/global/' : '/';
+  function ozet(s){
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(TUZ + s))
+      .then(function(b){
+        return Array.prototype.map.call(new Uint8Array(b), function(x){
+          return ('0' + x.toString(16)).slice(-2);
+        }).join('');
+      });
+  }
+  function girisli(){
+    return document.cookie.split('; ').some(function(c){ return c === COOKIE + '=' + OZET; });
+  }
+  function ga(){
+    if(window.__sp_ga) return;
+    window.__sp_ga = 1;
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', 'G-N0CWBQ8K4X');
+    var s = document.createElement('script');
+    s.async = 1;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-N0CWBQ8K4X';
+    document.head.appendChild(s);
+  }
+  function ac(){
+    document.documentElement.classList.remove('sp-locked');
+    var g = document.getElementById('sp-gate');
+    if(g) g.remove();
+    ga();
+  }
+  if(girisli()){ ac(); return; }
+  document.documentElement.classList.add('sp-locked');
+  document.addEventListener('DOMContentLoaded', function(){
+    if(document.getElementById('sp-gate')) return;
+    var d = document.createElement('div');
+    d.id = 'sp-gate';
+    d.innerHTML = '<div class="sp-kart"><h1>SPOODYMAN <span>GLOBAL</span></h1>' +
+      '<p>Raporları görüntülemek için şifre girin.</p>' +
+      '<form id="sp-form"><input id="sp-sifre" type="password" autocomplete="current-password" placeholder="Şifre" required>' +
+      '<button type="submit">Giriş</button></form><p id="sp-hata"></p></div>';
+    document.body.appendChild(d);
+    document.getElementById('sp-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      ozet(document.getElementById('sp-sifre').value).then(function(h){
+        if(h === OZET){
+          document.cookie = COOKIE + '=' + OZET + '; path=' + PATH + '; max-age=315360000; SameSite=Lax; Secure';
+          ac();
+        } else {
+          document.getElementById('sp-hata').textContent = 'Şifre hatalı.';
+        }
+      });
+    });
+  });
+})();
+</script>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Enstantane — Seçili Yorumlar — 31 Aralık 2026 | Spoodyman Global</title>
+<style>
+:root{--bg:#08131f;--card:#0e1f31;--card2:#0a1929;--line:#1c3a55;--tx:#e9f1f7;--dim:#8fa8bd;--acc:#19d3c5;--gold:#f0b429}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.7 -apple-system,Segoe UI,Roboto,Arial,sans-serif;padding:26px 16px 40px}
+.kap{max-width:1000px;margin:0 auto}
+h1{font-size:26px;line-height:1.2;margin:0 0 4px}
+.alt{color:var(--dim);font-size:14px;margin:0 0 8px}
+.giris{color:#b9c9d9;font-size:15px;margin:12px 0 26px;border-left:3px solid var(--acc);padding-left:12px}
+.madde{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:14px}
+.ust{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;color:var(--dim)}
+.pist{color:var(--acc);font-weight:700;font-size:13px;letter-spacing:.02em}
+.tag{border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:12px;color:var(--dim)}
+.best{color:#08131f;background:var(--gold);border-radius:999px;padding:2px 10px;font-size:11px;font-weight:700}
+.at{font-size:19px;font-weight:700;margin:8px 0 2px}
+.at .no{color:var(--gold);margin-right:4px}
+.analist{color:var(--dim);font-size:13px;margin:0}
+.neden{margin:12px 0 0;font-size:14.5px;color:#cfe0ee}
+.neden b{color:var(--acc)}
+blockquote{margin:10px 0 0;padding:11px 14px;border-left:3px solid var(--acc);background:var(--card2);border-radius:0 8px 8px 0;color:#dbe8f3;font-size:15px}
+details{margin-top:10px}
+summary{cursor:pointer;color:var(--dim);font-size:13px}
+details p{margin:8px 0 0;font-size:14.5px;color:#c9d9e7}
+.kaynak{margin-top:10px;font-size:12px;color:var(--dim)}
+a{color:var(--acc)}
+.dikkat{color:#ff5f6d;font-weight:700}
+footer{margin-top:30px;color:var(--dim);font-size:12px;border-top:1px solid var(--line);padding-top:12px}
+</style></head>
+<body>
+<div class="kap">
+  <h1>Enstantane — Seçili Yorumlar — 31 Aralık 2026</h1>
+  <p class="alt">Enstantane raporları · DRF yorumları arasından seçilenler</p>
+  <p class="giris">31 Aralık 2026 enstantane raporlarındaki DRF yorumları arasından seçilen, hikâyesi güçlü ve ikna edici bulunan yorumlar.</p>
+<article class="madde">
+  <div class="ust"><span class="pist">Gulfstream Park</span><span>3. Koşu · 21:18</span><span class="tag">analist seçimi</span><span class="tag">MAIDEN CLAIMING $12,500</span></div>
+  <h2 class="at"><span class="no">6</span> - EXPERT WITNESS</h2>
+  <p class="analist">DRF analisti: Mike Welsch</p>
+  <p class="neden"><b>Neden öne çıktı:</b> Analistin seçtiği at; hikâyesi ve gerekçesi ikna edici.</p>
+  <blockquote>Kendisi ve ahır arkadaşı 6 - Expert Witness en iyi performanslarında bu gruba karşı büyük bir Beyer üstünlüğüne sahipler; ilk yazılanın mesafe konusunda biraz daha soru işareti olabilir.</blockquote>
+  <details><summary>Yorumun tamamı</summary><p>Kendisi ve ahır arkadaşı 6 - Expert Witness en iyi performanslarında bu gruba karşı büyük bir Beyer üstünlüğüne sahipler; ilk yazılanın mesafe konusunda biraz daha soru işareti olabilir. Son yarışında 1/1 ganyanlı sınıf düşen Mahovlich&#x27;e mağlup olurken cesurca koşmuştu, burada nihayetinde yakalanması gereken at olabilir. 12 yarışın beşinde ikinci olarak ikinciliklere yatkın bir yapı çizse de 1600 metre mesafede bolca tecrübeye sahip.</p></details>
+  <p class="kaynak"><a href="rapor/2026-12-31_gulfstream_1-6.html">Kaynak rapor: Gulfstream Park, 3. Koşu</a></p>
+</article>
+<article class="madde">
+  <div class="ust"><span class="pist">Belmont Park</span><span>4. Koşu · 21:08</span><span class="tag">analist seçimi</span><span class="tag">MAIDEN SPECIAL WEIGHT</span></div>
+  <h2 class="at"><span class="no">6</span> - TARGA</h2>
+  <p class="analist">DRF analisti: Scott Ehlers</p>
+  <p class="neden"><b>Neden öne çıktı:</b> Analistin seçtiği at; hikâyesi ve gerekçesi ikna edici.</p>
+  <blockquote>Sürati var ancak takibini de sürdürebiliyor, bu da onu çok yönlü kılıyor ki bu durum ilk galibiyet arayan atlar için büyük bir avantaj. Çim ve mesafe derecelendirmeleri 332/443 ile oldukça güçlü. Tapeta yarışı için neden çimden bahsediyoruz?</blockquote>
+  <details><summary>Yorumun tamamı</summary><p>Sürati var ancak takibini de sürdürebiliyor, bu da onu çok yönlü kılıyor ki bu durum ilk galibiyet arayan atlar için büyük bir avantaj. Çim ve mesafe derecelendirmeleri 332/443 ile oldukça güçlü. Tapeta yarışı için neden çimden bahsediyoruz? Çim pedigreleri Tapeta&#x27;da daha iyi iş yapıyor gibi görünüyor. Bu kısrağın her iki startında da kolay olmayan 1400 metreyi denemiş olması hoşumuza gidiyor. 1200 metre aslında ona daha uygun olabilir ve bu at ilk kez üst üste yarışlara çıkıyor.</p></details>
+  <p class="kaynak"><a href="rapor/2026-12-31_belmont-park_1-7.html">Kaynak rapor: Belmont Park, 4. Koşu</a></p>
+</article>
+<article class="madde">
+  <div class="ust"><span class="pist">Belmont Park</span><span>5. Koşu · 21:38</span><span class="tag">analist seçimi</span><span class="tag">CLAIMING $17,500</span></div>
+  <h2 class="at"><span class="no">11</span> - LUPINE</h2>
+  <p class="analist">DRF analisti: Scott Ehlers</p>
+  <p class="neden"><b>Neden öne çıktı:</b> Analistin seçtiği at; hikâyesi ve gerekçesi ikna edici.</p>
+  <blockquote>Mesafe uzarken süratli bir isim ve muhtemelen liderliği alacaktır. Elbette iki virajlı pisti sevmezse bunun pek bir anlamı kalmaz. Dört kardeşinden üçü kazanan atları geride bıraktı, iki kardeşinden biri ise uzun mesafede kazandı (birden fazla galibiyet).</blockquote>
+  <details><summary>Yorumun tamamı</summary><p>Mesafe uzarken süratli bir isim ve muhtemelen liderliği alacaktır. Elbette iki virajlı pisti sevmezse bunun pek bir anlamı kalmaz. Dört kardeşinden üçü kazanan atları geride bıraktı, iki kardeşinden biri ise uzun mesafede kazandı (birden fazla galibiyet). Uzun mesafede istisna olan kardeşi 22 bin dolar kazançla 4-0-1-1 yaptı. Yeni ahırı iyi bir koşu bulmuş ve bu kısrağın uzun mesafeyi seveceğini düşünüyoruz.</p></details>
+  <p class="kaynak"><a href="rapor/2026-12-31_belmont-park_1-7.html">Kaynak rapor: Belmont Park, 5. Koşu</a></p>
+</article>
+<article class="madde">
+  <div class="ust"><span class="pist">Gulfstream Park</span><span>1. Koşu · 20:20</span><span class="tag">analist seçimi</span><span class="tag">MAIDEN CLAIMING $25,000</span></div>
+  <h2 class="at"><span class="no">3</span> - R NASHVEGAS</h2>
+  <p class="analist">DRF analisti: Mike Welsch</p>
+  <p class="neden"><b>Neden öne çıktı:</b> Analistin seçtiği at; hikâyesi ve gerekçesi ikna edici.</p>
+  <blockquote>Son yarışında 3/5 oranlı ahır arkadaşı R Kan&#x27;t Miss tarafından başlarda rahatsız edilip Tapeta&#x27;yı denerken nihayetinde havlu atmıştı; bu grupla ana piste dönerken benzer bir baskıyla karşılaşması beklenmiyor.</blockquote>
+  <details><summary>Yorumun tamamı</summary><p>Son yarışında 3/5 oranlı ahır arkadaşı R Kan&#x27;t Miss tarafından başlarda rahatsız edilip Tapeta&#x27;yı denerken nihayetinde havlu atmıştı; bu grupla ana piste dönerken benzer bir baskıyla karşılaşması beklenmiyor. Kuma ilk kez çıktığı yarışta güven veren bir performans sergilemişti ki o yarışın ikincisi bir sonraki startında MSW rakiplerini hezimete uğratmıştı. Bu rakiplere fazla hızlı gelecektir.</p></details>
+  <p class="kaynak"><a href="rapor/2026-12-31_gulfstream_1-6.html">Kaynak rapor: Gulfstream Park, 1. Koşu</a></p>
+</article>
+<article class="madde">
+  <div class="ust"><span class="pist">Gulfstream Park</span><span>2. Koşu · 20:49</span><span class="tag">analist seçimi</span><span class="tag">ALLOWANCE OPTIONAL CLAIMING $62,500</span></div>
+  <h2 class="at"><span class="no">7</span> - SUNGLOW</h2>
+  <p class="analist">DRF analisti: Mike Welsch</p>
+  <p class="neden"><b>Neden öne çıktı:</b> Analistin seçtiği at; hikâyesi ve gerekçesi ikna edici.</p>
+  <blockquote>Son iki yarışında karşılaştıklarına kıyasla biraz daha uygun bir grupla karşılaşırken cazip bir oran sunabilir.</blockquote>
+  <details><summary>Yorumun tamamı</summary><p>Son iki yarışında karşılaştıklarına kıyasla biraz daha uygun bir grupla karşılaşırken cazip bir oran sunabilir. Son koşusunda en başından beri kovaladığı yedi galibiyetli Vindicate Cha Cha gibi bir rakiple başa baş mücadele etti ve o starttan birkaç hafta sonra gayet istekli idmanlar yaptı. Olası tempoyu koyacak ve geçilmesi gereken atı takip edip uygun konumlanmak için iyi bir kulvarda.</p></details>
+  <p class="kaynak"><a href="rapor/2026-12-31_gulfstream_1-6.html">Kaynak rapor: Gulfstream Park, 2. Koşu</a></p>
+</article>
+<article class="madde">
+  <div class="ust"><span class="pist">Belmont Park</span><span>3. Koşu · 20:39</span><span class="tag">analist seçimi</span><span class="tag">CLAIMING $55,000</span></div>
+  <h2 class="at"><span class="no">4</span> - BILLAL</h2>
+  <p class="analist">DRF analisti: Scott Ehlers</p>
+  <p class="neden"><b>Neden öne çıktı:</b> Analistin seçtiği at; hikâyesi ve gerekçesi ikna edici.</p>
+  <blockquote>Daha önce ilk kez Tapeta&#x27;yı denedi ve temposunu koruyarak birkaç rakibini geride bıraktı. Başlangıç kafesinde huysuzluk yaptığı düşünüldüğünde bu aslında oldukça iyi.</blockquote>
+  <details><summary>Yorumun tamamı</summary><p>Daha önce ilk kez Tapeta&#x27;yı denedi ve temposunu koruyarak birkaç rakibini geride bıraktı. Başlangıç kafesinde huysuzluk yaptığı düşünüldüğünde bu aslında oldukça iyi. Aradan sonraki ikinci yarışı ve sentetikteki ikinci yarışı kesinlikle ona yardımcı olacaktır, üstelik arkasında Rice ekibi var. Koşu temposu hızlı, bu da onun lehine ateşe körükle gitmek demek.</p></details>
+  <p class="kaynak"><a href="rapor/2026-12-31_belmont-park_1-7.html">Kaynak rapor: Belmont Park, 3. Koşu</a></p>
+</article>
+  <footer>Kaynak: günün enstantane raporlarındaki DRF analist yorumları. Seçimler editöryeldir; bilgilendirme amaçlıdır, bahis önerisi içermez.</footer>
+</div>
+</body></html>
