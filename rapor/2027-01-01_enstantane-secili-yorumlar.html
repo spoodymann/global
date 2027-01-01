@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+
+<style data-sp-gate>
+html.sp-locked body > *:not(#sp-gate){display:none!important}
+#sp-gate{position:fixed;inset:0;z-index:2147483647;background:var(--color-ink);display:flex;align-items:center;justify-content:center;padding:20px;color:var(--color-paper);font-family:var(--font-body)}
+.sp-kart{background:var(--color-sheet);border-top:var(--rule-bar) solid var(--color-accent);max-width:420px;width:100%;padding:var(--space-xl);color:var(--color-ink)}
+.sp-kart h1{margin:0 0 var(--space-xs);font-family:var(--font-display);font-size:var(--text-2xl);font-weight:600;letter-spacing:-0.02em;line-height:1}
+.sp-kart h1 span{color:var(--color-muted)}
+.sp-kart p{color:var(--color-muted);font-size:var(--text-sm);margin:0 0 var(--space-md)}
+.sp-kart input{width:100%;box-sizing:border-box;min-height:48px;padding:0 var(--space-md);border:var(--rule-hair) solid var(--color-muted);border-radius:0;background:var(--color-paper);color:var(--color-ink);font:400 var(--text-md)/1.4 var(--font-body)}
+.sp-kart button{margin-top:var(--space-sm);width:100%;min-height:48px;border:var(--rule-hair) solid var(--color-accent);border-radius:2px;background:var(--color-accent);color:var(--color-accent-ink);font:500 var(--text-md)/1 var(--font-display);cursor:pointer}
+.sp-kart button:hover{background:var(--color-accent-2)}
+#sp-hata{color:var(--color-error);height:16px;margin:var(--space-xs) 0 0!important;font-size:var(--text-sm)!important}
+</style>
+<script>
+(function(){
+  var TUZ='spoodyman-global-2026', OZET='6fe2b7e9b97b78674567d9f3f2bd0b3c0a7035515feffd36903261b03e6b5fcf', COOKIE='spoody_global';
+  var PATH = location.pathname.indexOf('/global/') === 0 ? '/global/' : '/';
+  function ozet(s){
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(TUZ + s))
+      .then(function(b){
+        return Array.prototype.map.call(new Uint8Array(b), function(x){
+          return ('0' + x.toString(16)).slice(-2);
+        }).join('');
+      });
+  }
+  function girisli(){
+    return document.cookie.split('; ').some(function(c){ return c === COOKIE + '=' + OZET; });
+  }
+  function ga(){
+    if(window.__sp_ga) return;
+    window.__sp_ga = 1;
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', 'G-N0CWBQ8K4X');
+    var s = document.createElement('script');
+    s.async = 1;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-N0CWBQ8K4X';
+    document.head.appendChild(s);
+  }
+  function ac(){
+    document.documentElement.classList.remove('sp-locked');
+    var g = document.getElementById('sp-gate');
+    if(g) g.remove();
+    ga();
+  }
+  if(girisli()){ ac(); return; }
+  document.documentElement.classList.add('sp-locked');
+  document.addEventListener('DOMContentLoaded', function(){
+    if(document.getElementById('sp-gate')) return;
+    var d = document.createElement('div');
+    d.id = 'sp-gate';
+    d.innerHTML = '<div class="sp-kart"><h1>SPOODYMAN <span>GLOBAL</span></h1>' +
+      '<p>Raporları görüntülemek için şifre girin.</p>' +
+      '<form id="sp-form"><input id="sp-sifre" type="password" autocomplete="current-password" placeholder="Şifre" required>' +
+      '<button type="submit">Giriş</button></form><p id="sp-hata"></p></div>';
+    document.body.appendChild(d);
+    document.getElementById('sp-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      ozet(document.getElementById('sp-sifre').value).then(function(h){
+        if(h === OZET){
+          document.cookie = COOKIE + '=' + OZET + '; path=' + PATH + '; max-age=315360000; SameSite=Lax; Secure';
+          ac();
+        } else {
+          document.getElementById('sp-hata').textContent = 'Şifre hatalı.';
+        }
+      });
+    });
+  });
+})();
+</script>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Enstantane — Seçili Yorumlar — 1 Ocak 2027 | Spoodyman Global</title>
+<style>
+:root{--bg:#08131f;--card:#0e1f31;--card2:#0a1929;--line:#1c3a55;--tx:#e9f1f7;--dim:#8fa8bd;--acc:#19d3c5;--gold:#f0b429}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.7 -apple-system,Segoe UI,Roboto,Arial,sans-serif;padding:26px 16px 40px}
+.kap{max-width:1000px;margin:0 auto}
+h1{font-size:26px;line-height:1.2;margin:0 0 4px}
+.alt{color:var(--dim);font-size:14px;margin:0 0 8px}
+.giris{color:#b9c9d9;font-size:15px;margin:12px 0 26px;border-left:3px solid var(--acc);padding-left:12px}
+.madde{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:14px}
+.ust{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;color:var(--dim)}
+.pist{color:var(--acc);font-weight:700;font-size:13px;letter-spacing:.02em}
+.tag{border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:12px;color:var(--dim)}
+.best{color:#08131f;background:var(--gold);border-radius:999px;padding:2px 10px;font-size:11px;font-weight:700}
+.at{font-size:19px;font-weight:700;margin:8px 0 2px}
+.at .no{color:var(--gold);margin-right:4px}
+.analist{color:var(--dim);font-size:13px;margin:0}
+.neden{margin:12px 0 0;font-size:14.5px;color:#cfe0ee}
+.neden b{color:var(--acc)}
+blockquote{margin:10px 0 0;padding:11px 14px;border-left:3px solid var(--acc);background:var(--card2);border-radius:0 8px 8px 0;color:#dbe8f3;font-size:15px}
+details{margin-top:10px}
+summary{cursor:pointer;color:var(--dim);font-size:13px}
+details p{margin:8px 0 0;font-size:14.5px;color:#c9d9e7}
+.kaynak{margin-top:10px;font-size:12px;color:var(--dim)}
+a{color:var(--acc)}
+.dikkat{color:#ff5f6d;font-weight:700}
+footer{margin-top:30px;color:var(--dim);font-size:12px;border-top:1px solid var(--line);padding-top:12px}
+</style></head>
+<body>
+<div class="kap">
+  <h1>Enstantane — Seçili Yorumlar — 1 Ocak 2027</h1>
+  <p class="alt">Enstantane raporları · DRF yorumları arasından seçilenler</p>
+  <p class="giris">1 Ocak 2027 enstantane raporlarındaki DRF yorumları arasından seçilen, hikâyesi güçlü ve ikna edici bulunan yorumlar.</p>
+<article class="madde">
+  <div class="ust"><span class="pist">Fair Grounds</span><span>5. Koşu · 00:35</span><span class="best">EN İYİ BAHİS</span><span class="tag">CLAIMING $30,000</span></div>
+  <h2 class="at"><span class="no">8</span> - MATCHING FUNDS</h2>
+  <p class="analist">DRF analisti: Marcus Hersh</p>
+  <p class="neden"><b>Neden öne çıktı:</b> Analistin en iyi bahis seçimi; gerekçesi güçlü.</p>
+  <blockquote>Safkanın cazip bir orana sahip olmasını sağlayan şey sadece son yarışı değil, aynı zamanda yaz boyunca istikrarlı şekilde gelişen çim formunun üzerine eklenen son koşusudur.</blockquote>
+  <details><summary>Yorumun tamamı</summary><p>Safkanın cazip bir orana sahip olmasını sağlayan şey sadece son yarışı değil, aynı zamanda yaz boyunca istikrarlı şekilde gelişen çim formunun üzerine eklenen son koşusudur. Son yarışında dört aylık aradan döndü ve başlangıçtan itibaren çok diriydi; arka düzlükte ve viraj girişinde zor bir konumda sıkışıp kaldığı için tam olarak adapte olamadı. Son 400 metre direğini geçtikten sonra bir an için boşluk bulmuş olabilir ama buna hazır değildi ve o boşluk kapandığında, son düzlüğün geri kalanında rakiplerinin arkasında sıkışıp kaldı. Fotoyu geçtikten sonraki aksiyonlarında öne fırladığı için görünüşe göre koşacak gücü de vardı. Bu kez daha iyi adapte olacaktır ve varlık gösterebilecek durumda görünüyor.</p></details>
+  <p class="kaynak"><a href="rapor/2027-01-01_fair-grounds_1-8.html">Kaynak rapor: Fair Grounds, 5. Koşu</a></p>
+</article>
+<article class="madde">
+  <div class="ust"><span class="pist">Oaklawn Park</span><span>7. Koşu · 00:28</span><span class="best">EN İYİ BAHİS</span><span class="tag">STARTER ALLOWANCE $40,000</span></div>
+  <h2 class="at"><span class="no">8</span> - PRIDE&#x27;S PRINCE</h2>
+  <p class="analist">DRF analisti: Patrick Moquin</p>
+  <p class="neden"><b>Neden öne çıktı:</b> Analistin en iyi bahis seçimi; gerekçesi güçlü.</p>
+  <blockquote>Yakında Compton için bir stake koşusunda şans bulması bekleniyor, bu da bu starter allowance koşusunu yakında daha iyi seviyelere geçebilecek bir at için daha çok bir hazırlık yarışı gibi gösteriyor; son dönemdeki tek yenilgisi geçen ay, stake kalitesindeki bir allowance koşusunda Grup 1 galibi Roll On Big Joe&#x27;ya boyun farkıyla kaybettiğinde geldi; bu grupta öyle bir tehdit yok.</blockquote>
+  <details><summary>Yorumun tamamı</summary><p>Yakında Compton için bir stake koşusunda şans bulması bekleniyor, bu da bu starter allowance koşusunu yakında daha iyi seviyelere geçebilecek bir at için daha çok bir hazırlık yarışı gibi gösteriyor; son dönemdeki tek yenilgisi geçen ay, stake kalitesindeki bir allowance koşusunda Grup 1 galibi Roll On Big Joe&#x27;ya boyun farkıyla kaybettiğinde geldi; bu grupta öyle bir tehdit yok.</p></details>
+  <p class="kaynak"><a href="rapor/2027-01-01_oaklawn-park_1-8.html">Kaynak rapor: Oaklawn Park, 7. Koşu</a></p>
+</article>
+<article class="madde">
+  <div class="ust"><span class="pist">Gulfstream Park</span><span>8. Koşu · 23:49</span><span class="best">EN İYİ BAHİS</span><span class="tag">Rampart S.</span></div>
+  <h2 class="at"><span class="no">7</span> - MARIA LOUISE</h2>
+  <p class="analist">DRF analisti: Scott Ehlers</p>
+  <p class="neden"><b>Neden öne çıktı:</b> Analistin en iyi bahis seçimi; gerekçesi güçlü.</p>
+  <blockquote>Pletcher ekibi adına her an kendini geliştiren yeni 4 yaşında bir at. İdmanları mükemmel. Bu kısrak en iyi kulvarı çekiyor ve hiç kötü koşmadı. Buraya bir sebeple gelen tipik bir Pletcher ekibi atı gibi görünüyor. Bonservisi 850 bin dolara mal olmuştu.</blockquote>
+  
+  <p class="kaynak"><a href="rapor/2027-01-01_gulfstream_1-8.html">Kaynak rapor: Gulfstream Park, 8. Koşu</a></p>
+</article>
+<article class="madde">
+  <div class="ust"><span class="pist">Fair Grounds</span><span>7. Koşu · 01:35</span><span class="tag">analist seçimi</span><span class="tag">ALLOWANCE OPTIONAL CLAIMING $125,000</span></div>
+  <h2 class="at"><span class="no">3</span> - SUMMER MEMORIES</h2>
+  <p class="analist">DRF analisti: Marcus Hersh</p>
+  <p class="neden"><b>Neden öne çıktı:</b> Analistin seçtiği at; hikâyesi ve gerekçesi ikna edici.</p>
+  <blockquote>Viraja girdikten kısa bir süre sonra bir at hafifçe üzerine gelince afalladı, binicisi dizginleri çekmek zorunda kaldı ve bu ona birkaç boya mal oldu.</blockquote>
+  <details><summary>Yorumun tamamı</summary><p>Viraja girdikten kısa bir süre sonra bir at hafifçe üzerine gelince afalladı, binicisi dizginleri çekmek zorunda kaldı ve bu ona birkaç boya mal oldu. Son 400 metre direğinden önce hemen iyi bir konuma geri döndü, iç kulvardan ve başka bir atın içinden yürümesi istendiğinde son 200 metreye girmeden önce kısa bir süre tereddüt etti, sonunda istekle aradan çıktı ve oldukça diri bir şekilde fotoyu geçti. Startlar arasında güzel bir ara verdi ve bu kez daha da iyi olmalı. Summer M iç kulvardan sıyrılmış olsa da, FG çim kısa mesafede ilk galibiyetini alan diğer safkan iyi bir performans sergiledi.</p></details>
+  <p class="kaynak"><a href="rapor/2027-01-01_fair-grounds_1-8.html">Kaynak rapor: Fair Grounds, 7. Koşu</a></p>
+</article>
+<article class="madde">
+  <div class="ust"><span class="pist">Fair Grounds</span><span>8. Koşu · 02:05</span><span class="tag">analist seçimi</span><span class="tag">CLAIMING $15,000</span></div>
+  <h2 class="at"><span class="no">8</span> - TUSKEGEE AIRMEN</h2>
+  <p class="analist">DRF analisti: Marcus Hersh</p>
+  <p class="neden"><b>Neden öne çıktı:</b> Analistin seçtiği at; hikâyesi ve gerekçesi ikna edici.</p>
+  <blockquote>Ekim ayındaki son yarışında 25 bin dolara satın alındıktan sonra 15 bin dolarlık seviyeye düştü, ama bu elbette mantıklı. O Keeneland yarışında hiçbir varlık gösteremedi ve bir önceki startında da pek farklı değildi.</blockquote>
+  <details><summary>Yorumun tamamı</summary><p>Ekim ayındaki son yarışında 25 bin dolara satın alındıktan sonra 15 bin dolarlık seviyeye düştü, ama bu elbette mantıklı. O Keeneland yarışında hiçbir varlık gösteremedi ve bir önceki startında da pek farklı değildi. Yine de sadece 23 startı olan 7 yaşındaki safkan, bu yarışı kazanmaya yetecek kadar taze bir forma sahip. Antrenör R Diodoro, satılık atlarla uzun süredir güçlü işler çıkarıyor ve buradaki dış kulvar çekimi, TA&#x27;nın en az baskı altında işini yapmasını sağlıyor. Ciddi bir toparlanma bekliyorum.</p></details>
+  <p class="kaynak"><a href="rapor/2027-01-01_fair-grounds_1-8.html">Kaynak rapor: Fair Grounds, 8. Koşu</a></p>
+</article>
+<article class="madde">
+  <div class="ust"><span class="pist">Oaklawn Park</span><span>2. Koşu · 21:58</span><span class="tag">analist seçimi</span><span class="tag">CLAIMING $10,000</span></div>
+  <h2 class="at"><span class="no">4</span> - RIOBELLA</h2>
+  <p class="analist">DRF analisti: Patrick Moquin</p>
+  <p class="neden"><b>Neden öne çıktı:</b> Analistin seçtiği at; hikâyesi ve gerekçesi ikna edici.</p>
+  <blockquote>20 Aralık&#x27;ta Oaklawn&#x27;daki ilk yarışında varlık gösteremedi, ancak kısrak Puhl yönetiminde kısa dinlenmenin ardından geri dönerek cazip bir sürpriz tercihi oluyor; bu yılın başlarında Thistledown&#x27;daki formu çok daha güçlüydü ve kariyerinin başlarındaki Oaklawn&#x27;daki en iyi günlerini andırıyor gibiydi; geleneksel olarak aranın ardından bir yarışa ihtiyaç duyuyor ve bu kez daha uygun bir grupta çok daha fazlasını verebilir.</blockquote>
+  <details><summary>Yorumun tamamı</summary><p>20 Aralık&#x27;ta Oaklawn&#x27;daki ilk yarışında varlık gösteremedi, ancak kısrak Puhl yönetiminde kısa dinlenmenin ardından geri dönerek cazip bir sürpriz tercihi oluyor; bu yılın başlarında Thistledown&#x27;daki formu çok daha güçlüydü ve kariyerinin başlarındaki Oaklawn&#x27;daki en iyi günlerini andırıyor gibiydi; geleneksel olarak aranın ardından bir yarışa ihtiyaç duyuyor ve bu kez daha uygun bir grupta çok daha fazlasını verebilir.</p></details>
+  <p class="kaynak"><a href="rapor/2027-01-01_oaklawn-park_1-8.html">Kaynak rapor: Oaklawn Park, 2. Koşu</a></p>
+</article>
+<article class="madde">
+  <div class="ust"><span class="pist">Belmont Park</span><span>2. Koşu · 20:10</span><span class="tag">analist seçimi</span><span class="tag">MAIDEN CLAIMING $50,000</span></div>
+  <h2 class="at"><span class="no">3</span> - POVERTY WITH AVIEW</h2>
+  <p class="analist">DRF analisti: Scott Ehlers</p>
+  <p class="neden"><b>Neden öne çıktı:</b> Analistin seçtiği at; hikâyesi ve gerekçesi ikna edici.</p>
+  <blockquote>İyi bir yarış gidişatı yakalıyor ve yarış kalitesinin dakikalar içinde arttığı Horseshoe Indy&#x27;deki ara öncesinde kariyerinin en iyi Beyer puanını yaptı.</blockquote>
+  <details><summary>Yorumun tamamı</summary><p>İyi bir yarış gidişatı yakalıyor ve yarış kalitesinin dakikalar içinde arttığı Horseshoe Indy&#x27;deki ara öncesinde kariyerinin en iyi Beyer puanını yaptı. Bu sentetikteki ikinci yarışı, pistteki yarışları üst üste getirmesiyle birlikte kesinlikle yardımcı olacaktır. Bu kısrak daha önce sentetik pistte iyi koşmuştu. Handikapçılar yirmi iki mağlubiyet görüp geçeceklerdir ama sınıf düşüşüyle birlikte bu durum bize iyi bir oran sağlıyor.</p></details>
+  <p class="kaynak"><a href="rapor/2027-01-01_belmont-park_1-8.html">Kaynak rapor: Belmont Park, 2. Koşu</a></p>
+</article>
+<article class="madde">
+  <div class="ust"><span class="pist">Oaklawn Park</span><span>4. Koşu · 22:58</span><span class="tag">analist seçimi</span><span class="tag">STARTER ALLOWANCE $12,500</span></div>
+  <h2 class="at"><span class="no">8</span> - AERO STAR</h2>
+  <p class="analist">DRF analisti: Patrick Moquin</p>
+  <p class="neden"><b>Neden öne çıktı:</b> Analistin seçtiği at; hikâyesi ve gerekçesi ikna edici.</p>
+  <blockquote>Son yarışında Oaklawn&#x27;da etkileyici bir satılık koşusu galibiyetiyle gelişme gösterdi ve Hernandez tarafından satın alındı; o gün önde tek başına liderliği aldı ve öne çıktığında her zaman olduğu gibi bu durum ona çok iyi yaradı; sınıf atlarken galibiyetini desteklemek zorlaşıyor, ancak en iyi gününde bu görevin üstesinden gelebileceği açık.</blockquote>
+  <details><summary>Yorumun tamamı</summary><p>Son yarışında Oaklawn&#x27;da etkileyici bir satılık koşusu galibiyetiyle gelişme gösterdi ve Hernandez tarafından satın alındı; o gün önde tek başına liderliği aldı ve öne çıktığında her zaman olduğu gibi bu durum ona çok iyi yaradı; sınıf atlarken galibiyetini desteklemek zorlaşıyor, ancak en iyi gününde bu görevin üstesinden gelebileceği açık.</p></details>
+  <p class="kaynak"><a href="rapor/2027-01-01_oaklawn-park_1-8.html">Kaynak rapor: Oaklawn Park, 4. Koşu</a></p>
+</article>
+<article class="madde">
+  <div class="ust"><span class="pist">Belmont Park</span><span>1. Koşu · 19:40</span><span class="tag">analist seçimi</span><span class="tag">MAIDEN SPECIAL WEIGHT</span></div>
+  <h2 class="at"><span class="no">3</span> - TIMELESS GRACE</h2>
+  <p class="analist">DRF analisti: Scott Ehlers</p>
+  <p class="neden"><b>Neden öne çıktı:</b> Analistin seçtiği at; hikâyesi ve gerekçesi ikna edici.</p>
+  <blockquote>Babası ilk çıkışlarda %16 başarı oranına sahip. Annesi 2-0-0-1 yapıp 3,600 dolar kazandı. Altı kardeşinden dördü kazandı; buna 1,2 milyon dolar kazanan tek birden fazla galibiyetli kardeş de dahil.</blockquote>
+  <details><summary>Yorumun tamamı</summary><p>Babası ilk çıkışlarda %16 başarı oranına sahip. Annesi 2-0-0-1 yapıp 3,600 dolar kazandı. Altı kardeşinden dördü kazandı; buna 1,2 milyon dolar kazanan tek birden fazla galibiyetli kardeş de dahil. İki dönüşlü bir yarışta ilk çıkışında kazanmak asla kolay değildir ama bu kısrak tam olarak buna uygun bir soy ağacına sahip, nitekim 405 mesafe Tomlinson puanı da bunu doğrulayabilir. McPeek ekibini beğeniyoruz ve 1600 metre veya daha uzun mesafede ilk kez koşan atlarda %12 başarı oranına sahipler.</p></details>
+  <p class="kaynak"><a href="rapor/2027-01-01_belmont-park_1-8.html">Kaynak rapor: Belmont Park, 1. Koşu</a></p>
+</article>
+<article class="madde">
+  <div class="ust"><span class="pist">Turfway Park</span><span>7. Koşu · 04:55</span><span class="tag">analist seçimi</span><span class="tag">MAIDEN SPECIAL WEIGHT</span></div>
+  <h2 class="at"><span class="no">2</span> - BY HER DECREE</h2>
+  <p class="analist">DRF analisti: Michael Hammersly</p>
+  <p class="neden"><b>Neden öne çıktı:</b> Analistin seçtiği at; hikâyesi ve gerekçesi ikna edici.</p>
+  <blockquote>Karışık bir forma sahip ancak 2 Aralık&#x27;ta bu pistte bu tarz bir mesafede ilk kez gözlükle yaptığı son koşusu şimdiye kadarki en iyisiydi, bu yüzden belki de ilk galibiyetini almaya hazır durumdadır.</blockquote>
+  <details><summary>Yorumun tamamı</summary><p>Karışık bir forma sahip ancak 2 Aralık&#x27;ta bu pistte bu tarz bir mesafede ilk kez gözlükle yaptığı son koşusu şimdiye kadarki en iyisiydi, bu yüzden belki de ilk galibiyetini almaya hazır durumdadır. Koşan beş kardeşinden dördü kazanan isimler; bunlara Lady Scarlet (12-4-2-0, 307 bin dolar, 1 G3 dahil 2 SW) dahil.</p></details>
+  <p class="kaynak"><a href="rapor/2027-01-01_turfway-park_1-8.html">Kaynak rapor: Turfway Park, 7. Koşu</a></p>
+</article>
+  <footer>Kaynak: günün enstantane raporlarındaki DRF analist yorumları. Seçimler editöryeldir; bilgilendirme amaçlıdır, bahis önerisi içermez.</footer>
+</div>
+</body></html>
