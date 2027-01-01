@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+
+<style data-sp-gate>
+html.sp-locked body > *:not(#sp-gate){display:none!important}
+#sp-gate{position:fixed;inset:0;z-index:2147483647;background:var(--color-ink);display:flex;align-items:center;justify-content:center;padding:20px;color:var(--color-paper);font-family:var(--font-body)}
+.sp-kart{background:var(--color-sheet);border-top:var(--rule-bar) solid var(--color-accent);max-width:420px;width:100%;padding:var(--space-xl);color:var(--color-ink)}
+.sp-kart h1{margin:0 0 var(--space-xs);font-family:var(--font-display);font-size:var(--text-2xl);font-weight:600;letter-spacing:-0.02em;line-height:1}
+.sp-kart h1 span{color:var(--color-muted)}
+.sp-kart p{color:var(--color-muted);font-size:var(--text-sm);margin:0 0 var(--space-md)}
+.sp-kart input{width:100%;box-sizing:border-box;min-height:48px;padding:0 var(--space-md);border:var(--rule-hair) solid var(--color-muted);border-radius:0;background:var(--color-paper);color:var(--color-ink);font:400 var(--text-md)/1.4 var(--font-body)}
+.sp-kart button{margin-top:var(--space-sm);width:100%;min-height:48px;border:var(--rule-hair) solid var(--color-accent);border-radius:2px;background:var(--color-accent);color:var(--color-accent-ink);font:500 var(--text-md)/1 var(--font-display);cursor:pointer}
+.sp-kart button:hover{background:var(--color-accent-2)}
+#sp-hata{color:var(--color-error);height:16px;margin:var(--space-xs) 0 0!important;font-size:var(--text-sm)!important}
+</style>
+<script>
+(function(){
+  var TUZ='spoodyman-global-2026', OZET='6fe2b7e9b97b78674567d9f3f2bd0b3c0a7035515feffd36903261b03e6b5fcf', COOKIE='spoody_global';
+  var PATH = location.pathname.indexOf('/global/') === 0 ? '/global/' : '/';
+  function ozet(s){
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(TUZ + s))
+      .then(function(b){
+        return Array.prototype.map.call(new Uint8Array(b), function(x){
+          return ('0' + x.toString(16)).slice(-2);
+        }).join('');
+      });
+  }
+  function girisli(){
+    return document.cookie.split('; ').some(function(c){ return c === COOKIE + '=' + OZET; });
+  }
+  function ga(){
+    if(window.__sp_ga) return;
+    window.__sp_ga = 1;
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', 'G-N0CWBQ8K4X');
+    var s = document.createElement('script');
+    s.async = 1;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-N0CWBQ8K4X';
+    document.head.appendChild(s);
+  }
+  function ac(){
+    document.documentElement.classList.remove('sp-locked');
+    var g = document.getElementById('sp-gate');
+    if(g) g.remove();
+    ga();
+  }
+  if(girisli()){ ac(); return; }
+  document.documentElement.classList.add('sp-locked');
+  document.addEventListener('DOMContentLoaded', function(){
+    if(document.getElementById('sp-gate')) return;
+    var d = document.createElement('div');
+    d.id = 'sp-gate';
+    d.innerHTML = '<div class="sp-kart"><h1>SPOODYMAN <span>GLOBAL</span></h1>' +
+      '<p>Raporları görüntülemek için şifre girin.</p>' +
+      '<form id="sp-form"><input id="sp-sifre" type="password" autocomplete="current-password" placeholder="Şifre" required>' +
+      '<button type="submit">Giriş</button></form><p id="sp-hata"></p></div>';
+    document.body.appendChild(d);
+    document.getElementById('sp-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      ozet(document.getElementById('sp-sifre').value).then(function(h){
+        if(h === OZET){
+          document.cookie = COOKIE + '=' + OZET + '; path=' + PATH + '; max-age=315360000; SameSite=Lax; Secure';
+          ac();
+        } else {
+          document.getElementById('sp-hata').textContent = 'Şifre hatalı.';
+        }
+      });
+    });
+  });
+})();
+</script>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>X Analizi · Oaklawn Park - 01.01.2027</title><style>
+:root{--bg:#0f1115;--card:#171a21;--line:#262b36;--tx:#e8ebf0;--dim:#9aa3b2;--acc:#6ea8fe;--warn:#f0b429;--ok:#4ade80}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 -apple-system,Segoe UI,Roboto,Arial,sans-serif;padding:26px;max-width:1600px}
+h1{font-size:24px;margin:0 0 6px}
+.meta{color:var(--dim);font-size:13px;margin:0 0 26px;border-left:3px solid var(--warn);padding-left:10px}
+section{margin-bottom:40px}
+h2{font-size:19px;border-left:4px solid var(--acc);padding-left:10px;margin:0 0 2px}
+.sub{color:var(--dim);font-size:13px;margin:0 0 14px 14px}
+.genel{background:#141821;border:1px dashed var(--line);border-radius:10px;padding:10px 14px;margin:0 0 16px;font-size:14px;color:#cfd6e2}
+article{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:13px 16px;margin-bottom:12px}
+h3{margin:0 0 8px;font-size:15.5px}
+ul{margin:0;padding-left:18px}
+li{margin:5px 0}
+strong{color:#fff}
+.tag{display:inline-block;font-size:11px;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-right:6px}
+.no-x{color:var(--warn)}
+.src{color:var(--dim);font-size:12px;margin-top:8px}
+.kart{color:var(--dim);font-size:12.5px;margin:0 0 6px}
+table + article{margin-top:16px}
+table.sonuc th{background:#16321f;color:#dfe9e2}
+table.sonuc td:nth-child(2){color:var(--ok)}
+.yorum{color:#cfd6e2;font-size:14px;border-left:3px solid var(--acc);padding-left:10px;margin:10px 0 0}
+.analizler p{margin:7px 0;padding-left:10px;border-left:2px solid var(--line)}
+.oran{color:var(--ok);font-size:12px;font-weight:700;margin-left:2px}
+.analizler p:first-child{margin-top:4px}
+.fcr{margin:18px 0;background:#f7f2df;border:3px solid #0b5d33;border-radius:14px;overflow:hidden;max-width:640px;color:#12231a}
+.fcr-head{background:linear-gradient(180deg,#13894e,#0a5a31);color:#fff;padding:12px 14px 10px;text-align:center;position:relative}
+.fcr-logo{position:absolute;left:10px;top:50%;transform:translateY(-50%);width:66px;height:46px;border-radius:50%;background:#f4ecd0;color:#0a5a31;font-size:8px;font-weight:800;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.1;padding:5px}
+.fcr-title{font-size:21px;font-weight:900;letter-spacing:.5px}
+.fcr-brand{font-size:12px;font-style:italic;color:#cfe9d8;margin-top:-2px}
+.fcr-sub{font-size:10px;letter-spacing:2px;color:#d7ecdf;margin-top:5px}
+.fcr-stats{background:#fff;padding:10px;display:flex;gap:12px;justify-content:center;align-items:center;font-size:13px;color:#0a5a31;border-bottom:2px solid #e3dcc0}
+.fcr-stats b{font-size:15px}
+.fcr-stats i{color:#c9c2a5;font-style:normal}
+.fcr-rows{padding:6px 8px}
+.fcr-row{display:grid;grid-template-columns:36px 1fr 118px 46px;gap:6px;align-items:center;padding:7px 6px;border-radius:8px;background:#fdfaf0;margin:4px 0;border:1px solid #ece5cd}
+.fcr-row:nth-child(even){background:#f5f0dd}
+.fcr-n{font-weight:900;color:#0a8a45;font-size:13px}
+.fcr-l1{display:flex;align-items:center;gap:6px;font-weight:800;font-size:13px}
+.fcr-surf{font-size:8.5px;font-weight:800;padding:1px 5px;border-radius:3px;background:#2b2b2b;color:#fff;letter-spacing:.5px}
+.fcr-surf.turf{background:#1f8f4e}
+.fcr-surf.off-turf{background:#2f7f6f}
+.fcr-l2{font-size:10px;color:#6b6552;font-weight:600}
+.fcr-win{display:flex;align-items:center;gap:6px;margin-top:2px;font-size:12px}
+.fcr-tag{background:#0f9d58;color:#fff;font-size:9px;font-weight:800;padding:1px 6px;border-radius:3px}
+.fcr-amt{color:#0f7a3d;font-weight:900}
+.fcr-at{font-size:11.5px}
+.fcr-tep{display:flex;gap:3px;justify-content:flex-end;flex-wrap:wrap}
+.fcr-c{width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10.5px;font-weight:800;border:2px solid #cfc7a9;background:#fff;color:#222}
+.fcr-c.yellow{background:#f4c20d}
+.fcr-c.green{background:#3fae5a;color:#fff}
+.fcr-c.blue{background:#2f80ed;color:#fff}
+.fcr-c.red{background:#e23b3b;color:#fff}
+.fcr-c.black{background:#1b1b1b;color:#fff}
+.fcr-c.white{background:#fff}
+.fcr-c.purple{background:#8b5cf6;color:#fff}
+.fcr-c.orange{background:#f97316;color:#fff}
+.fcr-confcell{text-align:right}
+.fcr-conf{font-size:10px;letter-spacing:0}
+.fcr-star{color:#d9d2b8}
+.fcr-star.on{color:#e8a90c}
+.fcr-foot{background:#0a5a31;color:#e8f2ea;font-size:10px;letter-spacing:1px;padding:8px 12px;text-align:center}
+u{text-decoration:underline;text-decoration-color:var(--acc);text-decoration-thickness:2px;text-underline-offset:3px;color:#fff}
+u.zor{text-decoration-color:var(--warn);color:var(--warn)}
+</style></head>
+<body>
+<h1>X Analizi · Oaklawn Park - 01.01.2027</h1>
+<p class="meta">Rapor yalnızca X (Twitter) paylaşımlarındaki bilgilerden üretilmiştir. TJK verisi sadece kapsam ve saat için kullanıldı; TJK tabanlı tahmin yazılmadı. Yeterli paylaşım bulunmayan koşularda tahmin üretilmemiştir.</p>
+
+<section class="ulke-bolumu" data-ulke="ABD" data-hipodrom="Oaklawn Park" data-tarih="01.01.2027">
+  <h2>ABD - Oaklawn Park (01.01.2027) | 1. Koşu: 21.58 | Hazırlık Başlangıcı: 19.58</h2>
+  <p class="sub">8 koşu · Saatler TS (UTC+3) · Kaynak: @kriptolllloji akışı (Takip Edilenler + Sana Özel)</p>
+  <p class="genel">X paylaşımlarındaki Oaklawn kartı 10 koşu; TJK programı 8 koşu. X 1. ve 10. koşular TJK kadrosunda yer almadığı için rapora alınmadı; X koşu numaraları at isimleriyle TJK 1-8. koşulara eşlendi.<br>@SheaMizer: Pist hızlı bekleniyor; hava bulutlu 58-64°F, yağış ihtimali %16, rüzgar SSW 7 mph (hamle 16).<br>@RyanPip_: Oaklawn Park Track Profile (5. hafta): geçen hafta 4-6. post grubu 11 sprintin 7&#x27;sini kazandı; kapanışçılar son 30 koşuda yalnızca 1 galibiyet aldı; rotalarda tek bir post grubu %50 kazanıyor.</p><p class='kart'>Kart özeti · 8 koşu · X'te yorumlu analiz bulunan: 8</p><table><thead><tr><th>Koşu</th><th>Saat</th><th>Mesafe / Pist</th><th>X'in işaret ettiği</th><th>Oran</th><th>Zorluk</th></tr></thead><tbody><tr><td class='num'>1</td><td>21.58</td><td>1700m Kum</td><td>#4 RIOBELLA</td><td class='num'>10/1</td><td>⚠ Zor / denk</td></tr><tr><td class='num'>2</td><td>22.28</td><td>1200m Kum</td><td>#7 MISS ARLINGTON</td><td class='num'>5/2</td><td>⚠ Zor / denk</td></tr><tr><td class='num'>3</td><td>22.58</td><td>1200m Kum</td><td>#8 AERO STAR</td><td class='num'>3/1</td><td>⚠ Zor / denk</td></tr><tr><td class='num'>4</td><td>23.28</td><td>1200m Kum</td><td>#4 CAN&#x27;T STOP WILLIS</td><td class='num'>5/2</td><td>⚠ Zor / denk</td></tr><tr><td class='num'>5</td><td>23.58</td><td>1200m Kum</td><td>#6 FLANKER</td><td class='num'>2/1</td><td></td></tr><tr><td class='num'>6</td><td>00.28</td><td>1200m Kum</td><td>#4 SHOW TIME</td><td class='num'>5/1</td><td></td></tr><tr><td class='num'>7</td><td>00.58</td><td>1200m Kum</td><td>#8 DEVIL&#x27;S TOWER</td><td class='num'>5/1</td><td>⚠ Zor / denk</td></tr><tr><td class='num'>8</td><td>01.26</td><td>1600m Kum</td><td>#3 DOUBLECENTS</td><td class='num'>4/1</td><td></td></tr></tbody></table><p class='kart'><strong>GillyCapper — OAKLAWN PARK — FINAL ABC SELECTIONS</strong> · Friday, January 1, 2027 · 10 koşuluk X kartındaki 1. ve 10. koşular TJK kadrosunda olmadığı için alınmadı; satırlar at isimleriyle TJK 1-8. koşulara eşlendi. X 1A = TJK #13 SEEYOUINABIT</p><table class='sonuc'><thead><tr><th>TJK Koşu</th><th>X Koşu</th><th>A</th><th>B1</th><th>B2</th><th>C</th></tr></thead><tbody><tr><td class="num">1</td><td>2</td><td>5</td><td>4</td><td>2</td><td>13 (X 1A)</td></tr><tr><td class="num">2</td><td>3</td><td>7</td><td>3</td><td>2</td><td>—</td></tr><tr><td class="num">3</td><td>4</td><td>8</td><td>2</td><td>4</td><td>—</td></tr><tr><td class="num">4</td><td>5</td><td>4</td><td>8</td><td>1</td><td>—</td></tr><tr><td class="num">5</td><td>6</td><td>6</td><td>12</td><td>—</td><td>—</td></tr><tr><td class="num">6</td><td>7</td><td>4</td><td>5</td><td>1</td><td>3</td></tr><tr><td class="num">7</td><td>8</td><td>8</td><td>3</td><td>10</td><td>—</td></tr><tr><td class="num">8</td><td>9</td><td>3</td><td>9</td><td>7</td><td>—</td></tr></tbody></table><p class='yorum'>@Gilly_Capper: New Year&#x27;s Day at Oaklawn Park — 10 races to start 2027. Best Bet at 3/1, Second Best at 4/1, Best Value at 12/1. I&#x27;m particularly interested in Races 4 and 7. Full ABC selections and minimum playable odds.</p><p class='kart'><strong>GillyCapper — FEATURED PICKS</strong> · TJK karşılığı · ML · Minimum playable odds (X 10. koşu TJK kadrosunda olmadığı için tabloya alınmadı)</p><table class='sonuc'><thead><tr><th>FEATURED PICKS</th><th>HORSE (TJK)</th><th>ML</th><th>MIN. ODDS</th></tr></thead><tbody><tr><td class="num">Best Bet</td><td>TJK R3 #8 AERO STAR (X R4)</td><td>3/1</td><td>5/2</td></tr><tr><td class="num">Second Best</td><td>TJK R8 #3 DOUBLECENTS (X R9)</td><td>4/1</td><td>7/2</td></tr><tr><td class="num">Strong Contender</td><td>TJK R4 #4 CAN&#x27;T STOP WILLIS (X R5)</td><td>5/2</td><td>2/1</td></tr><tr><td class="num">Strong Contender</td><td>TJK R5 #6 FLANKER (X R6)</td><td>2/1</td><td>2/1</td></tr><tr><td class="num">Best Value</td><td>TJK R6 #1 MISTER MMMMM (X R7)</td><td>12/1</td><td>8/1</td></tr></tbody></table><p class='kart'><strong>The Mizer Sheet — FINAL (SheaMizer)</strong> · Friday, Jan 1, 2027 · Pist hızlı bekleniyor · X 1. ve 10. koşular TJK kadrosunda olmadığı için alınmadı; satırlar at isimleriyle TJK 1-8. koşulara eşlendi</p><table class='sonuc'><thead><tr><th>TJK Koşu</th><th>X Koşu</th><th>1.</th><th>2.</th><th>3.</th><th>Uzun At (LS)</th><th>Mizer ML / Pist ML (1. seçim)</th></tr></thead><tbody><tr><td class="num">1</td><td>2</td><td>#4 RIOBELLA</td><td>#5 PARKING LOT POURS</td><td>#3 LA VECCHIA SIGNORA</td><td>#9 CAN&#x27;T ZAP THIS</td><td>2-1 / 10-1 (değer)</td></tr><tr><td class="num">2</td><td>3</td><td>#7 MISS ARLINGTON</td><td>#3 CHANDON</td><td>#2 ALWAYS SPITEFUL</td><td>#8 WELL AWARE</td><td>5-2 / 5-2</td></tr><tr><td class="num">3</td><td>4</td><td>#8 AERO STAR</td><td>#2 LORD MAJESTY</td><td>#4 GLOBAL SENSATION</td><td>#9 HALFWAY JOKING</td><td>3-2 / 3-1 (değer)</td></tr><tr><td class="num">4</td><td>5</td><td>#8 CASTLE RUN</td><td>#4 CAN&#x27;T STOP WILLIS</td><td>#1 BIG BRACIOLE</td><td>#9 AUDUBON ROAD</td><td>2-1 / 3-1 (değer)</td></tr><tr><td class="num">5</td><td>6</td><td>#6 FLANKER</td><td>#8 STORMY BOY</td><td>#9 COUGAR MAGNET</td><td>#12 QUICK SILLA</td><td>7-5 / 2-1 (değer)</td></tr><tr><td class="num">6</td><td>7</td><td>#4 SHOW TIME</td><td>#1 MISTER MMMMM</td><td>#5 PROPRIETARY TRADE</td><td>#6 EGLISE</td><td>5-2 / 5-1 (değer)</td></tr><tr><td class="num">7</td><td>8</td><td>#8 DEVIL&#x27;S TOWER</td><td>#3 DIVINE JUSTICE</td><td>#2 RAYMOND</td><td>#7 GOLD SWEEP</td><td>5-2 / 5-1 (değer)</td></tr><tr><td class="num">8</td><td>9</td><td>#3 DOUBLECENTS</td><td>#7 NATIVE LAND</td><td>#9 LA HOULIGAN</td><td>#6 DRAKE&#x27;S PASSAGE</td><td>5-2 / 4-1 (değer)</td></tr></tbody></table><p class='yorum'>@SheaMizer: FINAL Mizer Sheet — Friday&#x27;s Oaklawn card. Best Bet: X 7. koşuda (TJK 6) #4 SHOW TIME; Mizer hattı 5-2, pist sabah hattı 5-1.</p><p class='kart'><strong>Armchair Handicapping — ACH Model Lean Card</strong> · 1/1/2027 · Top 5 Rated horses · X 2. koşu TJK 1. koşuya eşlendi; X 1. koşu TJK kadrosunda yer almadığı için alınmadı</p><table class='sonuc'><thead><tr><th>TJK Koşu (X)</th><th>A1 Top Pick</th><th>A2</th><th>A3</th><th>B1</th><th>B2</th></tr></thead><tbody><tr><td class="num">1 (X2)</td><td>#4 RIOBELLA (3.2)</td><td>#7 OUR LIBERTY BELLE (3.7)</td><td>#2 LIL TOWN SIS (4.1)</td><td>#3 LA VECCHIA SIGNORA</td><td>#6 MO SENSE</td></tr></tbody></table><p class='yorum'>@ArmchairHndcp: Oaklawn Park 1/01 — Full Model Lean Card and Line Charts for every race up on DubClub. (4) Spot Plays built around (2) Key Horses for today! Preview of Races 1 &amp; 2 below!</p><p class='kart'><strong>HCRALabs (@ThoroQuant) — OAKLAWN PARK Picks</strong> · 1 Ocak 2027 · A/B/C model sıralaması; Preferred Win ve Upside Horse · X 1. ve 10. koşular TJK kadrosunda olmadığı için alınmadı; satırlar TJK 1-8. koşulara eşlendi</p><table class='sonuc'><thead><tr><th>TJK Koşu (X)</th><th>A</th><th>B</th><th>C</th><th>Preferred Win</th><th>Upside Horse</th></tr></thead><tbody><tr><td class="num">1 (X2)</td><td>#4 RIOBELLA, #2 LIL TOWN SIS</td><td>#7 OUR LIBERTY BELLE, #3 LA VECCHIA SIGNORA</td><td>#5 PARKING LOT POURS, #9 CAN&#x27;T ZAP THIS, #6 MO SENSE</td><td>#4 RIOBELLA</td><td>#7 OUR LIBERTY BELLE</td></tr><tr><td class="num">2 (X3)</td><td>#3 CHANDON</td><td>#2 ALWAYS SPITEFUL, #4 NIGHT KISS, #7 MISS ARLINGTON</td><td>#8 WELL AWARE, #6 DEMIDANU, #1 TIZNTSHELOVELY</td><td>#3 CHANDON</td><td>#2 ALWAYS SPITEFUL</td></tr><tr><td class="num">3 (X4)</td><td>#9 HALFWAY JOKING, #8 AERO STAR</td><td>#7 LEO SPRINGS, #2 LORD MAJESTY</td><td>#5 SEXAGENARIAN, #4 GLOBAL SENSATION, #1 JACKMAN</td><td>#9 HALFWAY JOKING</td><td>#7 LEO SPRINGS</td></tr><tr><td class="num">4 (X5)</td><td>#4 CAN&#x27;T STOP WILLIS, #1 BIG BRACIOLE</td><td>#8 CASTLE RUN, #9 AUDUBON ROAD</td><td>#5 IRISH GUARD, #7 MR FAHRENHEIT</td><td>#4 CAN&#x27;T STOP WILLIS</td><td>#5 IRISH GUARD</td></tr><tr><td class="num">5 (X6)</td><td>#6 FLANKER, #8 STORMY BOY</td><td>#9 COUGAR MAGNET, #12 QUICK SILLA</td><td>#10 CLEVER HEIST, #7 ONCEORTWICEBEFORE, #11 CHOCTAW MAX, #1 AMAZING MAC</td><td>#6 FLANKER</td><td>#9 COUGAR MAGNET</td></tr><tr><td class="num">6 (X7)</td><td>#4 SHOW TIME, #5 PROPRIETARY TRADE</td><td>#1 MISTER MMMMM, #3 TWO SEVEN O</td><td>#7 BANNED FOR LIFE, #10 SINNER&#x27;S SIN, #6 EGLISE, #11 LITTLE NI, #9 BOB&#x27;S CARROT</td><td>#4 SHOW TIME</td><td>#3 TWO SEVEN O</td></tr><tr><td class="num">7 (X8)</td><td>#2 RAYMOND, #3 DIVINE JUSTICE</td><td>#8 DEVIL&#x27;S TOWER, #10 BOURBON BASH</td><td>#7 GOLD SWEEP, #1 CAT ON TIME, #9 TAP ME A SONG</td><td>#2 RAYMOND</td><td>#10 BOURBON BASH</td></tr><tr><td class="num">8 (X9)</td><td>#3 DOUBLECENTS</td><td>#6 DRAKE&#x27;S PASSAGE, #7 NATIVE LAND, #10 HENRO</td><td>#9 LA HOULIGAN, #11 EMIRATES ROAD, #5 WOODCOURT, #12 AMERICAN PROMISE, #1 ACCRETIVE</td><td>#3 DOUBLECENTS</td><td>#6 DRAKE&#x27;S PASSAGE</td></tr></tbody></table><p class='yorum'>@ThoroQuant: Today&#x27;s OAKLAWN PARK Picks — her koşu için A/B/C sıralaması, Preferred Win ve Upside Horse.</p>
+  <article class="kosu-raporu" data-kosu="1">
+    <h3>1. Koşu - 21.58 | 1700m | Kum | SATIŞ KOŞUSU</h3>
+    <ul><li><strong>Koşu Zorluğu:</strong> <u class="zor">Kaynaklar bölünmüş: @Gilly_Capper A olarak #5 PARKING LOT POURS&#x27;u gösterirken @SheaMizer, @ArmchairHndcp ve @ThoroQuant #4 RIOBELLA&#x27;yı öne çıkarıyor.</u></li><li><strong>Öne Çıkan Atlar:</strong> <u>#4 RIOBELLA</u> (10/1), <u>#5 PARKING LOT POURS</u> (3/1), #3 LA VECCHIA SIGNORA (5/1), #9 CAN&#x27;T ZAP THIS (12/1)</li><li><strong>Analiz ve Tahmin Özeti:</strong><div class="analizler"><p>@SheaMizer: TJK 1. koşuda (X 2) 1. seçimi <u>#4 RIOBELLA</u> (Mizer 2/1, pist hattı 10/1, değer). 76 PSR ile Thistledown&#x27;daki 87 ve 86&#x27;lık kum rota figürleri sahanın en iyisi; 12 gün önce yerel 6 furlongluk sprint hazırlığı yapmış. En iyi mesafesine dönüyor, sınıfı belirgin düşüyor. 2. <u>#5 PARKING LOT POURS</u> (3/1): Churchill&#x27;de 79 ile baskı yaparak 2. olmuş; yumuşak tempoda yakın durabilecek taktik hıza sahip. 3. #3 LA VECCHIA SIGNORA (5/1): 168 günlük aradan dönüyor; 120 açılış hızıyla önde olabilir. Uzun atı #9 CAN&#x27;T ZAP THIS (12/1, değer): Tam bu pist ve seviyede 21 gün önce 71 ile 2. olmuş. Mizer tempo notu: yumuşak (1 erken hızlı at).</p><p>@ArmchairHndcp <span class="oran">(%33 · 2/6)</span>: ACH Model Lean Card&#x27;da TJK 1. koşuda (X 2) A1 Top Pick <u>#4 RIOBELLA</u> (3.2), A2 #7 OUR LIBERTY BELLE (3.7), A3 #2 LIL TOWN SIS (4.1); B1 #3 LA VECCHIA SIGNORA, B2 #6 MO SENSE.</p><p>@ThoroQuant: TJK 1. koşuda (X 2) A <u>#4 RIOBELLA</u>, #2 LIL TOWN SIS; B #7 OUR LIBERTY BELLE, #3 LA VECCHIA SIGNORA; C <u>#5 PARKING LOT POURS</u>, #9 CAN&#x27;T ZAP THIS, #6 MO SENSE. Preferred Win #4 RIOBELLA, Upside Horse #7 OUR LIBERTY BELLE.</p><p>@Gilly_Capper <span class="oran">(%25 · 13/52)</span>: TJK 1. koşuda (X 2) ABC tablosunda A <u>#5 PARKING LOT POURS</u>, B1 <u>#4 RIOBELLA</u>, B2 #2 LIL TOWN SIS, C #13 SEEYOUINABIT.</p></div></li><li><strong>Sürpriz / Dikkat Çekilenler:</strong> #7 OUR LIBERTY BELLE - @ArmchairHndcp&#x27;ın A2&#x27;si, @ThoroQuant&#x27;ın Upside Horse&#x27;u; #9 CAN&#x27;T ZAP THIS (8/1) - @SheaMizer&#x27;ın uzun atı.</li><li class="src">Kaynak: @SheaMizer, @ArmchairHndcp, @ThoroQuant, @Gilly_Capper</li></ul>
+  </article>
+  <article class="kosu-raporu" data-kosu="2">
+    <h3>2. Koşu - 22.28 | 1200m | Kum | SATIŞ KOŞUSU</h3>
+    <ul><li><strong>Koşu Zorluğu:</strong> <u class="zor">Kaynaklar bölünmüş: @Gilly_Capper ve @SheaMizer #7 MISS ARLINGTON&#x27;ı, @ThoroQuant ise #3 CHANDON&#x27;ı öne çıkarıyor.</u></li><li><strong>Öne Çıkan Atlar:</strong> <u>#7 MISS ARLINGTON</u> (5/2), <u>#3 CHANDON</u> (2/1), #2 ALWAYS SPITEFUL (8/1), #8 WELL AWARE (12/1)</li><li><strong>Analiz ve Tahmin Özeti:</strong><div class="analizler"><p>@SheaMizer: TJK 2. koşuda (X 3) 1. seçimi <u>#7 MISS ARLINGTON</u> (5/2). 87 PSR ile sahanın en yükseğine ortak; Remington&#x27;daki 80, 77 ve 81&#x27;lik sprint figürleriyle önden ya da öndeki baskıyla koşuyor. 2. <u>#3 CHANDON</u> (2/1): 87 PSR; 28 gün önce Oaklawn&#x27;da çamurlu 6 furlongluk rating handikapını 84 ile ralli yaparak kazanmış, Prairie Meadows&#x27;ta 92 basınç figürü var. 3. #2 ALWAYS SPITEFUL (8/1, değer): Prairie Meadows&#x27;ta hızlı kumda önden 97 ve 83 ile kazanmış; sınıf düşüşü keskin. Uzun atı #8 WELL AWARE (12/1, değer): 272 gün aradan sonra Oaklawn&#x27;da 85, 80 ve 79&#x27;luk sprint figürleriyle dönüyor. Mizer tempo notu: çekişmeli (4 erken hızlı at).</p><p>@Gilly_Capper <span class="oran">(%25 · 13/52)</span>: TJK 2. koşuda (X 3) ABC tablosunda A <u>#7 MISS ARLINGTON</u>, B1 <u>#3 CHANDON</u>, B2 #2 ALWAYS SPITEFUL.</p><p>@ThoroQuant: TJK 2. koşuda (X 3) A <u>#3 CHANDON</u>; B #2 ALWAYS SPITEFUL, #4 NIGHT KISS, <u>#7 MISS ARLINGTON</u>; C #8 WELL AWARE, #6 DEMIDANU, #1 TIZNTSHELOVELY. Preferred Win #3 CHANDON, Upside Horse #2 ALWAYS SPITEFUL.</p></div></li><li><strong>Sürpriz / Dikkat Çekilenler:</strong> #8 WELL AWARE (8/1) - @SheaMizer&#x27;ın uzun atı.</li><li class="src">Kaynak: @SheaMizer, @Gilly_Capper, @ThoroQuant</li></ul>
+  </article>
+  <article class="kosu-raporu" data-kosu="3">
+    <h3>3. Koşu - 22.58 | 1200m | Kum</h3>
+    <ul><li><strong>Koşu Zorluğu:</strong> <u class="zor">Kaynaklar bölünmüş: @SheaMizer, @Gilly_Capper ve @cards_yastaaa #8 AERO STAR&#x27;ı, @ThoroQuant ise Preferred Win olarak #9 HALFWAY JOKING&#x27;i öne çıkarıyor.</u></li><li><strong>Öne Çıkan Atlar:</strong> <u>#8 AERO STAR</u> (3/1), #2 LORD MAJESTY (4/1), #4 GLOBAL SENSATION (10/1), <u>#9 HALFWAY JOKING</u> (8/1)</li><li><strong>Analiz ve Tahmin Özeti:</strong><div class="analizler"><p>@SheaMizer: TJK 3. koşuda (X 4) 1. seçimi <u>#8 AERO STAR</u> (Mizer 3/2, pist hattı 3/1, değer). 12 gün önce bu pistte 6 furlongluk $25,000 claimer&#x27;ı 1:09.79 (92) ile önde giderek kazanmış; 176&#x27;lık çeyrek mil erken hızıyla dış posttan hızı kontrol edebilir. 2. #2 LORD MAJESTY (4/1, değer): Beş ardışık 88-94 figürle çok istikrarlı; 21 gün önce bu pistte 88 koşmuş ve 155 açılış hızı göstermiş. 3. #4 GLOBAL SENSATION (10/1, değer): PSR 86; Keeneland ve Churchill&#x27;de 94 ve 98&#x27;lik basınç dereceleri var. Uzun atı <u>#9 HALFWAY JOKING</u> (8/1, değer): Oaklawn&#x27;da 162 erken hızla 2. olmuş, Churchill&#x27;de 96 ile önden kazanmış. Mizer tempo notu: çekişmeli (4 erken hızlı at).</p><p>@cards_yastaaa: Günün BET OF THE DAY seçimi TJK 3. koşuda (X 4) <u>#8 AERO STAR</u> (3/1). Prime Power&#x27;da 128.9 ile sahanın lideri; en iyi hız figürü 97, saha ortalaması 89&#x27;un üzerinde. Pistteki en hızlı erken hıza sahip ve son idmanı keskin geçmiş.</p><p>@Gilly_Capper <span class="oran">(%25 · 13/52)</span>: TJK 3. koşuda (X 4) <u>#8 AERO STAR</u>&#x27;ı 3/1 ile Best Bet seçiyor (min 5/2); ABC tablosunda A #8, B1 #2 LORD MAJESTY, B2 #4 GLOBAL SENSATION. X 4 ve 7. koşulara özellikle ilgili.</p><p>@ThoroQuant: TJK 3. koşuda (X 4) A <u>#9 HALFWAY JOKING</u>, <u>#8 AERO STAR</u>; B #7 LEO SPRINGS, #2 LORD MAJESTY; C #5 SEXAGENARIAN, #4 GLOBAL SENSATION, #1 JACKMAN. Preferred Win #9 HALFWAY JOKING, Upside Horse #7 LEO SPRINGS.</p></div></li><li><strong>Sürpriz / Dikkat Çekilenler:</strong> <u>#9 HALFWAY JOKING</u> (8/1) - @ThoroQuant&#x27;ın Preferred Win&#x27;i, @SheaMizer&#x27;ın uzun atı; #7 LEO SPRINGS - @ThoroQuant&#x27;ın Upside Horse&#x27;u.</li><li class="src">Kaynak: @SheaMizer, @cards_yastaaa, @Gilly_Capper, @ThoroQuant</li></ul>
+  </article>
+  <article class="kosu-raporu" data-kosu="4">
+    <h3>4. Koşu - 23.28 | 1200m | Kum | MAIDEN SATIŞ KOŞUSU</h3>
+    <ul><li><strong>Koşu Zorluğu:</strong> <u class="zor">Kaynaklar bölünmüş: @SheaMizer #8 CASTLE RUN&#x27;ı 1. seçim yaparken @Gilly_Capper ve @ThoroQuant #4 CAN&#x27;T STOP WILLIS&#x27;i öne çıkarıyor.</u></li><li><strong>Öne Çıkan Atlar:</strong> <u>#4 CAN&#x27;T STOP WILLIS</u> (5/2), <u>#8 CASTLE RUN</u> (3/1), #1 BIG BRACIOLE (7/2), #9 AUDUBON ROAD (6/1)</li><li><strong>Analiz ve Tahmin Özeti:</strong><div class="analizler"><p>@SheaMizer: TJK 4. koşuda (X 5) 1. seçimi <u>#8 CASTLE RUN</u> (Mizer 2/1, pist hattı 3/1, değer). Churchill&#x27;de 84 ile sahanın en iyi figürüne sahip; 20 gün önce $30,000&#x27;lık Oaklawn maiden claimer&#x27;ından düşüyor. İyi pistte 144 erken hızı var; hızlı pist hız-biasına uygun. 2. <u>#4 CAN&#x27;T STOP WILLIS</u> (5/2): Kentucky maiden claimer&#x27;larda 74, 73 ve 78 ile 2. bitirmiş; sınıf düşüşü var ama genelde orta pakette kalıyor. 3. #1 BIG BRACIOLE (7/2): 244 günlük aradan sonra Oaklawn&#x27;da 1:00.80&#x27;lik gate work yaptı ve iç posttan başlıyor. Uzun atı #9 AUDUBON ROAD (6/1): 12 Aralık&#x27;ta #8 CASTLE RUN ile aynı 64&#x27;lük figürü yapmış, 131 açılış hızı ve 7 libre çırak avantajı var. Mizer tempo notu: hızlı (5 erken hızlı at).</p><p>@Gilly_Capper <span class="oran">(%25 · 13/52)</span>: TJK 4. koşuda (X 5) <u>#4 CAN&#x27;T STOP WILLIS</u>&#x27;i Strong Contender olarak 5/2 ile öne çıkarıyor (min 2/1); ABC tablosunda A #4, B1 <u>#8 CASTLE RUN</u>, B2 #1 BIG BRACIOLE.</p><p>@ThoroQuant: TJK 4. koşuda (X 5) A <u>#4 CAN&#x27;T STOP WILLIS</u>, #1 BIG BRACIOLE; B <u>#8 CASTLE RUN</u>, #9 AUDUBON ROAD; C #5 IRISH GUARD, #7 MR FAHRENHEIT. Preferred Win #4 CAN&#x27;T STOP WILLIS, Upside Horse #5 IRISH GUARD.</p></div></li><li><strong>Sürpriz / Dikkat Çekilenler:</strong> #9 AUDUBON ROAD (7/1) - @SheaMizer&#x27;ın uzun atı, @ThoroQuant B; #5 IRISH GUARD - @ThoroQuant&#x27;ın Upside Horse&#x27;u.</li><li class="src">Kaynak: @SheaMizer, @Gilly_Capper, @ThoroQuant</li></ul>
+  </article>
+  <article class="kosu-raporu" data-kosu="5">
+    <h3>5. Koşu - 23.58 | 1200m | Kum | MAIDEN SATIŞ KOŞUSU</h3>
+    <ul><li><strong>Öne Çıkan Atlar:</strong> <u>#6 FLANKER</u> (2/1), #8 STORMY BOY (9/2), #9 COUGAR MAGNET (12/1), #12 QUICK SILLA (3/1)</li><li><strong>Analiz ve Tahmin Özeti:</strong><div class="analizler"><p>@SheaMizer: TJK 5. koşuda (X 6) 1. seçimi <u>#6 FLANKER</u> (Mizer 7/5, pist hattı 2/1, değer). 34 gün önce tam bu Oaklawn 6 furlongluk $50,000 seviyesinde 137 erken hızla öndeki baskıyla 1 boy 2. olmuş (77) ve #8 STORMY BOY&#x27;u yenmiş. Hızlı pist hız-biasına uygun. 2. #8 STORMY BOY (9/2, değer): Debutta aynı seviyede 73 ile 1 boy geride 3.; ikinci start yükselişi bekleniyor. 3. #9 COUGAR MAGNET (12/1, değer): Keeneland&#x27;da $50,000 maiden claimer&#x27;da 68 ile 2. olmuş; hızlı kuma dönüyor. Uzun atı #12 QUICK SILLA (3/1): Churchill debutunda 61 ile 3., 171 gün aradan sonra Brad Cox ile dönüyor. Mizer tempo notu: dengeli (2 erken hızlı at).</p><p>@Heavygambler <span class="oran">(%36 · 9/25)</span>: TJK 5. koşuda (X 6) <u>#6 FLANKER</u>&#x27;ı öne çıkarıyor. İkinci startında gelişip 1 boy 2. olmuş; gimmick ve key race oyunu (o koşuda 4. ve 6. gelenler sonraki startlarında 2. olmuş). Sahadaki en hızlı at; ilk kez koşan iki atın babaları debrüde başarılı olsa da antrenörleri bu durumda %0. &#x27;All systems go.&#x27;</p><p>@Gilly_Capper <span class="oran">(%25 · 13/52)</span>: TJK 5. koşuda (X 6) <u>#6 FLANKER</u>&#x27;ı Strong Contender olarak 2/1 ile öne çıkarıyor (min 2/1); ABC tablosunda A #6, B1 #12 QUICK SILLA.</p><p>@ThoroQuant: TJK 5. koşuda (X 6) A <u>#6 FLANKER</u>, #8 STORMY BOY; B #9 COUGAR MAGNET, #12 QUICK SILLA; C #10 CLEVER HEIST, #7 ONCEORTWICEBEFORE, #11 CHOCTAW MAX, #1 AMAZING MAC. Preferred Win #6 FLANKER, Upside Horse #9 COUGAR MAGNET.</p></div></li><li><strong>Sürpriz / Dikkat Çekilenler:</strong> #9 COUGAR MAGNET - @SheaMizer&#x27;ın 3., @ThoroQuant&#x27;ın Upside Horse&#x27;u; #12 QUICK SILLA - @Gilly_Capper B1, @SheaMizer&#x27;ın uzun atı.</li><li class="src">Kaynak: @SheaMizer, @Heavygambler, @Gilly_Capper, @ThoroQuant</li></ul>
+  </article>
+  <article class="kosu-raporu" data-kosu="6">
+    <h3>6. Koşu - 00.28 | 1200m | Kum</h3>
+    <ul><li><strong>Öne Çıkan Atlar:</strong> <u>#4 SHOW TIME</u> (5/1), <u>#1 MISTER MMMMM</u> (12/1), #5 PROPRIETARY TRADE (3/1), #6 EGLISE (15/1)</li><li><strong>Analiz ve Tahmin Özeti:</strong><div class="analizler"><p>@SheaMizer: TJK 6. koşuda (X 7) 1. seçimi ve BEST BET&#x27;i <u>#4 SHOW TIME</u> (Mizer 5/2, pist hattı 5/1, değer). 21 gün önce Oaklawn&#x27;da 6 furlongluk starter allowance&#x27;ı 1:09.50 (106) ile kazanmış; burada 92&#x27;si var ve pisti biliyor. İçteki hız düellosunda arkada takip edebilir. 2. <u>#1 MISTER MMMMM</u> (Mizer 3/1, pist hattı 12/1, değer): Churchill&#x27;de 108 ile en iyi 106 PSR&#x27;ine sahip; 93-97 hızlı kum sprintleri var, tehlikeli ray hızıyla 6 furlonga çıkıyor. 3. #5 PROPRIETARY TRADE (3/1): PSR 93; Keeneland, Oaklawn ve Churchill&#x27;de takip çıkışlı 102, 94 ve 100&#x27;lük galibiyetler var. Uzun atı #6 EGLISE (15/1, değer): Oaklawn uzmanı; 98 ve 93&#x27;lük önden yerel galibiyetleri var, 160 erken hız gösterdi. Mizer tempo notu: hızlı (6 erken hızlı at).</p><p>@Gilly_Capper <span class="oran">(%25 · 13/52)</span>: TJK 6. koşuda (X 7) <u>#1 MISTER MMMMM</u>&#x27;ı 12/1 ile Best Value seçiyor (min 8/1); ABC tablosunda A <u>#4 SHOW TIME</u>, B1 #5 PROPRIETARY TRADE, B2 #1 MISTER MMMMM, C #3 TWO SEVEN O. X 4 ve 7. koşulara özellikle ilgili.</p><p>@ThoroQuant: TJK 6. koşuda (X 7) A <u>#4 SHOW TIME</u>, #5 PROPRIETARY TRADE; B <u>#1 MISTER MMMMM</u>, #3 TWO SEVEN O; C #7 BANNED FOR LIFE, #10 SINNER&#x27;S SIN, #6 EGLISE, #11 LITTLE NI, #9 BOB&#x27;S CARROT. Preferred Win #4 SHOW TIME, Upside Horse #3 TWO SEVEN O.</p></div></li><li><strong>Sürpriz / Dikkat Çekilenler:</strong> <u>#1 MISTER MMMMM</u> (12/1) - @Gilly_Capper&#x27;ın Best Value seçimi, @SheaMizer&#x27;ın 2. seçimi (Mizer 3/1); #6 EGLISE (7/1) - @SheaMizer&#x27;ın uzun atı.</li><li class="src">Kaynak: @SheaMizer, @Gilly_Capper, @ThoroQuant</li></ul>
+  </article>
+  <article class="kosu-raporu" data-kosu="7">
+    <h3>7. Koşu - 00.58 | 1200m | Kum</h3>
+    <ul><li><strong>Koşu Zorluğu:</strong> <u class="zor">Kaynaklar bölünmüş: @SheaMizer ve @Gilly_Capper #8 DEVIL&#x27;S TOWER&#x27;ı, @ThoroQuant ise #2 RAYMOND&#x27;ı öne çıkarıyor.</u></li><li><strong>Öne Çıkan Atlar:</strong> <u>#8 DEVIL&#x27;S TOWER</u> (5/1), #3 DIVINE JUSTICE (7/2), <u>#2 RAYMOND</u> (3/1), #7 GOLD SWEEP (20/1)</li><li><strong>Analiz ve Tahmin Özeti:</strong><div class="analizler"><p>@SheaMizer: TJK 7. koşuda (X 8) 1. seçimi <u>#8 DEVIL&#x27;S TOWER</u> (Mizer 5/2, pist hattı 5/1, değer). Top 107 PSR; beş ardışık 96-100 kum sprinti var. 19 Aralık&#x27;taki $100,000 optional claimer&#x27;da çeyrek direğin içinde sağlam kalmış; her koşuda erken 2. veya 3. oluyor ve dış posttan başlıyor. 2. #3 DIVINE JUSTICE (7/2, değer): 34 gün önce Oaklawn&#x27;da 6 furlongluk rating handikapını 1:10.02 (101) ile 5.5 boy kazanmış; 105 PSR ve 160 açılış hızı var. 3. <u>#2 RAYMOND</u> (3/1): Bu pistte 108 ve 106 ile en iyi iki son figüre sahip; 21 gün önce Show Time&#x27;a boyun farkıyla yenilmiş; tek kusuru 7. erken çıkışlı kapanış stili. Uzun atı #7 GOLD SWEEP (20/1, değer): $150,000 Ring the Bell ve üç ardışık graded stakes&#x27;ten düşüyor; Aristeides (G3)&#x27;te 104 yapmış. Mizer tempo notu: yumuşak (1 erken hızlı at).</p><p>@Gilly_Capper <span class="oran">(%25 · 13/52)</span>: TJK 7. koşuda (X 8) ABC tablosunda A <u>#8 DEVIL&#x27;S TOWER</u>, B1 #3 DIVINE JUSTICE, B2 #10 BOURBON BASH.</p><p>@ThoroQuant: TJK 7. koşuda (X 8) A <u>#2 RAYMOND</u>, #3 DIVINE JUSTICE; B <u>#8 DEVIL&#x27;S TOWER</u>, #10 BOURBON BASH; C #7 GOLD SWEEP, #1 CAT ON TIME, #9 TAP ME A SONG. Preferred Win #2 RAYMOND, Upside Horse #10 BOURBON BASH.</p></div></li><li><strong>Sürpriz / Dikkat Çekilenler:</strong> #7 GOLD SWEEP (10/1) - @SheaMizer&#x27;ın uzun atı; #10 BOURBON BASH - @Gilly_Capper B2, @ThoroQuant&#x27;ın Upside Horse&#x27;u.</li><li class="src">Kaynak: @SheaMizer, @Gilly_Capper, @ThoroQuant</li></ul>
+  </article>
+  <article class="kosu-raporu" data-kosu="8">
+    <h3>8. Koşu - 01.26 | 1600m | Kum | OPSİYONEL SATIŞ KOŞUSU</h3>
+    <ul><li><strong>Öne Çıkan Atlar:</strong> <u>#3 DOUBLECENTS</u> (4/1), #7 NATIVE LAND (5/2), #9 LA HOULIGAN (6/1), #6 DRAKE&#x27;S PASSAGE (10/1)</li><li><strong>Analiz ve Tahmin Özeti:</strong><div class="analizler"><p>@SheaMizer: TJK 8. koşuda (X 9) 1. seçimi <u>#3 DOUBLECENTS</u> (Mizer 5/2, pist hattı 4/1, değer). Top 104 PSR; Ring the Bell ve Hot Springs stakes&#x27;ten düşüyor. Bu Oaklawn milinde 103, Churchill&#x27;de 105 ile stakes galibiyeti var; sınıf ve figür üstünlüğü belirgin. 2. #7 NATIVE LAND (5/2): Üç ardışık 99-101 rota figürü var; 34 gün önce bu Oaklawn milinde $150,000 Fifth Season (L)&#x27;de önden giderek 3. olmuş. 3. #9 LA HOULIGAN (6/1): Üç ardışık rota galibiyetiyle geliyor; Oaklawn&#x27;da 8.5 furlongluk allowance&#x27;da 100 ile 2. erken basınç yapmış. Uzun atı #6 DRAKE&#x27;S PASSAGE (10/1, değer): 27 gün önce Fifth Season&#x27;da 99 ile 3.; 100 ve 101&#x27;lik rota figürleri var. Mizer tempo notu: dengeli (2 erken hızlı at).</p><p>@Gilly_Capper <span class="oran">(%25 · 13/52)</span>: TJK 8. koşuda (X 9) <u>#3 DOUBLECENTS</u>&#x27;i 4/1 ile Second Best seçiyor (min 7/2); ABC tablosunda A #3, B1 #9 LA HOULIGAN, B2 #7 NATIVE LAND.</p><p>@ThoroQuant: TJK 8. koşuda (X 9) A <u>#3 DOUBLECENTS</u>; B #6 DRAKE&#x27;S PASSAGE, #7 NATIVE LAND, #10 HENRO; C #9 LA HOULIGAN, #11 EMIRATES ROAD, #5 WOODCOURT, #12 AMERICAN PROMISE, #1 ACCRETIVE. Preferred Win #3 DOUBLECENTS, Upside Horse #6 DRAKE&#x27;S PASSAGE.</p></div></li><li><strong>Sürpriz / Dikkat Çekilenler:</strong> #6 DRAKE&#x27;S PASSAGE (10/1) - @SheaMizer&#x27;ın uzun atı, @ThoroQuant&#x27;ın Upside Horse&#x27;u.</li><li class="src">Kaynak: @SheaMizer, @Gilly_Capper, @ThoroQuant</li></ul>
+  </article>
+</section>
+</body></html>
